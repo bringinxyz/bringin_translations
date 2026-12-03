@@ -348,7 +348,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get withdraw_funds_use_all_funds => 'Use all funds';
 
   @override
-  String get withdraw_funds_btc_address => 'BTC address';
+  String get withdraw_funds_btc_address => 'Bitcoin address';
 
   @override
   String get withdraw_funds_action_next => 'Next';
@@ -581,7 +581,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get tx_label_top_up => 'Top up';
 
   @override
-  String get tx_label_sell_btc => 'Sell BTC';
+  String get tx_label_sell_btc => 'Sell Bitcoin';
 
   @override
   String get tx_label_wallet => 'Wallet';
@@ -596,7 +596,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get tx_label_atm_withdrawal => 'ATM withdrawal';
 
   @override
-  String get tx_label_to_ln_address => 'To LN address';
+  String get tx_label_to_ln_address => 'To Lightning address';
 
   @override
   String get tx_label_to_bitcoin_wallet => 'To Bitcoin wallet';
@@ -1589,7 +1589,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get send_entry_hint =>
-      'Paste your LN Invoice or LN address or BTC address below';
+      'Paste your Lightning invoice, Lightning address or Bitcoin address below';
 
   @override
   String get send_confirm_prompt =>
@@ -2279,7 +2279,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get connect_success_instruction_lightning =>
-      'Send BTC via Lightning to this address — it’ll arrive as euros in your bank, instantly.';
+      'Send Bitcoin via Lightning to this address — it’ll arrive as euros in your bank, instantly.';
 
   @override
   String get connect_success_label_lightning_address =>
@@ -2287,7 +2287,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get connect_success_instruction_onchain =>
-      'Send BTC to this address from any wallet — it’ll arrive as euros in your bank, instantly.';
+      'Send Bitcoin to this address from any wallet — it’ll arrive as euros in your bank, instantly.';
 
   @override
   String get connect_success_label_btc_address =>
@@ -2437,7 +2437,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get connect_buy_setup_description =>
-      'Link your Bitcoin wallet to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.';
+      'Link your Bitcoin wallet to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as Bitcoin in your wallet.';
 
   @override
   String get connect_field_label => 'Label';
@@ -2831,7 +2831,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get exception_card_wallet_topup_insufficient_balance =>
-      'Insufficient EUR balance to top up your Bitcoin card.';
+      'Insufficient Euro balance to top up your Bitcoin card.';
 
   @override
   String get exception_cashback_withdraw_generic =>
@@ -2839,7 +2839,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get exception_check_blink_ln_invoice_status_generic =>
-      'Unable to check the status of the Blink LN invoice at this time. Please try again later.';
+      'Unable to check the status of the Blink Lightning invoice at this time. Please try again later.';
 
   @override
   String get exception_concurrent_request =>
@@ -2851,7 +2851,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get exception_create_blink_ln_invoice_generic =>
-      'Unable to create a Blink LN invoice at this time. Please try again later.';
+      'Unable to create a Blink Lightning invoice at this time. Please try again later.';
 
   @override
   String get exception_create_blink_onchain_address_generic =>
@@ -3079,7 +3079,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get exception_probe_blink_ln_fee_generic =>
-      'Unable to probe the Blink LN fee at this time. Please try again later.';
+      'Unable to probe the Blink Lightning fee at this time. Please try again later.';
 
   @override
   String get exception_recaptcha_generic => 'Unable to complete verification.';
@@ -3114,7 +3114,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get exception_send_blink_ln_payment_generic =>
-      'Unable to send this LN payment at this time. Please try again later.';
+      'Unable to send this Lightning payment at this time. Please try again later.';
 
   @override
   String get exception_swap_current_amount_in_offramp_order_generic =>
@@ -5004,7 +5004,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get buy_address_formats =>
-      'BTC Address | Lightning Address | Invoice (bolt11)';
+      'Bitcoin address | Lightning address | Invoice (bolt11)';
 
   @override
   String get buy_address_label_nickname => 'Nickname';
@@ -5110,7 +5110,8 @@ class BringinTranslationsEn extends BringinTranslations {
       'Couldn’t reach the Bitcoin network to pick a fresh address. Check your connection and try again.';
 
   @override
-  String get buy_error_resolve_ln_address => 'Failed to resolve LN address';
+  String get buy_error_resolve_ln_address =>
+      'Failed to resolve Lightning address';
 
   @override
   String get buy_error_wallet_incomplete =>
@@ -5316,11 +5317,11 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get cash_connect_buy_body =>
-      'Link any of your Bitcoin wallets to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.';
+      'Link any of your Bitcoin wallets to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as Bitcoin in your wallet.';
 
   @override
   String get cash_connect_sell_body =>
-      'Link any of your bank accounts to get a dedicated Bitcoin address. Send BTC from any wallet — funds arrive instantly as euros in your account.';
+      'Link any of your bank accounts to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive instantly as euros in your account.';
 
   @override
   String get cash_connect_kyc_prompt => 'Please complete your KYC';
@@ -5329,10 +5330,10 @@ class BringinTranslationsEn extends BringinTranslations {
   String get cash_manage_euro_title => 'Manage Euro account';
 
   @override
-  String get tx_label_buy_btc => 'Buy BTC';
+  String get tx_label_buy_btc => 'Buy Bitcoin';
 
   @override
-  String get tx_label_deposit_btc => 'Deposit BTC';
+  String get tx_label_deposit_btc => 'Deposit Bitcoin';
 
   @override
   String get tx_label_bank => 'Bank';
@@ -5862,7 +5863,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_flow_ln_blocked_body =>
-      'The amount is above the €1 000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your BTC on-chain instead — one OTP away.';
+      'The amount is above the €1 000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your Bitcoin on-chain instead — one verification code away.';
 
   @override
   String get home_flow_hint_paste_btc_address => 'Paste a Bitcoin address';

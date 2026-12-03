@@ -686,7 +686,7 @@ abstract class BringinTranslations {
   /// No description provided for @withdraw_funds_btc_address.
   ///
   /// In en, this message translates to:
-  /// **'BTC address'**
+  /// **'Bitcoin address'**
   String get withdraw_funds_btc_address;
 
   /// No description provided for @withdraw_funds_action_next.
@@ -1094,7 +1094,7 @@ abstract class BringinTranslations {
   /// No description provided for @tx_label_sell_btc.
   ///
   /// In en, this message translates to:
-  /// **'Sell BTC'**
+  /// **'Sell Bitcoin'**
   String get tx_label_sell_btc;
 
   /// No description provided for @tx_label_wallet.
@@ -1124,7 +1124,7 @@ abstract class BringinTranslations {
   /// No description provided for @tx_label_to_ln_address.
   ///
   /// In en, this message translates to:
-  /// **'To LN address'**
+  /// **'To Lightning address'**
   String get tx_label_to_ln_address;
 
   /// No description provided for @tx_label_to_bitcoin_wallet.
@@ -2834,7 +2834,7 @@ abstract class BringinTranslations {
   /// No description provided for @send_entry_hint.
   ///
   /// In en, this message translates to:
-  /// **'Paste your LN Invoice or LN address or BTC address below'**
+  /// **'Paste your Lightning invoice, Lightning address or Bitcoin address below'**
   String get send_entry_hint;
 
   /// No description provided for @send_confirm_prompt.
@@ -4022,7 +4022,7 @@ abstract class BringinTranslations {
   /// No description provided for @connect_success_instruction_lightning.
   ///
   /// In en, this message translates to:
-  /// **'Send BTC via Lightning to this address — it’ll arrive as euros in your bank, instantly.'**
+  /// **'Send Bitcoin via Lightning to this address — it’ll arrive as euros in your bank, instantly.'**
   String get connect_success_instruction_lightning;
 
   /// No description provided for @connect_success_label_lightning_address.
@@ -4034,7 +4034,7 @@ abstract class BringinTranslations {
   /// No description provided for @connect_success_instruction_onchain.
   ///
   /// In en, this message translates to:
-  /// **'Send BTC to this address from any wallet — it’ll arrive as euros in your bank, instantly.'**
+  /// **'Send Bitcoin to this address from any wallet — it’ll arrive as euros in your bank, instantly.'**
   String get connect_success_instruction_onchain;
 
   /// No description provided for @connect_success_label_btc_address.
@@ -4286,7 +4286,7 @@ abstract class BringinTranslations {
   /// No description provided for @connect_buy_setup_description.
   ///
   /// In en, this message translates to:
-  /// **'Link your Bitcoin wallet to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.'**
+  /// **'Link your Bitcoin wallet to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as Bitcoin in your wallet.'**
   String get connect_buy_setup_description;
 
   /// No description provided for @connect_field_label.
@@ -4964,7 +4964,7 @@ abstract class BringinTranslations {
   /// No description provided for @exception_card_wallet_topup_insufficient_balance.
   ///
   /// In en, this message translates to:
-  /// **'Insufficient EUR balance to top up your Bitcoin card.'**
+  /// **'Insufficient Euro balance to top up your Bitcoin card.'**
   String get exception_card_wallet_topup_insufficient_balance;
 
   /// No description provided for @exception_cashback_withdraw_generic.
@@ -4976,7 +4976,7 @@ abstract class BringinTranslations {
   /// No description provided for @exception_check_blink_ln_invoice_status_generic.
   ///
   /// In en, this message translates to:
-  /// **'Unable to check the status of the Blink LN invoice at this time. Please try again later.'**
+  /// **'Unable to check the status of the Blink Lightning invoice at this time. Please try again later.'**
   String get exception_check_blink_ln_invoice_status_generic;
 
   /// No description provided for @exception_concurrent_request.
@@ -4994,7 +4994,7 @@ abstract class BringinTranslations {
   /// No description provided for @exception_create_blink_ln_invoice_generic.
   ///
   /// In en, this message translates to:
-  /// **'Unable to create a Blink LN invoice at this time. Please try again later.'**
+  /// **'Unable to create a Blink Lightning invoice at this time. Please try again later.'**
   String get exception_create_blink_ln_invoice_generic;
 
   /// No description provided for @exception_create_blink_onchain_address_generic.
@@ -5336,7 +5336,7 @@ abstract class BringinTranslations {
   /// No description provided for @exception_probe_blink_ln_fee_generic.
   ///
   /// In en, this message translates to:
-  /// **'Unable to probe the Blink LN fee at this time. Please try again later.'**
+  /// **'Unable to probe the Blink Lightning fee at this time. Please try again later.'**
   String get exception_probe_blink_ln_fee_generic;
 
   /// No description provided for @exception_recaptcha_generic.
@@ -5390,7 +5390,7 @@ abstract class BringinTranslations {
   /// No description provided for @exception_send_blink_ln_payment_generic.
   ///
   /// In en, this message translates to:
-  /// **'Unable to send this LN payment at this time. Please try again later.'**
+  /// **'Unable to send this Lightning payment at this time. Please try again later.'**
   String get exception_send_blink_ln_payment_generic;
 
   /// No description provided for @exception_swap_current_amount_in_offramp_order_generic.
@@ -8690,7 +8690,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_address_formats.
   ///
   /// In en, this message translates to:
-  /// **'BTC Address | Lightning Address | Invoice (bolt11)'**
+  /// **'Bitcoin address | Lightning address | Invoice (bolt11)'**
   String get buy_address_formats;
 
   /// No description provided for @buy_address_label_nickname.
@@ -8876,7 +8876,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_error_resolve_ln_address.
   ///
   /// In en, this message translates to:
-  /// **'Failed to resolve LN address'**
+  /// **'Failed to resolve Lightning address'**
   String get buy_error_resolve_ln_address;
 
   /// No description provided for @buy_error_wallet_incomplete.
@@ -9236,13 +9236,13 @@ abstract class BringinTranslations {
   /// No description provided for @cash_connect_buy_body.
   ///
   /// In en, this message translates to:
-  /// **'Link any of your Bitcoin wallets to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.'**
+  /// **'Link any of your Bitcoin wallets to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as Bitcoin in your wallet.'**
   String get cash_connect_buy_body;
 
   /// No description provided for @cash_connect_sell_body.
   ///
   /// In en, this message translates to:
-  /// **'Link any of your bank accounts to get a dedicated Bitcoin address. Send BTC from any wallet — funds arrive instantly as euros in your account.'**
+  /// **'Link any of your bank accounts to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive instantly as euros in your account.'**
   String get cash_connect_sell_body;
 
   /// No description provided for @cash_connect_kyc_prompt.
@@ -9260,13 +9260,13 @@ abstract class BringinTranslations {
   /// No description provided for @tx_label_buy_btc.
   ///
   /// In en, this message translates to:
-  /// **'Buy BTC'**
+  /// **'Buy Bitcoin'**
   String get tx_label_buy_btc;
 
   /// No description provided for @tx_label_deposit_btc.
   ///
   /// In en, this message translates to:
-  /// **'Deposit BTC'**
+  /// **'Deposit Bitcoin'**
   String get tx_label_deposit_btc;
 
   /// No description provided for @tx_label_bank.
@@ -10209,7 +10209,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_flow_ln_blocked_body.
   ///
   /// In en, this message translates to:
-  /// **'The amount is above the €1 000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your BTC on-chain instead — one OTP away.'**
+  /// **'The amount is above the €1 000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your Bitcoin on-chain instead — one verification code away.'**
   String get home_flow_ln_blocked_body;
 
   /// No description provided for @home_flow_hint_paste_btc_address.
