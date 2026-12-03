@@ -2536,7 +2536,7 @@
   "home_setup_taking_longer": "This is taking longer than usual. Tap retry to check again, or come back in a moment.",
   "home_setup_body": "We’re finishing setup behind the scenes. This usually takes just a few seconds.",
   "home_autodecl_title": "Using your own Bitcoin wallet?",
-  "home_autodecl_body": "By continuing, you confirm that Bitcoin you buy will normally be sent to wallets you own, and Bitcoin you sell will normally come from wallets you own. We’ll remember this so you don’t have to confirm it every time.\n\nYou can change this anytime in Settings.",
+  "home_autodecl_body": "By continuing, you confirm that Bitcoin you buy will normally be sent to wallets you own, and Bitcoin you sell will normally come from wallets you own. We’ll remember this so you don’t have to confirm it every time.\n\nYou can change this anytime in Profile → Auto declaration.",
   "home_action_not_now": "Not now",
   "home_autodecl_confirm": "Confirm and remember",
   "home_autodecl_saved": "Saved. We’ll remember your wallet preferences.",
@@ -3739,7 +3739,7 @@
   "@sdk_error_amount_too_small": {
     "description": "Shown when the amount is under the on-chain dust limit and no figure could be parsed from the SDK error."
   },
-  "sdk_error_generic_share_logs": "Something went wrong. Please try again. If the issue persists, share your logs from Profile > Share Logs and email them to support@bringin.xyz",
+  "sdk_error_generic_share_logs": "Something went wrong. Please try again. If the issue persists, share your logs from Profile → Share logs and email them to support@bringin.xyz.",
   "@sdk_error_generic_share_logs": {
     "description": "Fallback when an SDK error cannot be mapped to a known message. 'Profile > Share Logs' names an in-app path, so it must match the translated menu labels."
   },

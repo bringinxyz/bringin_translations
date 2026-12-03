@@ -10299,7 +10299,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_autodecl_body.
   ///
   /// In en, this message translates to:
-  /// **'By continuing, you confirm that Bitcoin you buy will normally be sent to wallets you own, and Bitcoin you sell will normally come from wallets you own. We’ll remember this so you don’t have to confirm it every time.\n\nYou can change this anytime in Settings.'**
+  /// **'By continuing, you confirm that Bitcoin you buy will normally be sent to wallets you own, and Bitcoin you sell will normally come from wallets you own. We’ll remember this so you don’t have to confirm it every time.\n\nYou can change this anytime in Profile → Auto declaration.'**
   String get home_autodecl_body;
 
   /// No description provided for @home_action_not_now.
@@ -12123,7 +12123,7 @@ abstract class BringinTranslations {
   /// Fallback when an SDK error cannot be mapped to a known message. 'Profile > Share Logs' names an in-app path, so it must match the translated menu labels.
   ///
   /// In en, this message translates to:
-  /// **'Something went wrong. Please try again. If the issue persists, share your logs from Profile > Share Logs and email them to support@bringin.xyz'**
+  /// **'Something went wrong. Please try again. If the issue persists, share your logs from Profile → Share logs and email them to support@bringin.xyz.'**
   String get sdk_error_generic_share_logs;
 
   /// Shown when a Lightning or on-chain send fails for insufficient funds including fees.

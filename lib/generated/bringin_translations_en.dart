@@ -5918,7 +5918,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_autodecl_body =>
-      'By continuing, you confirm that Bitcoin you buy will normally be sent to wallets you own, and Bitcoin you sell will normally come from wallets you own. We’ll remember this so you don’t have to confirm it every time.\n\nYou can change this anytime in Settings.';
+      'By continuing, you confirm that Bitcoin you buy will normally be sent to wallets you own, and Bitcoin you sell will normally come from wallets you own. We’ll remember this so you don’t have to confirm it every time.\n\nYou can change this anytime in Profile → Auto declaration.';
 
   @override
   String get home_action_not_now => 'Not now';
@@ -6985,7 +6985,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get sdk_error_generic_share_logs =>
-      'Something went wrong. Please try again. If the issue persists, share your logs from Profile > Share Logs and email them to support@bringin.xyz';
+      'Something went wrong. Please try again. If the issue persists, share your logs from Profile → Share logs and email them to support@bringin.xyz.';
 
   @override
   String get payment_error_network_fee =>
