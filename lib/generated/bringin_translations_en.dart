@@ -8622,9 +8622,7 @@ class BringinTranslationsEn extends BringinTranslations {
   }
 
   @override
-  String referral_fee_share_chip_percent(String percent) {
-    return '$percent of their fees';
-  }
+  String get referral_fee_share_chip_fees => 'Their fees';
 
   @override
   String referral_fee_share_chip_window(String days) {
@@ -8638,7 +8636,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get referral_fee_share_footnote =>
-      'Paid after each of their buys or sells. With Pro, you get it in sats on your card.';
+      'Paid after each of their buys or sells, once any first-fee refund to your friend is taken off. With Pro, you get it in sats on your card.';
 
   @override
   String get referral_link_label => 'Your link';
@@ -8789,8 +8787,8 @@ class BringinTranslationsEn extends BringinTranslations {
   }
 
   @override
-  String referral_rules_fee_share(String percent, String days, String cap) {
-    return 'You get $percent of the Bringin fees your friend pays on buys and sells for $days days after they\'re verified, up to $cap per friend. Network fees don\'t count.';
+  String referral_rules_fee_share(String days, String cap) {
+    return 'You get the Bringin fees your friend pays on buys and sells for $days days after they\'re verified, up to $cap per friend. Network fees don\'t count.';
   }
 
   @override
@@ -8799,7 +8797,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String referral_rules_welcome_fee_share(String cap, String days) {
-    return 'Your friend gets the fee on their first transaction back, up to $cap, if they transact within $days days of being verified. That first fee goes to them, not to you.';
+    return 'Your friend gets the fee on their first transaction back, up to $cap, if they transact within $days days of being verified. You get whatever is left of that first fee, if any.';
   }
 
   @override

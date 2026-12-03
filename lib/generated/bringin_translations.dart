@@ -14832,11 +14832,11 @@ abstract class BringinTranslations {
   /// **'Get the fees your friend pays on Bringin for their first {days} days.'**
   String referral_fee_share_hero_subtitle(String days);
 
-  /// Hero chip. {percent} e.g. "100%" (shown in bold).
+  /// Hero chip when you earn your friend's fees (shown in bold).
   ///
   /// In en, this message translates to:
-  /// **'{percent} of their fees'**
-  String referral_fee_share_chip_percent(String percent);
+  /// **'Their fees'**
+  String get referral_fee_share_chip_fees;
 
   /// Hero chip. {days} e.g. "90"; "{days} days" is shown in bold.
   ///
@@ -14853,7 +14853,7 @@ abstract class BringinTranslations {
   /// Small line under the hero chips when you earn a share of your friend's fees.
   ///
   /// In en, this message translates to:
-  /// **'Paid after each of their buys or sells. With Pro, you get it in sats on your card.'**
+  /// **'Paid after each of their buys or sells, once any first-fee refund to your friend is taken off. With Pro, you get it in sats on your card.'**
   String get referral_fee_share_footnote;
 
   /// Label above the user's share link (bringin.me/CODE).
@@ -15097,22 +15097,22 @@ abstract class BringinTranslations {
   /// **'Up to {count} new rewarded friends a month. Referring yourself or a second account of yours isn\'t allowed and cancels rewards.'**
   String referral_rules_caps(String count);
 
-  /// Rules sheet point 1 (fee share). {percent} e.g. "100%"; {days} e.g. "90"; {cap} e.g. "€50".
+  /// Rules sheet point 1 (fee share). {days} e.g. "90"; {cap} e.g. "€50".
   ///
   /// In en, this message translates to:
-  /// **'You get {percent} of the Bringin fees your friend pays on buys and sells for {days} days after they\'re verified, up to {cap} per friend. Network fees don\'t count.'**
-  String referral_rules_fee_share(String percent, String days, String cap);
+  /// **'You get the Bringin fees your friend pays on buys and sells for {days} days after they\'re verified, up to {cap} per friend. Network fees don\'t count.'**
+  String referral_rules_fee_share(String days, String cap);
 
-  /// Rules sheet point 2 (fee share).
+  /// Rules sheet point 3 (fee share).
   ///
   /// In en, this message translates to:
   /// **'We pay you after each of their transactions. With Bringin Pro, you get it in sats in your card balance, at the Bitcoin rate when it\'s paid. Without Pro, you get it in euros in your Euro account.'**
   String get referral_rules_fee_share_destination;
 
-  /// Rules sheet point 3 (fee share). {cap} e.g. "€10"; {days} e.g. "30".
+  /// Rules sheet point 2 (fee share). {cap} e.g. "€10"; {days} e.g. "30".
   ///
   /// In en, this message translates to:
-  /// **'Your friend gets the fee on their first transaction back, up to {cap}, if they transact within {days} days of being verified. That first fee goes to them, not to you.'**
+  /// **'Your friend gets the fee on their first transaction back, up to {cap}, if they transact within {days} days of being verified. You get whatever is left of that first fee, if any.'**
   String referral_rules_welcome_fee_share(String cap, String days);
 
   /// Rules sheet point 4 (fee share), first sentence.

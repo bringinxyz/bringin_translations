@@ -5341,14 +5341,9 @@
       }
     }
   },
-  "referral_fee_share_chip_percent": "{percent} of their fees",
-  "@referral_fee_share_chip_percent": {
-    "description": "Hero chip. {percent} e.g. \"100%\" (shown in bold).",
-    "placeholders": {
-      "percent": {
-        "type": "String"
-      }
-    }
+  "referral_fee_share_chip_fees": "Their fees",
+  "@referral_fee_share_chip_fees": {
+    "description": "Hero chip when you earn your friend's fees (shown in bold)."
   },
   "referral_fee_share_chip_window": "For their first {days} days",
   "@referral_fee_share_chip_window": {
@@ -5368,7 +5363,7 @@
       }
     }
   },
-  "referral_fee_share_footnote": "Paid after each of their buys or sells. With Pro, you get it in sats on your card.",
+  "referral_fee_share_footnote": "Paid after each of their buys or sells, once any first-fee refund to your friend is taken off. With Pro, you get it in sats on your card.",
   "@referral_fee_share_footnote": {
     "description": "Small line under the hero chips when you earn a share of your friend's fees."
   },
@@ -5608,13 +5603,10 @@
       }
     }
   },
-  "referral_rules_fee_share": "You get {percent} of the Bringin fees your friend pays on buys and sells for {days} days after they're verified, up to {cap} per friend. Network fees don't count.",
+  "referral_rules_fee_share": "You get the Bringin fees your friend pays on buys and sells for {days} days after they're verified, up to {cap} per friend. Network fees don't count.",
   "@referral_rules_fee_share": {
-    "description": "Rules sheet point 1 (fee share). {percent} e.g. \"100%\"; {days} e.g. \"90\"; {cap} e.g. \"€50\".",
+    "description": "Rules sheet point 1 (fee share). {days} e.g. \"90\"; {cap} e.g. \"€50\".",
     "placeholders": {
-      "percent": {
-        "type": "String"
-      },
       "days": {
         "type": "String"
       },
@@ -5625,11 +5617,11 @@
   },
   "referral_rules_fee_share_destination": "We pay you after each of their transactions. With Bringin Pro, you get it in sats in your card balance, at the Bitcoin rate when it's paid. Without Pro, you get it in euros in your Euro account.",
   "@referral_rules_fee_share_destination": {
-    "description": "Rules sheet point 2 (fee share)."
+    "description": "Rules sheet point 3 (fee share)."
   },
-  "referral_rules_welcome_fee_share": "Your friend gets the fee on their first transaction back, up to {cap}, if they transact within {days} days of being verified. That first fee goes to them, not to you.",
+  "referral_rules_welcome_fee_share": "Your friend gets the fee on their first transaction back, up to {cap}, if they transact within {days} days of being verified. You get whatever is left of that first fee, if any.",
   "@referral_rules_welcome_fee_share": {
-    "description": "Rules sheet point 3 (fee share). {cap} e.g. \"€10\"; {days} e.g. \"30\".",
+    "description": "Rules sheet point 2 (fee share). {cap} e.g. \"€10\"; {days} e.g. \"30\".",
     "placeholders": {
       "cap": {
         "type": "String"
