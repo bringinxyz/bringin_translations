@@ -711,7 +711,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get password_confirm_error_empty => 'Please confirm your password';
 
   @override
-  String get password_confirm_error_mismatch => 'Passwords don’t match';
+  String get password_confirm_error_mismatch => 'Passwords don’t match.';
 
   @override
   String get password_rule_min_length => 'At least 8 characters';
@@ -904,7 +904,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Referral code pre-filled from your invitation link';
 
   @override
-  String get create_account_terms_label => 'Accept terms and condition';
+  String get create_account_terms_label => 'Accept terms and conditions';
 
   @override
   String get create_account_terms_prefix => 'You agree to our ';
@@ -920,7 +920,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get create_account_terms_suffix =>
-      ' (As applicable on our website and from our third party service providers).';
+      ' (as applicable on our website and from our third-party service providers).';
 
   @override
   String get create_account_error_terms_required =>
@@ -1101,7 +1101,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String buy_invoice_receive_upto(String sats) {
-    return 'Receive up to: $sats sats';
+    return 'Receive up to $sats sats';
   }
 
   @override
@@ -1456,14 +1456,14 @@ class BringinTranslationsEn extends BringinTranslations {
   String get liquid_export_error => 'Failed to export transactions';
 
   @override
-  String get wallet_success_title_active => 'Back up secure & wallet active!';
+  String get wallet_success_title_active => 'Backup secure & wallet active!';
 
   @override
-  String get wallet_success_title_logged_out => 'Back up secure & logged out!';
+  String get wallet_success_title_logged_out => 'Backup secure & logged out!';
 
   @override
   String get wallet_success_title_disconnected =>
-      'Back up secure & wallet disconnected!';
+      'Backup secure & wallet disconnected!';
 
   @override
   String get wallet_success_bullet_only_backup =>
@@ -1774,7 +1774,7 @@ class BringinTranslationsEn extends BringinTranslations {
   }
 
   @override
-  String get verify_backup_title => 'Verify back up';
+  String get verify_backup_title => 'Verify backup';
 
   @override
   String get verify_backup_heading => 'Confirm your recovery phrase.';
@@ -1947,7 +1947,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get manage_wallet_not_backed_up_banner =>
-      'Wallet not backed up. Backup your wallet';
+      'Wallet not backed up. Back up your wallet.';
 
   @override
   String get manage_wallet_disconnect_confirm_title => 'Disconnect wallet?';
@@ -2017,12 +2017,12 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String add_money_scan_qr_with_fee(String fee) {
-    return 'Scan QR to add money. A flat fee of $fee sats applicable.';
+    return 'Scan QR to add money. A flat fee of $fee sats applies.';
   }
 
   @override
   String add_money_scan_qr_with_estimated_fee(String fee) {
-    return 'Scan QR to add money. A flat fee of ~$fee sats applicable.';
+    return 'Scan QR to add money. A flat fee of ~$fee sats applies.';
   }
 
   @override
@@ -2243,7 +2243,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get restore_password_message =>
-      'Access your back up with the password you used for your cloud backup.';
+      'Access your backup with the password you used for your cloud backup.';
 
   @override
   String get restore_password_action_unlock => 'Access backup';
@@ -2348,7 +2348,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get connect_buy_instruction_viban =>
-      'Send Bitcoin from any bank to this vIBAN — funds arrive instantly as Bitcoin in your wallet.';
+      'Send euros from any bank to this vIBAN — funds arrive instantly as Bitcoin in your wallet.';
 
   @override
   String get connect_loader_rotating_1 =>
@@ -2437,7 +2437,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get connect_label_duplicate => 'This name is already used';
 
   @override
-  String get connect_buy_setup_title => 'Setup a buy connection';
+  String get connect_buy_setup_title => 'Set up a buy connection';
 
   @override
   String get connect_buy_setup_description =>
@@ -2601,7 +2601,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get connect_verify_cancel_dialog_confirm => 'Cancel setup';
 
   @override
-  String get connect_sell_setup_title => 'Setup a sell connection';
+  String get connect_sell_setup_title => 'Set up a sell connection';
 
   @override
   String get connect_sell_setup_description =>
@@ -2792,7 +2792,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get connect_detail_delete_dialog_message =>
-      'Delete this Connection for your Wallet? You can add them again later.';
+      'Delete this connection for your wallet? You can add it again later.';
 
   @override
   String get connect_detail_delete_dialog_confirm => 'Confirm delete';
@@ -3607,7 +3607,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get card_send_processing => 'Sending money…';
 
   @override
-  String get card_send_invoice_description => 'Card balance withdraw';
+  String get card_send_invoice_description => 'Card balance withdrawal';
 
   @override
   String get card_send_lnurl_comment => 'Send from Bringin card';
@@ -3680,7 +3680,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get card_send_resave_message =>
-      'This Lightning address was saved before EU Travel Rule. Re-save it to enable payments.';
+      'This Lightning address was saved before the EU Travel Rule. Re-save it to enable payments.';
 
   @override
   String get card_send_action_resave => 'Re-save';
@@ -3731,7 +3731,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Card balance address is not available. Please try again.';
 
   @override
-  String get card_add_sca_title_topup => 'Verify Card balance topup';
+  String get card_add_sca_title_topup => 'Verify Card balance top-up';
 
   @override
   String card_add_deposit_status(String status) {
@@ -3746,7 +3746,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get card_add_onchain_description =>
-      'Scan QR to add money. A flat fee of 50 sats applicable.';
+      'Scan QR to add money. A flat fee of 50 sats applies.';
 
   @override
   String get card_add_onchain_notice =>
@@ -3761,7 +3761,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String card_add_ln_notice(String cap) {
-    return 'You’ll be required to declare the source of funds once the deposit is received. Lightning deposits are capped at €$cap per transaction under EU Travel Rule.';
+    return 'You’ll be required to declare the source of funds once the deposit is received. Lightning deposits are capped at €$cap per transaction under the EU Travel Rule.';
   }
 
   @override
@@ -3991,7 +3991,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get profile_backup_required_title => 'Backup required';
 
   @override
-  String get profile_backup_required_heading => 'Backup your wallet';
+  String get profile_backup_required_heading => 'Back up your wallet';
 
   @override
   String get profile_backup_required_action => 'I understand, logout';
@@ -4016,7 +4016,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get profile_delete_note =>
-      'Note: There are some details that our partners with whom we work are obligated to save for compliance reasons. More details about them are in the privacy policies. For more information, contact us at support@bringin.xyz';
+      'Note: There are some details that our partners with whom we work are obligated to save for compliance reasons. More details about them are in the privacy policies. For more information, contact us at support@bringin.xyz.';
 
   @override
   String get profile_delete_action => 'Yes, delete my account';
@@ -4026,7 +4026,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get profile_delete_done_body =>
-      'If you wish to have an account with Bringin again with the same email address and mobile number, contact us at support@bringin.xyz';
+      'If you wish to have an account with Bringin again with the same email address and mobile number, contact us at support@bringin.xyz.';
 
   @override
   String get profile_delete_action_home => 'Go to home';
@@ -4127,7 +4127,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get profile_kyc_email_suffix =>
-      ' if you would like to opt-in to upgrade your KYC-tier.';
+      ' if you would like to opt in to upgrade your KYC tier.';
 
   @override
   String get profile_kyc_band_100k_500k => 'From €100K to €500k';
@@ -4166,8 +4166,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get profile_pro_benefit_fx => '0% FX fee';
 
   @override
-  String get profile_pro_benefit_cards =>
-      'A free physical & virtual debit cards';
+  String get profile_pro_benefit_cards => 'Free physical & virtual debit cards';
 
   @override
   String get profile_pro_benefit_rate => 'Bitcoin to euro exchange rate 1%';
@@ -4294,10 +4293,10 @@ class BringinTranslationsEn extends BringinTranslations {
   String get profile_signing_out => 'Signing you out.';
 
   @override
-  String get profile_logout_cloud_backup_title => 'Get a cloud back up';
+  String get profile_logout_cloud_backup_title => 'Get a cloud backup';
 
   @override
-  String get profile_logout_no_cloud_backup => 'No cloud back up found.';
+  String get profile_logout_no_cloud_backup => 'No cloud backup found.';
 
   @override
   String get profile_logout_no_cloud_backup_body =>
@@ -4329,7 +4328,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get profile_logout_action_anyway => 'I understand, logout anyway';
 
   @override
-  String get profile_logout_action_add_cloud => 'Add a cloud back up';
+  String get profile_logout_action_add_cloud => 'Add a cloud backup';
 
   @override
   String get profile_logout_confirm_title => 'Log out of Bringin?';
@@ -4478,11 +4477,11 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get sell_notify_40min =>
-      'Takes up to 40 minutes. We’ll notify when done.';
+      'Takes up to 40 minutes. We’ll notify you when it’s done.';
 
   @override
   String get sell_notify_1_2min =>
-      'Takes up to 1–2 minutes. We’ll notify when done.';
+      'Takes up to 1–2 minutes. We’ll notify you when it’s done.';
 
   @override
   String get sell_euro_title => 'Sell to Euro account';
@@ -4534,11 +4533,11 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get sell_qr_onchain_limits =>
-      'Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. We charge 1% fee on the transaction.';
+      'Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.';
 
   @override
   String sell_qr_ln_limits(String min, String max) {
-    return 'Minimum €$min. Maximum €$max per transaction — a fixed EU Travel Rule cap that can’t be increased. We charge 1% fee on the transaction.';
+    return 'Minimum €$min. Maximum €$max per transaction — a fixed EU Travel Rule cap that can’t be increased. We charge a 1% fee on the transaction.';
   }
 
   @override
@@ -4645,7 +4644,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get tr_deposit_who_sent =>
-      'We need to know who at the exchange sent these funds so EU Travel Rule can clear the deposit.';
+      'We need to know who at the exchange sent these funds so the EU Travel Rule can clear the deposit.';
 
   @override
   String tr_deposit_regulation_notice(String rail) {
@@ -4682,7 +4681,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get tr_exchange_hold_notice =>
-      'We need this so the deposit hold imposed by EU Travel Rule can clear.';
+      'We need this so the deposit hold imposed by the EU Travel Rule can clear.';
 
   @override
   String get tr_exchange_verify_notice =>
@@ -4933,7 +4932,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get buy_processing_notify_30min =>
-      'Takes up to 30 minutes. We’ll notify when done.';
+      'Takes up to 30 minutes. We’ll notify you when it’s done.';
 
   @override
   String get buy_label_from_account => 'From account';
@@ -4984,7 +4983,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String buy_ln_declare_intro(int cap) {
-    return 'Under EU Travel Rule we ask who owns each Lightning address you save. Lightning is capped at €$cap per transaction, so no extra proof is needed.';
+    return 'Under the EU Travel Rule, we ask who owns each Lightning address you save. Lightning is capped at €$cap per transaction, so no extra proof is needed.';
   }
 
   @override
@@ -5283,7 +5282,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get cash_status_verification_denied => 'Verification denied';
 
   @override
-  String get cash_backup_needed_title => 'You need to backup';
+  String get cash_backup_needed_title => 'You need to back up';
 
   @override
   String get cash_kyc_test_account =>
@@ -5305,7 +5304,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Your KYC verification could not be approved. At this time, access to the application is restricted.';
 
   @override
-  String get cash_action_know_more => 'Know more';
+  String get cash_action_know_more => 'Learn more';
 
   @override
   String get cash_transactions_empty_title => 'No transactions yet!';
@@ -5322,11 +5321,11 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get cash_connect_buy_body =>
-      'Link any of your Bitcoin wallet to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.';
+      'Link any of your Bitcoin wallets to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.';
 
   @override
   String get cash_connect_sell_body =>
-      'Link any of your bank account to get a dedicated Bitcoin address. Send BTC from any wallet — funds arrive instantly as euros in your account.';
+      'Link any of your bank accounts to get a dedicated Bitcoin address. Send BTC from any wallet — funds arrive instantly as euros in your account.';
 
   @override
   String get cash_connect_kyc_prompt => 'Please complete your KYC';
@@ -5508,7 +5507,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get kyc_documents_body =>
-      'You are almost there, next you have to upload the relevant documents for verification.\nContinue to finish the identification process (usually takes less than 5 minutes) to start using Bringin.';
+      'You are almost there. Next, you have to upload the relevant documents for verification.\nContinue to finish the identification process (usually takes less than 5 minutes) to start using Bringin.';
 
   @override
   String get kyc_action_verify_documents => 'Verify documents';
@@ -5712,7 +5711,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_action_reason_offramp_held =>
-      'Your euros have been converted to Bitcoin and is held safely in your Bringin account. The transfer to your wallet was never started — tap below to complete it.';
+      'Your euros have been converted to Bitcoin, which is held safely in your Bringin account. The transfer to your wallet was never started — tap below to complete it.';
 
   @override
   String get home_action_reason_needs_verification =>
@@ -5823,7 +5822,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_flow_above_ln_limit =>
-      'This transfer is above the €1,000 Lightning limit set by EU Travel Rule. Enter a Bitcoin address and we’ll finish it on-chain.';
+      'This transfer is above the €1,000 Lightning limit set by the EU Travel Rule. Enter a Bitcoin address and we’ll finish it on-chain.';
 
   @override
   String get home_flow_action_continue_onchain => 'Continue on-chain';
@@ -5868,7 +5867,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_flow_ln_blocked_body =>
-      'The amount is above the €1,000 Lightning limit set by EU Travel Rule. Share a Bitcoin address and we’ll send your BTC on-chain instead — one OTP away.';
+      'The amount is above the €1,000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your BTC on-chain instead — one OTP away.';
 
   @override
   String get home_flow_hint_paste_btc_address => 'Paste a Bitcoin address';
@@ -5956,7 +5955,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_kyc_under_review_body =>
-      'Your provided details are currently under review, you will receive an email from us regarding the verification.';
+      'Your provided details are currently under review. You will receive an email from us regarding the verification.';
 
   @override
   String get home_nearby_title => 'Nearby payments';
@@ -6009,7 +6008,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_passkey_option_passkey_hint =>
-      'Device biometrics. Faster and phishing-resistant';
+      'Device biometrics. Faster and phishing-resistant.';
 
   @override
   String get home_passkey_option_totp => 'Authenticator app';
@@ -6020,7 +6019,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_send_error_zero_amount =>
-      'Zero amount invoices are not supported';
+      'Zero-amount invoices are not supported';
 
   @override
   String get pro_unavailable_title => 'We appreciate your support for Bringin';
@@ -6075,11 +6074,11 @@ class BringinTranslationsEn extends BringinTranslations {
   String get pro_benefit_spend => 'Spend Bitcoin or euros';
 
   @override
-  String get pro_benefit_alby => '10% Discounts on Alby subscriptions';
+  String get pro_benefit_alby => '10% discount on Alby subscriptions';
 
   @override
   String get pro_benefit_koinly =>
-      '10% Discounts on the Koinly tax calculator tool';
+      '10% discount on the Koinly tax calculator tool';
 
   @override
   String get pro_error_payment_start =>
@@ -6158,7 +6157,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get pro_eur_otp_prompt_or_email => ' or\nemail address ';
 
   @override
-  String get pro_eur_otp_helper_resend => 'Did not receive the code?';
+  String get pro_eur_otp_helper_resend => 'Didn’t receive the code?';
 
   @override
   String get security_biometric_auth_reason =>
@@ -6204,7 +6203,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get security_lock_body =>
-      'Your Bringin account is secure, enter your\nPIN to unlock.';
+      'Your Bringin account is secure. Enter your\nPIN to unlock.';
 
   @override
   String get security_action_forgot_pin => 'Forgot PIN?';
@@ -6223,7 +6222,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get security_error_save_pin => 'Failed to save PIN. Try again.';
 
   @override
-  String get security_setup_pin_title => 'Setup a PIN for your app';
+  String get security_setup_pin_title => 'Set up a PIN for your app';
 
   @override
   String get security_setup_pin_body =>
@@ -6236,7 +6235,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get security_change_pin_current_title => 'Enter your current PIN';
 
   @override
-  String get security_change_pin_new_title => 'Setup a new PIN for your app';
+  String get security_change_pin_new_title => 'Set up a new PIN for your app';
 
   @override
   String get security_reset_pin_title => 'Reset PIN';
@@ -6263,7 +6262,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get security_row_passkey_subtitle =>
-      'Setup passkey as your authentication method.';
+      'Set up a passkey as your authentication method.';
 
   @override
   String get security_row_totp_subtitle =>
@@ -6362,7 +6361,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get passkey_setup_action_another_way => 'Try another way';
 
   @override
-  String get passkey_setup_action_primary => 'Setup passkey';
+  String get passkey_setup_action_primary => 'Set up passkey';
 
   @override
   String get totp_error_start_setup =>
@@ -6523,7 +6522,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get deposit_bank_notice =>
-      'Deposit from a bank account in your name. We do not support third party payments.';
+      'Deposit from a bank account in your name. We do not support third-party payments.';
 
   @override
   String get deposit_no_details => 'No deposit details available';
@@ -6565,18 +6564,18 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String deposit_limits_manage_profile(String min, String max) {
-    return 'Minimum €$min. Maximum €$max per transaction. Manage limits in your profile. We charge 1% fee on the transaction.';
+    return 'Minimum €$min. Maximum €$max per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.';
   }
 
   @override
   String get open_banking_error_decimals => 'Max 2 decimal places';
 
   @override
-  String get open_banking_error_reference_empty => 'Reference can’t be empty';
+  String get open_banking_error_reference_empty => 'Reference can’t be empty.';
 
   @override
   String get open_banking_error_label_length =>
-      'Label must be within 3-15 characters';
+      'Label must be 3–15 characters.';
 
   @override
   String get open_banking_error_initiate => 'Failed to initiate open banking';
@@ -6602,19 +6601,19 @@ class BringinTranslationsEn extends BringinTranslations {
   String get beneficiary_field_bic => 'Add the BIC';
 
   @override
-  String get beneficiary_error_bic_empty => 'BIC can’t be empty';
+  String get beneficiary_error_bic_empty => 'BIC can’t be empty.';
 
   @override
-  String get beneficiary_error_bic_invalid => 'This BIC is not valid';
+  String get beneficiary_error_bic_invalid => 'This BIC is not valid.';
 
   @override
   String get beneficiary_field_iban => 'Add IBAN';
 
   @override
-  String get beneficiary_error_iban_empty => 'IBAN can’t be empty';
+  String get beneficiary_error_iban_empty => 'IBAN can’t be empty.';
 
   @override
-  String get beneficiary_error_iban_invalid => 'This IBAN is not valid';
+  String get beneficiary_error_iban_invalid => 'This IBAN is not valid.';
 
   @override
   String get beneficiary_field_label => 'Beneficiary label';
@@ -6623,10 +6622,10 @@ class BringinTranslationsEn extends BringinTranslations {
   String get beneficiary_field_label_hint => 'Add a label for this bank';
 
   @override
-  String get beneficiary_error_label_empty => 'Label can’t be empty';
+  String get beneficiary_error_label_empty => 'Label can’t be empty.';
 
   @override
-  String get beneficiary_error_label_invalid => 'This label is not valid';
+  String get beneficiary_error_label_invalid => 'This label is not valid.';
 
   @override
   String get beneficiary_action_add => 'Add beneficiary';
@@ -6657,7 +6656,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get send_euros_notice =>
-      'Send to a bank account in your name. We do not support third party payments.';
+      'Send to a bank account in your name. We do not support third-party payments.';
 
   @override
   String get send_euros_select_beneficiary => 'Select or add a beneficiary';
@@ -6670,12 +6669,11 @@ class BringinTranslationsEn extends BringinTranslations {
   String get send_euros_empty_beneficiaries => 'No beneficiaries added yet.';
 
   @override
-  String get send_euros_error_label_length =>
-      'Label must be within 5-15 characters';
+  String get send_euros_error_label_length => 'Label must be 5–15 characters.';
 
   @override
   String get send_euros_error_label_alphanumeric =>
-      'Label must contain only alphanumeric characters';
+      'Label must contain only alphanumeric characters.';
 
   @override
   String get send_euros_label_you_send => 'You send';
@@ -6691,7 +6689,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String send_euros_error_min_amount(String amount) {
-    return 'Minimum withdrawal amount is $amount';
+    return 'Minimum withdrawal amount is $amount.';
   }
 
   @override
@@ -6921,7 +6919,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get nearby_error_permission_android_both =>
-      'Bluetooth and Location permission are required on this Android version to discover nearby users. Go to Settings → Bringin to enable them.';
+      'Bluetooth and Location permissions are required on this Android version to discover nearby users. Go to Settings → Bringin to enable them.';
 
   @override
   String get nearby_error_permission_denied =>
@@ -6949,7 +6947,7 @@ class BringinTranslationsEn extends BringinTranslations {
   }
 
   @override
-  String get otp_modal_no_code => 'Did not receive a verification code?';
+  String get otp_modal_no_code => 'Didn’t receive a verification code?';
 
   @override
   String get otp_modal_action_resend => 'Send again';
@@ -7155,7 +7153,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get walkthrough_1_body =>
-      'Hold Bitcoin, spend effortlessly, and live globally on sats or euros as you choose. pay online or in-store everywhere Visa is accepted.';
+      'Hold Bitcoin, spend effortlessly, and live globally on sats or euros as you choose. Pay online or in-store everywhere Visa is accepted.';
 
   @override
   String get walkthrough_2_title => 'Convert large sums\nwith confidence';
@@ -7320,7 +7318,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String withdraw_fee_note(String fee) {
-    return 'We charge  € $fee for withdrawing Euro to your bank account';
+    return 'We charge €$fee for withdrawing euros to your bank account.';
   }
 
   @override
@@ -7418,7 +7416,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get onchain_status_received_body =>
-      'We received your Bitcoin, please wait for the confirmation on the Blockchain. For more details ';
+      'We received your Bitcoin. Please wait for the confirmation on the blockchain. For more details, ';
 
   @override
   String get onchain_status_click_here => 'click here.';
@@ -7565,7 +7563,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get bank_accounts_delete_body =>
-      'Are you sure you want to delete this bank account? You can add them again later.';
+      'Are you sure you want to delete this bank account? You can add it again later.';
 
   @override
   String get bank_accounts_removing => 'Removing your bank account.';
@@ -7604,7 +7602,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get beneficiary_field_bic_enter => 'Enter BIC';
 
   @override
-  String get beneficiary_error_bic_empty_typo => 'You BIC can’t be empty.';
+  String get beneficiary_error_bic_empty_typo => 'Your BIC can’t be empty.';
 
   @override
   String get beneficiary_error_bic_invalid_period => 'This BIC is not valid.';
@@ -8440,7 +8438,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get kyc_row_no_deadline_subtitle =>
-      'Takes a few minutes. Your account keeps working meanwhile';
+      'Takes a few minutes. Your account keeps working meanwhile.';
 
   @override
   String get kyc_limit_see_limit_cta => 'See your limit';

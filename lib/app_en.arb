@@ -349,7 +349,7 @@
   "password_error_no_special": "Add at least one special character",
   "password_error_no_digit": "Add at least one number",
   "password_confirm_error_empty": "Please confirm your password",
-  "password_confirm_error_mismatch": "Passwords don’t match",
+  "password_confirm_error_mismatch": "Passwords don’t match.",
   "password_rule_min_length": "At least 8 characters",
   "password_rule_uppercase": "An uppercase letter (A–Z)",
   "password_rule_lowercase": "A lowercase letter (a–z)",
@@ -420,12 +420,12 @@
   "create_account_field_label_referral": "Referral code",
   "create_account_field_hint_referral": "Enter referral code",
   "create_account_referral_prefilled": "Referral code pre-filled from your invitation link",
-  "create_account_terms_label": "Accept terms and condition",
+  "create_account_terms_label": "Accept terms and conditions",
   "create_account_terms_prefix": "You agree to our ",
   "create_account_terms_link": "Terms & conditions",
   "create_account_terms_separator": " and ",
   "create_account_privacy_link": "Privacy policy",
-  "create_account_terms_suffix": " (As applicable on our website and from our third party service providers).",
+  "create_account_terms_suffix": " (as applicable on our website and from our third-party service providers).",
   "create_account_error_terms_required": "Please accept our Terms & Conditions",
   "create_account_error_already_registered": "User is already registered!",
   "verify_email_signup_title": "Sign up",
@@ -508,7 +508,7 @@
       }
     }
   },
-  "buy_invoice_receive_upto": "Receive up to: {sats} sats",
+  "buy_invoice_receive_upto": "Receive up to {sats} sats",
   "@buy_invoice_receive_upto": {
     "placeholders": {
       "sats": {
@@ -691,9 +691,9 @@
   "liquid_export_action_download_again": "Download again",
   "liquid_export_share_title": "Liquid transaction history",
   "liquid_export_error": "Failed to export transactions",
-  "wallet_success_title_active": "Back up secure & wallet active!",
-  "wallet_success_title_logged_out": "Back up secure & logged out!",
-  "wallet_success_title_disconnected": "Back up secure & wallet disconnected!",
+  "wallet_success_title_active": "Backup secure & wallet active!",
+  "wallet_success_title_logged_out": "Backup secure & logged out!",
+  "wallet_success_title_disconnected": "Backup secure & wallet disconnected!",
   "wallet_success_bullet_only_backup": "Your recovery phrase is your only backup.",
   "wallet_success_bullet_keep_private": "Keep it private and stored offline.",
   "wallet_success_bullet_now_active": "Your wallet is now active.",
@@ -862,7 +862,7 @@
   "mnemonics_caution_title": "Caution!",
   "mnemonics_caution_message": "This phrase gives access to your Bitcoin. If you lose it, your wallet cannot be recovered — even by Bringin.",
   "mnemonics_word_index": "Word {index}",
-  "verify_backup_title": "Verify back up",
+  "verify_backup_title": "Verify backup",
   "verify_backup_heading": "Confirm your recovery phrase.",
   "verify_backup_description": "Enter the requested words from your 12-word phrase to verify you’ve saved it correctly.",
   "verify_backup_hint_word": "Add word {index}",
@@ -947,7 +947,7 @@
   "manage_wallet_row_backup": "Wallet backup",
   "manage_wallet_row_disconnect": "Disconnect wallet",
   "manage_wallet_no_recovery_phrase": "No recovery phrase available.",
-  "manage_wallet_not_backed_up_banner": "Wallet not backed up. Backup your wallet",
+  "manage_wallet_not_backed_up_banner": "Wallet not backed up. Back up your wallet.",
   "manage_wallet_disconnect_confirm_title": "Disconnect wallet?",
   "manage_wallet_disconnect_confirm_message": "Your Bitcoin wallet will be removed from this device. You’ll stay signed in to Bringin. If you have your recovery phrase, you can restore this wallet later.",
   "manage_wallet_disconnect_payment_in_progress": "You have a payment in progress. Disconnecting now may interrupt it.",
@@ -983,7 +983,7 @@
   },
   "add_money_title": "Add money",
   "add_money_scan_qr": "Scan QR to add money.",
-  "add_money_scan_qr_with_fee": "Scan QR to add money. A flat fee of {fee} sats applicable.",
+  "add_money_scan_qr_with_fee": "Scan QR to add money. A flat fee of {fee} sats applies.",
   "@add_money_scan_qr_with_fee": {
     "placeholders": {
       "fee": {
@@ -992,7 +992,7 @@
       }
     }
   },
-  "add_money_scan_qr_with_estimated_fee": "Scan QR to add money. A flat fee of ~{fee} sats applicable.",
+  "add_money_scan_qr_with_estimated_fee": "Scan QR to add money. A flat fee of ~{fee} sats applies.",
   "@add_money_scan_qr_with_estimated_fee": {
     "placeholders": {
       "fee": {
@@ -1167,7 +1167,7 @@
   "restore_phrase_error_required": "Required",
   "restore_phrase_error_invalid_word": "Invalid word",
   "restore_password_title": "Your cloud password",
-  "restore_password_message": "Access your back up with the password you used for your cloud backup.",
+  "restore_password_message": "Access your backup with the password you used for your cloud backup.",
   "restore_password_action_unlock": "Access backup",
   "restore_password_error_incorrect": "Incorrect password. Please try again.",
   "action_delete": "Delete",
@@ -1213,7 +1213,7 @@
   "connect_sell_instruction_onchain": "Send Bitcoin from any wallet to this Bitcoin address — funds arrive instantly as euros in your account.",
   "connect_buy_success_title": "Your buy connection is ready!",
   "connect_buy_label_viban": "Your dedicated vIBAN",
-  "connect_buy_instruction_viban": "Send Bitcoin from any bank to this vIBAN — funds arrive instantly as Bitcoin in your wallet.",
+  "connect_buy_instruction_viban": "Send euros from any bank to this vIBAN — funds arrive instantly as Bitcoin in your wallet.",
   "connect_loader_rotating_1": "The hamsters powering our servers are running extra fast.",
   "connect_loader_rotating_2": "Brewing your connection with extra care…",
   "connect_loader_rotating_3": "Hang tight — this is the boring part so you don’t have to deal with it.",
@@ -1245,7 +1245,7 @@
     }
   },
   "connect_label_duplicate": "This name is already used",
-  "connect_buy_setup_title": "Setup a buy connection",
+  "connect_buy_setup_title": "Set up a buy connection",
   "connect_buy_setup_description": "Link your Bitcoin wallet to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.",
   "connect_field_label": "Label",
   "connect_field_label_hint_suffix": "(Destination name)",
@@ -1294,7 +1294,7 @@
   "connect_verify_cancel_dialog_title": "Cancel connection setup?",
   "connect_verify_cancel_dialog_message": "If you go back now, the connection setup will be cancelled. You can start again anytime.",
   "connect_verify_cancel_dialog_confirm": "Cancel setup",
-  "connect_sell_setup_title": "Setup a sell connection",
+  "connect_sell_setup_title": "Set up a sell connection",
   "connect_sell_setup_description": "Link your bank account to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive instantly as euros in your account.",
   "connect_sell_field_label_placeholder": "Wise",
   "connect_sell_toast_beneficiary_added": "Beneficiary added",
@@ -1360,7 +1360,7 @@
   "connect_detail_error_load_transactions": "Failed to load transactions.",
   "connect_detail_action_load_more": "Load more",
   "connect_detail_delete_dialog_title": "Delete connection?",
-  "connect_detail_delete_dialog_message": "Delete this Connection for your Wallet? You can add them again later.",
+  "connect_detail_delete_dialog_message": "Delete this connection for your wallet? You can add it again later.",
   "connect_detail_delete_dialog_confirm": "Confirm delete",
   "exception_account_setup_in_progress": "Your account is being set up. Please wait a moment.",
   "exception_auto_swap_required": "Set up auto-swap to sell Bitcoin to your bank account.",
@@ -1647,7 +1647,7 @@
   "card_send_use_full_balance": "Use the full Card balance",
   "card_send_action_wallet": "Send to wallet",
   "card_send_processing": "Sending money…",
-  "card_send_invoice_description": "Card balance withdraw",
+  "card_send_invoice_description": "Card balance withdrawal",
   "card_send_lnurl_comment": "Send from Bringin card",
   "card_send_error_ln_cap": "Lightning transfers are capped at €{cap}. Lower the amount.",
   "@card_send_error_ln_cap": {
@@ -1698,7 +1698,7 @@
   "card_send_no_wallets": "No saved wallets yet. Tap + to add one, or paste a Lightning invoice above.",
   "card_send_error_resave": "Could not re-save the wallet. Try again.",
   "card_send_resave_title": "Re-save this wallet",
-  "card_send_resave_message": "This Lightning address was saved before EU Travel Rule. Re-save it to enable payments.",
+  "card_send_resave_message": "This Lightning address was saved before the EU Travel Rule. Re-save it to enable payments.",
   "card_send_action_resave": "Re-save",
   "card_add_sheet_prompt": "How to fund?",
   "card_add_option_bitcoin": "Fund with Bitcoin wallet",
@@ -1714,7 +1714,7 @@
   "card_add_field_btc_receives": "Card balance gets",
   "card_add_action_swipe": "Swipe to add",
   "card_add_error_address_unavailable": "Card balance address is not available. Please try again.",
-  "card_add_sca_title_topup": "Verify Card balance topup",
+  "card_add_sca_title_topup": "Verify Card balance top-up",
   "card_add_deposit_status": "Deposit {status}",
   "@card_add_deposit_status": {
     "placeholders": {
@@ -1726,11 +1726,11 @@
   },
   "card_add_tab_onchain": "On-chain",
   "card_add_onchain_heading": "Use an external wallet",
-  "card_add_onchain_description": "Scan QR to add money. A flat fee of 50 sats applicable.",
+  "card_add_onchain_description": "Scan QR to add money. A flat fee of 50 sats applies.",
   "card_add_onchain_notice": "You’ll be required to declare the source of funds once the deposit is received. Deposits above €1,000 are not permitted from wallets owned by another individual or company.",
   "card_add_ln_heading": "Use a Lightning wallet",
   "card_add_ln_description": "Scan QR or copy the address to receive money instantly.",
-  "card_add_ln_notice": "You’ll be required to declare the source of funds once the deposit is received. Lightning deposits are capped at €{cap} per transaction under EU Travel Rule.",
+  "card_add_ln_notice": "You’ll be required to declare the source of funds once the deposit is received. Lightning deposits are capped at €{cap} per transaction under the EU Travel Rule.",
   "@card_add_ln_notice": {
     "placeholders": {
       "cap": {
@@ -1849,17 +1849,17 @@
   "profile_auto_decl_sell_subtitle": "Automatically treat new Bitcoin sells as coming from a wallet I own.",
   "profile_auto_decl_footnote": "These preferences apply only to new wallet addresses you add. Your existing wallet declarations won’t change.",
   "profile_backup_required_title": "Backup required",
-  "profile_backup_required_heading": "Backup your wallet",
+  "profile_backup_required_heading": "Back up your wallet",
   "profile_backup_required_action": "I understand, logout",
   "profile_backup_required_ack": "I understand that without a backup, my Bitcoin will be permanently lost and cannot be recovered.",
   "profile_backup_required_warning": "No backup = permanent loss. We don’t hold your keys or control your Bitcoin.",
   "profile_delete_title": "Delete account",
   "profile_delete_confirm_heading": "Are you sure?",
   "profile_delete_body": "If you delete your account on Bringin, all your previous transaction history and other transaction-related details will also be deleted.",
-  "profile_delete_note": "Note: There are some details that our partners with whom we work are obligated to save for compliance reasons. More details about them are in the privacy policies. For more information, contact us at support@bringin.xyz",
+  "profile_delete_note": "Note: There are some details that our partners with whom we work are obligated to save for compliance reasons. More details about them are in the privacy policies. For more information, contact us at support@bringin.xyz.",
   "profile_delete_action": "Yes, delete my account",
   "profile_delete_done_title": "Account deleted",
-  "profile_delete_done_body": "If you wish to have an account with Bringin again with the same email address and mobile number, contact us at support@bringin.xyz",
+  "profile_delete_done_body": "If you wish to have an account with Bringin again with the same email address and mobile number, contact us at support@bringin.xyz.",
   "profile_delete_action_home": "Go to home",
   "profile_delete_error_password_empty": "Your password can’t be empty",
   "profile_delete_error_password_invalid": "Invalid password",
@@ -1907,7 +1907,7 @@
   "profile_kyc_increase_note": "Please note that once you start the next tier of KYC, you must complete it within 30 days.",
   "profile_kyc_increase_prepare": "Keep your proof of address ready and provide details on your source of funds.",
   "profile_kyc_email_prefix": "Email us at ",
-  "profile_kyc_email_suffix": " if you would like to opt-in to upgrade your KYC-tier.",
+  "profile_kyc_email_suffix": " if you would like to opt in to upgrade your KYC tier.",
   "profile_kyc_band_100k_500k": "From €100K to €500k",
   "profile_kyc_band_500k_1m": "From €500K to €1M",
   "profile_kyc_band_above_1m": "Above €1M",
@@ -1919,7 +1919,7 @@
   "profile_pro_title": "Bringin Pro",
   "profile_pro_benefit_card": "Debit card access",
   "profile_pro_benefit_fx": "0% FX fee",
-  "profile_pro_benefit_cards": "A free physical & virtual debit cards",
+  "profile_pro_benefit_cards": "Free physical & virtual debit cards",
   "profile_pro_benefit_rate": "Bitcoin to euro exchange rate 1%",
   "profile_pro_link_here": "click here",
   "profile_pro_is_pro": "You are a Pro user",
@@ -1969,8 +1969,8 @@
   "profile_logs_subject": "Logs",
   "profile_kyc_required": "Please complete your KYC verification to access this feature.",
   "profile_signing_out": "Signing you out.",
-  "profile_logout_cloud_backup_title": "Get a cloud back up",
-  "profile_logout_no_cloud_backup": "No cloud back up found.",
+  "profile_logout_cloud_backup_title": "Get a cloud backup",
+  "profile_logout_no_cloud_backup": "No cloud backup found.",
   "profile_logout_no_cloud_backup_body": "After logout, you’ll need your 12-word recovery phrase to restore your wallet. Make sure it’s stored safely before logging out.",
   "profile_logout_not_backed_up": "Your wallet isn’t backed up. If you lose access, your Bitcoin will be permanently lost.",
   "profile_logout_title": "Logout?",
@@ -1979,7 +1979,7 @@
   "profile_logout_payment_in_progress": "You have a payment in progress. Logging out now may interrupt it.",
   "profile_logout_alby_disconnect": "Your Alby wallet will disconnect. Reconnect through Alby Go after signing in again.",
   "profile_logout_action_anyway": "I understand, logout anyway",
-  "profile_logout_action_add_cloud": "Add a cloud back up",
+  "profile_logout_action_add_cloud": "Add a cloud backup",
   "profile_logout_confirm_title": "Log out of Bringin?",
   "profile_logout_confirm_signin_again": "You’ll need to sign in again to access your account.",
   "profile_logout_confirm_wallet_removed": "Your Bitcoin wallet will be removed from this device. You can restore it later if you have a recovery phrase.",
@@ -2031,8 +2031,8 @@
   "sell_status_euros_on_way": "Your euros are on their way…",
   "sell_status_euros_sent": "Euros sent successfully!",
   "sell_status_added": "Added successfully!",
-  "sell_notify_40min": "Takes up to 40 minutes. We’ll notify when done.",
-  "sell_notify_1_2min": "Takes up to 1–2 minutes. We’ll notify when done.",
+  "sell_notify_40min": "Takes up to 40 minutes. We’ll notify you when it’s done.",
+  "sell_notify_1_2min": "Takes up to 1–2 minutes. We’ll notify you when it’s done.",
   "sell_euro_title": "Sell to Euro account",
   "sell_error_unknown": "Unknown error",
   "sell_error_restricted_jurisdiction": "Restricted jurisdiction",
@@ -2047,8 +2047,8 @@
   "sell_qr_limits_link": "Limits & rates",
   "sell_qr_one_in_progress": "One transaction in progress",
   "sell_qr_ln_not_ready": "Lightning isn’t ready for this connection yet. Use the on-chain address, or tap to retry.",
-  "sell_qr_onchain_limits": "Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. We charge 1% fee on the transaction.",
-  "sell_qr_ln_limits": "Minimum €{min}. Maximum €{max} per transaction — a fixed EU Travel Rule cap that can’t be increased. We charge 1% fee on the transaction.",
+  "sell_qr_onchain_limits": "Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.",
+  "sell_qr_ln_limits": "Minimum €{min}. Maximum €{max} per transaction — a fixed EU Travel Rule cap that can’t be increased. We charge a 1% fee on the transaction.",
   "@sell_qr_ln_limits": {
     "placeholders": {
       "min": {
@@ -2090,7 +2090,7 @@
   "tr_deposit_title": "Transaction needs action",
   "tr_deposit_originator_details": "Originator details",
   "tr_deposit_funds_declaration": "Funds declaration",
-  "tr_deposit_who_sent": "We need to know who at the exchange sent these funds so EU Travel Rule can clear the deposit.",
+  "tr_deposit_who_sent": "We need to know who at the exchange sent these funds so the EU Travel Rule can clear the deposit.",
   "tr_deposit_regulation_notice": "We require this declaration to comply with the EU Transfer of Funds Regulation for {rail} transfers.",
   "@tr_deposit_regulation_notice": {
     "placeholders": {
@@ -2108,7 +2108,7 @@
   "tr_deposit_label_source_type": "Source type",
   "tr_deposit_label_originator": "Originator",
   "tr_exchange_submitted": "We’ve received your declaration. We’ll review it and let you know if anything else is needed.",
-  "tr_exchange_hold_notice": "We need this so the deposit hold imposed by EU Travel Rule can clear.",
+  "tr_exchange_hold_notice": "We need this so the deposit hold imposed by the EU Travel Rule can clear.",
   "tr_exchange_verify_notice": "We need these details to verify your account with your exchange.",
   "tr_exchange_search_hint": "e.g. Coinbase, Kraken, Binance, etc.",
   "tr_exchange_none_available": "No exchanges available right now.",
@@ -2205,7 +2205,7 @@
   "buy_wallet_trezor_hint": "Import your wallet in one tap. Every purchase gets a fresh address.",
   "buy_processing_success": "Bought Bitcoin successfully!",
   "buy_processing_on_way": "Your Bitcoin is on its way…",
-  "buy_processing_notify_30min": "Takes up to 30 minutes. We’ll notify when done.",
+  "buy_processing_notify_30min": "Takes up to 30 minutes. We’ll notify you when it’s done.",
   "buy_label_from_account": "From account",
   "buy_label_to_wallet": "To wallet",
   "buy_reference_from_bringin_account": "From Bringin account",
@@ -2221,7 +2221,7 @@
   "buy_xpub_prove_ownership": "Prove ownership",
   "buy_xpub_skip": "Skip verification (only buys under €1,000)",
   "buy_ln_declare_title": "Declare wallet source",
-  "buy_ln_declare_intro": "Under EU Travel Rule we ask who owns each Lightning address you save. Lightning is capped at €{cap} per transaction, so no extra proof is needed.",
+  "buy_ln_declare_intro": "Under the EU Travel Rule, we ask who owns each Lightning address you save. Lightning is capped at €{cap} per transaction, so no extra proof is needed.",
   "@buy_ln_declare_intro": {
     "placeholders": {
       "cap": {
@@ -2316,19 +2316,19 @@
   "cash_section_wallet_account": "Wallet & account",
   "cash_action_redo_verification": "Redo verification",
   "cash_status_verification_denied": "Verification denied",
-  "cash_backup_needed_title": "You need to backup",
+  "cash_backup_needed_title": "You need to back up",
   "cash_kyc_test_account": "This is your test account. To start using Bringin, complete your document verification.",
   "cash_kyc_action_complete": "Complete document verification",
   "cash_kyc_in_progress": "Document verification is in progress. You will receive a notification once it is complete. Thank you.",
   "cash_kyc_failed": "Your document verification didn’t go through. Don’t worry, you can redo the verification now.",
   "cash_kyc_restricted": "Your KYC verification could not be approved. At this time, access to the application is restricted.",
-  "cash_action_know_more": "Know more",
+  "cash_action_know_more": "Learn more",
   "cash_transactions_empty_title": "No transactions yet!",
   "cash_transactions_empty_body": "All your transactions will show up here.",
   "cash_kyc_complete_title": "Complete your verification",
   "cash_connect_title": "Bringin Connect",
-  "cash_connect_buy_body": "Link any of your Bitcoin wallet to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.",
-  "cash_connect_sell_body": "Link any of your bank account to get a dedicated Bitcoin address. Send BTC from any wallet — funds arrive instantly as euros in your account.",
+  "cash_connect_buy_body": "Link any of your Bitcoin wallets to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.",
+  "cash_connect_sell_body": "Link any of your bank accounts to get a dedicated Bitcoin address. Send BTC from any wallet — funds arrive instantly as euros in your account.",
   "cash_connect_kyc_prompt": "Please complete your KYC",
   "cash_manage_euro_title": "Manage Euro account",
   "tx_label_buy_btc": "Buy BTC",
@@ -2386,7 +2386,7 @@
   "kyc_field_phone_hint": "Enter phone number",
   "kyc_phone_edit_note": "Editing your phone will send a new code to the new number.",
   "kyc_step_documents": "Documents verification",
-  "kyc_documents_body": "You are almost there, next you have to upload the relevant documents for verification.\nContinue to finish the identification process (usually takes less than 5 minutes) to start using Bringin.",
+  "kyc_documents_body": "You are almost there. Next, you have to upload the relevant documents for verification.\nContinue to finish the identification process (usually takes less than 5 minutes) to start using Bringin.",
   "kyc_action_verify_documents": "Verify documents",
   "kyc_step_verify_phone": "Verify your phone number",
   "kyc_error_under_review": "Your verification is currently under review. We’ll notify you once it’s complete.",
@@ -2454,7 +2454,7 @@
   "home_action_label_source_amount": "Source amount",
   "home_action_label_destination_amount": "Destination amount",
   "home_action_label_time": "Time",
-  "home_action_reason_offramp_held": "Your euros have been converted to Bitcoin and is held safely in your Bringin account. The transfer to your wallet was never started — tap below to complete it.",
+  "home_action_reason_offramp_held": "Your euros have been converted to Bitcoin, which is held safely in your Bringin account. The transfer to your wallet was never started — tap below to complete it.",
   "home_action_reason_needs_verification": "This transfer needs a quick verification. Tap below to finish it.",
   "home_action_reason_ln_failed": "Your Lightning Network payment didn’t complete. Your Bitcoin is held safely. Share a fresh Lightning invoice or address.",
   "home_action_reason_euro_ready": "Your Bitcoin has been converted to euros. The euros are in your Bringin account. Start the bank transfer to send it to your bank.",
@@ -2485,7 +2485,7 @@
   "home_flow_new_destination": "New destination",
   "home_flow_ln_failed_share_fresh": "Your Lightning Network payment didn’t complete. Your Bitcoin is held safely. Please share a fresh Lightning invoice or a Lightning address.",
   "home_flow_send_onchain_instead": "Send on-chain instead",
-  "home_flow_above_ln_limit": "This transfer is above the €1,000 Lightning limit set by EU Travel Rule. Enter a Bitcoin address and we’ll finish it on-chain.",
+  "home_flow_above_ln_limit": "This transfer is above the €1,000 Lightning limit set by the EU Travel Rule. Enter a Bitcoin address and we’ll finish it on-chain.",
   "home_flow_action_continue_onchain": "Continue on-chain",
   "home_flow_error_invoice_over_held": "This invoice is for {invoiceSats} satoshis but we hold {heldSats} satoshis. Please generate a new invoice for exactly {heldSats} satoshis.",
   "@home_flow_error_invoice_over_held": {
@@ -2521,7 +2521,7 @@
   "home_flow_refund_in_progress": "Your Lightning payment is still being refunded. Please try again in a moment.",
   "home_flow_recover_bitcoin": "Recover your Bitcoin",
   "home_flow_ln_blocked_title": "Lightning transfer blocked",
-  "home_flow_ln_blocked_body": "The amount is above the €1,000 Lightning limit set by EU Travel Rule. Share a Bitcoin address and we’ll send your BTC on-chain instead — one OTP away.",
+  "home_flow_ln_blocked_body": "The amount is above the €1,000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your BTC on-chain instead — one OTP away.",
   "home_flow_hint_paste_btc_address": "Paste a Bitcoin address",
   "home_flow_resume_payment": "Resume payment",
   "home_flow_invoice_still_valid": "Your invoice is still valid. Tap Next to proceed, or paste a different Lightning invoice or address below.",
@@ -2547,7 +2547,7 @@
   "home_needed_tr_body": "Turn on auto declaration for the wallets you own.",
   "home_kyc_checking": "Checking your verification status.",
   "home_kyc_under_review_title": "Verification under review",
-  "home_kyc_under_review_body": "Your provided details are currently under review, you will receive an email from us regarding the verification.",
+  "home_kyc_under_review_body": "Your provided details are currently under review. You will receive an email from us regarding the verification.",
   "home_nearby_title": "Nearby payments",
   "home_nearby_body": "Discover nearby Bringin users over Bluetooth and send or receive Lightning payments.",
   "home_nearby_bt_permission_title": "Bluetooth permission required",
@@ -2563,10 +2563,10 @@
   "home_passkey_do_it_later": "Do it later — use SMS for now",
   "home_passkey_method_note": "You’ll use this method when signing in or approving sensitive actions.",
   "home_passkey_option_passkey": "Passkey",
-  "home_passkey_option_passkey_hint": "Device biometrics. Faster and phishing-resistant",
+  "home_passkey_option_passkey_hint": "Device biometrics. Faster and phishing-resistant.",
   "home_passkey_option_totp": "Authenticator app",
   "home_passkey_option_totp_hint": "Google Authenticator, Microsoft Authenticator etc.",
-  "home_send_error_zero_amount": "Zero amount invoices are not supported",
+  "home_send_error_zero_amount": "Zero-amount invoices are not supported",
   "pro_unavailable_title": "We appreciate your support for Bringin",
   "@pro_unavailable_title": {
     "description": "Title of the screen shown in place of the Cards tab for users in a country where cards are not offered."
@@ -2637,11 +2637,11 @@
   "@pro_benefit_spend": {
     "description": "Pro feature bullet."
   },
-  "pro_benefit_alby": "10% Discounts on Alby subscriptions",
+  "pro_benefit_alby": "10% discount on Alby subscriptions",
   "@pro_benefit_alby": {
     "description": "Additional-benefit row on the Pro screen. Alby is a product name."
   },
-  "pro_benefit_koinly": "10% Discounts on the Koinly tax calculator tool",
+  "pro_benefit_koinly": "10% discount on the Koinly tax calculator tool",
   "@pro_benefit_koinly": {
     "description": "Additional-benefit row on the Pro screen. Koinly is a product name."
   },
@@ -2733,7 +2733,7 @@
   "@pro_eur_otp_prompt_or_email": {
     "description": "Joins the phone number and the email address in the prompt that starts with pro_eur_otp_prompt_prefix. Keep the line break and both spaces."
   },
-  "pro_eur_otp_helper_resend": "Did not receive the code?",
+  "pro_eur_otp_helper_resend": "Didn’t receive the code?",
   "@pro_eur_otp_helper_resend": {
     "description": "Helper text under the OTP boxes, next to the resend countdown."
   },
@@ -2790,7 +2790,7 @@
   "@security_lock_title": {
     "description": "Title of the lock screen."
   },
-  "security_lock_body": "Your Bringin account is secure, enter your\nPIN to unlock.",
+  "security_lock_body": "Your Bringin account is secure. Enter your\nPIN to unlock.",
   "@security_lock_body": {
     "description": "Body of the lock screen. The line break is deliberate."
   },
@@ -2814,7 +2814,7 @@
   "@security_error_save_pin": {
     "description": "Toast when saving the new PIN failed."
   },
-  "security_setup_pin_title": "Setup a PIN for your app",
+  "security_setup_pin_title": "Set up a PIN for your app",
   "@security_setup_pin_title": {
     "description": "Title of the PIN setup page shown during onboarding."
   },
@@ -2830,7 +2830,7 @@
   "@security_change_pin_current_title": {
     "description": "Heading of the first step of the change-PIN page."
   },
-  "security_change_pin_new_title": "Setup a new PIN for your app",
+  "security_change_pin_new_title": "Set up a new PIN for your app",
   "@security_change_pin_new_title": {
     "description": "Heading of the second step of the change-PIN page, and of the reset-PIN page."
   },
@@ -2862,7 +2862,7 @@
   "@security_row_biometric_subtitle": {
     "description": "Subtitle of the biometric-unlock row in the security settings."
   },
-  "security_row_passkey_subtitle": "Setup passkey as your authentication method.",
+  "security_row_passkey_subtitle": "Set up a passkey as your authentication method.",
   "@security_row_passkey_subtitle": {
     "description": "Subtitle of the passkey row in the security settings."
   },
@@ -2979,7 +2979,7 @@
   "@passkey_setup_action_another_way": {
     "description": "Secondary action on the passkey setup sheet, which opens the other verification methods."
   },
-  "passkey_setup_action_primary": "Setup passkey",
+  "passkey_setup_action_primary": "Set up passkey",
   "@passkey_setup_action_primary": {
     "description": "Primary button on the passkey setup sheet."
   },
@@ -3176,7 +3176,7 @@
   "@tx_rating_body": {
     "description": "Subtitle of the rating card."
   },
-  "deposit_bank_notice": "Deposit from a bank account in your name. We do not support third party payments.",
+  "deposit_bank_notice": "Deposit from a bank account in your name. We do not support third-party payments.",
   "@deposit_bank_notice": {
     "description": "Notice on the euro-deposit screen."
   },
@@ -3229,7 +3229,7 @@
   "@deposit_error_load_address": {
     "description": "Shown in place of the QR code when the deposit address could not be fetched."
   },
-  "deposit_limits_manage_profile": "Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. We charge 1% fee on the transaction.",
+  "deposit_limits_manage_profile": "Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.",
   "@deposit_limits_manage_profile": {
     "description": "Limits note on the on-chain deposit tab. {min} and {max} are pre-formatted euro amounts.",
     "placeholders": {
@@ -3245,11 +3245,11 @@
   "@open_banking_error_decimals": {
     "description": "Validation error on the open-banking amount field."
   },
-  "open_banking_error_reference_empty": "Reference can’t be empty",
+  "open_banking_error_reference_empty": "Reference can’t be empty.",
   "@open_banking_error_reference_empty": {
     "description": "Validation error on the open-banking reference field."
   },
-  "open_banking_error_label_length": "Label must be within 3-15 characters",
+  "open_banking_error_label_length": "Label must be 3–15 characters.",
   "@open_banking_error_label_length": {
     "description": "Validation error on the open-banking label field."
   },
@@ -3281,11 +3281,11 @@
   "@beneficiary_field_bic": {
     "description": "Label of the BIC field on the add/edit-beneficiary form. BIC stays untranslated."
   },
-  "beneficiary_error_bic_empty": "BIC can’t be empty",
+  "beneficiary_error_bic_empty": "BIC can’t be empty.",
   "@beneficiary_error_bic_empty": {
     "description": "Validation error on the BIC field."
   },
-  "beneficiary_error_bic_invalid": "This BIC is not valid",
+  "beneficiary_error_bic_invalid": "This BIC is not valid.",
   "@beneficiary_error_bic_invalid": {
     "description": "Validation error when the BIC fails its format check."
   },
@@ -3293,11 +3293,11 @@
   "@beneficiary_field_iban": {
     "description": "Label of the IBAN field on the add/edit-beneficiary form. IBAN stays untranslated."
   },
-  "beneficiary_error_iban_empty": "IBAN can’t be empty",
+  "beneficiary_error_iban_empty": "IBAN can’t be empty.",
   "@beneficiary_error_iban_empty": {
     "description": "Validation error on the IBAN field."
   },
-  "beneficiary_error_iban_invalid": "This IBAN is not valid",
+  "beneficiary_error_iban_invalid": "This IBAN is not valid.",
   "@beneficiary_error_iban_invalid": {
     "description": "Validation error when the IBAN fails its checksum."
   },
@@ -3309,11 +3309,11 @@
   "@beneficiary_field_label_hint": {
     "description": "Hint text of the beneficiary label field."
   },
-  "beneficiary_error_label_empty": "Label can’t be empty",
+  "beneficiary_error_label_empty": "Label can’t be empty.",
   "@beneficiary_error_label_empty": {
     "description": "Validation error on the beneficiary label field."
   },
-  "beneficiary_error_label_invalid": "This label is not valid",
+  "beneficiary_error_label_invalid": "This label is not valid.",
   "@beneficiary_error_label_invalid": {
     "description": "Validation error when the beneficiary label fails its format check."
   },
@@ -3354,7 +3354,7 @@
   "@beneficiary_edit_title": {
     "description": "Heading of the edit-beneficiary page."
   },
-  "send_euros_notice": "Send to a bank account in your name. We do not support third party payments.",
+  "send_euros_notice": "Send to a bank account in your name. We do not support third-party payments.",
   "@send_euros_notice": {
     "description": "Notice at the top of the send-euros flow."
   },
@@ -3370,11 +3370,11 @@
   "@send_euros_empty_beneficiaries": {
     "description": "Empty state of the beneficiary list."
   },
-  "send_euros_error_label_length": "Label must be within 5-15 characters",
+  "send_euros_error_label_length": "Label must be 5–15 characters.",
   "@send_euros_error_label_length": {
     "description": "Validation error on the reference field of the send-euros flow."
   },
-  "send_euros_error_label_alphanumeric": "Label must contain only alphanumeric characters",
+  "send_euros_error_label_alphanumeric": "Label must contain only alphanumeric characters.",
   "@send_euros_error_label_alphanumeric": {
     "description": "Validation error when the send-euros reference contains punctuation the bank rail rejects."
   },
@@ -3394,7 +3394,7 @@
   "@send_euros_failure_title": {
     "description": "Heading shown when the euro transfer failed."
   },
-  "send_euros_error_min_amount": "Minimum withdrawal amount is {amount}",
+  "send_euros_error_min_amount": "Minimum withdrawal amount is {amount}.",
   "@send_euros_error_min_amount": {
     "description": "Validation error when the amount is under the minimum. {amount} is a pre-formatted euro amount.",
     "placeholders": {
@@ -3652,7 +3652,7 @@
   "@nearby_error_scan_start": {
     "description": "Error when the device could not begin scanning over Bluetooth."
   },
-  "nearby_error_permission_android_both": "Bluetooth and Location permission are required on this Android version to discover nearby users. Go to Settings → Bringin to enable them.",
+  "nearby_error_permission_android_both": "Bluetooth and Location permissions are required on this Android version to discover nearby users. Go to Settings → Bringin to enable them.",
   "@nearby_error_permission_android_both": {
     "description": "Error on Android versions that gate Bluetooth scanning behind Location as well."
   },
@@ -3689,7 +3689,7 @@
       }
     }
   },
-  "otp_modal_no_code": "Did not receive a verification code?",
+  "otp_modal_no_code": "Didn’t receive a verification code?",
   "@otp_modal_no_code": {
     "description": "Prompt above the resend link in the shared OTP modal."
   },
@@ -3927,7 +3927,7 @@
   "@walkthrough_1_title_leading": {
     "description": "First part of the first walkthrough headline; the highlighted word follows. Keep the line break and the trailing space."
   },
-  "walkthrough_1_body": "Hold Bitcoin, spend effortlessly, and live globally on sats or euros as you choose. pay online or in-store everywhere Visa is accepted.",
+  "walkthrough_1_body": "Hold Bitcoin, spend effortlessly, and live globally on sats or euros as you choose. Pay online or in-store everywhere Visa is accepted.",
   "@walkthrough_1_body": {
     "description": "Body of the first walkthrough page. Visa is a brand name."
   },
@@ -4116,7 +4116,7 @@
   "@withdraw_error_under_limit": {
     "description": "Validation error when the withdrawal is below the allowed minimum."
   },
-  "withdraw_fee_note": "We charge  € {fee} for withdrawing Euro to your bank account",
+  "withdraw_fee_note": "We charge €{fee} for withdrawing euros to your bank account.",
   "@withdraw_fee_note": {
     "description": "Fee note under the withdraw amount field. {fee} is a pre-formatted amount. The double space is in the original.",
     "placeholders": {
@@ -4235,7 +4235,7 @@
   "@onchain_status_confirming_blockchain": {
     "description": "Status line while an on-chain deposit waits for confirmations."
   },
-  "onchain_status_received_body": "We received your Bitcoin, please wait for the confirmation on the Blockchain. For more details ",
+  "onchain_status_received_body": "We received your Bitcoin. Please wait for the confirmation on the blockchain. For more details, ",
   "@onchain_status_received_body": {
     "description": "First part of the received-waiting body; a tappable link follows. Keep the trailing space."
   },
@@ -4419,7 +4419,7 @@
   "@bank_accounts_delete_title": {
     "description": "Title of the delete-bank-account confirmation."
   },
-  "bank_accounts_delete_body": "Are you sure you want to delete this bank account? You can add them again later.",
+  "bank_accounts_delete_body": "Are you sure you want to delete this bank account? You can add it again later.",
   "@bank_accounts_delete_body": {
     "description": "Body of the delete-bank-account confirmation."
   },
@@ -4467,7 +4467,7 @@
   "@beneficiary_field_bic_enter": {
     "description": "Hint of the BIC field on the older beneficiary form."
   },
-  "beneficiary_error_bic_empty_typo": "You BIC can’t be empty.",
+  "beneficiary_error_bic_empty_typo": "Your BIC can’t be empty.",
   "@beneficiary_error_bic_empty_typo": {
     "description": "Validation error on the BIC field of the older beneficiary form. 'You' is a typo in the English source; use the correct possessive when translating."
   },
@@ -5091,7 +5091,7 @@
   "kyc_row_continue_title": "We need more information",
   "kyc_row_required_cta": "Get started",
   "kyc_row_continue_cta": "Complete now",
-  "kyc_row_no_deadline_subtitle": "Takes a few minutes. Your account keeps working meanwhile",
+  "kyc_row_no_deadline_subtitle": "Takes a few minutes. Your account keeps working meanwhile.",
   "kyc_limit_see_limit_cta": "See your limit",
   "auth_session_ended_notice": "For your security, you’ve been logged out. Please log in again.",
   "@auth_session_ended_notice": {
