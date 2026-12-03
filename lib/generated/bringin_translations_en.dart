@@ -368,7 +368,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'We couldn’t reach our security service. Please check your connection and try again.';
 
   @override
-  String get home_sca_error_action_logout => 'Log out';
+  String get home_sca_error_action_logout => 'Sign out';
 
   @override
   String get home_sca_error_action_retry => 'Retry';
@@ -770,10 +770,10 @@ class BringinTranslationsEn extends BringinTranslations {
   String get login_action_forgot_password => 'Forgot password?';
 
   @override
-  String get login_action_log_in => 'Log in';
+  String get login_action_log_in => 'Sign in';
 
   @override
-  String get login_title => 'Log in';
+  String get login_title => 'Sign in';
 
   @override
   String get onboarding_action_register => 'Register';
@@ -804,7 +804,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get login_action_email_code => 'Sign in with an email code instead';
 
   @override
-  String get login_action_passkey => 'Log in with a passkey';
+  String get login_action_passkey => 'Sign in with a passkey';
 
   @override
   String get login_divider_or_short => 'Or';
@@ -814,7 +814,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get login_passkey_error_no_credential =>
-      'No passkey for this account on this device. Log in with your email and password.';
+      'No passkey for this account on this device. Sign in with your email and password.';
 
   @override
   String get login_passkey_error_not_finished =>
@@ -822,7 +822,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get login_passkey_error_no_challenge =>
-      'No passkey challenge was returned. Please log in with your password.';
+      'No passkey challenge was returned. Please sign in with your password.';
 
   @override
   String get login_email_code_title => 'Sign in with an email code';
@@ -1459,7 +1459,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get wallet_success_title_active => 'Backup secure & wallet active!';
 
   @override
-  String get wallet_success_title_logged_out => 'Backup secure & logged out!';
+  String get wallet_success_title_logged_out => 'Backup secure & signed out!';
 
   @override
   String get wallet_success_title_disconnected =>
@@ -1520,14 +1520,14 @@ class BringinTranslationsEn extends BringinTranslations {
       'We couldn’t set up your backup. Please try again.';
 
   @override
-  String get login_required_title => 'Login required';
+  String get login_required_title => 'Sign-in required';
 
   @override
   String get login_required_message =>
-      'To use the swap feature, you need to log in to your Bringin account. This allows you to exchange between Bitcoin and euros.';
+      'To use the swap feature, you need to sign in to your Bringin account. This allows you to exchange between Bitcoin and euros.';
 
   @override
-  String get login_required_action_login_title => 'Login to Bringin';
+  String get login_required_action_login_title => 'Sign in to Bringin';
 
   @override
   String get login_required_action_login_subtitle =>
@@ -3994,7 +3994,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get profile_backup_required_heading => 'Back up your wallet';
 
   @override
-  String get profile_backup_required_action => 'I understand, logout';
+  String get profile_backup_required_action => 'I understand, sign out';
 
   @override
   String get profile_backup_required_ack =>
@@ -4255,7 +4255,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get profile_row_community => 'Bringin community';
 
   @override
-  String get profile_row_security => 'Login & security';
+  String get profile_row_security => 'Sign-in & security';
 
   @override
   String get profile_row_phone_number => 'Phone number';
@@ -4274,7 +4274,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get profile_row_share_logs => 'Share logs';
 
   @override
-  String get profile_row_logout => 'Logout';
+  String get profile_row_logout => 'Sign out';
 
   @override
   String get profile_link_terms => 'Terms and conditions';
@@ -4300,14 +4300,14 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get profile_logout_no_cloud_backup_body =>
-      'After logout, you’ll need your 12-word recovery phrase to restore your wallet. Make sure it’s stored safely before logging out.';
+      'After you sign out, you’ll need your 12-word recovery phrase to restore your wallet. Make sure it’s stored safely before signing out.';
 
   @override
   String get profile_logout_not_backed_up =>
       'Your wallet isn’t backed up. If you lose access, your Bitcoin will be permanently lost.';
 
   @override
-  String get profile_logout_title => 'Logout?';
+  String get profile_logout_title => 'Sign out?';
 
   @override
   String get profile_logout_no_backup_found => 'No backup found.';
@@ -4318,20 +4318,20 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get profile_logout_payment_in_progress =>
-      'You have a payment in progress. Logging out now may interrupt it.';
+      'You have a payment in progress. Signing out now may interrupt it.';
 
   @override
   String get profile_logout_alby_disconnect =>
       'Your Alby wallet will disconnect. Reconnect through Alby Go after signing in again.';
 
   @override
-  String get profile_logout_action_anyway => 'I understand, logout anyway';
+  String get profile_logout_action_anyway => 'I understand, sign out anyway';
 
   @override
   String get profile_logout_action_add_cloud => 'Add a cloud backup';
 
   @override
-  String get profile_logout_confirm_title => 'Log out of Bringin?';
+  String get profile_logout_confirm_title => 'Sign out of Bringin?';
 
   @override
   String get profile_logout_confirm_signin_again =>
@@ -6210,7 +6210,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get security_error_reset_pin_relogin =>
-      'Unable to reset PIN. Please log in again.';
+      'Unable to reset PIN. Please sign in again.';
 
   @override
   String get security_error_send_code => 'Failed to send code. Try again.';
@@ -7185,7 +7185,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'You can buy, sell and exchange Bitcoin and euros effortlessly, whether you are a beginner or an expert.';
 
   @override
-  String get onboarding_option_euro_action => 'Login / Create account';
+  String get onboarding_option_euro_action => 'Sign in / Create account';
 
   @override
   String get onboarding_option_wallet_title => 'Spending Bitcoin wallet';
@@ -8445,24 +8445,24 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get auth_session_ended_notice =>
-      'For your security, you’ve been logged out. Please log in again.';
+      'For your security, you’ve been signed out. Please sign in again.';
 
   @override
   String get security_other_devices_logged_out =>
-      'To keep your account safe, we’ve logged you out on any other devices. You’re still logged in here.';
+      'To keep your account safe, we’ve signed you out on any other devices. You’re still signed in here.';
 
   @override
   String get security_section_devices => 'Devices';
 
   @override
-  String get devices_row_title => 'Logged-in devices';
+  String get devices_row_title => 'Signed-in devices';
 
   @override
   String get devices_row_subtitle =>
-      'See where you’re logged in and log out of devices you don’t use.';
+      'See where you’re signed in and sign out of devices you don’t use.';
 
   @override
-  String get devices_title => 'Logged-in devices';
+  String get devices_title => 'Signed-in devices';
 
   @override
   String get devices_section_this_device => 'This device';
@@ -8479,34 +8479,34 @@ class BringinTranslationsEn extends BringinTranslations {
   }
 
   @override
-  String get devices_log_out => 'Log out';
+  String get devices_log_out => 'Sign out';
 
   @override
-  String get devices_log_out_all => 'Log out of all other devices';
+  String get devices_log_out_all => 'Sign out of all other devices';
 
   @override
   String get devices_only_this_device =>
-      'This is the only device logged in to your account.';
+      'This is the only device signed in to your account.';
 
   @override
   String devices_confirm_one_title(String device) {
-    return 'Log out of $device?';
+    return 'Sign out of $device?';
   }
 
   @override
   String get devices_confirm_one_body =>
-      'Bringin on that device will need to log in again.';
+      'Bringin on that device will need to sign in again.';
 
   @override
-  String get devices_confirm_all_title => 'Log out of all other devices?';
+  String get devices_confirm_all_title => 'Sign out of all other devices?';
 
   @override
   String get devices_confirm_all_body =>
-      'You’ll stay logged in here. Bringin on your other devices will need to log in again.';
+      'You’ll stay signed in here. Bringin on your other devices will need to sign in again.';
 
   @override
   String devices_logged_out_one(String device) {
-    return 'Logged out of $device.';
+    return 'Signed out of $device.';
   }
 
   @override
@@ -8514,8 +8514,8 @@ class BringinTranslationsEn extends BringinTranslations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Logged out of $count devices.',
-      one: 'Logged out of 1 device.',
+      other: 'Signed out of $count devices.',
+      one: 'Signed out of 1 device.',
     );
     return '$_temp0';
   }
@@ -8526,14 +8526,14 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get devices_error_log_out =>
-      'We couldn’t log out that device. Please try again.';
+      'We couldn’t sign out that device. Please try again.';
 
   @override
   String get devices_need_fresh_login =>
-      'To manage your devices, log in again on this phone.';
+      'To manage your devices, sign in again on this phone.';
 
   @override
-  String get devices_log_in_again => 'Log in again';
+  String get devices_log_in_again => 'Sign in again';
 
   @override
   String get devices_name_iphone => 'iPhone';
@@ -8565,12 +8565,12 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String device_approval_subtitle(String email) {
-    return 'You’re logging in on a new phone. To keep your account safe, enter the 6-digit code we sent to $email.';
+    return 'You’re signing in on a new phone. To keep your account safe, enter the 6-digit code we sent to $email.';
   }
 
   @override
   String get device_approval_subtitle_no_email =>
-      'You’re logging in on a new phone. To keep your account safe, enter the 6-digit code we sent to your email.';
+      'You’re signing in on a new phone. To keep your account safe, enter the 6-digit code we sent to your email.';
 
   @override
   String get referral_menu_title => 'Refer and earn';

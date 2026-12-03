@@ -722,7 +722,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_sca_error_action_logout.
   ///
   /// In en, this message translates to:
-  /// **'Log out'**
+  /// **'Sign out'**
   String get home_sca_error_action_logout;
 
   /// No description provided for @home_sca_error_action_retry.
@@ -1454,13 +1454,13 @@ abstract class BringinTranslations {
   /// No description provided for @login_action_log_in.
   ///
   /// In en, this message translates to:
-  /// **'Log in'**
+  /// **'Sign in'**
   String get login_action_log_in;
 
   /// No description provided for @login_title.
   ///
   /// In en, this message translates to:
-  /// **'Log in'**
+  /// **'Sign in'**
   String get login_title;
 
   /// No description provided for @onboarding_action_register.
@@ -1520,7 +1520,7 @@ abstract class BringinTranslations {
   /// No description provided for @login_action_passkey.
   ///
   /// In en, this message translates to:
-  /// **'Log in with a passkey'**
+  /// **'Sign in with a passkey'**
   String get login_action_passkey;
 
   /// No description provided for @login_divider_or_short.
@@ -1538,7 +1538,7 @@ abstract class BringinTranslations {
   /// No description provided for @login_passkey_error_no_credential.
   ///
   /// In en, this message translates to:
-  /// **'No passkey for this account on this device. Log in with your email and password.'**
+  /// **'No passkey for this account on this device. Sign in with your email and password.'**
   String get login_passkey_error_no_credential;
 
   /// No description provided for @login_passkey_error_not_finished.
@@ -1550,7 +1550,7 @@ abstract class BringinTranslations {
   /// No description provided for @login_passkey_error_no_challenge.
   ///
   /// In en, this message translates to:
-  /// **'No passkey challenge was returned. Please log in with your password.'**
+  /// **'No passkey challenge was returned. Please sign in with your password.'**
   String get login_passkey_error_no_challenge;
 
   /// No description provided for @login_email_code_title.
@@ -2606,7 +2606,7 @@ abstract class BringinTranslations {
   /// No description provided for @wallet_success_title_logged_out.
   ///
   /// In en, this message translates to:
-  /// **'Backup secure & logged out!'**
+  /// **'Backup secure & signed out!'**
   String get wallet_success_title_logged_out;
 
   /// No description provided for @wallet_success_title_disconnected.
@@ -2702,19 +2702,19 @@ abstract class BringinTranslations {
   /// No description provided for @login_required_title.
   ///
   /// In en, this message translates to:
-  /// **'Login required'**
+  /// **'Sign-in required'**
   String get login_required_title;
 
   /// No description provided for @login_required_message.
   ///
   /// In en, this message translates to:
-  /// **'To use the swap feature, you need to log in to your Bringin account. This allows you to exchange between Bitcoin and euros.'**
+  /// **'To use the swap feature, you need to sign in to your Bringin account. This allows you to exchange between Bitcoin and euros.'**
   String get login_required_message;
 
   /// No description provided for @login_required_action_login_title.
   ///
   /// In en, this message translates to:
-  /// **'Login to Bringin'**
+  /// **'Sign in to Bringin'**
   String get login_required_action_login_title;
 
   /// No description provided for @login_required_action_login_subtitle.
@@ -6926,7 +6926,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_backup_required_action.
   ///
   /// In en, this message translates to:
-  /// **'I understand, logout'**
+  /// **'I understand, sign out'**
   String get profile_backup_required_action;
 
   /// No description provided for @profile_backup_required_ack.
@@ -7376,7 +7376,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_row_security.
   ///
   /// In en, this message translates to:
-  /// **'Login & security'**
+  /// **'Sign-in & security'**
   String get profile_row_security;
 
   /// No description provided for @profile_row_phone_number.
@@ -7412,7 +7412,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_row_logout.
   ///
   /// In en, this message translates to:
-  /// **'Logout'**
+  /// **'Sign out'**
   String get profile_row_logout;
 
   /// No description provided for @profile_link_terms.
@@ -7460,7 +7460,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_logout_no_cloud_backup_body.
   ///
   /// In en, this message translates to:
-  /// **'After logout, you’ll need your 12-word recovery phrase to restore your wallet. Make sure it’s stored safely before logging out.'**
+  /// **'After you sign out, you’ll need your 12-word recovery phrase to restore your wallet. Make sure it’s stored safely before signing out.'**
   String get profile_logout_no_cloud_backup_body;
 
   /// No description provided for @profile_logout_not_backed_up.
@@ -7472,7 +7472,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_logout_title.
   ///
   /// In en, this message translates to:
-  /// **'Logout?'**
+  /// **'Sign out?'**
   String get profile_logout_title;
 
   /// No description provided for @profile_logout_no_backup_found.
@@ -7490,7 +7490,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_logout_payment_in_progress.
   ///
   /// In en, this message translates to:
-  /// **'You have a payment in progress. Logging out now may interrupt it.'**
+  /// **'You have a payment in progress. Signing out now may interrupt it.'**
   String get profile_logout_payment_in_progress;
 
   /// No description provided for @profile_logout_alby_disconnect.
@@ -7502,7 +7502,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_logout_action_anyway.
   ///
   /// In en, this message translates to:
-  /// **'I understand, logout anyway'**
+  /// **'I understand, sign out anyway'**
   String get profile_logout_action_anyway;
 
   /// No description provided for @profile_logout_action_add_cloud.
@@ -7514,7 +7514,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_logout_confirm_title.
   ///
   /// In en, this message translates to:
-  /// **'Log out of Bringin?'**
+  /// **'Sign out of Bringin?'**
   String get profile_logout_confirm_title;
 
   /// No description provided for @profile_logout_confirm_signin_again.
@@ -10809,7 +10809,7 @@ abstract class BringinTranslations {
   /// Toast when the PIN reset cannot start because the session is no longer valid.
   ///
   /// In en, this message translates to:
-  /// **'Unable to reset PIN. Please log in again.'**
+  /// **'Unable to reset PIN. Please sign in again.'**
   String get security_error_reset_pin_relogin;
 
   /// Toast when the PIN-reset verification code could not be sent.
@@ -12447,7 +12447,7 @@ abstract class BringinTranslations {
   /// Action of the euro-account option.
   ///
   /// In en, this message translates to:
-  /// **'Login / Create account'**
+  /// **'Sign in / Create account'**
   String get onboarding_option_euro_action;
 
   /// Title of the self-custodial wallet option on the choose-how-to-start page.
@@ -14577,13 +14577,13 @@ abstract class BringinTranslations {
   /// Shown once on the logged-out screen when the server ended the session on this device (for example after a passkey or authenticator was added on another device, a password reset, or the session was signed out elsewhere).
   ///
   /// In en, this message translates to:
-  /// **'For your security, you’ve been logged out. Please log in again.'**
+  /// **'For your security, you’ve been signed out. Please sign in again.'**
   String get auth_session_ended_notice;
 
   /// Shown on this device after adding or removing a passkey, adding an authenticator, or changing the phone number: every other device is logged out and must log in again. Reassures the user that this device is unaffected.
   ///
   /// In en, this message translates to:
-  /// **'To keep your account safe, we’ve logged you out on any other devices. You’re still logged in here.'**
+  /// **'To keep your account safe, we’ve signed you out on any other devices. You’re still signed in here.'**
   String get security_other_devices_logged_out;
 
   /// Section header on Login & Security above the logged-in devices row.
@@ -14595,19 +14595,19 @@ abstract class BringinTranslations {
   /// Row on Login & Security that opens the list of devices logged in to the account.
   ///
   /// In en, this message translates to:
-  /// **'Logged-in devices'**
+  /// **'Signed-in devices'**
   String get devices_row_title;
 
   /// Subtitle of the logged-in devices row on Login & Security.
   ///
   /// In en, this message translates to:
-  /// **'See where you’re logged in and log out of devices you don’t use.'**
+  /// **'See where you’re signed in and sign out of devices you don’t use.'**
   String get devices_row_subtitle;
 
   /// Title of the screen listing every device logged in to the account.
   ///
   /// In en, this message translates to:
-  /// **'Logged-in devices'**
+  /// **'Signed-in devices'**
   String get devices_title;
 
   /// Header above the card for the phone the user is holding.
@@ -14637,55 +14637,55 @@ abstract class BringinTranslations {
   /// Button on a device row that logs that device out.
   ///
   /// In en, this message translates to:
-  /// **'Log out'**
+  /// **'Sign out'**
   String get devices_log_out;
 
   /// Button that logs out every device except this phone.
   ///
   /// In en, this message translates to:
-  /// **'Log out of all other devices'**
+  /// **'Sign out of all other devices'**
   String get devices_log_out_all;
 
   /// Shown when no other device is logged in.
   ///
   /// In en, this message translates to:
-  /// **'This is the only device logged in to your account.'**
+  /// **'This is the only device signed in to your account.'**
   String get devices_only_this_device;
 
   /// Confirmation title before logging out one device. device is its name, e.g. 'iPhone 15'.
   ///
   /// In en, this message translates to:
-  /// **'Log out of {device}?'**
+  /// **'Sign out of {device}?'**
   String devices_confirm_one_title(String device);
 
   /// Confirmation text before logging out one device.
   ///
   /// In en, this message translates to:
-  /// **'Bringin on that device will need to log in again.'**
+  /// **'Bringin on that device will need to sign in again.'**
   String get devices_confirm_one_body;
 
   /// Confirmation title before logging out every other device.
   ///
   /// In en, this message translates to:
-  /// **'Log out of all other devices?'**
+  /// **'Sign out of all other devices?'**
   String get devices_confirm_all_title;
 
   /// Confirmation text before logging out every other device.
   ///
   /// In en, this message translates to:
-  /// **'You’ll stay logged in here. Bringin on your other devices will need to log in again.'**
+  /// **'You’ll stay signed in here. Bringin on your other devices will need to sign in again.'**
   String get devices_confirm_all_body;
 
   /// Toast after one device was logged out.
   ///
   /// In en, this message translates to:
-  /// **'Logged out of {device}.'**
+  /// **'Signed out of {device}.'**
   String devices_logged_out_one(String device);
 
   /// Toast after every other device was logged out.
   ///
   /// In en, this message translates to:
-  /// **'{count, plural, =1{Logged out of 1 device.} other{Logged out of {count} devices.}}'**
+  /// **'{count, plural, =1{Signed out of 1 device.} other{Signed out of {count} devices.}}'**
   String devices_logged_out_all(int count);
 
   /// Shown when the device list fails to load.
@@ -14697,19 +14697,19 @@ abstract class BringinTranslations {
   /// Shown when logging a device out fails.
   ///
   /// In en, this message translates to:
-  /// **'We couldn’t log out that device. Please try again.'**
+  /// **'We couldn’t sign out that device. Please try again.'**
   String get devices_error_log_out;
 
   /// Shown when this phone's login is too old to manage devices; logging in again fixes it.
   ///
   /// In en, this message translates to:
-  /// **'To manage your devices, log in again on this phone.'**
+  /// **'To manage your devices, sign in again on this phone.'**
   String get devices_need_fresh_login;
 
   /// Button that logs this phone out so the user can log in again.
   ///
   /// In en, this message translates to:
-  /// **'Log in again'**
+  /// **'Sign in again'**
   String get devices_log_in_again;
 
   /// Device name when the exact model is unknown.
@@ -14763,13 +14763,13 @@ abstract class BringinTranslations {
   /// Explains the code step on a new phone. email is masked, e.g. p***@example.com.
   ///
   /// In en, this message translates to:
-  /// **'You’re logging in on a new phone. To keep your account safe, enter the 6-digit code we sent to {email}.'**
+  /// **'You’re signing in on a new phone. To keep your account safe, enter the 6-digit code we sent to {email}.'**
   String device_approval_subtitle(String email);
 
   /// Same as device_approval_subtitle when the email address is not known.
   ///
   /// In en, this message translates to:
-  /// **'You’re logging in on a new phone. To keep your account safe, enter the 6-digit code we sent to your email.'**
+  /// **'You’re signing in on a new phone. To keep your account safe, enter the 6-digit code we sent to your email.'**
   String get device_approval_subtitle_no_email;
 
   /// Profile menu row that opens the Refer and earn page.
