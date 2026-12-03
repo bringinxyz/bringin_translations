@@ -1628,7 +1628,7 @@ abstract class BringinTranslations {
   /// No description provided for @create_account_error_first_name_empty.
   ///
   /// In en, this message translates to:
-  /// **'Your firstname can’t be empty'**
+  /// **'Your first name can’t be empty'**
   String get create_account_error_first_name_empty;
 
   /// No description provided for @create_account_error_first_name_invalid.
@@ -1652,7 +1652,7 @@ abstract class BringinTranslations {
   /// No description provided for @create_account_error_last_name_empty.
   ///
   /// In en, this message translates to:
-  /// **'Your lastname can’t be empty'**
+  /// **'Your last name can’t be empty'**
   String get create_account_error_last_name_empty;
 
   /// No description provided for @create_account_error_last_name_invalid.
@@ -1742,7 +1742,7 @@ abstract class BringinTranslations {
   /// No description provided for @verify_email_subtitle_prefix.
   ///
   /// In en, this message translates to:
-  /// **'Add the verification code send to your email address '**
+  /// **'Add the verification code sent to your email address '**
   String get verify_email_subtitle_prefix;
 
   /// No description provided for @verify_otp_subtitle_prefix.
@@ -2018,7 +2018,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_invoice_receive_upto.
   ///
   /// In en, this message translates to:
-  /// **'Receive upto: {sats} sats'**
+  /// **'Receive up to: {sats} sats'**
   String buy_invoice_receive_upto(String sats);
 
   /// No description provided for @buy_invoice_error_insufficient_balance.
@@ -7400,7 +7400,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_row_feedback.
   ///
   /// In en, this message translates to:
-  /// **'Feedbacks'**
+  /// **'Feedback'**
   String get profile_row_feedback;
 
   /// No description provided for @profile_row_share_logs.
@@ -8516,7 +8516,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_wallet_ln_cap_note.
   ///
   /// In en, this message translates to:
-  /// **'You can only send upto €{cap} through Lightning addresses.'**
+  /// **'You can only send up to €{cap} through Lightning addresses.'**
   String buy_wallet_ln_cap_note(int cap);
 
   /// No description provided for @buy_wallet_section_supported.
@@ -10563,7 +10563,7 @@ abstract class BringinTranslations {
   /// Pro feature bullet.
   ///
   /// In en, this message translates to:
-  /// **'Create up-to 5 cards'**
+  /// **'Create up to 5 cards'**
   String get pro_benefit_create_cards;
 
   /// Pro feature bullet.
@@ -11931,7 +11931,7 @@ abstract class BringinTranslations {
   /// Error when the Liquid wallet SDK cannot start.
   ///
   /// In en, this message translates to:
-  /// **'Liquid SDK initialization failed. Please restart the app.'**
+  /// **'Liquid SDK initialisation failed. Please restart the app.'**
   String get wallet_error_liquid_init;
 
   /// Error when the Liquid wallet SDK fails during use.
@@ -12099,13 +12099,13 @@ abstract class BringinTranslations {
   /// Shown when the wallet's background optimization is already in progress. Deliberately unalarming — the user did not start it.
   ///
   /// In en, this message translates to:
-  /// **'Wallet optimization is already running.'**
+  /// **'Wallet optimisation is already running.'**
   String get sdk_error_optimization_running;
 
   /// Shown when the wallet's background optimization was cancelled.
   ///
   /// In en, this message translates to:
-  /// **'Wallet optimization was cancelled.'**
+  /// **'Wallet optimisation was cancelled.'**
   String get sdk_error_optimization_cancelled;
 
   /// Shown when the amount is under the on-chain dust limit. {sats} is a whole number parsed out of the SDK error.

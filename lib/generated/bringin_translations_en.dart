@@ -873,7 +873,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get create_account_error_first_name_empty =>
-      'Your firstname can’t be empty';
+      'Your first name can’t be empty';
 
   @override
   String get create_account_error_first_name_invalid =>
@@ -887,7 +887,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get create_account_error_last_name_empty =>
-      'Your lastname can’t be empty';
+      'Your last name can’t be empty';
 
   @override
   String get create_account_error_last_name_invalid =>
@@ -938,7 +938,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get verify_email_subtitle_prefix =>
-      'Add the verification code send to your email address ';
+      'Add the verification code sent to your email address ';
 
   @override
   String get verify_otp_subtitle_prefix =>
@@ -1101,7 +1101,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String buy_invoice_receive_upto(String sats) {
-    return 'Receive upto: $sats sats';
+    return 'Receive up to: $sats sats';
   }
 
   @override
@@ -4269,7 +4269,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get phone_change_cta => 'Change phone number';
 
   @override
-  String get profile_row_feedback => 'Feedbacks';
+  String get profile_row_feedback => 'Feedback';
 
   @override
   String get profile_row_share_logs => 'Share logs';
@@ -4912,7 +4912,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String buy_wallet_ln_cap_note(int cap) {
-    return 'You can only send upto €$cap through Lightning addresses.';
+    return 'You can only send up to €$cap through Lightning addresses.';
   }
 
   @override
@@ -6069,7 +6069,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get pro_benefit_free_cards => '1 free physical & virtual debit cards.';
 
   @override
-  String get pro_benefit_create_cards => 'Create up-to 5 cards';
+  String get pro_benefit_create_cards => 'Create up to 5 cards';
 
   @override
   String get pro_benefit_spend => 'Spend Bitcoin or euros';
@@ -6872,7 +6872,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get wallet_error_liquid_init =>
-      'Liquid SDK initialization failed. Please restart the app.';
+      'Liquid SDK initialisation failed. Please restart the app.';
 
   @override
   String get wallet_error_liquid_generic =>
@@ -6970,11 +6970,11 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get sdk_error_optimization_running =>
-      'Wallet optimization is already running.';
+      'Wallet optimisation is already running.';
 
   @override
   String get sdk_error_optimization_cancelled =>
-      'Wallet optimization was cancelled.';
+      'Wallet optimisation was cancelled.';
 
   @override
   String sdk_error_min_onchain_send(String sats) {

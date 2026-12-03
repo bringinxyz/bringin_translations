@@ -411,11 +411,11 @@
   "create_account_title": "Sign up with email",
   "create_account_field_label_first_name": "First name",
   "create_account_field_hint_first_name": "Add your first name",
-  "create_account_error_first_name_empty": "Your firstname can’t be empty",
+  "create_account_error_first_name_empty": "Your first name can’t be empty",
   "create_account_error_first_name_invalid": "Use 2–40 letters. Spaces, hyphens, apostrophes and full stops are fine, numbers and other symbols aren’t.",
   "create_account_field_label_last_name": "Last name",
   "create_account_field_hint_last_name": "Add your last name",
-  "create_account_error_last_name_empty": "Your lastname can’t be empty",
+  "create_account_error_last_name_empty": "Your last name can’t be empty",
   "create_account_error_last_name_invalid": "Use 2–40 letters. Spaces, hyphens, apostrophes and full stops are fine, numbers and other symbols aren’t.",
   "create_account_field_label_referral": "Referral code",
   "create_account_field_hint_referral": "Enter referral code",
@@ -430,7 +430,7 @@
   "create_account_error_already_registered": "User is already registered!",
   "verify_email_signup_title": "Sign up",
   "verify_email_heading": "Verify your email",
-  "verify_email_subtitle_prefix": "Add the verification code send to your email address ",
+  "verify_email_subtitle_prefix": "Add the verification code sent to your email address ",
   "verify_otp_subtitle_prefix": "Enter the verification code sent to ",
   "verify_email_error_invalid_code": "Invalid verification code. Please try again.",
   "verify_email_error_code_expired": "Verification code expired. Tap resend.",
@@ -508,7 +508,7 @@
       }
     }
   },
-  "buy_invoice_receive_upto": "Receive upto: {sats} sats",
+  "buy_invoice_receive_upto": "Receive up to: {sats} sats",
   "@buy_invoice_receive_upto": {
     "placeholders": {
       "sats": {
@@ -1961,7 +1961,7 @@
   "profile_row_phone_number": "Phone number",
   "phone_change_intro": "We’ll verify your identity first, then you can enter your new number. It usually takes a couple of minutes.",
   "phone_change_cta": "Change phone number",
-  "profile_row_feedback": "Feedbacks",
+  "profile_row_feedback": "Feedback",
   "profile_row_share_logs": "Share logs",
   "profile_row_logout": "Logout",
   "profile_link_terms": "Terms and conditions",
@@ -2191,7 +2191,7 @@
   "buy_wallet_saved_note": "Bringin keeps only one label per address. You can rename this wallet later from the wallet list.",
   "buy_wallet_action_use_saved": "Use saved wallet",
   "buy_wallet_field_address": "On-chain/Lightning address",
-  "buy_wallet_ln_cap_note": "You can only send upto €{cap} through Lightning addresses.",
+  "buy_wallet_ln_cap_note": "You can only send up to €{cap} through Lightning addresses.",
   "@buy_wallet_ln_cap_note": {
     "placeholders": {
       "cap": {
@@ -2629,7 +2629,7 @@
   "@pro_benefit_free_cards": {
     "description": "Pro feature bullet."
   },
-  "pro_benefit_create_cards": "Create up-to 5 cards",
+  "pro_benefit_create_cards": "Create up to 5 cards",
   "@pro_benefit_create_cards": {
     "description": "Pro feature bullet."
   },
@@ -3596,7 +3596,7 @@
   "@lnurl_error_empty_payment_request": {
     "description": "Error when the LNURL service returned no invoice."
   },
-  "wallet_error_liquid_init": "Liquid SDK initialization failed. Please restart the app.",
+  "wallet_error_liquid_init": "Liquid SDK initialisation failed. Please restart the app.",
   "@wallet_error_liquid_init": {
     "description": "Error when the Liquid wallet SDK cannot start."
   },
@@ -3718,11 +3718,11 @@
   "@order_cancel_body": {
     "description": "Body of the confirm-cancel sheet for a pending order."
   },
-  "sdk_error_optimization_running": "Wallet optimization is already running.",
+  "sdk_error_optimization_running": "Wallet optimisation is already running.",
   "@sdk_error_optimization_running": {
     "description": "Shown when the wallet's background optimization is already in progress. Deliberately unalarming — the user did not start it."
   },
-  "sdk_error_optimization_cancelled": "Wallet optimization was cancelled.",
+  "sdk_error_optimization_cancelled": "Wallet optimisation was cancelled.",
   "@sdk_error_optimization_cancelled": {
     "description": "Shown when the wallet's background optimization was cancelled."
   },
