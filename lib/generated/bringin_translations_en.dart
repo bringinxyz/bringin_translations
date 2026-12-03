@@ -322,20 +322,19 @@ class BringinTranslationsEn extends BringinTranslations {
       'QR code wasn’t detected.';
 
   @override
-  String get successful_payment_received => 'Payment received!';
+  String get successful_payment_received => 'Payment received';
 
   @override
   String get success_title_payment_received => 'Payment received';
 
   @override
-  String get success_title_purchase_complete => 'Purchase complete!';
+  String get success_title_purchase_complete => 'Purchase complete';
 
   @override
-  String get success_title_payment_completed =>
-      'Payment completed successfully! 🎉';
+  String get success_title_payment_completed => 'Payment completed';
 
   @override
-  String get successful_payment_sent_title => 'Payment was\nsuccessfully sent!';
+  String get successful_payment_sent_title => 'Payment was\nsent';
 
   @override
   String valid_payment_error_exceeds_the_limit(String amount) {
@@ -680,7 +679,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get action_try_again => 'Try again';
 
   @override
-  String get error_generic => 'Something went wrong!';
+  String get error_generic => 'Something went wrong';
 
   @override
   String get error_generic_retry => 'Something went wrong. Please try again.';
@@ -928,7 +927,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get create_account_error_already_registered =>
-      'User is already registered!';
+      'User is already registered.';
 
   @override
   String get verify_email_signup_title => 'Sign up';
@@ -1186,7 +1185,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get add_wallet_loader_creating =>
-      'Creating your new wallet. Almost there!';
+      'Creating your new wallet. Almost there.';
 
   @override
   String get add_wallet_loader_checking => 'Checking your wallet.';
@@ -1378,7 +1377,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get migration_step_connecting => 'Connecting to Liquid wallet…';
 
   @override
-  String get migration_step_complete => 'Migration completed successfully!';
+  String get migration_step_complete => 'Migration complete';
 
   @override
   String get migration_step_failed => 'Migration failed';
@@ -1397,15 +1396,14 @@ class BringinTranslationsEn extends BringinTranslations {
   }
 
   @override
-  String get migration_success_title_migrated =>
-      'Wallet migrated successfully!';
+  String get migration_success_title_migrated => 'Wallet migrated';
 
   @override
   String get migration_success_subtitle_migrated =>
       'Your funds have been transferred to the new network. You can continue using your wallet as usual.';
 
   @override
-  String get migration_success_title_created => 'New wallet created!';
+  String get migration_success_title_created => 'New wallet created';
 
   @override
   String get migration_success_subtitle_created =>
@@ -1456,14 +1454,14 @@ class BringinTranslationsEn extends BringinTranslations {
   String get liquid_export_error => 'Failed to export transactions';
 
   @override
-  String get wallet_success_title_active => 'Backup secure & wallet active!';
+  String get wallet_success_title_active => 'Backup secure & wallet active';
 
   @override
-  String get wallet_success_title_logged_out => 'Backup secure & signed out!';
+  String get wallet_success_title_logged_out => 'Backup secure & signed out';
 
   @override
   String get wallet_success_title_disconnected =>
-      'Backup secure & wallet disconnected!';
+      'Backup secure & wallet disconnected';
 
   @override
   String get wallet_success_bullet_only_backup =>
@@ -1569,7 +1567,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get send_label_total_payable => 'Total payable';
 
   @override
-  String get send_success_title => 'Sent successfully!';
+  String get send_success_title => 'Sent';
 
   @override
   String get send_pay_to_bringin_address => 'Pay to my Bringin address';
@@ -1723,11 +1721,10 @@ class BringinTranslationsEn extends BringinTranslations {
   String get send_onchain_loader_checking => 'Checking your payment details.';
 
   @override
-  String get send_onchain_success_title => 'Payment sent!';
+  String get send_onchain_success_title => 'Payment sent';
 
   @override
-  String get send_onchain_success_message =>
-      'On-chain payment sent successfully!';
+  String get send_onchain_success_message => 'On-chain payment sent.';
 
   @override
   String get send_onchain_loader_sending =>
@@ -1762,7 +1759,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get mnemonics_phrase_label => '12-word phrase';
 
   @override
-  String get mnemonics_caution_title => 'Caution!';
+  String get mnemonics_caution_title => 'Caution';
 
   @override
   String get mnemonics_caution_message =>
@@ -1906,7 +1903,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Transaction resumed successfully';
 
   @override
-  String get payment_details_error_generic => 'Something went wrong!';
+  String get payment_details_error_generic => 'Something went wrong';
 
   @override
   String get payment_details_error_open_link => 'Failed to open link.';
@@ -2152,7 +2149,7 @@ class BringinTranslationsEn extends BringinTranslations {
   }
 
   @override
-  String get receive_deposit_claimed => 'Deposit claimed!';
+  String get receive_deposit_claimed => 'Deposit claimed';
 
   @override
   String receive_deposit_confirmed(String sats) {
@@ -2186,7 +2183,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Insufficient funds to pay';
 
   @override
-  String get buy_confirm_error_status_failed => 'Transaction status failed!';
+  String get buy_confirm_error_status_failed => 'Transaction status failed';
 
   @override
   String get buy_confirm_error_generic =>
@@ -2205,11 +2202,10 @@ class BringinTranslationsEn extends BringinTranslations {
   String get buy_confirm_status_almost_there => 'Almost there, just a moment.';
 
   @override
-  String get buy_confirm_status_finishing => 'Looking good! Finishing up.';
+  String get buy_confirm_status_finishing => 'Looking good. Finishing up.';
 
   @override
-  String get buy_confirm_status_on_the_way =>
-      'Your Bitcoin is on its way. Hang tight!';
+  String get buy_confirm_status_on_the_way => 'Your Bitcoin is on its way.';
 
   @override
   String get buy_invoice_loader_generating => 'Generating your invoice.';
@@ -2275,7 +2271,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get connect_destination_wallet => 'your wallet';
 
   @override
-  String get connect_success_title => 'You’re all set!';
+  String get connect_success_title => 'You’re all set';
 
   @override
   String get connect_success_message =>
@@ -2324,7 +2320,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get connect_action_go_to_connect => 'Go to Bringin Connect';
 
   @override
-  String get connect_sell_success_title => 'Your sell connection is ready!';
+  String get connect_sell_success_title => 'Your sell connection is ready';
 
   @override
   String get connect_sell_label_lightning_address => 'Your Lightning address';
@@ -2341,7 +2337,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Send Bitcoin from any wallet to this Bitcoin address — funds arrive instantly as euros in your account.';
 
   @override
-  String get connect_buy_success_title => 'Your buy connection is ready!';
+  String get connect_buy_success_title => 'Your buy connection is ready';
 
   @override
   String get connect_buy_label_viban => 'Your dedicated vIBAN';
@@ -2387,7 +2383,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get connect_loader_almost_done =>
-      'Almost done! Just a few more seconds.';
+      'Almost done. Just a few more seconds.';
 
   @override
   String get connect_loader_may_take_minutes =>
@@ -2502,7 +2498,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get connect_buy_pending_body =>
-      'We’re confirming this wallet is yours. This usually takes a few minutes. Tap Next again once it’s done.';
+      'We’re confirming this wallet is yours. This usually takes a few minutes. Tap “Next” again once it’s done.';
 
   @override
   String get connect_buy_error_status_check =>
@@ -2721,15 +2717,15 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get connect_detail_banner_pending_passkey =>
-      'This connection needs to be verified. Tap Activate to approve it with your passkey.';
+      'This connection needs to be verified. Tap “Activate” to approve it with your passkey.';
 
   @override
   String get connect_detail_banner_pending_totp =>
-      'This connection needs to be verified. Tap Activate to enter the code from your authenticator app.';
+      'This connection needs to be verified. Tap “Activate” to enter the code from your authenticator app.';
 
   @override
   String get connect_detail_banner_pending_sms =>
-      'This connection needs to be verified. Tap Activate to enter the 6-digit code sent to your phone or email.';
+      'This connection needs to be verified. Tap “Activate” to enter the 6-digit code sent to your phone or email.';
 
   @override
   String get connect_detail_action_reenable => 'Re-enable';
@@ -3655,7 +3651,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get card_send_detected_btc_address =>
-      'Bitcoin address detected — tap Next to save it as a wallet.';
+      'Bitcoin address detected — tap “Next” to save it as a wallet.';
 
   @override
   String get card_send_error_unrecognised => 'Unrecognised address or invoice';
@@ -3805,8 +3801,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Card created. Switching to your Card balance is pending — try again from card details if it doesn’t update shortly.';
 
   @override
-  String get card_create_toast_physical_success =>
-      'Physical card ordered successfully!';
+  String get card_create_toast_physical_success => 'Physical card ordered.';
 
   @override
   String get card_create_error_invalid_3ds =>
@@ -3929,7 +3924,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get card_prepayment_success_title =>
-      'Thank you for your card prepayment! 🎉';
+      'Thank you for your card prepayment';
 
   @override
   String get card_prepayment_error_bank_app =>
@@ -4150,7 +4145,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get profile_kyc_action_notify => 'Notify manager';
 
   @override
-  String get profile_kyc_notified_title => 'Notification received!';
+  String get profile_kyc_notified_title => 'Notification received';
 
   @override
   String get profile_kyc_notified_body =>
@@ -4172,7 +4167,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get profile_pro_benefit_rate => 'Bitcoin to euro exchange rate 1%';
 
   @override
-  String get profile_pro_link_here => 'click here';
+  String get profile_pro_link_here => 'tap here';
 
   @override
   String get profile_pro_is_pro => 'You are a Pro user';
@@ -4470,10 +4465,10 @@ class BringinTranslationsEn extends BringinTranslations {
   String get sell_status_euros_on_way => 'Your euros are on their way…';
 
   @override
-  String get sell_status_euros_sent => 'Euros sent successfully!';
+  String get sell_status_euros_sent => 'Euros sent';
 
   @override
-  String get sell_status_added => 'Added successfully!';
+  String get sell_status_added => 'Added';
 
   @override
   String get sell_notify_40min =>
@@ -4925,7 +4920,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Import your wallet in one tap. Every purchase gets a fresh address.';
 
   @override
-  String get buy_processing_success => 'Bought Bitcoin successfully!';
+  String get buy_processing_success => 'Bitcoin purchased';
 
   @override
   String get buy_processing_on_way => 'Your Bitcoin is on its way…';
@@ -5082,7 +5077,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get buy_otp_error_expired_send_again =>
-      'Verification code expired. Tap send again.';
+      'Verification code expired. Tap “Send again”.';
 
   @override
   String get buy_otp_resent => 'Code resent';
@@ -5163,7 +5158,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get buy_to_wallet_title => 'Buy to wallet';
 
   @override
-  String get buy_topup_success => 'Top-up successful!';
+  String get buy_topup_success => 'Top-up successful';
 
   @override
   String get buy_select_wallet => 'Select or add a wallet';
@@ -5307,7 +5302,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get cash_action_know_more => 'Learn more';
 
   @override
-  String get cash_transactions_empty_title => 'No transactions yet!';
+  String get cash_transactions_empty_title => 'No transactions yet';
 
   @override
   String get cash_transactions_empty_body =>
@@ -5394,7 +5389,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get payment_details_label_received_from => 'Received from';
 
   @override
-  String get payment_details_click_to_explore => 'Click to explore';
+  String get payment_details_click_to_explore => 'Tap to explore';
 
   @override
   String get payment_details_label_category => 'Category';
@@ -5842,7 +5837,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get home_flow_confirming_transfer => 'Confirming your transfer.';
 
   @override
-  String get home_flow_pro_activated => 'Pro activated!';
+  String get home_flow_pro_activated => 'Pro activated';
 
   @override
   String get home_flow_verify_release_bitcoin =>
@@ -5877,7 +5872,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_flow_invoice_still_valid =>
-      'Your invoice is still valid. Tap Next to proceed, or paste a different Lightning invoice or address below.';
+      'Your invoice is still valid. Tap “Next” to proceed, or paste a different Lightning invoice or address below.';
 
   @override
   String get home_flow_invoice_expired =>
@@ -5907,7 +5902,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_setup_taking_longer =>
-      'This is taking longer than usual. Tap retry to check again, or come back in a moment.';
+      'This is taking longer than usual. Tap “Retry” to check again, or come back in a moment.';
 
   @override
   String get home_setup_body =>
@@ -6144,7 +6139,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get pro_verify_withdraw_banner =>
-      'Almost there! Verify once more to activate Pro.';
+      'Almost there. Verify once more to activate Pro.';
 
   @override
   String get pro_eur_appbar_title => 'Pay with euros';
@@ -6291,7 +6286,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get sca_error_code_expired_send_again =>
-      'Verification code expired. Tap Send again.';
+      'Verification code expired. Tap “Send again”.';
 
   @override
   String get sca_error_code_expired_try_again =>
@@ -6474,7 +6469,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get totp_already_on_toast => 'That’s already on for this account';
 
   @override
-  String get tx_failure_subtitle => 'Transaction failed!';
+  String get tx_failure_subtitle => 'Transaction failed';
 
   @override
   String get tx_detail_label_reason => 'Reason';
@@ -6501,7 +6496,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get tx_detail_sent_from_card_balance => 'Sent from card balance';
 
   @override
-  String get tx_success_generic_title => 'Success!';
+  String get tx_success_generic_title => 'Success';
 
   @override
   String get tx_success_generic_subtitle => 'Transaction completed.';
@@ -6930,7 +6925,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Bluetooth permission was denied. Go to Settings → Bringin → Bluetooth to enable it.';
 
   @override
-  String get error_modal_title_error => 'Oops!';
+  String get error_modal_title_error => 'Something went wrong';
 
   @override
   String get error_modal_title_warning => 'Heads up';
@@ -7143,7 +7138,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get action_go_home => 'Go home';
 
   @override
-  String get success_congratulations => '🎉 Congratulations!';
+  String get success_congratulations => 'Transaction complete';
 
   @override
   String get success_transaction_body => 'Your transaction was successful.';
@@ -7175,7 +7170,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get onboarding_option_title =>
-      'With Bringin, receiving, sending and spending Bitcoin is safe, easy & fast!';
+      'With Bringin, receiving, sending and spending Bitcoin is safe, easy & fast.';
 
   @override
   String get onboarding_option_euro_title => 'Bringin Euro account';
@@ -7296,7 +7291,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Choose your beneficiary account to withdraw money';
 
   @override
-  String get withdraw_beneficiary_added => 'Beneficiary added!';
+  String get withdraw_beneficiary_added => 'Beneficiary added';
 
   @override
   String get withdraw_action_add_beneficiary => 'Add new beneficiary';
@@ -7419,7 +7414,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'We received your Bitcoin. Please wait for the confirmation on the blockchain. For more details, ';
 
   @override
-  String get onchain_status_click_here => 'click here.';
+  String get onchain_status_click_here => 'tap here.';
 
   @override
   String get onchain_status_under_review =>
@@ -7459,7 +7454,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get onchain_received_body =>
-      'We’ve received your Bitcoin! The transfer is being confirmed on the blockchain. You’ll be notified once it’s complete.';
+      'We’ve received your Bitcoin. The transfer is being confirmed on the blockchain. You’ll be notified once it’s complete.';
 
   @override
   String get onchain_action_track => 'Track on blockchain';
@@ -7608,7 +7603,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get beneficiary_error_bic_invalid_period => 'This BIC is not valid.';
 
   @override
-  String get beneficiary_error_no_changes => 'Please update values!';
+  String get beneficiary_error_no_changes => 'Please update values.';
 
   @override
   String get beneficiary_error_bic_empty_period => 'BIC can’t be empty.';
@@ -7730,7 +7725,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Please keep the app open during migration.';
 
   @override
-  String get migration_done_title => 'Migration complete!';
+  String get migration_done_title => 'Migration complete';
 
   @override
   String get migration_done_body =>
@@ -8823,7 +8818,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get referral_rewards_title => 'Reward history';
 
   @override
-  String get referral_rewards_empty_title => 'No rewards yet!';
+  String get referral_rewards_empty_title => 'No rewards yet';
 
   @override
   String get referral_rewards_empty_body =>
