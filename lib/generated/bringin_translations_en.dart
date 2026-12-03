@@ -2309,11 +2309,11 @@ class BringinTranslationsEn extends BringinTranslations {
   String get connect_limits_heading => 'Allowed limits per transaction:';
 
   @override
-  String get connect_limit_min => 'Min: 30 €';
+  String get connect_limit_min => 'Min: €30';
 
   @override
   String connect_limit_max(String max) {
-    return 'Max: $max €';
+    return 'Max: €$max';
   }
 
   @override
@@ -3174,7 +3174,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get exception_wallet_verification_required =>
-      'This wallet needs a one-time ownership check for transfers of €1,000 or more. Verify to continue.';
+      'This wallet needs a one-time ownership check for transfers of €1 000 or more. Verify to continue.';
 
   @override
   String get action_save => 'Save';
@@ -3750,7 +3750,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get card_add_onchain_notice =>
-      'You’ll be required to declare the source of funds once the deposit is received. Deposits above €1,000 are not permitted from wallets owned by another individual or company.';
+      'You’ll be required to declare the source of funds once the deposit is received. Deposits above €1 000 are not permitted from wallets owned by another individual or company.';
 
   @override
   String get card_add_ln_heading => 'Use a Lightning wallet';
@@ -3967,7 +3967,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get profile_auto_decl_intro =>
-      'Tell us whether you normally buy to and sell from wallets you own. We’ll use your choices as the default so you don’t have to confirm this every time. For transfers over €1,000, we may still need to verify that you control the wallet, as required by EU rules.';
+      'Tell us whether you normally buy to and sell from wallets you own. We’ll use your choices as the default so you don’t have to confirm this every time. For transfers over €1 000, we may still need to verify that you control the wallet, as required by EU rules.';
 
   @override
   String get profile_auto_decl_buy_title => 'Buy to my own wallet';
@@ -4130,7 +4130,7 @@ class BringinTranslationsEn extends BringinTranslations {
       ' if you would like to opt in to upgrade your KYC tier.';
 
   @override
-  String get profile_kyc_band_100k_500k => 'From €100K to €500k';
+  String get profile_kyc_band_100k_500k => 'From €100K to €500K';
 
   @override
   String get profile_kyc_band_500k_1m => 'From €500K to €1M';
@@ -4575,11 +4575,11 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get tr_option_own_wallet_below =>
-      'Your own wallet for transactions below €1,000';
+      'Your own wallet for transactions below €1 000';
 
   @override
   String get tr_option_own_wallet_above =>
-      'Your own wallet for transactions above €1,000';
+      'Your own wallet for transactions above €1 000';
 
   @override
   String get tr_option_someone_else_wallet => 'Someone else’s wallet';
@@ -4606,11 +4606,11 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get tr_address_someone_else_hint =>
-      'Cannot send more than €1,000 to a wallet owned by another individual or company.';
+      'Cannot send more than €1 000 to a wallet owned by another individual or company.';
 
   @override
   String get tr_address_submitted =>
-      'We’ve received your declaration that you own this wallet. Additional information may be required for transfers above €1,000.';
+      'We’ve received your declaration that you own this wallet. Additional information may be required for transfers above €1 000.';
 
   @override
   String get tr_label_wallet_type => 'Wallet type';
@@ -4838,7 +4838,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get tr_poo_subtitle =>
-      'Your own wallet for transactions above €1,000.';
+      'Your own wallet for transactions above €1 000.';
 
   @override
   String get tr_poo_option_trezor => 'Sign with Trezor';
@@ -4976,7 +4976,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get buy_xpub_prove_ownership => 'Prove ownership';
 
   @override
-  String get buy_xpub_skip => 'Skip verification (only buys under €1,000)';
+  String get buy_xpub_skip => 'Skip verification (only buys under €1 000)';
 
   @override
   String get buy_ln_declare_title => 'Declare wallet source';
@@ -5138,7 +5138,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get buy_error_verification_required =>
-      'Wallet verification is required for transfers of €1,000 or more. Try again once complete.';
+      'Wallet verification is required for transfers of €1 000 or more. Try again once complete.';
 
   @override
   String get buy_error_start_verification =>
@@ -5154,7 +5154,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get buy_cap_additional_info =>
-      'For sending above €1,000 to your wallet, we need some additional information from you to proceed.';
+      'For sending above €1 000 to your wallet, we need some additional information from you to proceed.';
 
   @override
   String get buy_title => 'Buy Bitcoin';
@@ -5822,7 +5822,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_flow_above_ln_limit =>
-      'This transfer is above the €1,000 Lightning limit set by the EU Travel Rule. Enter a Bitcoin address and we’ll finish it on-chain.';
+      'This transfer is above the €1 000 Lightning limit set by the EU Travel Rule. Enter a Bitcoin address and we’ll finish it on-chain.';
 
   @override
   String get home_flow_action_continue_onchain => 'Continue on-chain';
@@ -5867,7 +5867,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_flow_ln_blocked_body =>
-      'The amount is above the €1,000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your BTC on-chain instead — one OTP away.';
+      'The amount is above the €1 000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your BTC on-chain instead — one OTP away.';
 
   @override
   String get home_flow_hint_paste_btc_address => 'Paste a Bitcoin address';

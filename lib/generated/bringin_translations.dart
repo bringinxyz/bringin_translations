@@ -4064,13 +4064,13 @@ abstract class BringinTranslations {
   /// No description provided for @connect_limit_min.
   ///
   /// In en, this message translates to:
-  /// **'Min: 30 €'**
+  /// **'Min: €30'**
   String get connect_limit_min;
 
   /// No description provided for @connect_limit_max.
   ///
   /// In en, this message translates to:
-  /// **'Max: {max} €'**
+  /// **'Max: €{max}'**
   String connect_limit_max(String max);
 
   /// No description provided for @connect_manage_note.
@@ -5474,7 +5474,7 @@ abstract class BringinTranslations {
   /// No description provided for @exception_wallet_verification_required.
   ///
   /// In en, this message translates to:
-  /// **'This wallet needs a one-time ownership check for transfers of €1,000 or more. Verify to continue.'**
+  /// **'This wallet needs a one-time ownership check for transfers of €1 000 or more. Verify to continue.'**
   String get exception_wallet_verification_required;
 
   /// No description provided for @action_save.
@@ -6500,7 +6500,7 @@ abstract class BringinTranslations {
   /// No description provided for @card_add_onchain_notice.
   ///
   /// In en, this message translates to:
-  /// **'You’ll be required to declare the source of funds once the deposit is received. Deposits above €1,000 are not permitted from wallets owned by another individual or company.'**
+  /// **'You’ll be required to declare the source of funds once the deposit is received. Deposits above €1 000 are not permitted from wallets owned by another individual or company.'**
   String get card_add_onchain_notice;
 
   /// No description provided for @card_add_ln_heading.
@@ -6878,7 +6878,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_auto_decl_intro.
   ///
   /// In en, this message translates to:
-  /// **'Tell us whether you normally buy to and sell from wallets you own. We’ll use your choices as the default so you don’t have to confirm this every time. For transfers over €1,000, we may still need to verify that you control the wallet, as required by EU rules.'**
+  /// **'Tell us whether you normally buy to and sell from wallets you own. We’ll use your choices as the default so you don’t have to confirm this every time. For transfers over €1 000, we may still need to verify that you control the wallet, as required by EU rules.'**
   String get profile_auto_decl_intro;
 
   /// No description provided for @profile_auto_decl_buy_title.
@@ -7154,7 +7154,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_kyc_band_100k_500k.
   ///
   /// In en, this message translates to:
-  /// **'From €100K to €500k'**
+  /// **'From €100K to €500K'**
   String get profile_kyc_band_100k_500k;
 
   /// No description provided for @profile_kyc_band_500k_1m.
@@ -7934,13 +7934,13 @@ abstract class BringinTranslations {
   /// No description provided for @tr_option_own_wallet_below.
   ///
   /// In en, this message translates to:
-  /// **'Your own wallet for transactions below €1,000'**
+  /// **'Your own wallet for transactions below €1 000'**
   String get tr_option_own_wallet_below;
 
   /// No description provided for @tr_option_own_wallet_above.
   ///
   /// In en, this message translates to:
-  /// **'Your own wallet for transactions above €1,000'**
+  /// **'Your own wallet for transactions above €1 000'**
   String get tr_option_own_wallet_above;
 
   /// No description provided for @tr_option_someone_else_wallet.
@@ -7988,13 +7988,13 @@ abstract class BringinTranslations {
   /// No description provided for @tr_address_someone_else_hint.
   ///
   /// In en, this message translates to:
-  /// **'Cannot send more than €1,000 to a wallet owned by another individual or company.'**
+  /// **'Cannot send more than €1 000 to a wallet owned by another individual or company.'**
   String get tr_address_someone_else_hint;
 
   /// No description provided for @tr_address_submitted.
   ///
   /// In en, this message translates to:
-  /// **'We’ve received your declaration that you own this wallet. Additional information may be required for transfers above €1,000.'**
+  /// **'We’ve received your declaration that you own this wallet. Additional information may be required for transfers above €1 000.'**
   String get tr_address_submitted;
 
   /// No description provided for @tr_label_wallet_type.
@@ -8396,7 +8396,7 @@ abstract class BringinTranslations {
   /// No description provided for @tr_poo_subtitle.
   ///
   /// In en, this message translates to:
-  /// **'Your own wallet for transactions above €1,000.'**
+  /// **'Your own wallet for transactions above €1 000.'**
   String get tr_poo_subtitle;
 
   /// No description provided for @tr_poo_option_trezor.
@@ -8636,7 +8636,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_xpub_skip.
   ///
   /// In en, this message translates to:
-  /// **'Skip verification (only buys under €1,000)'**
+  /// **'Skip verification (only buys under €1 000)'**
   String get buy_xpub_skip;
 
   /// No description provided for @buy_ln_declare_title.
@@ -8912,7 +8912,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_error_verification_required.
   ///
   /// In en, this message translates to:
-  /// **'Wallet verification is required for transfers of €1,000 or more. Try again once complete.'**
+  /// **'Wallet verification is required for transfers of €1 000 or more. Try again once complete.'**
   String get buy_error_verification_required;
 
   /// No description provided for @buy_error_start_verification.
@@ -8936,7 +8936,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_cap_additional_info.
   ///
   /// In en, this message translates to:
-  /// **'For sending above €1,000 to your wallet, we need some additional information from you to proceed.'**
+  /// **'For sending above €1 000 to your wallet, we need some additional information from you to proceed.'**
   String get buy_cap_additional_info;
 
   /// No description provided for @buy_title.
@@ -10136,7 +10136,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_flow_above_ln_limit.
   ///
   /// In en, this message translates to:
-  /// **'This transfer is above the €1,000 Lightning limit set by the EU Travel Rule. Enter a Bitcoin address and we’ll finish it on-chain.'**
+  /// **'This transfer is above the €1 000 Lightning limit set by the EU Travel Rule. Enter a Bitcoin address and we’ll finish it on-chain.'**
   String get home_flow_above_ln_limit;
 
   /// No description provided for @home_flow_action_continue_onchain.
@@ -10209,7 +10209,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_flow_ln_blocked_body.
   ///
   /// In en, this message translates to:
-  /// **'The amount is above the €1,000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your BTC on-chain instead — one OTP away.'**
+  /// **'The amount is above the €1 000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your BTC on-chain instead — one OTP away.'**
   String get home_flow_ln_blocked_body;
 
   /// No description provided for @home_flow_hint_paste_btc_address.
