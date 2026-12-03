@@ -911,6 +911,18 @@ abstract class BringinTranslations {
   /// **'Bringin Connect'**
   String get home_connect_banner_action;
 
+  /// No description provided for @home_telegram_banner_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Join the Bringin community'**
+  String get home_telegram_banner_title;
+
+  /// No description provided for @home_telegram_banner_action.
+  ///
+  /// In en, this message translates to:
+  /// **'Telegram'**
+  String get home_telegram_banner_action;
+
   /// No description provided for @home_accounts_sca_session_expired.
   ///
   /// In en, this message translates to:

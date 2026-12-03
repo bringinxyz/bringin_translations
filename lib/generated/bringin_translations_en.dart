@@ -472,6 +472,12 @@ class BringinTranslationsEn extends BringinTranslations {
   String get home_connect_banner_action => 'Bringin Connect';
 
   @override
+  String get home_telegram_banner_title => 'Join the Bringin community';
+
+  @override
+  String get home_telegram_banner_action => 'Telegram';
+
+  @override
   String get home_accounts_sca_session_expired =>
       'Your secure session expired. Verify again to update your balance.';
 

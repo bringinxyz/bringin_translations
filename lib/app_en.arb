@@ -255,6 +255,8 @@
   "home_greeting_welcome_back_anonymous": "Welcome back",
   "home_connect_banner_title": "Get paid in Euros, receive Bitcoin",
   "home_connect_banner_action": "Bringin Connect",
+  "home_telegram_banner_title": "Join the Bringin community",
+  "home_telegram_banner_action": "Telegram",
   "home_accounts_sca_session_expired": "Your secure session expired. Verify again to update your balance.",
   "home_accounts_sca_session_verify": "Verify",
   "home_accounts_transactions_in_progress": "{count, plural, =1{1 transaction in progress} other{{count} transactions in progress}}",
