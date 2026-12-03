@@ -194,11 +194,11 @@
   "generic_network_error": "Failed to connect to Bringin. Please check your internet connection and try again.",
   "qr_code_dialog_warning_message": "Keep Bringin open until the payment is completed.",
   "qr_action_button_error_code_not_detected": "QR code wasn’t detected.",
-  "successful_payment_received": "Payment received!",
+  "successful_payment_received": "Payment received",
   "success_title_payment_received": "Payment received",
-  "success_title_purchase_complete": "Purchase complete!",
-  "success_title_payment_completed": "Payment completed successfully! 🎉",
-  "successful_payment_sent_title": "Payment was\nsuccessfully sent!",
+  "success_title_purchase_complete": "Purchase complete",
+  "success_title_payment_completed": "Payment completed",
+  "successful_payment_sent_title": "Payment was\nsent",
   "valid_payment_error_exceeds_the_limit": "Payment exceeds the limit {amount}.",
   "@valid_payment_error_exceeds_the_limit": {
     "placeholders": {
@@ -210,13 +210,13 @@
   },
   "wallet_dashboard_payment_item_no_title": "Unknown",
   "withdraw_funds_use_all_funds": "Use all funds",
-  "withdraw_funds_btc_address": "BTC address",
+  "withdraw_funds_btc_address": "Bitcoin address",
   "withdraw_funds_action_next": "Next",
   "locale": "en",
   "app_name": "Bringin",
   "home_sca_error_title": "Session verification unavailable",
   "home_sca_error_message": "We couldn’t reach our security service. Please check your connection and try again.",
-  "home_sca_error_action_logout": "Log out",
+  "home_sca_error_action_logout": "Sign out",
   "home_sca_error_action_retry": "Retry",
   "home_showcase_nav_title": "Navigate the app",
   "home_showcase_nav_description": "Switch between Home, Connect, Cards, and Profile to reach every part of the app.",
@@ -299,12 +299,12 @@
   "tx_label_card_payment": "Card payment",
   "tx_label_bitcoin": "Bitcoin",
   "tx_label_top_up": "Top up",
-  "tx_label_sell_btc": "Sell BTC",
+  "tx_label_sell_btc": "Sell Bitcoin",
   "tx_label_wallet": "Wallet",
   "tx_label_to_euro_account": "To Euro account",
   "tx_label_to_bank": "To bank",
   "tx_label_atm_withdrawal": "ATM withdrawal",
-  "tx_label_to_ln_address": "To LN address",
+  "tx_label_to_ln_address": "To Lightning address",
   "tx_label_to_bitcoin_wallet": "To Bitcoin wallet",
   "tx_label_to_destination": "To {destination}",
   "@tx_label_to_destination": {
@@ -339,7 +339,7 @@
   "action_back": "Back",
   "action_close": "Close",
   "action_try_again": "Try again",
-  "error_generic": "Something went wrong!",
+  "error_generic": "Something went wrong",
   "error_generic_retry": "Something went wrong. Please try again.",
   "password_error_empty": "Password is required",
   "password_error_too_short": "Password must be at least 8 characters",
@@ -367,8 +367,8 @@
   "login_error_apple_generic": "Unable to sign in with Apple. Please try again.",
   "login_password_hint": "Enter your password",
   "login_action_forgot_password": "Forgot password?",
-  "login_action_log_in": "Log in",
-  "login_title": "Log in",
+  "login_action_log_in": "Sign in",
+  "login_title": "Sign in",
   "onboarding_action_register": "Register",
   "register_email_title": "Enter your email address",
   "register_terms_prefix": "By registering, you accept our ",
@@ -378,12 +378,12 @@
   "register_terms_suffix": ".",
   "register_error_email_exists": "An account with this email already exists.",
   "login_action_email_code": "Sign in with an email code instead",
-  "login_action_passkey": "Log in with a passkey",
+  "login_action_passkey": "Sign in with a passkey",
   "login_divider_or_short": "Or",
   "login_error_invalid_credentials": "Incorrect email or password.",
-  "login_passkey_error_no_credential": "No passkey for this account on this device. Log in with your email and password.",
+  "login_passkey_error_no_credential": "No passkey for this account on this device. Sign in with your email and password.",
   "login_passkey_error_not_finished": "Passkey sign-in did not finish. Please try again.",
-  "login_passkey_error_no_challenge": "No passkey challenge was returned. Please log in with your password.",
+  "login_passkey_error_no_challenge": "No passkey challenge was returned. Please sign in with your password.",
   "login_email_code_title": "Sign in with an email code",
   "login_email_code_body": "We’ll email you a one-time code. No password needed.",
   "login_email_code_submit": "Email me a code",
@@ -427,7 +427,7 @@
   "create_account_privacy_link": "Privacy policy",
   "create_account_terms_suffix": " (as applicable on our website and from our third-party service providers).",
   "create_account_error_terms_required": "Please accept our Terms & Conditions",
-  "create_account_error_already_registered": "User is already registered!",
+  "create_account_error_already_registered": "User is already registered.",
   "verify_email_signup_title": "Sign up",
   "verify_email_heading": "Verify your email",
   "verify_email_subtitle_prefix": "Add the verification code sent to your email address ",
@@ -571,7 +571,7 @@
   "add_wallet_option_external_subtitle": "Link an external NWC wallet. (Coming soon)",
   "add_wallet_external_coming_soon": "Linking an external wallet is coming soon",
   "add_wallet_loader_restoring": "Restoring your wallet. This won’t take long.",
-  "add_wallet_loader_creating": "Creating your new wallet. Almost there!",
+  "add_wallet_loader_creating": "Creating your new wallet. Almost there.",
   "add_wallet_loader_checking": "Checking your wallet.",
   "add_wallet_loader_spark_setup": "Setting up Spark wallet…",
   "backup_prompt_title_create": "Create a new wallet",
@@ -644,7 +644,7 @@
   "migration_progress_label": "Migrating",
   "migration_progress_from_to": "from Liquid to Spark",
   "migration_step_connecting": "Connecting to Liquid wallet…",
-  "migration_step_complete": "Migration completed successfully!",
+  "migration_step_complete": "Migration complete",
   "migration_step_failed": "Migration failed",
   "migration_error_with_detail": "Migration failed: {details}",
   "@migration_error_with_detail": {
@@ -665,9 +665,9 @@
       }
     }
   },
-  "migration_success_title_migrated": "Wallet migrated successfully!",
+  "migration_success_title_migrated": "Wallet migrated",
   "migration_success_subtitle_migrated": "Your funds have been transferred to the new network. You can continue using your wallet as usual.",
-  "migration_success_title_created": "New wallet created!",
+  "migration_success_title_created": "New wallet created",
   "migration_success_subtitle_created": "Your new wallet is ready to use. Your existing funds stay on the old network.",
   "migration_success_history_title": "Transaction history",
   "migration_success_history_description": "{count, plural, =1{We found 1 transaction on your old wallet. Since you’re moving to a new network, this history won’t be available in the app. Do you want to save a copy?} other{We found {count} transactions on your old wallet. Since you’re moving to a new network, this history won’t be available in the app. Do you want to save a copy?}}",
@@ -691,9 +691,9 @@
   "liquid_export_action_download_again": "Download again",
   "liquid_export_share_title": "Liquid transaction history",
   "liquid_export_error": "Failed to export transactions",
-  "wallet_success_title_active": "Backup secure & wallet active!",
-  "wallet_success_title_logged_out": "Backup secure & logged out!",
-  "wallet_success_title_disconnected": "Backup secure & wallet disconnected!",
+  "wallet_success_title_active": "Backup secure & wallet active",
+  "wallet_success_title_logged_out": "Backup secure & signed out",
+  "wallet_success_title_disconnected": "Backup secure & wallet disconnected",
   "wallet_success_bullet_only_backup": "Your recovery phrase is your only backup.",
   "wallet_success_bullet_keep_private": "Keep it private and stored offline.",
   "wallet_success_bullet_now_active": "Your wallet is now active.",
@@ -708,9 +708,9 @@
   "wallet_success_write_down_logout": "Keep your 12-word recovery phrase safe. Sign back in anytime to restore your wallet.",
   "wallet_success_write_down_disconnect": "Keep your 12-word recovery phrase safe. You can restore your wallet anytime from the Bringin app.",
   "wallet_backup_failure_message": "We couldn’t set up your backup. Please try again.",
-  "login_required_title": "Login required",
-  "login_required_message": "To use the swap feature, you need to log in to your Bringin account. This allows you to exchange between Bitcoin and euros.",
-  "login_required_action_login_title": "Login to Bringin",
+  "login_required_title": "Sign-in required",
+  "login_required_message": "To use the swap feature, you need to sign in to your Bringin account. This allows you to exchange between Bitcoin and euros.",
+  "login_required_action_login_title": "Sign in to Bringin",
   "login_required_action_login_subtitle": "Access full features including Euro account and swap functionality",
   "login_required_action_bitcoin_only_title": "Continue with Bitcoin only",
   "login_required_action_bitcoin_only_subtitle": "Keep using your Bitcoin wallet without Euro features",
@@ -723,14 +723,14 @@
   "send_label_transaction_id": "Transaction ID",
   "send_label_network_fee": "Network fee",
   "send_label_total_payable": "Total payable",
-  "send_success_title": "Sent successfully!",
+  "send_success_title": "Sent",
   "send_pay_to_bringin_address": "Pay to my Bringin address",
   "send_sent_to_bringin": "Sent to Bringin",
   "send_to_bringin": "To Bringin",
   "send_lightning_payment_label": "Lightning payment",
   "send_lightning_address_label": "Lightning address",
   "send_entry_title": "Send",
-  "send_entry_hint": "Paste your LN Invoice or LN address or BTC address below",
+  "send_entry_hint": "Paste your Lightning invoice, Lightning address or Bitcoin address below",
   "send_confirm_prompt": "Do you want to confirm the following details?",
   "send_confirm_label_amount": "Amount",
   "send_confirm_label_invoice_amount": "Invoice amount",
@@ -832,8 +832,8 @@
   "send_amount_hint_sats_suffix": " sats.",
   "send_onchain_amount_prompt": "How much do you want to send?",
   "send_onchain_loader_checking": "Checking your payment details.",
-  "send_onchain_success_title": "Payment sent!",
-  "send_onchain_success_message": "On-chain payment sent successfully!",
+  "send_onchain_success_title": "Payment sent",
+  "send_onchain_success_message": "On-chain payment sent.",
   "send_onchain_loader_sending": "Sending your payment. This won’t take long.",
   "send_error_title": "Error",
   "send_error_payment_title": "Payment error",
@@ -859,7 +859,7 @@
   },
   "action_cancel": "Cancel",
   "mnemonics_phrase_label": "12-word phrase",
-  "mnemonics_caution_title": "Caution!",
+  "mnemonics_caution_title": "Caution",
   "mnemonics_caution_message": "This phrase gives access to your Bitcoin. If you lose it, your wallet cannot be recovered — even by Bringin.",
   "mnemonics_word_index": "Word {index}",
   "verify_backup_title": "Verify backup",
@@ -934,7 +934,7 @@
   "payment_details_compliance_description": "Your transaction is under a routine compliance review by our payment partner. Your funds are safe and we’ll notify you as soon as the review clears.\n\nThere’s nothing you need to do. The compliance team will reach out directly if any information is needed from you.\n\nIf the transaction is still pending two days from now, please contact us at support@bringin.xyz.",
   "payment_details_action_retry_transaction": "Retry transaction",
   "payment_details_toast_resumed": "Transaction resumed successfully",
-  "payment_details_error_generic": "Something went wrong!",
+  "payment_details_error_generic": "Something went wrong",
   "payment_details_error_open_link": "Failed to open link.",
   "payment_details_copied": "Copied to clipboard",
   "payment_status_pending": "Pending",
@@ -1110,7 +1110,7 @@
       }
     }
   },
-  "receive_deposit_claimed": "Deposit claimed!",
+  "receive_deposit_claimed": "Deposit claimed",
   "receive_deposit_confirmed": "{sats} sats confirmed — claiming soon…",
   "@receive_deposit_confirmed": {
     "placeholders": {
@@ -1143,14 +1143,14 @@
     }
   },
   "buy_confirm_error_insufficient_funds": "Insufficient funds to pay",
-  "buy_confirm_error_status_failed": "Transaction status failed!",
+  "buy_confirm_error_status_failed": "Transaction status failed",
   "buy_confirm_error_generic": "Something went wrong. Please try again later.",
   "buy_confirm_loader_preparing": "Getting things ready for you.",
   "buy_confirm_loader_confirming": "Getting everything ready.",
   "buy_confirm_status_verifying": "Verifying, one moment.",
   "buy_confirm_status_almost_there": "Almost there, just a moment.",
-  "buy_confirm_status_finishing": "Looking good! Finishing up.",
-  "buy_confirm_status_on_the_way": "Your Bitcoin is on its way. Hang tight!",
+  "buy_confirm_status_finishing": "Looking good. Finishing up.",
+  "buy_confirm_status_on_the_way": "Your Bitcoin is on its way.",
   "buy_invoice_loader_generating": "Generating your invoice.",
   "buy_invoice_default_description": "Top Up - Buy Bitcoin to Breez",
   "restore_phrase_title": "Use recovery phrase",
@@ -1177,11 +1177,11 @@
   "connect_copied_iban": "IBAN copied to clipboard",
   "connect_destination_bank": "your bank",
   "connect_destination_wallet": "your wallet",
-  "connect_success_title": "You’re all set!",
+  "connect_success_title": "You’re all set",
   "connect_success_message": "You’ve created a permanent connection.",
-  "connect_success_instruction_lightning": "Send BTC via Lightning to this address — it’ll arrive as euros in your bank, instantly.",
+  "connect_success_instruction_lightning": "Send Bitcoin via Lightning to this address — it’ll arrive as euros in your bank, instantly.",
   "connect_success_label_lightning_address": "Your Lightning address:",
-  "connect_success_instruction_onchain": "Send BTC to this address from any wallet — it’ll arrive as euros in your bank, instantly.",
+  "connect_success_instruction_onchain": "Send Bitcoin to this address from any wallet — it’ll arrive as euros in your bank.",
   "connect_success_label_btc_address": "Your dedicated Bitcoin deposit address:",
   "connect_success_instruction_viban": "Send euros to this vIBAN from any bank — they’ll arrive as Bitcoin in {destination}, instantly.",
   "@connect_success_instruction_viban": {
@@ -1206,12 +1206,12 @@
   },
   "connect_manage_note": "You may manage your connection anytime from Bringin Connect.",
   "connect_action_go_to_connect": "Go to Bringin Connect",
-  "connect_sell_success_title": "Your sell connection is ready!",
+  "connect_sell_success_title": "Your sell connection is ready",
   "connect_sell_label_lightning_address": "Your Lightning address",
   "connect_sell_label_btc_address": "Your Bitcoin address",
   "connect_sell_instruction_lightning": "Send Bitcoin from any wallet to this Lightning address — funds arrive instantly as euros in your account.",
-  "connect_sell_instruction_onchain": "Send Bitcoin from any wallet to this Bitcoin address — funds arrive instantly as euros in your account.",
-  "connect_buy_success_title": "Your buy connection is ready!",
+  "connect_sell_instruction_onchain": "Send Bitcoin from any wallet to this Bitcoin address — funds arrive as euros in your account.",
+  "connect_buy_success_title": "Your buy connection is ready",
   "connect_buy_label_viban": "Your dedicated vIBAN",
   "connect_buy_instruction_viban": "Send euros from any bank to this vIBAN — funds arrive instantly as Bitcoin in your wallet.",
   "connect_loader_rotating_1": "The hamsters powering our servers are running extra fast.",
@@ -1224,7 +1224,7 @@
   "connect_loader_deleting_4": "Still here? Great. Wrapping up.",
   "connect_loader_finalising_deletion": "Finalising the deletion…",
   "connect_loader_final_touches": "Putting the final touches on your connection…",
-  "connect_loader_almost_done": "Almost done! Just a few more seconds.",
+  "connect_loader_almost_done": "Almost done. Just a few more seconds.",
   "connect_loader_may_take_minutes": "It may take a couple of minutes.",
   "connect_buy_loader_1": "Getting things ready…",
   "connect_buy_loader_2": "Almost there…",
@@ -1246,7 +1246,7 @@
   },
   "connect_label_duplicate": "This name is already used",
   "connect_buy_setup_title": "Set up a buy connection",
-  "connect_buy_setup_description": "Link your Bitcoin wallet to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.",
+  "connect_buy_setup_description": "Link your Bitcoin wallet to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as Bitcoin in your wallet.",
   "connect_field_label": "Label",
   "connect_field_label_hint_suffix": "(Destination name)",
   "connect_buy_field_label_placeholder": "Blue wallet",
@@ -1264,7 +1264,7 @@
   "connect_buy_blocked_vasp_body": "You’ve declared this as an exchange wallet. Buy connections only work with self-custody wallets you own.",
   "connect_buy_blocked_action_add_new": "Add new wallet",
   "connect_buy_pending_title": "Verification in progress",
-  "connect_buy_pending_body": "We’re confirming this wallet is yours. This usually takes a few minutes. Tap Next again once it’s done.",
+  "connect_buy_pending_body": "We’re confirming this wallet is yours. This usually takes a few minutes. Tap “Next” again once it’s done.",
   "connect_buy_error_status_check": "We couldn’t check this wallet. Please try again.",
   "add_wallet_page_title": "Add a new wallet",
   "add_wallet_hint_address": "Paste an address",
@@ -1295,7 +1295,7 @@
   "connect_verify_cancel_dialog_message": "If you go back now, the connection setup will be cancelled. You can start again anytime.",
   "connect_verify_cancel_dialog_confirm": "Cancel setup",
   "connect_sell_setup_title": "Set up a sell connection",
-  "connect_sell_setup_description": "Link your bank account to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive instantly as euros in your account.",
+  "connect_sell_setup_description": "Link your bank account to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive as euros in your account.",
   "connect_sell_field_label_placeholder": "Wise",
   "connect_sell_toast_beneficiary_added": "Beneficiary added",
   "connect_sell_error_ln_address_required": "Lightning address is required",
@@ -1340,9 +1340,9 @@
   "connect_detail_banner_reenable_buy": "Please review your connection details and continue to re-enable it. As part of the Travel Rule requirement, you’ll need to declare the nature of your destination address in the next steps. A fresh vIBAN will be issued for this Buy connection. Your linked destination wallet stays the same.",
   "connect_detail_banner_reenable_ln_sell": "Please review your connection details and continue to re-enable it. Your Lightning deposit address and linked bank account both stay the same — re-enabling reactivates the automatic conversion of incoming Lightning to euros.",
   "connect_detail_banner_reenable_onchain_sell": "Please review your connection details and continue to re-enable it. A fresh Bitcoin deposit address will be issued for this Sell connection. Your linked bank account stays the same.",
-  "connect_detail_banner_pending_passkey": "This connection needs to be verified. Tap Activate to approve it with your passkey.",
-  "connect_detail_banner_pending_totp": "This connection needs to be verified. Tap Activate to enter the code from your authenticator app.",
-  "connect_detail_banner_pending_sms": "This connection needs to be verified. Tap Activate to enter the 6-digit code sent to your phone or email.",
+  "connect_detail_banner_pending_passkey": "This connection needs to be verified. Tap “Activate” to approve it with your passkey.",
+  "connect_detail_banner_pending_totp": "This connection needs to be verified. Tap “Activate” to enter the code from your authenticator app.",
+  "connect_detail_banner_pending_sms": "This connection needs to be verified. Tap “Activate” to enter the 6-digit code sent to your phone or email.",
   "connect_detail_action_reenable": "Re-enable",
   "connect_detail_action_activate": "Activate",
   "connect_detail_error_activation_title": "Activation failed",
@@ -1371,12 +1371,12 @@
   "exception_card_link_account_card_closed": "This card is closed and can’t be updated.",
   "exception_card_link_account_provisioning": "Setting up your card balance — please try again in a moment.",
   "exception_card_wallet_send_onchain_insufficient_balance": "Insufficient card balance to complete this withdrawal.",
-  "exception_card_wallet_topup_insufficient_balance": "Insufficient EUR balance to top up your Bitcoin card.",
+  "exception_card_wallet_topup_insufficient_balance": "Insufficient Euro balance to top up your Bitcoin card.",
   "exception_cashback_withdraw_generic": "Unable to withdraw cashback at this time. Please try again later.",
-  "exception_check_blink_ln_invoice_status_generic": "Unable to check the status of the Blink LN invoice at this time. Please try again later.",
+  "exception_check_blink_ln_invoice_status_generic": "Unable to check the status of the Blink Lightning invoice at this time. Please try again later.",
   "exception_concurrent_request": "Another request is already in progress. Please wait.",
   "exception_confirm_striga_consent_generic": "Unable to confirm Striga consent at this time. Please try again later.",
-  "exception_create_blink_ln_invoice_generic": "Unable to create a Blink LN invoice at this time. Please try again later.",
+  "exception_create_blink_ln_invoice_generic": "Unable to create a Blink Lightning invoice at this time. Please try again later.",
   "exception_create_blink_onchain_address_generic": "Unable to create a Blink on-chain address at this time. Please try again later.",
   "exception_create_card_prepayment_generic": "Unable to create the card prepayment at this time. Please try again later.",
   "exception_delete_beneficiary_generic": "Failed to delete beneficiary. Please try again later.",
@@ -1433,7 +1433,7 @@
   "exception_participate_in_affiliate_program_generic": "Unable to participate in the affiliate program at this time. Please try again later.",
   "exception_password_expired": "Your password has expired. Please set a new one to continue.",
   "exception_previously_used_password": "You’ve used this password before. Please choose a new one.",
-  "exception_probe_blink_ln_fee_generic": "Unable to probe the Blink LN fee at this time. Please try again later.",
+  "exception_probe_blink_ln_fee_generic": "Unable to probe the Blink Lightning fee at this time. Please try again later.",
   "exception_recaptcha_generic": "Unable to complete verification.",
   "exception_register_push_token_generic": "Unable to register push token. Please try again later.",
   "exception_request_wallet_access_generic": "Unable to request wallet access at this time. Please try again later.",
@@ -1442,7 +1442,7 @@
   "exception_sca_read_window_expired": "Please verify to export transactions older than 90 days.",
   "exception_sca_resend_challenge_not_found": "That verification session has expired. Start again.",
   "exception_sca_volume_limit": "You’ve reached your account’s transaction limit. Your funds are safe — contact support to review and increase your limit.",
-  "exception_send_blink_ln_payment_generic": "Unable to send this LN payment at this time. Please try again later.",
+  "exception_send_blink_ln_payment_generic": "Unable to send this Lightning payment at this time. Please try again later.",
   "exception_swap_current_amount_in_offramp_order_generic": "Unable to swap the current amount in offramp order at this time. Please try again later.",
   "exception_too_many_pending_bringin_links": "Too many pending connections. Please confirm or wait for existing ones to expire.",
   "exception_totp_adopt_already_enrolled": "Authenticator sign-in is already switched on for this account.",
@@ -1691,7 +1691,7 @@
     }
   },
   "card_send_error_zero_invoice": "Zero-amount invoices are not supported. Use one with an embedded amount.",
-  "card_send_detected_btc_address": "Bitcoin address detected — tap Next to save it as a wallet.",
+  "card_send_detected_btc_address": "Bitcoin address detected — tap “Next” to save it as a wallet.",
   "card_send_error_unrecognised": "Unrecognised address or invoice",
   "card_send_select_recipient": "Select or add recipient",
   "card_send_error_load_wallets": "Could not load saved wallets. Pull to retry.",
@@ -1758,7 +1758,7 @@
   "card_create_error_postal_empty": "Postal code can’t be empty.",
   "card_create_toast_ordered_pending_relink": "Card ordered. Switching to your Card balance is pending — try again from card details if it doesn’t update shortly.",
   "card_create_toast_created_pending_relink": "Card created. Switching to your Card balance is pending — try again from card details if it doesn’t update shortly.",
-  "card_create_toast_physical_success": "Physical card ordered successfully!",
+  "card_create_toast_physical_success": "Physical card ordered.",
   "card_create_error_invalid_3ds": "We couldn’t create the card. Please check that your 3DS password only contains allowed characters and try again.",
   "card_create_physical_title": "Create a physical card",
   "card_create_limit_message": "You already have {max} cards linked to your {destination}. Close one to create a new card.",
@@ -1829,9 +1829,9 @@
   "card_create_virtual_title": "Create a virtual card",
   "card_balance_manage_title": "Manage Card balance",
   "card_balance_custodial_title": "Custodial wallet",
-  "card_balance_custodial_description": "Your card balance is a custodial Bitcoin wallet, designed for seamless card transactions.",
+  "card_balance_custodial_description": "Your card balance is a custodial Bitcoin wallet, designed for card transactions.",
   "card_balance_error_load_transactions": "Couldn’t load your transactions.",
-  "card_prepayment_success_title": "Thank you for your card prepayment! 🎉",
+  "card_prepayment_success_title": "Thank you for your card prepayment",
   "card_prepayment_error_bank_app": "Couldn’t open your bank’s app. Try approving in the browser instead.",
   "profile_anon_card_error": "We couldn’t activate your card. Please check your details and try again.",
   "profile_anon_card_title": "Activate anonymous card",
@@ -1850,7 +1850,7 @@
   "profile_auto_decl_footnote": "These preferences apply only to new wallet addresses you add. Your existing wallet declarations won’t change.",
   "profile_backup_required_title": "Backup required",
   "profile_backup_required_heading": "Back up your wallet",
-  "profile_backup_required_action": "I understand, logout",
+  "profile_backup_required_action": "I understand, sign out",
   "profile_backup_required_ack": "I understand that without a backup, my Bitcoin will be permanently lost and cannot be recovered.",
   "profile_backup_required_warning": "No backup = permanent loss. We don’t hold your keys or control your Bitcoin.",
   "profile_delete_title": "Delete account",
@@ -1914,14 +1914,14 @@
   "profile_kyc_review_pending": "Your request is being reviewed — an account manager will be in touch shortly.",
   "profile_kyc_choose_limit": "Choose the monthly withdrawal limit you need. An account manager will contact you shortly.",
   "profile_kyc_action_notify": "Notify manager",
-  "profile_kyc_notified_title": "Notification received!",
+  "profile_kyc_notified_title": "Notification received",
   "profile_kyc_notified_body": "We’ve received your request to increase your monthly withdrawal limit. Your account manager will email you shortly with an update. For any questions, contact ",
   "profile_pro_title": "Bringin Pro",
   "profile_pro_benefit_card": "Debit card access",
   "profile_pro_benefit_fx": "0% FX fee",
   "profile_pro_benefit_cards": "Free physical & virtual debit cards",
   "profile_pro_benefit_rate": "Bitcoin to euro exchange rate 1%",
-  "profile_pro_link_here": "click here",
+  "profile_pro_link_here": "tap here",
   "profile_pro_is_pro": "You are a Pro user",
   "profile_pro_section_additional": "Additional benefits",
   "profile_pro_offer_alby": "Get 10% off on the Alby Hub subscription for 1 year. ",
@@ -1957,13 +1957,13 @@
   "profile_row_auto_declaration": "Auto declaration",
   "profile_row_statements": "Transaction statements",
   "profile_row_community": "Bringin community",
-  "profile_row_security": "Login & security",
+  "profile_row_security": "Sign-in & security",
   "profile_row_phone_number": "Phone number",
   "phone_change_intro": "We’ll verify your identity first, then you can enter your new number. It usually takes a couple of minutes.",
   "phone_change_cta": "Change phone number",
   "profile_row_feedback": "Feedback",
   "profile_row_share_logs": "Share logs",
-  "profile_row_logout": "Logout",
+  "profile_row_logout": "Sign out",
   "profile_link_terms": "Terms and conditions",
   "profile_logs_preparing": "Preparing your logs.",
   "profile_logs_subject": "Logs",
@@ -1971,16 +1971,16 @@
   "profile_signing_out": "Signing you out.",
   "profile_logout_cloud_backup_title": "Get a cloud backup",
   "profile_logout_no_cloud_backup": "No cloud backup found.",
-  "profile_logout_no_cloud_backup_body": "After logout, you’ll need your 12-word recovery phrase to restore your wallet. Make sure it’s stored safely before logging out.",
+  "profile_logout_no_cloud_backup_body": "After you sign out, you’ll need your 12-word recovery phrase to restore your wallet. Make sure it’s stored safely before signing out.",
   "profile_logout_not_backed_up": "Your wallet isn’t backed up. If you lose access, your Bitcoin will be permanently lost.",
-  "profile_logout_title": "Logout?",
+  "profile_logout_title": "Sign out?",
   "profile_logout_no_backup_found": "No backup found.",
   "profile_logout_no_backup_body": "If you’ve used this wallet before, any future deposits to this address cannot be recovered.",
-  "profile_logout_payment_in_progress": "You have a payment in progress. Logging out now may interrupt it.",
+  "profile_logout_payment_in_progress": "You have a payment in progress. Signing out now may interrupt it.",
   "profile_logout_alby_disconnect": "Your Alby wallet will disconnect. Reconnect through Alby Go after signing in again.",
-  "profile_logout_action_anyway": "I understand, logout anyway",
+  "profile_logout_action_anyway": "I understand, sign out anyway",
   "profile_logout_action_add_cloud": "Add a cloud backup",
-  "profile_logout_confirm_title": "Log out of Bringin?",
+  "profile_logout_confirm_title": "Sign out of Bringin?",
   "profile_logout_confirm_signin_again": "You’ll need to sign in again to access your account.",
   "profile_logout_confirm_wallet_removed": "Your Bitcoin wallet will be removed from this device. You can restore it later if you have a recovery phrase.",
   "profile_logout_confirm_backed_up": "Your wallet is backed up to Google Drive. Sign back in anytime to restore it.",
@@ -2029,8 +2029,8 @@
   "sell_label_bank_account": "Bank account",
   "sell_status_selling": "Selling Bitcoin…",
   "sell_status_euros_on_way": "Your euros are on their way…",
-  "sell_status_euros_sent": "Euros sent successfully!",
-  "sell_status_added": "Added successfully!",
+  "sell_status_euros_sent": "Euros sent",
+  "sell_status_added": "Added",
   "sell_notify_40min": "Takes up to 40 minutes. We’ll notify you when it’s done.",
   "sell_notify_1_2min": "Takes up to 1–2 minutes. We’ll notify you when it’s done.",
   "sell_euro_title": "Sell to Euro account",
@@ -2203,7 +2203,7 @@
   "buy_wallet_section_supported": "Supported wallets",
   "buy_wallet_action_connect_trezor": "Connect Trezor",
   "buy_wallet_trezor_hint": "Import your wallet in one tap. Every purchase gets a fresh address.",
-  "buy_processing_success": "Bought Bitcoin successfully!",
+  "buy_processing_success": "Bitcoin purchased",
   "buy_processing_on_way": "Your Bitcoin is on its way…",
   "buy_processing_notify_30min": "Takes up to 30 minutes. We’ll notify you when it’s done.",
   "buy_label_from_account": "From account",
@@ -2236,7 +2236,7 @@
   "buy_address_error_invalid_input": "Invalid input",
   "buy_address_error_unsupported_format": "Unsupported invoice format",
   "buy_address_hint": "Type or paste Bitcoin address or Lightning address or a Lightning invoice (bolt11)",
-  "buy_address_formats": "BTC Address | Lightning Address | Invoice (bolt11)",
+  "buy_address_formats": "Bitcoin address | Lightning address | Invoice (bolt11)",
   "buy_address_label_nickname": "Nickname",
   "buy_address_error_nickname_length": "Nickname must be between 3 and 30 characters",
   "buy_whitelist_new_address": "Buy to a new address",
@@ -2257,7 +2257,7 @@
   "buy_verify_two_steps": "This transaction requires two verification steps: one for the currency conversion and another for the Bitcoin withdrawal.",
   "buy_verify_withdrawal": "Verify withdrawal",
   "buy_verify_purchased_note": "Bitcoin purchased. Complete verification to receive your funds.",
-  "buy_otp_error_expired_send_again": "Verification code expired. Tap send again.",
+  "buy_otp_error_expired_send_again": "Verification code expired. Tap “Send again”.",
   "buy_otp_resent": "Code resent",
   "buy_action_start_again_passkey": "Start again with passkey",
   "buy_action_start_again_sms": "Start again with SMS",
@@ -2267,7 +2267,7 @@
   "buy_error_create_order": "Failed to create order. Try again.",
   "buy_error_address_type_unsupported": "This wallet uses an address type this app version doesn’t support. Please update the app.",
   "buy_error_network_fresh_address": "Couldn’t reach the Bitcoin network to pick a fresh address. Check your connection and try again.",
-  "buy_error_resolve_ln_address": "Failed to resolve LN address",
+  "buy_error_resolve_ln_address": "Failed to resolve Lightning address",
   "buy_error_wallet_incomplete": "This wallet isn’t fully set up yet. Remove it and add it again to finish.",
   "buy_error_declaration_refresh": "Declaration submitted, but we couldn’t refresh — pull-to-refresh and try again.",
   "buy_error_address_not_declared": "Address isn’t declared yet — please try again.",
@@ -2280,7 +2280,7 @@
   "buy_cap_additional_info": "For sending above €1 000 to your wallet, we need some additional information from you to proceed.",
   "buy_title": "Buy Bitcoin",
   "buy_to_wallet_title": "Buy to wallet",
-  "buy_topup_success": "Top-up successful!",
+  "buy_topup_success": "Top-up successful",
   "buy_select_wallet": "Select or add a wallet",
   "buy_new_address_each_time": "New address each time",
   "buy_add_ln_invoice_or_address": "Add a Lightning invoice or address",
@@ -2323,16 +2323,16 @@
   "cash_kyc_failed": "Your document verification didn’t go through. Don’t worry, you can redo the verification now.",
   "cash_kyc_restricted": "Your KYC verification could not be approved. At this time, access to the application is restricted.",
   "cash_action_know_more": "Learn more",
-  "cash_transactions_empty_title": "No transactions yet!",
+  "cash_transactions_empty_title": "No transactions yet",
   "cash_transactions_empty_body": "All your transactions will show up here.",
   "cash_kyc_complete_title": "Complete your verification",
   "cash_connect_title": "Bringin Connect",
-  "cash_connect_buy_body": "Link any of your Bitcoin wallets to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.",
-  "cash_connect_sell_body": "Link any of your bank accounts to get a dedicated Bitcoin address. Send BTC from any wallet — funds arrive instantly as euros in your account.",
+  "cash_connect_buy_body": "Link any of your Bitcoin wallets to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as Bitcoin in your wallet.",
+  "cash_connect_sell_body": "Link any of your bank accounts to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive as euros in your account.",
   "cash_connect_kyc_prompt": "Please complete your KYC",
   "cash_manage_euro_title": "Manage Euro account",
-  "tx_label_buy_btc": "Buy BTC",
-  "tx_label_deposit_btc": "Deposit BTC",
+  "tx_label_buy_btc": "Buy Bitcoin",
+  "tx_label_deposit_btc": "Deposit Bitcoin",
   "tx_label_bank": "Bank",
   "tx_subtype_withdraw": "Withdraw",
   "payment_details_label_method": "Method",
@@ -2351,7 +2351,7 @@
   "payment_details_label_saved_as": "Saved as",
   "payment_details_label_transaction": "Transaction",
   "payment_details_label_received_from": "Received from",
-  "payment_details_click_to_explore": "Click to explore",
+  "payment_details_click_to_explore": "Tap to explore",
   "payment_details_label_category": "Category",
   "kyc_post_setup_badge": "Account verified",
   "kyc_post_setup_title": "Almost there",
@@ -2514,17 +2514,17 @@
     }
   },
   "home_flow_confirming_transfer": "Confirming your transfer.",
-  "home_flow_pro_activated": "Pro activated!",
+  "home_flow_pro_activated": "Pro activated",
   "home_flow_verify_release_bitcoin": "Verify this transfer to release your Bitcoin",
   "home_flow_error_invalid_btc_address": "Enter a valid Bitcoin address",
   "home_flow_sending_onchain": "Sending on-chain.",
   "home_flow_refund_in_progress": "Your Lightning payment is still being refunded. Please try again in a moment.",
   "home_flow_recover_bitcoin": "Recover your Bitcoin",
   "home_flow_ln_blocked_title": "Lightning transfer blocked",
-  "home_flow_ln_blocked_body": "The amount is above the €1 000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your BTC on-chain instead — one OTP away.",
+  "home_flow_ln_blocked_body": "The amount is above the €1 000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your Bitcoin on-chain instead — one verification code away.",
   "home_flow_hint_paste_btc_address": "Paste a Bitcoin address",
   "home_flow_resume_payment": "Resume payment",
-  "home_flow_invoice_still_valid": "Your invoice is still valid. Tap Next to proceed, or paste a different Lightning invoice or address below.",
+  "home_flow_invoice_still_valid": "Your invoice is still valid. Tap “Next” to proceed, or paste a different Lightning invoice or address below.",
   "home_flow_invoice_expired": "Your previous invoice has expired. Please paste a fresh Lightning invoice or Lightning address below.",
   "home_flow_resume_ln_transfer": "Resume Lightning transfer",
   "home_flow_error_empty_invoice": "Backend returned an empty invoice. Please try again.",
@@ -2533,7 +2533,7 @@
   "home_flow_error_generic_title": "Something went wrong",
   "home_setup_still_title": "Still setting things up",
   "home_setup_title": "Setting up your account",
-  "home_setup_taking_longer": "This is taking longer than usual. Tap retry to check again, or come back in a moment.",
+  "home_setup_taking_longer": "This is taking longer than usual. Tap “Retry” to check again, or come back in a moment.",
   "home_setup_body": "We’re finishing setup behind the scenes. This usually takes just a few seconds.",
   "home_autodecl_title": "Using your own Bitcoin wallet?",
   "home_autodecl_body": "By continuing, you confirm that Bitcoin you buy will normally be sent to wallets you own, and Bitcoin you sell will normally come from wallets you own. We’ll remember this so you don’t have to confirm it every time.\n\nYou can change this anytime in Profile → Auto declaration.",
@@ -2717,7 +2717,7 @@
   "@pro_verify_withdraw_title": {
     "description": "Title of the second of two verification steps when paying for Pro."
   },
-  "pro_verify_withdraw_banner": "Almost there! Verify once more to activate Pro.",
+  "pro_verify_withdraw_banner": "Almost there. Verify once more to activate Pro.",
   "@pro_verify_withdraw_banner": {
     "description": "Info banner on the second Pro verification step."
   },
@@ -2798,7 +2798,7 @@
   "@security_action_forgot_pin": {
     "description": "Text link on the lock screen that starts the PIN reset flow."
   },
-  "security_error_reset_pin_relogin": "Unable to reset PIN. Please log in again.",
+  "security_error_reset_pin_relogin": "Unable to reset PIN. Please sign in again.",
   "@security_error_reset_pin_relogin": {
     "description": "Toast when the PIN reset cannot start because the session is no longer valid."
   },
@@ -2894,7 +2894,7 @@
   "@sca_error_code_expired_resending": {
     "description": "Inline error when a resend found the challenge already expired, so a fresh code is on its way."
   },
-  "sca_error_code_expired_send_again": "Verification code expired. Tap Send again.",
+  "sca_error_code_expired_send_again": "Verification code expired. Tap “Send again”.",
   "@sca_error_code_expired_send_again": {
     "description": "Inline error under the OTP boxes when the code expired; 'Send again' is the resend link's label."
   },
@@ -3111,7 +3111,7 @@
   "@totp_already_on_toast": {
     "description": "Toast when the account turns out to be enrolled already. Nothing failed, so it must not read as an error."
   },
-  "tx_failure_subtitle": "Transaction failed!",
+  "tx_failure_subtitle": "Transaction failed",
   "@tx_failure_subtitle": {
     "description": "Subtitle on the shared failure screen every send flow falls back to."
   },
@@ -3147,7 +3147,7 @@
   "@tx_detail_sent_from_card_balance": {
     "description": "Detail-row value on a send whose source was the card balance."
   },
-  "tx_success_generic_title": "Success!",
+  "tx_success_generic_title": "Success",
   "@tx_success_generic_title": {
     "description": "Headline of the success screen when the caller supplies no amount to show."
   },
@@ -3664,7 +3664,7 @@
   "@nearby_error_permission_denied_bluetooth": {
     "description": "Error when the user denied the Bluetooth permission on a platform whose settings nest it under a Bluetooth entry."
   },
-  "error_modal_title_error": "Oops!",
+  "error_modal_title_error": "Something went wrong",
   "@error_modal_title_error": {
     "description": "Title of the shared error sheet when the severity is error."
   },
@@ -3915,7 +3915,7 @@
   "@action_go_home": {
     "description": "Action that returns the user to the dashboard from a success screen."
   },
-  "success_congratulations": "🎉 Congratulations!",
+  "success_congratulations": "Transaction complete",
   "@success_congratulations": {
     "description": "Headline of the generic success screen. The emoji is part of the copy."
   },
@@ -3951,7 +3951,7 @@
   "@walkthrough_3_body": {
     "description": "Body of the third walkthrough page."
   },
-  "onboarding_option_title": "With Bringin, receiving, sending and spending Bitcoin is safe, easy & fast!",
+  "onboarding_option_title": "With Bringin, receiving, sending and spending Bitcoin is safe, easy & fast.",
   "@onboarding_option_title": {
     "description": "Headline of the choose-how-to-start page."
   },
@@ -3963,7 +3963,7 @@
   "@onboarding_option_euro_body": {
     "description": "Body of the euro-account option."
   },
-  "onboarding_option_euro_action": "Login / Create account",
+  "onboarding_option_euro_action": "Sign in / Create account",
   "@onboarding_option_euro_action": {
     "description": "Action of the euro-account option."
   },
@@ -4088,7 +4088,7 @@
   "@withdraw_choose_beneficiary": {
     "description": "Heading of the beneficiary picker in the withdraw flow."
   },
-  "withdraw_beneficiary_added": "Beneficiary added!",
+  "withdraw_beneficiary_added": "Beneficiary added",
   "@withdraw_beneficiary_added": {
     "description": "Toast after adding a beneficiary from the withdraw flow."
   },
@@ -4239,7 +4239,7 @@
   "@onchain_status_received_body": {
     "description": "First part of the received-waiting body; a tappable link follows. Keep the trailing space."
   },
-  "onchain_status_click_here": "click here.",
+  "onchain_status_click_here": "tap here.",
   "@onchain_status_click_here": {
     "description": "Tappable link that follows onchain_status_received_body."
   },
@@ -4283,7 +4283,7 @@
   "@onchain_received_title": {
     "description": "Heading once the deposit lands."
   },
-  "onchain_received_body": "We’ve received your Bitcoin! The transfer is being confirmed on the blockchain. You’ll be notified once it’s complete.",
+  "onchain_received_body": "We’ve received your Bitcoin. The transfer is being confirmed on the blockchain. You’ll be notified once it’s complete.",
   "@onchain_received_body": {
     "description": "Body of the received state."
   },
@@ -4475,7 +4475,7 @@
   "@beneficiary_error_bic_invalid_period": {
     "description": "Validation error when the BIC fails its format check, older form."
   },
-  "beneficiary_error_no_changes": "Please update values!",
+  "beneficiary_error_no_changes": "Please update values.",
   "@beneficiary_error_no_changes": {
     "description": "Shown when the form is submitted with nothing changed."
   },
@@ -4633,7 +4633,7 @@
   "@migration_keep_app_open": {
     "description": "Warning during migration."
   },
-  "migration_done_title": "Migration complete!",
+  "migration_done_title": "Migration complete",
   "@migration_done_title": {
     "description": "Heading of the migration-complete state."
   },
@@ -5093,11 +5093,11 @@
   "kyc_row_continue_cta": "Complete now",
   "kyc_row_no_deadline_subtitle": "Takes a few minutes. Your account keeps working meanwhile.",
   "kyc_limit_see_limit_cta": "See your limit",
-  "auth_session_ended_notice": "For your security, you’ve been logged out. Please log in again.",
+  "auth_session_ended_notice": "For your security, you’ve been signed out. Please sign in again.",
   "@auth_session_ended_notice": {
     "description": "Shown once on the logged-out screen when the server ended the session on this device (for example after a passkey or authenticator was added on another device, a password reset, or the session was signed out elsewhere)."
   },
-  "security_other_devices_logged_out": "To keep your account safe, we’ve logged you out on any other devices. You’re still logged in here.",
+  "security_other_devices_logged_out": "To keep your account safe, we’ve signed you out on any other devices. You’re still signed in here.",
   "@security_other_devices_logged_out": {
     "description": "Shown on this device after adding or removing a passkey, adding an authenticator, or changing the phone number: every other device is logged out and must log in again. Reassures the user that this device is unaffected."
   },
@@ -5105,15 +5105,15 @@
   "@security_section_devices": {
     "description": "Section header on Login & Security above the logged-in devices row."
   },
-  "devices_row_title": "Logged-in devices",
+  "devices_row_title": "Signed-in devices",
   "@devices_row_title": {
     "description": "Row on Login & Security that opens the list of devices logged in to the account."
   },
-  "devices_row_subtitle": "See where you’re logged in and log out of devices you don’t use.",
+  "devices_row_subtitle": "See where you’re signed in and sign out of devices you don’t use.",
   "@devices_row_subtitle": {
     "description": "Subtitle of the logged-in devices row on Login & Security."
   },
-  "devices_title": "Logged-in devices",
+  "devices_title": "Signed-in devices",
   "@devices_title": {
     "description": "Title of the screen listing every device logged in to the account."
   },
@@ -5138,19 +5138,19 @@
       }
     }
   },
-  "devices_log_out": "Log out",
+  "devices_log_out": "Sign out",
   "@devices_log_out": {
     "description": "Button on a device row that logs that device out."
   },
-  "devices_log_out_all": "Log out of all other devices",
+  "devices_log_out_all": "Sign out of all other devices",
   "@devices_log_out_all": {
     "description": "Button that logs out every device except this phone."
   },
-  "devices_only_this_device": "This is the only device logged in to your account.",
+  "devices_only_this_device": "This is the only device signed in to your account.",
   "@devices_only_this_device": {
     "description": "Shown when no other device is logged in."
   },
-  "devices_confirm_one_title": "Log out of {device}?",
+  "devices_confirm_one_title": "Sign out of {device}?",
   "@devices_confirm_one_title": {
     "description": "Confirmation title before logging out one device. device is its name, e.g. 'iPhone 15'.",
     "placeholders": {
@@ -5159,19 +5159,19 @@
       }
     }
   },
-  "devices_confirm_one_body": "Bringin on that device will need to log in again.",
+  "devices_confirm_one_body": "Bringin on that device will need to sign in again.",
   "@devices_confirm_one_body": {
     "description": "Confirmation text before logging out one device."
   },
-  "devices_confirm_all_title": "Log out of all other devices?",
+  "devices_confirm_all_title": "Sign out of all other devices?",
   "@devices_confirm_all_title": {
     "description": "Confirmation title before logging out every other device."
   },
-  "devices_confirm_all_body": "You’ll stay logged in here. Bringin on your other devices will need to log in again.",
+  "devices_confirm_all_body": "You’ll stay signed in here. Bringin on your other devices will need to sign in again.",
   "@devices_confirm_all_body": {
     "description": "Confirmation text before logging out every other device."
   },
-  "devices_logged_out_one": "Logged out of {device}.",
+  "devices_logged_out_one": "Signed out of {device}.",
   "@devices_logged_out_one": {
     "description": "Toast after one device was logged out.",
     "placeholders": {
@@ -5180,7 +5180,7 @@
       }
     }
   },
-  "devices_logged_out_all": "{count, plural, =1{Logged out of 1 device.} other{Logged out of {count} devices.}}",
+  "devices_logged_out_all": "{count, plural, =1{Signed out of 1 device.} other{Signed out of {count} devices.}}",
   "@devices_logged_out_all": {
     "description": "Toast after every other device was logged out.",
     "placeholders": {
@@ -5193,15 +5193,15 @@
   "@devices_error_load": {
     "description": "Shown when the device list fails to load."
   },
-  "devices_error_log_out": "We couldn’t log out that device. Please try again.",
+  "devices_error_log_out": "We couldn’t sign out that device. Please try again.",
   "@devices_error_log_out": {
     "description": "Shown when logging a device out fails."
   },
-  "devices_need_fresh_login": "To manage your devices, log in again on this phone.",
+  "devices_need_fresh_login": "To manage your devices, sign in again on this phone.",
   "@devices_need_fresh_login": {
     "description": "Shown when this phone's login is too old to manage devices; logging in again fixes it."
   },
-  "devices_log_in_again": "Log in again",
+  "devices_log_in_again": "Sign in again",
   "@devices_log_in_again": {
     "description": "Button that logs this phone out so the user can log in again."
   },
@@ -5250,7 +5250,7 @@
   "@device_approval_title": {
     "description": "Title of the screen shown when someone logs in on a phone the account has not used before; a 6-digit code was emailed to them."
   },
-  "device_approval_subtitle": "You’re logging in on a new phone. To keep your account safe, enter the 6-digit code we sent to {email}.",
+  "device_approval_subtitle": "You’re signing in on a new phone. To keep your account safe, enter the 6-digit code we sent to {email}.",
   "@device_approval_subtitle": {
     "description": "Explains the code step on a new phone. email is masked, e.g. p***@example.com.",
     "placeholders": {
@@ -5259,7 +5259,7 @@
       }
     }
   },
-  "device_approval_subtitle_no_email": "You’re logging in on a new phone. To keep your account safe, enter the 6-digit code we sent to your email.",
+  "device_approval_subtitle_no_email": "You’re signing in on a new phone. To keep your account safe, enter the 6-digit code we sent to your email.",
   "@device_approval_subtitle_no_email": {
     "description": "Same as device_approval_subtitle when the email address is not known."
   },
@@ -5669,7 +5669,7 @@
   "@referral_rewards_title": {
     "description": "Reward history page title."
   },
-  "referral_rewards_empty_title": "No rewards yet!",
+  "referral_rewards_empty_title": "No rewards yet",
   "@referral_rewards_empty_title": {
     "description": "Empty state title of the reward history."
   },
