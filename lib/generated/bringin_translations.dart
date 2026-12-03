@@ -4034,7 +4034,7 @@ abstract class BringinTranslations {
   /// No description provided for @connect_success_instruction_onchain.
   ///
   /// In en, this message translates to:
-  /// **'Send Bitcoin to this address from any wallet — it’ll arrive as euros in your bank, instantly.'**
+  /// **'Send Bitcoin to this address from any wallet — it’ll arrive as euros in your bank.'**
   String get connect_success_instruction_onchain;
 
   /// No description provided for @connect_success_label_btc_address.
@@ -4112,7 +4112,7 @@ abstract class BringinTranslations {
   /// No description provided for @connect_sell_instruction_onchain.
   ///
   /// In en, this message translates to:
-  /// **'Send Bitcoin from any wallet to this Bitcoin address — funds arrive instantly as euros in your account.'**
+  /// **'Send Bitcoin from any wallet to this Bitcoin address — funds arrive as euros in your account.'**
   String get connect_sell_instruction_onchain;
 
   /// No description provided for @connect_buy_success_title.
@@ -4580,7 +4580,7 @@ abstract class BringinTranslations {
   /// No description provided for @connect_sell_setup_description.
   ///
   /// In en, this message translates to:
-  /// **'Link your bank account to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive instantly as euros in your account.'**
+  /// **'Link your bank account to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive as euros in your account.'**
   String get connect_sell_setup_description;
 
   /// No description provided for @connect_sell_field_label_placeholder.
@@ -6800,7 +6800,7 @@ abstract class BringinTranslations {
   /// No description provided for @card_balance_custodial_description.
   ///
   /// In en, this message translates to:
-  /// **'Your card balance is a custodial Bitcoin wallet, designed for seamless card transactions.'**
+  /// **'Your card balance is a custodial Bitcoin wallet, designed for card transactions.'**
   String get card_balance_custodial_description;
 
   /// No description provided for @card_balance_error_load_transactions.
@@ -9242,7 +9242,7 @@ abstract class BringinTranslations {
   /// No description provided for @cash_connect_sell_body.
   ///
   /// In en, this message translates to:
-  /// **'Link any of your bank accounts to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive instantly as euros in your account.'**
+  /// **'Link any of your bank accounts to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive as euros in your account.'**
   String get cash_connect_sell_body;
 
   /// No description provided for @cash_connect_kyc_prompt.

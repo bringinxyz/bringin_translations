@@ -2287,7 +2287,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get connect_success_instruction_onchain =>
-      'Send Bitcoin to this address from any wallet — it’ll arrive as euros in your bank, instantly.';
+      'Send Bitcoin to this address from any wallet — it’ll arrive as euros in your bank.';
 
   @override
   String get connect_success_label_btc_address =>
@@ -2334,7 +2334,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get connect_sell_instruction_onchain =>
-      'Send Bitcoin from any wallet to this Bitcoin address — funds arrive instantly as euros in your account.';
+      'Send Bitcoin from any wallet to this Bitcoin address — funds arrive as euros in your account.';
 
   @override
   String get connect_buy_success_title => 'Your buy connection is ready';
@@ -2601,7 +2601,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get connect_sell_setup_description =>
-      'Link your bank account to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive instantly as euros in your account.';
+      'Link your bank account to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive as euros in your account.';
 
   @override
   String get connect_sell_field_label_placeholder => 'Wise';
@@ -3916,7 +3916,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get card_balance_custodial_description =>
-      'Your card balance is a custodial Bitcoin wallet, designed for seamless card transactions.';
+      'Your card balance is a custodial Bitcoin wallet, designed for card transactions.';
 
   @override
   String get card_balance_error_load_transactions =>
@@ -5321,7 +5321,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get cash_connect_sell_body =>
-      'Link any of your bank accounts to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive instantly as euros in your account.';
+      'Link any of your bank accounts to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive as euros in your account.';
 
   @override
   String get cash_connect_kyc_prompt => 'Please complete your KYC';
