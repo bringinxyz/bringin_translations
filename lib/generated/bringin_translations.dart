@@ -115,7 +115,7 @@ abstract class BringinTranslations {
   /// No description provided for @bringin_type_fiat_withdrawal.
   ///
   /// In en, this message translates to:
-  /// **'Euro Withdrawal'**
+  /// **'Euro withdrawal'**
   String get bringin_type_fiat_withdrawal;
 
   /// No description provided for @bringin_type_offramp.
@@ -139,7 +139,7 @@ abstract class BringinTranslations {
   /// No description provided for @bringin_type_fiat_deposit.
   ///
   /// In en, this message translates to:
-  /// **'Euro Deposit'**
+  /// **'Euro deposit'**
   String get bringin_type_fiat_deposit;
 
   /// No description provided for @bringin_type_fiat_pending.
@@ -151,49 +151,49 @@ abstract class BringinTranslations {
   /// No description provided for @bringin_type_bitcoin_withdrawal.
   ///
   /// In en, this message translates to:
-  /// **'Bitcoin Withdrawal'**
+  /// **'Bitcoin withdrawal'**
   String get bringin_type_bitcoin_withdrawal;
 
   /// No description provided for @bringin_type_card_authorization.
   ///
   /// In en, this message translates to:
-  /// **'Card Payment'**
+  /// **'Card payment'**
   String get bringin_type_card_authorization;
 
   /// No description provided for @bringin_type_card_authorization_reversal.
   ///
   /// In en, this message translates to:
-  /// **'Card Reversal'**
+  /// **'Card reversal'**
   String get bringin_type_card_authorization_reversal;
 
   /// No description provided for @bringin_type_card_tx_refund.
   ///
   /// In en, this message translates to:
-  /// **'Card Refund'**
+  /// **'Card refund'**
   String get bringin_type_card_tx_refund;
 
   /// No description provided for @bringin_type_card_tx_release.
   ///
   /// In en, this message translates to:
-  /// **'Card Release'**
+  /// **'Card release'**
   String get bringin_type_card_tx_release;
 
   /// No description provided for @bringin_type_card_tx_atm.
   ///
   /// In en, this message translates to:
-  /// **'ATM Withdrawal'**
+  /// **'ATM withdrawal'**
   String get bringin_type_card_tx_atm;
 
   /// No description provided for @bringin_type_card_tx_declined.
   ///
   /// In en, this message translates to:
-  /// **'Card Declined'**
+  /// **'Card declined'**
   String get bringin_type_card_tx_declined;
 
   /// No description provided for @bringin_type_card_tx_settlement_confirmed.
   ///
   /// In en, this message translates to:
-  /// **'Card Payment'**
+  /// **'Card payment'**
   String get bringin_type_card_tx_settlement_confirmed;
 
   /// No description provided for @bringin_type_push_funds.
@@ -229,7 +229,7 @@ abstract class BringinTranslations {
   /// No description provided for @bringin_type_ln_address_deposit.
   ///
   /// In en, this message translates to:
-  /// **'Lightning Deposit'**
+  /// **'Lightning deposit'**
   String get bringin_type_ln_address_deposit;
 
   /// No description provided for @bringin_type_crypto_deposit.
@@ -241,13 +241,13 @@ abstract class BringinTranslations {
   /// No description provided for @bringin_type_swap_currency.
   ///
   /// In en, this message translates to:
-  /// **'Bitcoin To Euro Swap'**
+  /// **'Bitcoin to euro swap'**
   String get bringin_type_swap_currency;
 
   /// No description provided for @bringin_type_card_creation_fee.
   ///
   /// In en, this message translates to:
-  /// **'Card Creation Fee'**
+  /// **'Card creation fee'**
   String get bringin_type_card_creation_fee;
 
   /// No description provided for @bringin_card_type_physical.
@@ -265,7 +265,7 @@ abstract class BringinTranslations {
   /// No description provided for @bringin_card_type_label.
   ///
   /// In en, this message translates to:
-  /// **'Card Type'**
+  /// **'Card type'**
   String get bringin_card_type_label;
 
   /// No description provided for @currency_converter_dialog_error_exchange_rate.
@@ -295,7 +295,7 @@ abstract class BringinTranslations {
   /// No description provided for @invoice_btc_address_deposit_address.
   ///
   /// In en, this message translates to:
-  /// **'Deposit Address'**
+  /// **'Deposit address'**
   String get invoice_btc_address_deposit_address;
 
   /// No description provided for @invoice_payment_validator_error_payment_exceeded_limit.
@@ -374,7 +374,7 @@ abstract class BringinTranslations {
   /// No description provided for @ln_payment_action_retry.
   ///
   /// In en, this message translates to:
-  /// **'RETRY'**
+  /// **'Retry'**
   String get ln_payment_action_retry;
 
   /// No description provided for @no_connection_flushbar_title.
@@ -428,13 +428,13 @@ abstract class BringinTranslations {
   /// No description provided for @payment_info_title_bitcoin_transfer.
   ///
   /// In en, this message translates to:
-  /// **'Bitcoin Transfer'**
+  /// **'Bitcoin transfer'**
   String get payment_info_title_bitcoin_transfer;
 
   /// No description provided for @payment_info_title_closed_channel.
   ///
   /// In en, this message translates to:
-  /// **'Closed Channel'**
+  /// **'Closed channel'**
   String get payment_info_title_closed_channel;
 
   /// No description provided for @payment_info_title_unknown.
@@ -446,31 +446,31 @@ abstract class BringinTranslations {
   /// No description provided for @payment_info_title_bitcoin_deposit.
   ///
   /// In en, this message translates to:
-  /// **'Bitcoin Deposit'**
+  /// **'Bitcoin deposit'**
   String get payment_info_title_bitcoin_deposit;
 
   /// No description provided for @payment_info_title_bitcoin_withdrawal.
   ///
   /// In en, this message translates to:
-  /// **'Bitcoin Withdrawal'**
+  /// **'Bitcoin withdrawal'**
   String get payment_info_title_bitcoin_withdrawal;
 
   /// No description provided for @payment_info_title_token_transfer.
   ///
   /// In en, this message translates to:
-  /// **'Token Transfer'**
+  /// **'Token transfer'**
   String get payment_info_title_token_transfer;
 
   /// No description provided for @payment_info_title_lightning_payment.
   ///
   /// In en, this message translates to:
-  /// **'Lightning Payment'**
+  /// **'Lightning payment'**
   String get payment_info_title_lightning_payment;
 
   /// No description provided for @payment_info_title_spark_transfer.
   ///
   /// In en, this message translates to:
-  /// **'Spark Transfer'**
+  /// **'Spark transfer'**
   String get payment_info_title_spark_transfer;
 
   /// No description provided for @payment_info_type_lightning.
@@ -500,7 +500,7 @@ abstract class BringinTranslations {
   /// No description provided for @payment_info_title_pending_closed_channel.
   ///
   /// In en, this message translates to:
-  /// **'Pending Closed Channel'**
+  /// **'Pending closed channel'**
   String get payment_info_title_pending_closed_channel;
 
   /// No description provided for @payment_error_to_send_unknown_reason.
@@ -518,13 +518,13 @@ abstract class BringinTranslations {
   /// No description provided for @payment_info_title_opened_channel.
   ///
   /// In en, this message translates to:
-  /// **'Opened Channel'**
+  /// **'Opened channel'**
   String get payment_info_title_opened_channel;
 
   /// No description provided for @payment_info_title_pending_opened_channel.
   ///
   /// In en, this message translates to:
-  /// **'Pending Opened Channel'**
+  /// **'Pending opened channel'**
   String get payment_info_title_pending_opened_channel;
 
   /// No description provided for @payment_info_dialog_error_unsupported_input.
@@ -566,7 +566,7 @@ abstract class BringinTranslations {
   /// No description provided for @payment_confirmation_dialog_title.
   ///
   /// In en, this message translates to:
-  /// **'Payment Confirmation'**
+  /// **'Payment confirmation'**
   String get payment_confirmation_dialog_title;
 
   /// No description provided for @payment_confirmation_dialog_confirmation.
@@ -584,19 +584,19 @@ abstract class BringinTranslations {
   /// No description provided for @payment_confirmation_dialog_action_no.
   ///
   /// In en, this message translates to:
-  /// **'NO'**
+  /// **'No'**
   String get payment_confirmation_dialog_action_no;
 
   /// No description provided for @payment_confirmation_dialog_action_yes.
   ///
   /// In en, this message translates to:
-  /// **'YES'**
+  /// **'Yes'**
   String get payment_confirmation_dialog_action_yes;
 
   /// No description provided for @payment_details_dialog_share_transaction.
   ///
   /// In en, this message translates to:
-  /// **'Share Transaction Hash'**
+  /// **'Share transaction hash'**
   String get payment_details_dialog_share_transaction;
 
   /// No description provided for @payment_details_dialog_copy_action.
@@ -614,7 +614,7 @@ abstract class BringinTranslations {
   /// No description provided for @payment_request_zero_amount_not_supported.
   ///
   /// In en, this message translates to:
-  /// **'Zero-amount lightning payments are not supported.'**
+  /// **'Zero-amount Lightning payments are not supported.'**
   String get payment_request_zero_amount_not_supported;
 
   /// No description provided for @generic_network_error.
@@ -650,7 +650,7 @@ abstract class BringinTranslations {
   /// No description provided for @success_title_purchase_complete.
   ///
   /// In en, this message translates to:
-  /// **'Purchase Complete!'**
+  /// **'Purchase complete!'**
   String get success_title_purchase_complete;
 
   /// No description provided for @success_title_payment_completed.
@@ -680,19 +680,19 @@ abstract class BringinTranslations {
   /// No description provided for @withdraw_funds_use_all_funds.
   ///
   /// In en, this message translates to:
-  /// **'Use all Funds'**
+  /// **'Use all funds'**
   String get withdraw_funds_use_all_funds;
 
   /// No description provided for @withdraw_funds_btc_address.
   ///
   /// In en, this message translates to:
-  /// **'BTC Address'**
+  /// **'BTC address'**
   String get withdraw_funds_btc_address;
 
   /// No description provided for @withdraw_funds_action_next.
   ///
   /// In en, this message translates to:
-  /// **'NEXT'**
+  /// **'Next'**
   String get withdraw_funds_action_next;
 
   /// No description provided for @locale.
@@ -764,13 +764,13 @@ abstract class BringinTranslations {
   /// No description provided for @home_showcase_actions_description.
   ///
   /// In en, this message translates to:
-  /// **'Add funds or send Bitcoin / Euro in a couple of taps.'**
+  /// **'Add funds or send Bitcoin / euros in a couple of taps.'**
   String get home_showcase_actions_description;
 
   /// No description provided for @home_showcase_swaps_title.
   ///
   /// In en, this message translates to:
-  /// **'Bitcoin ↔ Euro swaps'**
+  /// **'Bitcoin ↔ euro swaps'**
   String get home_showcase_swaps_title;
 
   /// No description provided for @home_showcase_swaps_description.
@@ -902,7 +902,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_connect_banner_title.
   ///
   /// In en, this message translates to:
-  /// **'Get paid in Euros, receive Bitcoin'**
+  /// **'Get paid in euros, receive Bitcoin'**
   String get home_connect_banner_title;
 
   /// No description provided for @home_connect_banner_action.
@@ -1112,13 +1112,13 @@ abstract class BringinTranslations {
   /// No description provided for @tx_label_to_bank.
   ///
   /// In en, this message translates to:
-  /// **'To Bank'**
+  /// **'To bank'**
   String get tx_label_to_bank;
 
   /// No description provided for @tx_label_atm_withdrawal.
   ///
   /// In en, this message translates to:
-  /// **'ATM Withdrawal'**
+  /// **'ATM withdrawal'**
   String get tx_label_atm_withdrawal;
 
   /// No description provided for @tx_label_to_ln_address.
@@ -1394,13 +1394,13 @@ abstract class BringinTranslations {
   /// No description provided for @login_action_get_started.
   ///
   /// In en, this message translates to:
-  /// **'Get Started'**
+  /// **'Get started'**
   String get login_action_get_started;
 
   /// No description provided for @login_divider_or.
   ///
   /// In en, this message translates to:
-  /// **'OR'**
+  /// **'Or'**
   String get login_divider_or;
 
   /// No description provided for @login_action_continue_google.
@@ -1664,7 +1664,7 @@ abstract class BringinTranslations {
   /// No description provided for @create_account_field_label_referral.
   ///
   /// In en, this message translates to:
-  /// **'Referral Code'**
+  /// **'Referral code'**
   String get create_account_field_label_referral;
 
   /// No description provided for @create_account_field_hint_referral.
@@ -1802,7 +1802,7 @@ abstract class BringinTranslations {
   /// No description provided for @create_password_action_submit.
   ///
   /// In en, this message translates to:
-  /// **'Create Password'**
+  /// **'Create password'**
   String get create_password_action_submit;
 
   /// No description provided for @create_password_error_generic.
@@ -1928,7 +1928,7 @@ abstract class BringinTranslations {
   /// No description provided for @paste_invoice_field_label.
   ///
   /// In en, this message translates to:
-  /// **'Lightning Invoice or Address'**
+  /// **'Lightning invoice or address'**
   String get paste_invoice_field_label;
 
   /// No description provided for @paste_invoice_field_hint.
@@ -1964,7 +1964,7 @@ abstract class BringinTranslations {
   /// No description provided for @paste_invoice_error_invalid.
   ///
   /// In en, this message translates to:
-  /// **'Invalid lightning invoice or address'**
+  /// **'Invalid Lightning invoice or address'**
   String get paste_invoice_error_invalid;
 
   /// No description provided for @paste_invoice_error_zero_amount.
@@ -1988,7 +1988,7 @@ abstract class BringinTranslations {
   /// No description provided for @invoice_qr_amount_sats.
   ///
   /// In en, this message translates to:
-  /// **'Amount: {amount} SATS'**
+  /// **'Amount: {amount} sats'**
   String invoice_qr_amount_sats(String amount);
 
   /// No description provided for @invoice_qr_copied.
@@ -2018,7 +2018,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_invoice_receive_upto.
   ///
   /// In en, this message translates to:
-  /// **'Receive upto: {sats} Sats'**
+  /// **'Receive upto: {sats} sats'**
   String buy_invoice_receive_upto(String sats);
 
   /// No description provided for @buy_invoice_error_insufficient_balance.
@@ -2270,13 +2270,13 @@ abstract class BringinTranslations {
   /// No description provided for @backup_cloud_option_1.
   ///
   /// In en, this message translates to:
-  /// **'OPTION 1'**
+  /// **'Option 1'**
   String get backup_cloud_option_1;
 
   /// No description provided for @backup_cloud_option_2.
   ///
   /// In en, this message translates to:
-  /// **'OPTION 2'**
+  /// **'Option 2'**
   String get backup_cloud_option_2;
 
   /// No description provided for @backup_cloud_icloud_coming_soon.
@@ -2456,7 +2456,7 @@ abstract class BringinTranslations {
   /// No description provided for @migration_confirm_bullet_holds.
   ///
   /// In en, this message translates to:
-  /// **'Your existing wallet holds {sats} sats on Liquid Blockchain.'**
+  /// **'Your existing wallet holds {sats} sats on Liquid blockchain.'**
   String migration_confirm_bullet_holds(String sats);
 
   /// No description provided for @migration_confirm_bullet_inaccessible.
@@ -2564,7 +2564,7 @@ abstract class BringinTranslations {
   /// No description provided for @liquid_export_title.
   ///
   /// In en, this message translates to:
-  /// **'Save Transaction History'**
+  /// **'Save transaction history'**
   String get liquid_export_title;
 
   /// No description provided for @liquid_export_message.
@@ -2582,13 +2582,13 @@ abstract class BringinTranslations {
   /// No description provided for @liquid_export_action_download_again.
   ///
   /// In en, this message translates to:
-  /// **'Download Again'**
+  /// **'Download again'**
   String get liquid_export_action_download_again;
 
   /// No description provided for @liquid_export_share_title.
   ///
   /// In en, this message translates to:
-  /// **'Liquid Transaction History'**
+  /// **'Liquid transaction history'**
   String get liquid_export_share_title;
 
   /// No description provided for @liquid_export_error.
@@ -2636,7 +2636,7 @@ abstract class BringinTranslations {
   /// No description provided for @wallet_success_cloud_prefix.
   ///
   /// In en, this message translates to:
-  /// **'You have cloud backup on your Google drive as '**
+  /// **'You have cloud backup on your Google Drive as '**
   String get wallet_success_cloud_prefix;
 
   /// No description provided for @wallet_success_cloud_suffix.
@@ -2648,13 +2648,13 @@ abstract class BringinTranslations {
   /// No description provided for @wallet_success_cloud_no_email.
   ///
   /// In en, this message translates to:
-  /// **'You have cloud backup on your Google drive. Your wallet is now active.'**
+  /// **'You have cloud backup on your Google Drive. Your wallet is now active.'**
   String get wallet_success_cloud_no_email;
 
   /// No description provided for @wallet_success_backed_up_prefix.
   ///
   /// In en, this message translates to:
-  /// **'Your wallet is backed up to your Google drive as '**
+  /// **'Your wallet is backed up to your Google Drive as '**
   String get wallet_success_backed_up_prefix;
 
   /// No description provided for @wallet_success_logout_suffix.
@@ -2666,7 +2666,7 @@ abstract class BringinTranslations {
   /// No description provided for @wallet_success_logout_no_email.
   ///
   /// In en, this message translates to:
-  /// **'Your wallet is backed up to your Google drive. Sign back in anytime to restore it.'**
+  /// **'Your wallet is backed up to your Google Drive. Sign back in anytime to restore it.'**
   String get wallet_success_logout_no_email;
 
   /// No description provided for @wallet_success_disconnect_suffix.
@@ -2678,7 +2678,7 @@ abstract class BringinTranslations {
   /// No description provided for @wallet_success_disconnect_no_email.
   ///
   /// In en, this message translates to:
-  /// **'Your wallet is backed up to your Google drive. Sign in and restore your wallet anytime.'**
+  /// **'Your wallet is backed up to your Google Drive. Sign in and restore your wallet anytime.'**
   String get wallet_success_disconnect_no_email;
 
   /// No description provided for @wallet_success_write_down_logout.
@@ -2702,13 +2702,13 @@ abstract class BringinTranslations {
   /// No description provided for @login_required_title.
   ///
   /// In en, this message translates to:
-  /// **'Login Required'**
+  /// **'Login required'**
   String get login_required_title;
 
   /// No description provided for @login_required_message.
   ///
   /// In en, this message translates to:
-  /// **'To use the swap feature, you need to log in to your Bringin account. This allows you to exchange between Bitcoin and Euros.'**
+  /// **'To use the swap feature, you need to log in to your Bringin account. This allows you to exchange between Bitcoin and euros.'**
   String get login_required_message;
 
   /// No description provided for @login_required_action_login_title.
@@ -2822,7 +2822,7 @@ abstract class BringinTranslations {
   /// No description provided for @send_lightning_address_label.
   ///
   /// In en, this message translates to:
-  /// **'Lightning Address'**
+  /// **'Lightning address'**
   String get send_lightning_address_label;
 
   /// No description provided for @send_entry_title.
@@ -2852,13 +2852,13 @@ abstract class BringinTranslations {
   /// No description provided for @send_confirm_label_invoice_amount.
   ///
   /// In en, this message translates to:
-  /// **'Invoice Amount'**
+  /// **'Invoice amount'**
   String get send_confirm_label_invoice_amount;
 
   /// No description provided for @send_confirm_label_total_amount.
   ///
   /// In en, this message translates to:
-  /// **'Total Amount'**
+  /// **'Total amount'**
   String get send_confirm_label_total_amount;
 
   /// No description provided for @send_confirm_label_description.
@@ -2876,7 +2876,7 @@ abstract class BringinTranslations {
   /// No description provided for @send_confirm_label_recipient_address.
   ///
   /// In en, this message translates to:
-  /// **'Recipient Address'**
+  /// **'Recipient address'**
   String get send_confirm_label_recipient_address;
 
   /// No description provided for @send_fee_calculating.
@@ -2924,13 +2924,13 @@ abstract class BringinTranslations {
   /// No description provided for @send_action_confirm_payment.
   ///
   /// In en, this message translates to:
-  /// **'CONFIRM PAYMENT'**
+  /// **'Confirm payment'**
   String get send_action_confirm_payment;
 
   /// No description provided for @send_action_confirm_send.
   ///
   /// In en, this message translates to:
-  /// **'CONFIRM SEND'**
+  /// **'Confirm send'**
   String get send_action_confirm_send;
 
   /// No description provided for @send_amount_field_label.
@@ -3062,13 +3062,13 @@ abstract class BringinTranslations {
   /// No description provided for @send_onchain_success_title.
   ///
   /// In en, this message translates to:
-  /// **'Payment Sent!'**
+  /// **'Payment sent!'**
   String get send_onchain_success_title;
 
   /// No description provided for @send_onchain_success_message.
   ///
   /// In en, this message translates to:
-  /// **'Onchain payment sent successfully!'**
+  /// **'On-chain payment sent successfully!'**
   String get send_onchain_success_message;
 
   /// No description provided for @send_onchain_loader_sending.
@@ -3086,13 +3086,13 @@ abstract class BringinTranslations {
   /// No description provided for @send_error_payment_title.
   ///
   /// In en, this message translates to:
-  /// **'Payment Error'**
+  /// **'Payment error'**
   String get send_error_payment_title;
 
   /// No description provided for @send_error_payment_failed_title.
   ///
   /// In en, this message translates to:
-  /// **'Payment Failed'**
+  /// **'Payment failed'**
   String get send_error_payment_failed_title;
 
   /// No description provided for @send_error_unknown_reason.
@@ -3182,7 +3182,7 @@ abstract class BringinTranslations {
   /// No description provided for @send_sheet_field_label.
   ///
   /// In en, this message translates to:
-  /// **'On-chain/lightning address or invoice'**
+  /// **'On-chain/Lightning address or invoice'**
   String get send_sheet_field_label;
 
   /// No description provided for @send_sheet_error_invalid_input.
@@ -3308,7 +3308,7 @@ abstract class BringinTranslations {
   /// No description provided for @payment_details_label_amount_eur.
   ///
   /// In en, this message translates to:
-  /// **'Amount in Euro'**
+  /// **'Amount in euros'**
   String get payment_details_label_amount_eur;
 
   /// No description provided for @payment_details_label_deposit_transaction.
@@ -3380,7 +3380,7 @@ abstract class BringinTranslations {
   /// No description provided for @payment_details_action_retry_transaction.
   ///
   /// In en, this message translates to:
-  /// **'Retry Transaction'**
+  /// **'Retry transaction'**
   String get payment_details_action_retry_transaction;
 
   /// No description provided for @payment_details_toast_resumed.
@@ -3434,7 +3434,7 @@ abstract class BringinTranslations {
   /// No description provided for @manage_wallet_non_custodial_title.
   ///
   /// In en, this message translates to:
-  /// **'Non custodial wallet'**
+  /// **'Non-custodial wallet'**
   String get manage_wallet_non_custodial_title;
 
   /// No description provided for @manage_wallet_section_details.
@@ -3680,7 +3680,7 @@ abstract class BringinTranslations {
   /// No description provided for @create_invoice_title.
   ///
   /// In en, this message translates to:
-  /// **'Bringin Invoice'**
+  /// **'Bringin invoice'**
   String get create_invoice_title;
 
   /// No description provided for @create_invoice_error_parse.
@@ -3806,25 +3806,25 @@ abstract class BringinTranslations {
   /// No description provided for @buy_confirm_label_transaction_fee.
   ///
   /// In en, this message translates to:
-  /// **'Transaction Fee'**
+  /// **'Transaction fee'**
   String get buy_confirm_label_transaction_fee;
 
   /// No description provided for @buy_confirm_label_processing_fee.
   ///
   /// In en, this message translates to:
-  /// **'Processing Fee'**
+  /// **'Processing fee'**
   String get buy_confirm_label_processing_fee;
 
   /// No description provided for @buy_confirm_label_liquid_network_fee.
   ///
   /// In en, this message translates to:
-  /// **'Liquid Network Fee'**
+  /// **'Liquid network fee'**
   String get buy_confirm_label_liquid_network_fee;
 
   /// No description provided for @buy_confirm_label_discount.
   ///
   /// In en, this message translates to:
-  /// **'Discount — Transaction Fee ({percentage}%)'**
+  /// **'Discount — transaction fee ({percentage}%)'**
   String buy_confirm_label_discount(String percentage);
 
   /// No description provided for @buy_confirm_you_pay_approx.
@@ -4094,7 +4094,7 @@ abstract class BringinTranslations {
   /// No description provided for @connect_sell_label_lightning_address.
   ///
   /// In en, this message translates to:
-  /// **'Your lightning address'**
+  /// **'Your Lightning address'**
   String get connect_sell_label_lightning_address;
 
   /// No description provided for @connect_sell_label_btc_address.
@@ -4106,7 +4106,7 @@ abstract class BringinTranslations {
   /// No description provided for @connect_sell_instruction_lightning.
   ///
   /// In en, this message translates to:
-  /// **'Send Bitcoin from any wallet to this lightning address — funds arrive instantly as euros in your account.'**
+  /// **'Send Bitcoin from any wallet to this Lightning address — funds arrive instantly as euros in your account.'**
   String get connect_sell_instruction_lightning;
 
   /// No description provided for @connect_sell_instruction_onchain.
@@ -4328,13 +4328,13 @@ abstract class BringinTranslations {
   /// No description provided for @connect_buy_no_wallets.
   ///
   /// In en, this message translates to:
-  /// **'No onchain wallets found. Tap + to add one.'**
+  /// **'No on-chain wallets found. Tap + to add one.'**
   String get connect_buy_no_wallets;
 
   /// No description provided for @connect_buy_all_wallets_connected.
   ///
   /// In en, this message translates to:
-  /// **'All your onchain wallets already have a buy connection. Tap + to add a new wallet.'**
+  /// **'All your on-chain wallets already have a buy connection. Tap + to add a new wallet.'**
   String get connect_buy_all_wallets_connected;
 
   /// No description provided for @connect_buy_verify_title.
@@ -4694,7 +4694,7 @@ abstract class BringinTranslations {
   /// No description provided for @connect_sell_bank_has_lightning.
   ///
   /// In en, this message translates to:
-  /// **'There is a lightning connection with this bank.'**
+  /// **'There is a Lightning connection with this bank.'**
   String get connect_sell_bank_has_lightning;
 
   /// No description provided for @connect_verify_sell_title.
@@ -4706,13 +4706,13 @@ abstract class BringinTranslations {
   /// No description provided for @connect_detail_fallback_name_buy.
   ///
   /// In en, this message translates to:
-  /// **'Buy Connection'**
+  /// **'Buy connection'**
   String get connect_detail_fallback_name_buy;
 
   /// No description provided for @connect_detail_fallback_name_sell.
   ///
   /// In en, this message translates to:
-  /// **'Sell Connection'**
+  /// **'Sell connection'**
   String get connect_detail_fallback_name_sell;
 
   /// No description provided for @connect_detail_type_buy.
@@ -5258,7 +5258,7 @@ abstract class BringinTranslations {
   /// No description provided for @exception_limit_increase_not_tier2.
   ///
   /// In en, this message translates to:
-  /// **'Limit increases are available for tier 2 users only.'**
+  /// **'Limit increases are available for Tier 2 users only.'**
   String get exception_limit_increase_not_tier2;
 
   /// No description provided for @exception_list_bringin_links_generic.
@@ -5510,13 +5510,13 @@ abstract class BringinTranslations {
   /// No description provided for @card_activate_description.
   ///
   /// In en, this message translates to:
-  /// **'Activate your Physical card once you receive it.'**
+  /// **'Activate your physical card once you receive it.'**
   String get card_activate_description;
 
   /// No description provided for @card_activate_description_masked.
   ///
   /// In en, this message translates to:
-  /// **'Activate your Physical card •••••{last4} once you receive it.'**
+  /// **'Activate your physical card •••••{last4} once you receive it.'**
   String card_activate_description_masked(String last4);
 
   /// No description provided for @card_activate_field_last4.
@@ -5876,7 +5876,7 @@ abstract class BringinTranslations {
   /// No description provided for @card_limits_section_atm.
   ///
   /// In en, this message translates to:
-  /// **'ATM Withdrawals'**
+  /// **'ATM withdrawals'**
   String get card_limits_section_atm;
 
   /// No description provided for @card_limits_section_atm_description.
@@ -6482,7 +6482,7 @@ abstract class BringinTranslations {
   /// No description provided for @card_add_tab_onchain.
   ///
   /// In en, this message translates to:
-  /// **'Onchain'**
+  /// **'On-chain'**
   String get card_add_tab_onchain;
 
   /// No description provided for @card_add_onchain_heading.
@@ -6830,7 +6830,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_anon_card_title.
   ///
   /// In en, this message translates to:
-  /// **'Activate Anonymous Card'**
+  /// **'Activate anonymous card'**
   String get profile_anon_card_title;
 
   /// No description provided for @profile_anon_card_subtitle.
@@ -6842,7 +6842,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_anon_card_field_code.
   ///
   /// In en, this message translates to:
-  /// **'Activation Code'**
+  /// **'Activation code'**
   String get profile_anon_card_field_code;
 
   /// No description provided for @profile_anon_card_field_code_hint.
@@ -7076,7 +7076,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_kyc_banner_tier1.
   ///
   /// In en, this message translates to:
-  /// **'You are on tier 1 for your Euro account and Card balance account.'**
+  /// **'You are on Tier 1 for your Euro account and Card balance account.'**
   String get profile_kyc_banner_tier1;
 
   /// No description provided for @profile_kyc_tier_label.
@@ -7226,7 +7226,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_pro_benefit_rate.
   ///
   /// In en, this message translates to:
-  /// **'Bitcoin to Euro exchange rate 1%'**
+  /// **'Bitcoin to euro exchange rate 1%'**
   String get profile_pro_benefit_rate;
 
   /// No description provided for @profile_pro_link_here.
@@ -7238,7 +7238,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_pro_is_pro.
   ///
   /// In en, this message translates to:
-  /// **'You are a pro user'**
+  /// **'You are a Pro user'**
   String get profile_pro_is_pro;
 
   /// No description provided for @profile_pro_section_additional.
@@ -7250,13 +7250,13 @@ abstract class BringinTranslations {
   /// No description provided for @profile_pro_offer_alby.
   ///
   /// In en, this message translates to:
-  /// **'Get 10% off on the Alby Hub Subscription for 1 year. '**
+  /// **'Get 10% off on the Alby Hub subscription for 1 year. '**
   String get profile_pro_offer_alby;
 
   /// No description provided for @profile_pro_offer_koinly.
   ///
   /// In en, this message translates to:
-  /// **'Get 10% off on the Koinly Tax Calculator for 1 year. '**
+  /// **'Get 10% off on the Koinly tax calculator for 1 year. '**
   String get profile_pro_offer_koinly;
 
   /// No description provided for @profile_fallback_user.
@@ -7274,13 +7274,13 @@ abstract class BringinTranslations {
   /// No description provided for @profile_ln_section_title.
   ///
   /// In en, this message translates to:
-  /// **'Your lightning addresses'**
+  /// **'Your Lightning addresses'**
   String get profile_ln_section_title;
 
   /// No description provided for @profile_ln_claim_prompt.
   ///
   /// In en, this message translates to:
-  /// **'Claim your lightning address to start receiving payments.'**
+  /// **'Claim your Lightning address to start receiving payments.'**
   String get profile_ln_claim_prompt;
 
   /// No description provided for @profile_ln_destinations_all.
@@ -7556,7 +7556,7 @@ abstract class BringinTranslations {
   /// No description provided for @sell_autoswap_description.
   ///
   /// In en, this message translates to:
-  /// **'Auto-swap converts your Bitcoin to Euros. You’ll need it before you can sell to your bank.'**
+  /// **'Auto-swap converts your Bitcoin to euros. You’ll need it before you can sell to your bank.'**
   String get sell_autoswap_description;
 
   /// No description provided for @sell_autoswap_action.
@@ -7754,7 +7754,7 @@ abstract class BringinTranslations {
   /// No description provided for @sell_status_euros_on_way.
   ///
   /// In en, this message translates to:
-  /// **'Your Euros are on their way…'**
+  /// **'Your euros are on their way…'**
   String get sell_status_euros_on_way;
 
   /// No description provided for @sell_status_euros_sent.
@@ -7838,7 +7838,7 @@ abstract class BringinTranslations {
   /// No description provided for @sell_qr_scan_add_euros.
   ///
   /// In en, this message translates to:
-  /// **'Scan the QR or copy code to add Euros.'**
+  /// **'Scan the QR or copy code to add euros.'**
   String get sell_qr_scan_add_euros;
 
   /// No description provided for @sell_qr_scan_add_money.
@@ -8024,7 +8024,7 @@ abstract class BringinTranslations {
   /// No description provided for @tr_deposit_error_no_counterparty.
   ///
   /// In en, this message translates to:
-  /// **'Missing counterparty id on this action — please contact support.'**
+  /// **'Missing counterparty ID on this action — please contact support.'**
   String get tr_deposit_error_no_counterparty;
 
   /// No description provided for @tr_deposit_submitted.
@@ -8288,7 +8288,7 @@ abstract class BringinTranslations {
   /// No description provided for @tr_manual_error_no_account.
   ///
   /// In en, this message translates to:
-  /// **'Couldn’t determine your account id — please sign in again.'**
+  /// **'Couldn’t determine your account ID — please sign in again.'**
   String get tr_manual_error_no_account;
 
   /// No description provided for @tr_manual_toast_message_copied.
@@ -8510,13 +8510,13 @@ abstract class BringinTranslations {
   /// No description provided for @buy_wallet_field_address.
   ///
   /// In en, this message translates to:
-  /// **'On-chain/lightning address'**
+  /// **'On-chain/Lightning address'**
   String get buy_wallet_field_address;
 
   /// No description provided for @buy_wallet_ln_cap_note.
   ///
   /// In en, this message translates to:
-  /// **'You can only send upto €{cap} through lightning addresses.'**
+  /// **'You can only send upto €{cap} through Lightning addresses.'**
   String buy_wallet_ln_cap_note(int cap);
 
   /// No description provided for @buy_wallet_section_supported.
@@ -8558,7 +8558,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_label_from_account.
   ///
   /// In en, this message translates to:
-  /// **'From Account'**
+  /// **'From account'**
   String get buy_label_from_account;
 
   /// No description provided for @buy_label_to_wallet.
@@ -8684,7 +8684,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_address_hint.
   ///
   /// In en, this message translates to:
-  /// **'Type or paste Bitcoin address or lightning address or a lightning invoice (bolt11)'**
+  /// **'Type or paste Bitcoin address or Lightning address or a Lightning invoice (bolt11)'**
   String get buy_address_hint;
 
   /// No description provided for @buy_address_formats.
@@ -8786,7 +8786,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_sca_title_conversion.
   ///
   /// In en, this message translates to:
-  /// **'Verify Euro to Bitcoin conversion'**
+  /// **'Verify euro to Bitcoin conversion'**
   String get buy_sca_title_conversion;
 
   /// No description provided for @buy_sca_action_conversion.
@@ -8972,7 +8972,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_add_ln_invoice_or_address.
   ///
   /// In en, this message translates to:
-  /// **'Add a lightning invoice or address'**
+  /// **'Add a Lightning invoice or address'**
   String get buy_add_ln_invoice_or_address;
 
   /// No description provided for @buy_field_ln_invoice_or_address.
@@ -9044,7 +9044,7 @@ abstract class BringinTranslations {
   /// No description provided for @cash_add_option_bitcoin_hint.
   ///
   /// In en, this message translates to:
-  /// **'Onchain or Lightning'**
+  /// **'On-chain or Lightning'**
   String get cash_add_option_bitcoin_hint;
 
   /// No description provided for @cash_add_option_bank.
@@ -9080,13 +9080,13 @@ abstract class BringinTranslations {
   /// No description provided for @cash_action_pending_body.
   ///
   /// In en, this message translates to:
-  /// **'Complete verification to access your euro account and full Bringin features.'**
+  /// **'Complete verification to access your Euro account and full Bringin features.'**
   String get cash_action_pending_body;
 
   /// No description provided for @cash_action_failed_body.
   ///
   /// In en, this message translates to:
-  /// **'Your document verification failed. Please try again to access your euro account and full Bringin features.'**
+  /// **'Your document verification failed. Please try again to access your Euro account and full Bringin features.'**
   String get cash_action_failed_body;
 
   /// No description provided for @cash_verification_progress_title.
@@ -9782,7 +9782,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_cards_promo_multi_body.
   ///
   /// In en, this message translates to:
-  /// **'Pay online in Euro or crypto without hassle, moving accounts instantly for smooth global spending.'**
+  /// **'Pay online in euros or crypto without hassle, moving accounts instantly for smooth global spending.'**
   String get home_cards_promo_multi_body;
 
   /// No description provided for @home_cards_error_load.
@@ -9950,7 +9950,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_action_reason_offramp_held.
   ///
   /// In en, this message translates to:
-  /// **'Your Euro has been converted to Bitcoin and is held safely in your Bringin account. The transfer to your wallet was never started — tap below to complete it.'**
+  /// **'Your euros have been converted to Bitcoin and is held safely in your Bringin account. The transfer to your wallet was never started — tap below to complete it.'**
   String get home_action_reason_offramp_held;
 
   /// No description provided for @home_action_reason_needs_verification.
@@ -9968,13 +9968,13 @@ abstract class BringinTranslations {
   /// No description provided for @home_action_reason_euro_ready.
   ///
   /// In en, this message translates to:
-  /// **'Your Bitcoin has been converted to Euro. The Euro is in your Bringin account. Start the bank transfer to send it to your bank.'**
+  /// **'Your Bitcoin has been converted to euros. The euros are in your Bringin account. Start the bank transfer to send it to your bank.'**
   String get home_action_reason_euro_ready;
 
   /// No description provided for @home_action_reason_withdraw_failed.
   ///
   /// In en, this message translates to:
-  /// **'Your automatic Euro withdrawal didn’t complete. Your funds are safe. Tap below to retry.'**
+  /// **'Your automatic euro withdrawal didn’t complete. Your funds are safe. Tap below to retry.'**
   String get home_action_reason_withdraw_failed;
 
   /// No description provided for @home_action_reason_buy_failed.
@@ -9986,7 +9986,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_action_reason_below_minimum.
   ///
   /// In en, this message translates to:
-  /// **'Your Bitcoin deposit has arrived in your Bringin account but is below the minimum needed to convert to Euro. Send more Bitcoin to the same deposit address to start the conversion, or contact us at support@bringin.xyz to recover the Bitcoin.'**
+  /// **'Your Bitcoin deposit has arrived in your Bringin account but is below the minimum needed to convert to euros. Send more Bitcoin to the same deposit address to start the conversion, or contact us at support@bringin.xyz to recover the Bitcoin.'**
   String get home_action_reason_below_minimum;
 
   /// No description provided for @home_action_reason_not_verified_in_time.
@@ -10064,13 +10064,13 @@ abstract class BringinTranslations {
   /// No description provided for @home_flow_converted_title.
   ///
   /// In en, this message translates to:
-  /// **'Your Bitcoin has been converted to Euro'**
+  /// **'Your Bitcoin has been converted to euros'**
   String get home_flow_converted_title;
 
   /// No description provided for @home_flow_converted_body.
   ///
   /// In en, this message translates to:
-  /// **'The Euro is in your Bringin account. Confirm below to start the bank transfer to your bank.'**
+  /// **'The euros are in your Bringin account. Confirm below to start the bank transfer to your bank.'**
   String get home_flow_converted_body;
 
   /// No description provided for @home_flow_summary.
@@ -10094,7 +10094,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_flow_verify_send_euro.
   ///
   /// In en, this message translates to:
-  /// **'Verify this transfer to send your Euro'**
+  /// **'Verify this transfer to send your euros'**
   String get home_flow_verify_send_euro;
 
   /// No description provided for @home_flow_error_no_amount.
@@ -10341,7 +10341,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_needed_tr_title.
   ///
   /// In en, this message translates to:
-  /// **'Pre-declare travel rule'**
+  /// **'Pre-declare Travel Rule'**
   String get home_needed_tr_title;
 
   /// No description provided for @home_needed_tr_body.
@@ -10461,7 +10461,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_passkey_option_passkey_hint.
   ///
   /// In en, this message translates to:
-  /// **'Device Biometrics. Faster and phishing-resistant'**
+  /// **'Device biometrics. Faster and phishing-resistant'**
   String get home_passkey_option_passkey_hint;
 
   /// No description provided for @home_passkey_option_totp.
@@ -10533,7 +10533,7 @@ abstract class BringinTranslations {
   /// Subtitle under the Pro hero headline.
   ///
   /// In en, this message translates to:
-  /// **'Unlock your Bitcoin Debit Card with Pro. Pay worldwide, online or in-store.'**
+  /// **'Unlock your Bitcoin debit card with Pro. Pay worldwide, online or in-store.'**
   String get pro_hero_subtitle;
 
   /// Shown in the pricing card when the price lookup fails.
@@ -10545,7 +10545,7 @@ abstract class BringinTranslations {
   /// Badge next to the Pro price. {percent} is a whole number.
   ///
   /// In en, this message translates to:
-  /// **'{percent}% Discount'**
+  /// **'{percent}% discount'**
   String pro_pricing_discount_badge(String percent);
 
   /// Caption under the Pro price. {amount} is a pre-formatted euro amount.
@@ -10569,7 +10569,7 @@ abstract class BringinTranslations {
   /// Pro feature bullet.
   ///
   /// In en, this message translates to:
-  /// **'Spend Bitcoin or Euros'**
+  /// **'Spend Bitcoin or euros'**
   String get pro_benefit_spend;
 
   /// Additional-benefit row on the Pro screen. Alby is a product name.
@@ -10581,7 +10581,7 @@ abstract class BringinTranslations {
   /// Additional-benefit row on the Pro screen. Koinly is a product name.
   ///
   /// In en, this message translates to:
-  /// **'10% Discounts on the Koinly Tax calculator tool'**
+  /// **'10% Discounts on the Koinly tax calculator tool'**
   String get pro_benefit_koinly;
 
   /// Toast when the Pro pre-payment could not be created.
@@ -10635,7 +10635,7 @@ abstract class BringinTranslations {
   /// Subtitle of the external-wallets payment row.
   ///
   /// In en, this message translates to:
-  /// **'Via lightning network'**
+  /// **'Via Lightning network'**
   String get pro_pay_external_subtitle;
 
   /// Toast when falling back from passkey to SMS needs a fresh invoice and the replacement priced differently, so the purchase has to be restarted.
@@ -10701,7 +10701,7 @@ abstract class BringinTranslations {
   /// App-bar title of the verification screens in the Pro euro-payment flow.
   ///
   /// In en, this message translates to:
-  /// **'Pay with Euro'**
+  /// **'Pay with euros'**
   String get pro_eur_appbar_title;
 
   /// First part of a sentence that continues with the user's phone number, then pro_eur_otp_prompt_or_email, then their email address. Keep the line break and the trailing space.
@@ -10749,7 +10749,7 @@ abstract class BringinTranslations {
   /// Title of the page offered during onboarding that asks the user to turn on biometric unlock.
   ///
   /// In en, this message translates to:
-  /// **'Enable Biometric'**
+  /// **'Enable biometric'**
   String get security_biometric_prompt_title;
 
   /// Body of the biometric setup prompt page.
@@ -11475,7 +11475,7 @@ abstract class BringinTranslations {
   /// Label of the amount field on the open-banking form.
   ///
   /// In en, this message translates to:
-  /// **'Enter amount in Euro'**
+  /// **'Enter amount in euros'**
   String get open_banking_field_amount;
 
   /// Banner offering the user a chance to declare the source wallet before the deposit is held.
@@ -11643,7 +11643,7 @@ abstract class BringinTranslations {
   /// Heading of the verification step of the send-euros flow.
   ///
   /// In en, this message translates to:
-  /// **'Verify Euro transfer'**
+  /// **'Verify euro transfer'**
   String get send_euros_verify_title;
 
   /// Primary button of the send-euros passkey ceremony.
@@ -11913,7 +11913,7 @@ abstract class BringinTranslations {
   /// Error when the entered Lightning address is not user@domain.
   ///
   /// In en, this message translates to:
-  /// **'Invalid lightning address format'**
+  /// **'Invalid Lightning address format'**
   String get lnurl_error_address_format;
 
   /// Error when the entered value is neither a Lightning address nor an LNURL.
@@ -12069,7 +12069,7 @@ abstract class BringinTranslations {
   /// Resend link in the shared OTP modal. Upper case in the design.
   ///
   /// In en, this message translates to:
-  /// **'SEND AGAIN'**
+  /// **'Send again'**
   String get otp_modal_action_resend;
 
   /// Countdown shown while the resend link is still disabled.
@@ -12237,7 +12237,7 @@ abstract class BringinTranslations {
   /// Title of the error screen when the post-login user-details fetch fails.
   ///
   /// In en, this message translates to:
-  /// **'Failed to Load User Details'**
+  /// **'Failed to load user details'**
   String get auth_error_load_user_details_title;
 
   /// Validation error on the claim-username field.
@@ -12369,7 +12369,7 @@ abstract class BringinTranslations {
   /// Action that returns the user to the dashboard from a success screen.
   ///
   /// In en, this message translates to:
-  /// **'Go Home'**
+  /// **'Go home'**
   String get action_go_home;
 
   /// Headline of the generic success screen. The emoji is part of the copy.
@@ -12393,7 +12393,7 @@ abstract class BringinTranslations {
   /// Body of the first walkthrough page. Visa is a brand name.
   ///
   /// In en, this message translates to:
-  /// **'Hold Bitcoin, spend effortlessly, and live globally on sats or Euros as you choose. pay online or in-store everywhere Visa is accepted.'**
+  /// **'Hold Bitcoin, spend effortlessly, and live globally on sats or euros as you choose. pay online or in-store everywhere Visa is accepted.'**
   String get walkthrough_1_body;
 
   /// Headline of the second walkthrough page. Keep the line break.
@@ -12429,37 +12429,37 @@ abstract class BringinTranslations {
   /// Headline of the choose-how-to-start page.
   ///
   /// In en, this message translates to:
-  /// **'With Bringin, receiving, sending and spending bitcoin is safe, easy & fast!'**
+  /// **'With Bringin, receiving, sending and spending Bitcoin is safe, easy & fast!'**
   String get onboarding_option_title;
 
   /// Title of the euro-account option on the choose-how-to-start page.
   ///
   /// In en, this message translates to:
-  /// **'Bringin Euro Account'**
+  /// **'Bringin Euro account'**
   String get onboarding_option_euro_title;
 
   /// Body of the euro-account option.
   ///
   /// In en, this message translates to:
-  /// **'You can buy, sell and exchange Bitcoin and Euros effortlessly, whether you are a beginner or an expert.'**
+  /// **'You can buy, sell and exchange Bitcoin and euros effortlessly, whether you are a beginner or an expert.'**
   String get onboarding_option_euro_body;
 
   /// Action of the euro-account option.
   ///
   /// In en, this message translates to:
-  /// **'Login / Create Account'**
+  /// **'Login / Create account'**
   String get onboarding_option_euro_action;
 
   /// Title of the self-custodial wallet option on the choose-how-to-start page.
   ///
   /// In en, this message translates to:
-  /// **'Spending Bitcoin Wallet'**
+  /// **'Spending Bitcoin wallet'**
   String get onboarding_option_wallet_title;
 
   /// Body of the self-custodial wallet option.
   ///
   /// In en, this message translates to:
-  /// **'You have full control with this self-custodial wallet. No one else can access your bitcoin.'**
+  /// **'You have full control with this self-custodial wallet. No one else can access your Bitcoin.'**
   String get onboarding_option_wallet_body;
 
   /// Title of the tax-info error sheet when the account is not eligible for in-app collection.
@@ -12615,7 +12615,7 @@ abstract class BringinTranslations {
   /// Subtitle of the withdrawal verification page.
   ///
   /// In en, this message translates to:
-  /// **'Verify this withdrawal to send your Euro'**
+  /// **'Verify this withdrawal to send your euros'**
   String get withdraw_verify_subtitle;
 
   /// Heading of the beneficiary picker in the withdraw flow.
@@ -12891,7 +12891,7 @@ abstract class BringinTranslations {
   /// Heading once the deposit lands.
   ///
   /// In en, this message translates to:
-  /// **'Bitcoin Received'**
+  /// **'Bitcoin received'**
   String get onchain_received_title;
 
   /// Body of the received state.
@@ -12933,7 +12933,7 @@ abstract class BringinTranslations {
   /// Offer to convert what arrived when the order expired part-paid.
   ///
   /// In en, this message translates to:
-  /// **'Convert paid amount ({amount} BTC) to Euros'**
+  /// **'Convert paid amount ({amount} BTC) to euros'**
   String onchain_convert_prompt(String amount);
 
   /// Action that converts the partially paid amount.
@@ -13131,7 +13131,7 @@ abstract class BringinTranslations {
   /// Label of the BIC field on the older beneficiary form.
   ///
   /// In en, this message translates to:
-  /// **'Bank Identification Code'**
+  /// **'Bank identification code'**
   String get beneficiary_field_bic_label;
 
   /// Hint of the BIC field on the older beneficiary form.
@@ -13203,19 +13203,19 @@ abstract class BringinTranslations {
   /// Empty state of the beneficiary picker.
   ///
   /// In en, this message translates to:
-  /// **'No Beneficiaries to show'**
+  /// **'No beneficiaries to show'**
   String get beneficiary_none_to_show;
 
   /// Column label in the beneficiary picker.
   ///
   /// In en, this message translates to:
-  /// **'Beneficiary Name'**
+  /// **'Beneficiary name'**
   String get beneficiary_label_name;
 
   /// Column label in the beneficiary picker.
   ///
   /// In en, this message translates to:
-  /// **'Bank Details'**
+  /// **'Bank details'**
   String get beneficiary_label_bank;
 
   /// Hint of the wallet-address field.
@@ -13305,7 +13305,7 @@ abstract class BringinTranslations {
   /// Heading telling the user the new wallet reuses their phrase.
   ///
   /// In en, this message translates to:
-  /// **'Same Recovery Phrase'**
+  /// **'Same recovery phrase'**
   String get migration_same_phrase_title;
 
   /// Body of the same-phrase notice.
@@ -13317,7 +13317,7 @@ abstract class BringinTranslations {
   /// Heading of the migration prompt.
   ///
   /// In en, this message translates to:
-  /// **'Wallet Update Required'**
+  /// **'Wallet update required'**
   String get migration_required_title;
 
   /// Body of the migration prompt.
@@ -13329,7 +13329,7 @@ abstract class BringinTranslations {
   /// Label above the amount that will be migrated.
   ///
   /// In en, this message translates to:
-  /// **'Wallet Balance'**
+  /// **'Wallet balance'**
   String get migration_balance_label;
 
   /// Primary action that starts the migration. Distinct from migration_action_migrate ('Migrate wallet'), which the add-wallet flow uses.
@@ -13407,7 +13407,7 @@ abstract class BringinTranslations {
   /// Shown when a picked image contains no readable code.
   ///
   /// In en, this message translates to:
-  /// **'No QR Code found in the image'**
+  /// **'No QR code found in the image'**
   String get qr_error_no_code;
 
   /// Generic edit action on a list row.
