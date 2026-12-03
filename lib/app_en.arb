@@ -5263,7 +5263,7 @@
   "@device_approval_subtitle_no_email": {
     "description": "Same as device_approval_subtitle when the email address is not known."
   },
-  "referral_menu_title": "Refer and earn Bitcoin",
+  "referral_menu_title": "Refer and earn",
   "@referral_menu_title": {
     "description": "Profile menu row that opens the Refer and earn page."
   },
@@ -5276,7 +5276,7 @@
       }
     }
   },
-  "referral_page_title": "Refer and earn Bitcoin",
+  "referral_page_title": "Refer and earn",
   "@referral_page_title": {
     "description": "Refer and earn page: app bar title."
   },
@@ -5332,6 +5332,46 @@
   "@referral_pro_in_sats": {
     "description": "Under the reward steps on Refer and earn: Pro referrers are paid the euro amount in sats."
   },
+  "referral_fee_share_hero_subtitle": "Get the fees your friend pays on Bringin for their first {days} days.",
+  "@referral_fee_share_hero_subtitle": {
+    "description": "Refer and earn hero subtitle when you earn a share of your friend's fees. {days} is the fee-share window, e.g. \"90\".",
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "referral_fee_share_chip_percent": "{percent} of their fees",
+  "@referral_fee_share_chip_percent": {
+    "description": "Hero chip. {percent} e.g. \"100%\" (shown in bold).",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "referral_fee_share_chip_window": "For their first {days} days",
+  "@referral_fee_share_chip_window": {
+    "description": "Hero chip. {days} e.g. \"90\"; \"{days} days\" is shown in bold.",
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "referral_fee_share_chip_cap": "Up to {amount} per friend",
+  "@referral_fee_share_chip_cap": {
+    "description": "Hero chip. {amount} is the cap per friend, e.g. \"€50\" (shown in bold).",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "referral_fee_share_footnote": "Paid after each of their buys or sells. With Pro, you get it in sats on your card.",
+  "@referral_fee_share_footnote": {
+    "description": "Small line under the hero chips when you earn a share of your friend's fees."
+  },
   "referral_link_label": "Your link",
   "@referral_link_label": {
     "description": "Label above the user's share link (bringin.me/CODE)."
@@ -5339,6 +5379,19 @@
   "referral_code_label": "Your code",
   "@referral_code_label": {
     "description": "Label above the user's referral code."
+  },
+  "referral_code_label_username": "Your code (your username)",
+  "@referral_code_label_username": {
+    "description": "Label above the referral code when the code is the user's username."
+  },
+  "referral_code_active_note": "Your code works once your account is {days} days old.",
+  "@referral_code_active_note": {
+    "description": "Small line under the referral code while the account is too new for the code to work. {days} e.g. \"7\".",
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
   },
   "referral_link_copied": "Link copied",
   "@referral_link_copied": {
@@ -5376,7 +5429,7 @@
   "@referral_stats_earned": {
     "description": "Stat tile label: total rewards earned."
   },
-  "referral_stats_under_review": "Under review",
+  "referral_stats_under_review": "Pending",
   "@referral_stats_under_review": {
     "description": "Stat tile label: rewards waiting to be paid."
   },
@@ -5384,7 +5437,7 @@
   "@referral_friends_title": {
     "description": "Section title for the list of referred friends."
   },
-  "referral_friends_empty_title": "No friends yet!",
+  "referral_friends_empty_title": "No friends referred so far",
   "@referral_friends_empty_title": {
     "description": "Empty state title when nobody signed up with the code."
   },
@@ -5416,6 +5469,30 @@
   "referral_friend_not_eligible": "Not eligible",
   "@referral_friend_not_eligible": {
     "description": "Friend status: this referral no longer earns rewards."
+  },
+  "referral_friend_fee_share": "{earned} earned · {left} left · until {date}",
+  "@referral_friend_fee_share": {
+    "description": "Friend row while you earn a share of their fees. {earned} and {left} are euro amounts, e.g. \"€4.20\" and \"€45.80\"; {date} e.g. \"28 Feb\".",
+    "placeholders": {
+      "earned": {
+        "type": "String"
+      },
+      "left": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "referral_friend_fee_share_ended": "{earned} earned",
+  "@referral_friend_fee_share_ended": {
+    "description": "Friend row once the fee-share period or cap is reached. {earned} e.g. \"€12.40\".",
+    "placeholders": {
+      "earned": {
+        "type": "String"
+      }
+    }
   },
   "referral_milestone_kyc": "KYC",
   "@referral_milestone_kyc": {
@@ -5522,11 +5599,68 @@
       }
     }
   },
-  "referral_rules_caps": "Up to {count} rewarded friends a month. Referring yourself or a second account of yours isn't allowed and cancels rewards.",
+  "referral_rules_caps": "Up to {count} new rewarded friends a month. Referring yourself or a second account of yours isn't allowed and cancels rewards.",
   "@referral_rules_caps": {
     "description": "Rules sheet point 5. {count} is the monthly cap, e.g. \"10\".",
     "placeholders": {
       "count": {
+        "type": "String"
+      }
+    }
+  },
+  "referral_rules_fee_share": "You get {percent} of the Bringin fees your friend pays on buys and sells for {days} days after they're verified, up to {cap} per friend. Network fees don't count.",
+  "@referral_rules_fee_share": {
+    "description": "Rules sheet point 1 (fee share). {percent} e.g. \"100%\"; {days} e.g. \"90\"; {cap} e.g. \"€50\".",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      },
+      "cap": {
+        "type": "String"
+      }
+    }
+  },
+  "referral_rules_fee_share_destination": "We pay you after each of their transactions. With Bringin Pro, you get it in sats in your card balance, at the Bitcoin rate when it's paid. Without Pro, you get it in euros in your Euro account.",
+  "@referral_rules_fee_share_destination": {
+    "description": "Rules sheet point 2 (fee share)."
+  },
+  "referral_rules_welcome_fee_share": "Your friend gets the fee on their first transaction back, up to {cap}, if they transact within {days} days of being verified. That first fee goes to them, not to you.",
+  "@referral_rules_welcome_fee_share": {
+    "description": "Rules sheet point 3 (fee share). {cap} e.g. \"€10\"; {days} e.g. \"30\".",
+    "placeholders": {
+      "cap": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "referral_rules_signup_link": "Your friend must use your link or code when they sign up.",
+  "@referral_rules_signup_link": {
+    "description": "Rules sheet point 4 (fee share), first sentence."
+  },
+  "referral_rules_code_username_age": "Your code is your username, and it works once your account is {days} days old.",
+  "@referral_rules_code_username_age": {
+    "description": "Rules sheet point 4, second sentence, when the code is the username. {days} e.g. \"7\".",
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "referral_rules_code_username": "Your code is your username.",
+  "@referral_rules_code_username": {
+    "description": "Rules sheet point 4, second sentence, when the code is the username and there is no minimum account age."
+  },
+  "referral_rules_code_age": "Your code works once your account is {days} days old.",
+  "@referral_rules_code_age": {
+    "description": "Rules sheet point 4, second sentence, when the code is not the username. {days} e.g. \"7\".",
+    "placeholders": {
+      "days": {
         "type": "String"
       }
     }
@@ -5589,6 +5723,15 @@
   "referral_reward_for_welcome": "Fee refund on your first transaction",
   "@referral_reward_for_welcome": {
     "description": "Reward reason for the user's own welcome cashback."
+  },
+  "referral_reward_for_fee_share": "Fees paid by {name}",
+  "@referral_reward_for_fee_share": {
+    "description": "Reward history row for a share of a friend's fees. {name} is the friend's first name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
   },
   "referral_reward_status_paid": "Completed",
   "@referral_reward_status_paid": {

@@ -8577,7 +8577,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'You\'re logging in on a new phone. To keep your account safe, enter the 6-digit code we sent to your email.';
 
   @override
-  String get referral_menu_title => 'Refer and earn Bitcoin';
+  String get referral_menu_title => 'Refer and earn';
 
   @override
   String referral_menu_subtitle(String amount) {
@@ -8585,7 +8585,7 @@ class BringinTranslationsEn extends BringinTranslations {
   }
 
   @override
-  String get referral_page_title => 'Refer and earn Bitcoin';
+  String get referral_page_title => 'Refer and earn';
 
   @override
   String referral_hero_title(String amount) {
@@ -8617,10 +8617,42 @@ class BringinTranslationsEn extends BringinTranslations {
       'With Pro you get it in sats, in your card balance.';
 
   @override
+  String referral_fee_share_hero_subtitle(String days) {
+    return 'Get the fees your friend pays on Bringin for their first $days days.';
+  }
+
+  @override
+  String referral_fee_share_chip_percent(String percent) {
+    return '$percent of their fees';
+  }
+
+  @override
+  String referral_fee_share_chip_window(String days) {
+    return 'For their first $days days';
+  }
+
+  @override
+  String referral_fee_share_chip_cap(String amount) {
+    return 'Up to $amount per friend';
+  }
+
+  @override
+  String get referral_fee_share_footnote =>
+      'Paid after each of their buys or sells. With Pro, you get it in sats on your card.';
+
+  @override
   String get referral_link_label => 'Your link';
 
   @override
   String get referral_code_label => 'Your code';
+
+  @override
+  String get referral_code_label_username => 'Your code (your username)';
+
+  @override
+  String referral_code_active_note(String days) {
+    return 'Your code works once your account is $days days old.';
+  }
 
   @override
   String get referral_link_copied => 'Link copied';
@@ -8646,13 +8678,13 @@ class BringinTranslationsEn extends BringinTranslations {
   String get referral_stats_earned => 'Earned';
 
   @override
-  String get referral_stats_under_review => 'Under review';
+  String get referral_stats_under_review => 'Pending';
 
   @override
   String get referral_friends_title => 'Your friends';
 
   @override
-  String get referral_friends_empty_title => 'No friends yet!';
+  String get referral_friends_empty_title => 'No friends referred so far';
 
   @override
   String get referral_friends_empty_body =>
@@ -8674,6 +8706,16 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get referral_friend_not_eligible => 'Not eligible';
+
+  @override
+  String referral_friend_fee_share(String earned, String left, String date) {
+    return '$earned earned · $left left · until $date';
+  }
+
+  @override
+  String referral_friend_fee_share_ended(String earned) {
+    return '$earned earned';
+  }
 
   @override
   String get referral_milestone_kyc => 'KYC';
@@ -8743,7 +8785,38 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String referral_rules_caps(String count) {
-    return 'Up to $count rewarded friends a month. Referring yourself or a second account of yours isn\'t allowed and cancels rewards.';
+    return 'Up to $count new rewarded friends a month. Referring yourself or a second account of yours isn\'t allowed and cancels rewards.';
+  }
+
+  @override
+  String referral_rules_fee_share(String percent, String days, String cap) {
+    return 'You get $percent of the Bringin fees your friend pays on buys and sells for $days days after they\'re verified, up to $cap per friend. Network fees don\'t count.';
+  }
+
+  @override
+  String get referral_rules_fee_share_destination =>
+      'We pay you after each of their transactions. With Bringin Pro, you get it in sats in your card balance, at the Bitcoin rate when it\'s paid. Without Pro, you get it in euros in your Euro account.';
+
+  @override
+  String referral_rules_welcome_fee_share(String cap, String days) {
+    return 'Your friend gets the fee on their first transaction back, up to $cap, if they transact within $days days of being verified. That first fee goes to them, not to you.';
+  }
+
+  @override
+  String get referral_rules_signup_link =>
+      'Your friend must use your link or code when they sign up.';
+
+  @override
+  String referral_rules_code_username_age(String days) {
+    return 'Your code is your username, and it works once your account is $days days old.';
+  }
+
+  @override
+  String get referral_rules_code_username => 'Your code is your username.';
+
+  @override
+  String referral_rules_code_age(String days) {
+    return 'Your code works once your account is $days days old.';
   }
 
   @override
@@ -8786,6 +8859,11 @@ class BringinTranslationsEn extends BringinTranslations {
   @override
   String get referral_reward_for_welcome =>
       'Fee refund on your first transaction';
+
+  @override
+  String referral_reward_for_fee_share(String name) {
+    return 'Fees paid by $name';
+  }
 
   @override
   String get referral_reward_status_paid => 'Completed';

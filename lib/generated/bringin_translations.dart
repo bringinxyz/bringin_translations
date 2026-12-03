@@ -14775,7 +14775,7 @@ abstract class BringinTranslations {
   /// Profile menu row that opens the Refer and earn page.
   ///
   /// In en, this message translates to:
-  /// **'Refer and earn Bitcoin'**
+  /// **'Refer and earn'**
   String get referral_menu_title;
 
   /// Under referral_menu_title. {amount} is the maximum per friend, e.g. "15 000 sats" or "€15".
@@ -14787,7 +14787,7 @@ abstract class BringinTranslations {
   /// Refer and earn page: app bar title.
   ///
   /// In en, this message translates to:
-  /// **'Refer and earn Bitcoin'**
+  /// **'Refer and earn'**
   String get referral_page_title;
 
   /// Refer and earn hero title. {amount} is the maximum per friend, e.g. "15 000 sats" or "€15".
@@ -14826,6 +14826,36 @@ abstract class BringinTranslations {
   /// **'With Pro you get it in sats, in your card balance.'**
   String get referral_pro_in_sats;
 
+  /// Refer and earn hero subtitle when you earn a share of your friend's fees. {days} is the fee-share window, e.g. "90".
+  ///
+  /// In en, this message translates to:
+  /// **'Get the fees your friend pays on Bringin for their first {days} days.'**
+  String referral_fee_share_hero_subtitle(String days);
+
+  /// Hero chip. {percent} e.g. "100%" (shown in bold).
+  ///
+  /// In en, this message translates to:
+  /// **'{percent} of their fees'**
+  String referral_fee_share_chip_percent(String percent);
+
+  /// Hero chip. {days} e.g. "90"; "{days} days" is shown in bold.
+  ///
+  /// In en, this message translates to:
+  /// **'For their first {days} days'**
+  String referral_fee_share_chip_window(String days);
+
+  /// Hero chip. {amount} is the cap per friend, e.g. "€50" (shown in bold).
+  ///
+  /// In en, this message translates to:
+  /// **'Up to {amount} per friend'**
+  String referral_fee_share_chip_cap(String amount);
+
+  /// Small line under the hero chips when you earn a share of your friend's fees.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid after each of their buys or sells. With Pro, you get it in sats on your card.'**
+  String get referral_fee_share_footnote;
+
   /// Label above the user's share link (bringin.me/CODE).
   ///
   /// In en, this message translates to:
@@ -14837,6 +14867,18 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Your code'**
   String get referral_code_label;
+
+  /// Label above the referral code when the code is the user's username.
+  ///
+  /// In en, this message translates to:
+  /// **'Your code (your username)'**
+  String get referral_code_label_username;
+
+  /// Small line under the referral code while the account is too new for the code to work. {days} e.g. "7".
+  ///
+  /// In en, this message translates to:
+  /// **'Your code works once your account is {days} days old.'**
+  String referral_code_active_note(String days);
 
   /// Toast after copying the share link.
   ///
@@ -14883,7 +14925,7 @@ abstract class BringinTranslations {
   /// Stat tile label: rewards waiting to be paid.
   ///
   /// In en, this message translates to:
-  /// **'Under review'**
+  /// **'Pending'**
   String get referral_stats_under_review;
 
   /// Section title for the list of referred friends.
@@ -14895,7 +14937,7 @@ abstract class BringinTranslations {
   /// Empty state title when nobody signed up with the code.
   ///
   /// In en, this message translates to:
-  /// **'No friends yet!'**
+  /// **'No friends referred so far'**
   String get referral_friends_empty_title;
 
   /// Empty state body under referral_friends_empty_title.
@@ -14933,6 +14975,18 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Not eligible'**
   String get referral_friend_not_eligible;
+
+  /// Friend row while you earn a share of their fees. {earned} and {left} are euro amounts, e.g. "€4.20" and "€45.80"; {date} e.g. "28 Feb".
+  ///
+  /// In en, this message translates to:
+  /// **'{earned} earned · {left} left · until {date}'**
+  String referral_friend_fee_share(String earned, String left, String date);
+
+  /// Friend row once the fee-share period or cap is reached. {earned} e.g. "€12.40".
+  ///
+  /// In en, this message translates to:
+  /// **'{earned} earned'**
+  String referral_friend_fee_share_ended(String earned);
 
   /// Progress chip for the first step (friend verified).
   ///
@@ -15040,8 +15094,50 @@ abstract class BringinTranslations {
   /// Rules sheet point 5. {count} is the monthly cap, e.g. "10".
   ///
   /// In en, this message translates to:
-  /// **'Up to {count} rewarded friends a month. Referring yourself or a second account of yours isn\'t allowed and cancels rewards.'**
+  /// **'Up to {count} new rewarded friends a month. Referring yourself or a second account of yours isn\'t allowed and cancels rewards.'**
   String referral_rules_caps(String count);
+
+  /// Rules sheet point 1 (fee share). {percent} e.g. "100%"; {days} e.g. "90"; {cap} e.g. "€50".
+  ///
+  /// In en, this message translates to:
+  /// **'You get {percent} of the Bringin fees your friend pays on buys and sells for {days} days after they\'re verified, up to {cap} per friend. Network fees don\'t count.'**
+  String referral_rules_fee_share(String percent, String days, String cap);
+
+  /// Rules sheet point 2 (fee share).
+  ///
+  /// In en, this message translates to:
+  /// **'We pay you after each of their transactions. With Bringin Pro, you get it in sats in your card balance, at the Bitcoin rate when it\'s paid. Without Pro, you get it in euros in your Euro account.'**
+  String get referral_rules_fee_share_destination;
+
+  /// Rules sheet point 3 (fee share). {cap} e.g. "€10"; {days} e.g. "30".
+  ///
+  /// In en, this message translates to:
+  /// **'Your friend gets the fee on their first transaction back, up to {cap}, if they transact within {days} days of being verified. That first fee goes to them, not to you.'**
+  String referral_rules_welcome_fee_share(String cap, String days);
+
+  /// Rules sheet point 4 (fee share), first sentence.
+  ///
+  /// In en, this message translates to:
+  /// **'Your friend must use your link or code when they sign up.'**
+  String get referral_rules_signup_link;
+
+  /// Rules sheet point 4, second sentence, when the code is the username. {days} e.g. "7".
+  ///
+  /// In en, this message translates to:
+  /// **'Your code is your username, and it works once your account is {days} days old.'**
+  String referral_rules_code_username_age(String days);
+
+  /// Rules sheet point 4, second sentence, when the code is the username and there is no minimum account age.
+  ///
+  /// In en, this message translates to:
+  /// **'Your code is your username.'**
+  String get referral_rules_code_username;
+
+  /// Rules sheet point 4, second sentence, when the code is not the username. {days} e.g. "7".
+  ///
+  /// In en, this message translates to:
+  /// **'Your code works once your account is {days} days old.'**
+  String referral_rules_code_age(String days);
 
   /// Button that closes the rules sheet.
   ///
@@ -15108,6 +15204,12 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Fee refund on your first transaction'**
   String get referral_reward_for_welcome;
+
+  /// Reward history row for a share of a friend's fees. {name} is the friend's first name.
+  ///
+  /// In en, this message translates to:
+  /// **'Fees paid by {name}'**
+  String referral_reward_for_fee_share(String name);
 
   /// Reward status: paid.
   ///
