@@ -3386,7 +3386,7 @@ abstract class BringinTranslations {
   /// No description provided for @payment_details_compliance_description.
   ///
   /// In en, this message translates to:
-  /// **'Your transaction is under a routine compliance review by our payment partner. Your funds are safe and we’ll notify you as soon as the review clears.\n\nThere’s nothing you need to do. The compliance team will reach out directly if any information is needed from you.\n\nIf the transaction is still pending two days from now, please contact us at support@bringin.xyz.'**
+  /// **'Your transaction is under a routine compliance review by our payment partner. We’ll notify you as soon as the review clears.\n\nThere’s nothing you need to do. The compliance team will reach out directly if any information is needed from you.\n\nIf the transaction is still pending two days from now, please contact us at support@bringin.xyz.'**
   String get payment_details_compliance_description;
 
   /// No description provided for @payment_details_action_retry_transaction.
@@ -3902,7 +3902,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_confirm_status_on_the_way.
   ///
   /// In en, this message translates to:
-  /// **'Your Bitcoin is on its way.'**
+  /// **'Your Bitcoin transfer is in progress.'**
   String get buy_confirm_status_on_the_way;
 
   /// No description provided for @buy_invoice_loader_generating.
@@ -5216,13 +5216,13 @@ abstract class BringinTranslations {
   /// No description provided for @exception_invalid_sca_login_code.
   ///
   /// In en, this message translates to:
-  /// **'That code isn’t right. Try again.'**
+  /// **'That code is incorrect. Try again.'**
   String get exception_invalid_sca_login_code;
 
   /// No description provided for @exception_invalid_totp_code.
   ///
   /// In en, this message translates to:
-  /// **'That code isn’t right. Try the newest one shown in your app.'**
+  /// **'That code is incorrect. Try the newest one shown in your app.'**
   String get exception_invalid_totp_code;
 
   /// No description provided for @exception_lightning_address_amount_out_of_range.
@@ -5396,7 +5396,7 @@ abstract class BringinTranslations {
   /// No description provided for @exception_sca_volume_limit.
   ///
   /// In en, this message translates to:
-  /// **'You’ve reached your account’s transaction limit. Your funds are safe — contact support to review and increase your limit.'**
+  /// **'You’ve reached your account’s transaction limit. Contact support to review and increase your limit.'**
   String get exception_sca_volume_limit;
 
   /// No description provided for @exception_send_blink_ln_payment_generic.
@@ -6020,7 +6020,7 @@ abstract class BringinTranslations {
   /// No description provided for @card_reveal_error_invalid_code.
   ///
   /// In en, this message translates to:
-  /// **'That code didn’t work. Please try again.'**
+  /// **'That code is incorrect or has expired. Please try again.'**
   String get card_reveal_error_invalid_code;
 
   /// No description provided for @card_reveal_label_number.
@@ -7766,7 +7766,7 @@ abstract class BringinTranslations {
   /// No description provided for @sell_status_euros_on_way.
   ///
   /// In en, this message translates to:
-  /// **'Your euros are on their way…'**
+  /// **'Your euro transfer is in progress…'**
   String get sell_status_euros_on_way;
 
   /// No description provided for @sell_status_euros_sent.
@@ -7844,7 +7844,7 @@ abstract class BringinTranslations {
   /// No description provided for @sell_qr_footer.
   ///
   /// In en, this message translates to:
-  /// **'Scan QR or copy address to your source wallet to complete the transaction.'**
+  /// **'Scan QR or copy address to your source wallet to complete the sale.'**
   String get sell_qr_footer;
 
   /// No description provided for @sell_qr_scan_add_euros.
@@ -8558,7 +8558,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_processing_on_way.
   ///
   /// In en, this message translates to:
-  /// **'Your Bitcoin is on its way…'**
+  /// **'Your Bitcoin transfer is in progress…'**
   String get buy_processing_on_way;
 
   /// No description provided for @buy_processing_notify_30min.
@@ -8810,7 +8810,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_verify_two_steps.
   ///
   /// In en, this message translates to:
-  /// **'This transaction requires two verification steps: one for the currency conversion and another for the Bitcoin withdrawal.'**
+  /// **'This purchase requires two verification steps: one for the currency conversion and another for the Bitcoin withdrawal.'**
   String get buy_verify_two_steps;
 
   /// No description provided for @buy_verify_withdrawal.
@@ -9338,7 +9338,7 @@ abstract class BringinTranslations {
   /// No description provided for @payment_details_failed.
   ///
   /// In en, this message translates to:
-  /// **'This transaction didn’t go through'**
+  /// **'This transaction failed'**
   String get payment_details_failed;
 
   /// No description provided for @payment_details_whats_happening.
@@ -9962,7 +9962,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_action_reason_offramp_held.
   ///
   /// In en, this message translates to:
-  /// **'Your euros have been converted to Bitcoin, which is held safely in your Bringin account. The transfer to your wallet was never started — tap below to complete it.'**
+  /// **'Your euros have been converted to Bitcoin, which is held in your Bringin account. The transfer to your wallet was never started — tap below to complete it.'**
   String get home_action_reason_offramp_held;
 
   /// No description provided for @home_action_reason_needs_verification.
@@ -9974,7 +9974,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_action_reason_ln_failed.
   ///
   /// In en, this message translates to:
-  /// **'Your Lightning Network payment didn’t complete. Your Bitcoin is held safely. Share a fresh Lightning invoice or address.'**
+  /// **'Your Lightning network payment didn’t complete. Share a fresh Lightning invoice or address.'**
   String get home_action_reason_ln_failed;
 
   /// No description provided for @home_action_reason_euro_ready.
@@ -9986,13 +9986,13 @@ abstract class BringinTranslations {
   /// No description provided for @home_action_reason_withdraw_failed.
   ///
   /// In en, this message translates to:
-  /// **'Your automatic euro withdrawal didn’t complete. Your funds are safe. Tap below to retry.'**
+  /// **'Your automatic euro withdrawal didn’t complete. Tap below to retry.'**
   String get home_action_reason_withdraw_failed;
 
   /// No description provided for @home_action_reason_buy_failed.
   ///
   /// In en, this message translates to:
-  /// **'Your automatic Bitcoin purchase didn’t complete. Your funds are safe. Tap below to retry.'**
+  /// **'Your automatic Bitcoin purchase didn’t complete. Tap below to retry.'**
   String get home_action_reason_buy_failed;
 
   /// No description provided for @home_action_reason_below_minimum.
@@ -10136,7 +10136,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_flow_ln_failed_share_fresh.
   ///
   /// In en, this message translates to:
-  /// **'Your Lightning Network payment didn’t complete. Your Bitcoin is held safely. Please share a fresh Lightning invoice or a Lightning address.'**
+  /// **'Your Lightning network payment didn’t complete. Please share a fresh Lightning invoice or a Lightning address.'**
   String get home_flow_ln_failed_share_fresh;
 
   /// No description provided for @home_flow_send_onchain_instead.
@@ -11667,7 +11667,7 @@ abstract class BringinTranslations {
   /// Heading shown when the euro transfer failed.
   ///
   /// In en, this message translates to:
-  /// **'Transaction failed'**
+  /// **'Transfer failed'**
   String get send_euros_failure_title;
 
   /// Validation error when the amount is under the minimum. {amount} is a pre-formatted euro amount.

@@ -1899,7 +1899,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get payment_details_compliance_description =>
-      'Your transaction is under a routine compliance review by our payment partner. Your funds are safe and we’ll notify you as soon as the review clears.\n\nThere’s nothing you need to do. The compliance team will reach out directly if any information is needed from you.\n\nIf the transaction is still pending two days from now, please contact us at support@bringin.xyz.';
+      'Your transaction is under a routine compliance review by our payment partner. We’ll notify you as soon as the review clears.\n\nThere’s nothing you need to do. The compliance team will reach out directly if any information is needed from you.\n\nIf the transaction is still pending two days from now, please contact us at support@bringin.xyz.';
 
   @override
   String get payment_details_action_retry_transaction => 'Retry transaction';
@@ -2211,7 +2211,8 @@ class BringinTranslationsEn extends BringinTranslations {
   String get buy_confirm_status_finishing => 'Looking good. Finishing up.';
 
   @override
-  String get buy_confirm_status_on_the_way => 'Your Bitcoin is on its way.';
+  String get buy_confirm_status_on_the_way =>
+      'Your Bitcoin transfer is in progress.';
 
   @override
   String get buy_invoice_loader_generating => 'Generating your invoice.';
@@ -2997,11 +2998,11 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get exception_invalid_sca_login_code =>
-      'That code isn’t right. Try again.';
+      'That code is incorrect. Try again.';
 
   @override
   String get exception_invalid_totp_code =>
-      'That code isn’t right. Try the newest one shown in your app.';
+      'That code is incorrect. Try the newest one shown in your app.';
 
   @override
   String get exception_lightning_address_amount_out_of_range =>
@@ -3116,7 +3117,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get exception_sca_volume_limit =>
-      'You’ve reached your account’s transaction limit. Your funds are safe — contact support to review and increase your limit.';
+      'You’ve reached your account’s transaction limit. Contact support to review and increase your limit.';
 
   @override
   String get exception_send_blink_ln_payment_generic =>
@@ -3473,7 +3474,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get card_reveal_error_invalid_code =>
-      'That code didn’t work. Please try again.';
+      'That code is incorrect or has expired. Please try again.';
 
   @override
   String get card_reveal_label_number => 'Card number';
@@ -4468,7 +4469,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get sell_status_selling => 'Selling Bitcoin…';
 
   @override
-  String get sell_status_euros_on_way => 'Your euros are on their way…';
+  String get sell_status_euros_on_way => 'Your euro transfer is in progress…';
 
   @override
   String get sell_status_euros_sent => 'Euros sent';
@@ -4514,7 +4515,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get sell_qr_footer =>
-      'Scan QR or copy address to your source wallet to complete the transaction.';
+      'Scan QR or copy address to your source wallet to complete the sale.';
 
   @override
   String get sell_qr_scan_add_euros => 'Scan the QR or copy code to add euros.';
@@ -4929,7 +4930,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get buy_processing_success => 'Bitcoin purchased';
 
   @override
-  String get buy_processing_on_way => 'Your Bitcoin is on its way…';
+  String get buy_processing_on_way => 'Your Bitcoin transfer is in progress…';
 
   @override
   String get buy_processing_notify_30min =>
@@ -5072,7 +5073,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get buy_verify_two_steps =>
-      'This transaction requires two verification steps: one for the currency conversion and another for the Bitcoin withdrawal.';
+      'This purchase requires two verification steps: one for the currency conversion and another for the Bitcoin withdrawal.';
 
   @override
   String get buy_verify_withdrawal => 'Verify withdrawal';
@@ -5369,7 +5370,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get payment_details_why_received => 'Why you received this';
 
   @override
-  String get payment_details_failed => 'This transaction didn’t go through';
+  String get payment_details_failed => 'This transaction failed';
 
   @override
   String get payment_details_whats_happening => 'What’s happening';
@@ -5713,7 +5714,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_action_reason_offramp_held =>
-      'Your euros have been converted to Bitcoin, which is held safely in your Bringin account. The transfer to your wallet was never started — tap below to complete it.';
+      'Your euros have been converted to Bitcoin, which is held in your Bringin account. The transfer to your wallet was never started — tap below to complete it.';
 
   @override
   String get home_action_reason_needs_verification =>
@@ -5721,7 +5722,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_action_reason_ln_failed =>
-      'Your Lightning Network payment didn’t complete. Your Bitcoin is held safely. Share a fresh Lightning invoice or address.';
+      'Your Lightning network payment didn’t complete. Share a fresh Lightning invoice or address.';
 
   @override
   String get home_action_reason_euro_ready =>
@@ -5729,11 +5730,11 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_action_reason_withdraw_failed =>
-      'Your automatic euro withdrawal didn’t complete. Your funds are safe. Tap below to retry.';
+      'Your automatic euro withdrawal didn’t complete. Tap below to retry.';
 
   @override
   String get home_action_reason_buy_failed =>
-      'Your automatic Bitcoin purchase didn’t complete. Your funds are safe. Tap below to retry.';
+      'Your automatic Bitcoin purchase didn’t complete. Tap below to retry.';
 
   @override
   String get home_action_reason_below_minimum =>
@@ -5817,7 +5818,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_flow_ln_failed_share_fresh =>
-      'Your Lightning Network payment didn’t complete. Your Bitcoin is held safely. Please share a fresh Lightning invoice or a Lightning address.';
+      'Your Lightning network payment didn’t complete. Please share a fresh Lightning invoice or a Lightning address.';
 
   @override
   String get home_flow_send_onchain_instead => 'Send on-chain instead';
@@ -6687,7 +6688,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get send_euros_action_verify_and_send => 'Verify and send';
 
   @override
-  String get send_euros_failure_title => 'Transaction failed';
+  String get send_euros_failure_title => 'Transfer failed';
 
   @override
   String send_euros_error_min_amount(String amount) {
