@@ -12038,4 +12038,70 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get rating_card_feedback_hint => 'Schreib dein Feedback hier …';
+
+  @override
+  String get passkey_device_action_ios =>
+      'Face ID oder Touch ID auf diesem Handy nutzen';
+
+  @override
+  String get passkey_device_action_android =>
+      'Fingerabdruck auf diesem Handy nutzen';
+
+  @override
+  String get passkey_security_key_action => 'Sicherheitsschlüssel nutzen';
+
+  @override
+  String get passkey_security_key_hint =>
+      'Ein Hardware-Schlüssel wie ein YubiKey, per NFC oder USB.';
+
+  @override
+  String get passkey_setup_body_device_bound =>
+      'Dein Passkey bleibt auf diesem Handy oder auf deinem Sicherheitsschlüssel. Passkeys im iCloud-Schlüsselbund, im Google Passwortmanager oder in einem anderen Passwort-Manager können nicht genutzt werden.';
+
+  @override
+  String get passkey_setup_name_hint_device_bound =>
+      'Zum Beispiel: Mein iPhone, YubiKey';
+
+  @override
+  String get passkeys_intro_device_bound =>
+      'Melde dich an und gib Zahlungen frei – mit Face ID oder Fingerabdruck auf diesem Handy oder mit einem Sicherheitsschlüssel wie einem YubiKey. Du kannst bis zu 2 Passkeys haben.';
+
+  @override
+  String get passkey_device_prompt_enrol =>
+      'Dieses Handy als Bringin-Passkey hinzufügen';
+
+  @override
+  String get passkey_device_prompt_sign =>
+      'Mit deinem Bringin-Passkey bestätigen';
+
+  @override
+  String get passkey_device_prompt_cancel => 'Abbrechen';
+
+  @override
+  String get passkey_error_synced_refused =>
+      'Dieser Passkey ist in einem Passwort-Manager oder Cloud-Konto gespeichert und daher nicht an ein Gerät gebunden. Nutze einen Sicherheitsschlüssel (z. B. einen YubiKey) oder in der Bringin-App Face ID oder den Fingerabdruck deines Handys.';
+
+  @override
+  String get passkey_device_error_unverified =>
+      'Dieses Handy kann nicht als Passkey genutzt werden. Nutze SMS oder deine Authenticator-App.';
+
+  @override
+  String get passkey_device_error_no_biometrics =>
+      'Richte zuerst Face ID, Touch ID oder einen Fingerabdruck in den Einstellungen deines Handys ein.';
+
+  @override
+  String get passkey_device_error_generic =>
+      'Wir konnten dieses Handy nicht als Passkey hinzufügen. Bitte versuche es erneut.';
+
+  @override
+  String get passkey_badge_this_device => 'Dieses Gerät';
+
+  @override
+  String get passkey_badge_phone => 'Handy';
+
+  @override
+  String get passkey_badge_security_key => 'Sicherheitsschlüssel';
+
+  @override
+  String get passkey_badge_synced => 'Synchronisiert';
 }

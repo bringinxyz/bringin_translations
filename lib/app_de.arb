@@ -6694,5 +6694,77 @@
   "rating_card_thanks_title": "Danke für dein Feedback!",
   "rating_card_thanks_subtitle": "Es hilft uns, Bringin für dich besser zu machen.",
   "rating_card_feedback_label": "Erzähl uns gern mehr",
-  "rating_card_feedback_hint": "Schreib dein Feedback hier …"
+  "rating_card_feedback_hint": "Schreib dein Feedback hier …",
+  "passkey_device_action_ios": "Face ID oder Touch ID auf diesem Handy nutzen",
+  "@passkey_device_action_ios": {
+    "description": "Passkey setup: button that makes this iPhone a device-bound passkey."
+  },
+  "passkey_device_action_android": "Fingerabdruck auf diesem Handy nutzen",
+  "@passkey_device_action_android": {
+    "description": "Passkey setup: button that makes this Android phone a device-bound passkey."
+  },
+  "passkey_security_key_action": "Sicherheitsschlüssel nutzen",
+  "@passkey_security_key_action": {
+    "description": "Passkey setup: button that adds a hardware security key (YubiKey)."
+  },
+  "passkey_security_key_hint": "Ein Hardware-Schlüssel wie ein YubiKey, per NFC oder USB.",
+  "@passkey_security_key_hint": {
+    "description": "Passkey setup: helper line under the security key button."
+  },
+  "passkey_setup_body_device_bound": "Dein Passkey bleibt auf diesem Handy oder auf deinem Sicherheitsschlüssel. Passkeys im iCloud-Schlüsselbund, im Google Passwortmanager oder in einem anderen Passwort-Manager können nicht genutzt werden.",
+  "@passkey_setup_body_device_bound": {
+    "description": "Passkey setup body when only device-bound passkeys are accepted."
+  },
+  "passkey_setup_name_hint_device_bound": "Zum Beispiel: Mein iPhone, YubiKey",
+  "@passkey_setup_name_hint_device_bound": {
+    "description": "Passkey setup: name field helper when only device-bound passkeys are accepted."
+  },
+  "passkeys_intro_device_bound": "Melde dich an und gib Zahlungen frei – mit Face ID oder Fingerabdruck auf diesem Handy oder mit einem Sicherheitsschlüssel wie einem YubiKey. Du kannst bis zu 2 Passkeys haben.",
+  "@passkeys_intro_device_bound": {
+    "description": "Passkeys page intro when only device-bound passkeys are accepted."
+  },
+  "passkey_device_prompt_enrol": "Dieses Handy als Bringin-Passkey hinzufügen",
+  "@passkey_device_prompt_enrol": {
+    "description": "Face ID / fingerprint prompt text when the device passkey is created."
+  },
+  "passkey_device_prompt_sign": "Mit deinem Bringin-Passkey bestätigen",
+  "@passkey_device_prompt_sign": {
+    "description": "Face ID / fingerprint prompt text when the device passkey signs."
+  },
+  "passkey_device_prompt_cancel": "Abbrechen",
+  "@passkey_device_prompt_cancel": {
+    "description": "Cancel button of the Android fingerprint prompt for the device passkey."
+  },
+  "passkey_error_synced_refused": "Dieser Passkey ist in einem Passwort-Manager oder Cloud-Konto gespeichert und daher nicht an ein Gerät gebunden. Nutze einen Sicherheitsschlüssel (z. B. einen YubiKey) oder in der Bringin-App Face ID oder den Fingerabdruck deines Handys.",
+  "@passkey_error_synced_refused": {
+    "description": "Error when a synced passkey (iCloud Keychain, password manager) is refused."
+  },
+  "passkey_device_error_unverified": "Dieses Handy kann nicht als Passkey genutzt werden. Nutze SMS oder deine Authenticator-App.",
+  "@passkey_device_error_unverified": {
+    "description": "Error when the bank could not verify this phone as a passkey."
+  },
+  "passkey_device_error_no_biometrics": "Richte zuerst Face ID, Touch ID oder einen Fingerabdruck in den Einstellungen deines Handys ein.",
+  "@passkey_device_error_no_biometrics": {
+    "description": "Error when the phone has no biometrics enrolled for the device passkey."
+  },
+  "passkey_device_error_generic": "Wir konnten dieses Handy nicht als Passkey hinzufügen. Bitte versuche es erneut.",
+  "@passkey_device_error_generic": {
+    "description": "Generic error when adding the device passkey failed."
+  },
+  "passkey_badge_this_device": "Dieses Gerät",
+  "@passkey_badge_this_device": {
+    "description": "Passkeys list badge: the passkey is this phone."
+  },
+  "passkey_badge_phone": "Handy",
+  "@passkey_badge_phone": {
+    "description": "Passkeys list badge: the passkey is another phone."
+  },
+  "passkey_badge_security_key": "Sicherheitsschlüssel",
+  "@passkey_badge_security_key": {
+    "description": "Passkeys list badge: a device-bound passkey such as a YubiKey."
+  },
+  "passkey_badge_synced": "Synchronisiert",
+  "@passkey_badge_synced": {
+    "description": "Passkeys list badge: a passkey synced by a password manager or cloud account."
+  }
 }
