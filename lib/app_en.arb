@@ -6469,6 +6469,8 @@
   },
   "whats_new_security_title": "Security improvements",
   "whats_new_security_description": "More security for your account, plus small fixes across the app",
+  "whats_new_german_title": "Bringin now speaks German",
+  "whats_new_german_description": "If your phone is set to German, the app is now in German too. Plus small fixes across the app.",
   "passkeys_title": "Passkeys",
   "passkeys_intro": "Sign in and approve payments with Face ID, fingerprint or your device PIN. You can have up to 2 passkeys, for example one in iCloud Keychain and one in a password manager.",
   "passkeys_limit_note": "You have 2 passkeys, the most you can add. Remove one to add another.",

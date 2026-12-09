@@ -10127,6 +10127,13 @@ class BringinTranslationsEn extends BringinTranslations {
       'More security for your account, plus small fixes across the app';
 
   @override
+  String get whats_new_german_title => 'Bringin now speaks German';
+
+  @override
+  String get whats_new_german_description =>
+      'If your phone is set to German, the app is now in German too. Plus small fixes across the app.';
+
+  @override
   String get passkeys_title => 'Passkeys';
 
   @override

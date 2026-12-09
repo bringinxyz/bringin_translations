@@ -17303,6 +17303,18 @@ abstract class BringinTranslations {
   /// **'More security for your account, plus small fixes across the app'**
   String get whats_new_security_description;
 
+  /// No description provided for @whats_new_german_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Bringin now speaks German'**
+  String get whats_new_german_title;
+
+  /// No description provided for @whats_new_german_description.
+  ///
+  /// In en, this message translates to:
+  /// **'If your phone is set to German, the app is now in German too. Plus small fixes across the app.'**
+  String get whats_new_german_description;
+
   /// No description provided for @passkeys_title.
   ///
   /// In en, this message translates to:
