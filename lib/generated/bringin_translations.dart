@@ -19966,6 +19966,114 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Add your feedback here...'**
   String get rating_card_feedback_hint;
+
+  /// Passkey setup: button that makes this iPhone a device-bound passkey.
+  ///
+  /// In en, this message translates to:
+  /// **'Use Face ID or Touch ID on this phone'**
+  String get passkey_device_action_ios;
+
+  /// Passkey setup: button that makes this Android phone a device-bound passkey.
+  ///
+  /// In en, this message translates to:
+  /// **'Use fingerprint on this phone'**
+  String get passkey_device_action_android;
+
+  /// Passkey setup: button that adds a hardware security key (YubiKey).
+  ///
+  /// In en, this message translates to:
+  /// **'Use a security key'**
+  String get passkey_security_key_action;
+
+  /// Passkey setup: helper line under the security key button.
+  ///
+  /// In en, this message translates to:
+  /// **'A hardware key like a YubiKey, over NFC or USB.'**
+  String get passkey_security_key_hint;
+
+  /// Passkey setup body when only device-bound passkeys are accepted.
+  ///
+  /// In en, this message translates to:
+  /// **'Your passkey stays on this phone or on your security key. Passkeys saved in iCloud Keychain, Google Password Manager or another password manager can’t be used.'**
+  String get passkey_setup_body_device_bound;
+
+  /// Passkey setup: name field helper when only device-bound passkeys are accepted.
+  ///
+  /// In en, this message translates to:
+  /// **'For example: My iPhone, YubiKey'**
+  String get passkey_setup_name_hint_device_bound;
+
+  /// Passkeys page intro when only device-bound passkeys are accepted.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in and approve payments with Face ID or fingerprint on this phone, or with a security key like a YubiKey. You can have up to 2 passkeys.'**
+  String get passkeys_intro_device_bound;
+
+  /// Face ID / fingerprint prompt text when the device passkey is created.
+  ///
+  /// In en, this message translates to:
+  /// **'Add this phone as your Bringin passkey'**
+  String get passkey_device_prompt_enrol;
+
+  /// Face ID / fingerprint prompt text when the device passkey signs.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm with your Bringin passkey'**
+  String get passkey_device_prompt_sign;
+
+  /// Cancel button of the Android fingerprint prompt for the device passkey.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get passkey_device_prompt_cancel;
+
+  /// Error when a synced passkey (iCloud Keychain, password manager) is refused.
+  ///
+  /// In en, this message translates to:
+  /// **'This passkey is saved in a password manager or cloud account, so it isn’t tied to one device. Use a security key (like a YubiKey) or, in the Bringin app, your phone’s Face ID or fingerprint.'**
+  String get passkey_error_synced_refused;
+
+  /// Error when the bank could not verify this phone as a passkey.
+  ///
+  /// In en, this message translates to:
+  /// **'This phone can’t be used as a passkey. Use SMS or your authenticator app.'**
+  String get passkey_device_error_unverified;
+
+  /// Error when the phone has no biometrics enrolled for the device passkey.
+  ///
+  /// In en, this message translates to:
+  /// **'Set up Face ID, Touch ID or a fingerprint in your phone’s settings first.'**
+  String get passkey_device_error_no_biometrics;
+
+  /// Generic error when adding the device passkey failed.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t add this phone as a passkey. Please try again.'**
+  String get passkey_device_error_generic;
+
+  /// Passkeys list badge: the passkey is this phone.
+  ///
+  /// In en, this message translates to:
+  /// **'This device'**
+  String get passkey_badge_this_device;
+
+  /// Passkeys list badge: the passkey is another phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone'**
+  String get passkey_badge_phone;
+
+  /// Passkeys list badge: a device-bound passkey such as a YubiKey.
+  ///
+  /// In en, this message translates to:
+  /// **'Security key'**
+  String get passkey_badge_security_key;
+
+  /// Passkeys list badge: a passkey synced by a password manager or cloud account.
+  ///
+  /// In en, this message translates to:
+  /// **'Synced'**
+  String get passkey_badge_synced;
 }
 
 class _BringinTranslationsDelegate

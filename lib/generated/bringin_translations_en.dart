@@ -11754,4 +11754,68 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get rating_card_feedback_hint => 'Add your feedback here...';
+
+  @override
+  String get passkey_device_action_ios =>
+      'Use Face ID or Touch ID on this phone';
+
+  @override
+  String get passkey_device_action_android => 'Use fingerprint on this phone';
+
+  @override
+  String get passkey_security_key_action => 'Use a security key';
+
+  @override
+  String get passkey_security_key_hint =>
+      'A hardware key like a YubiKey, over NFC or USB.';
+
+  @override
+  String get passkey_setup_body_device_bound =>
+      'Your passkey stays on this phone or on your security key. Passkeys saved in iCloud Keychain, Google Password Manager or another password manager can’t be used.';
+
+  @override
+  String get passkey_setup_name_hint_device_bound =>
+      'For example: My iPhone, YubiKey';
+
+  @override
+  String get passkeys_intro_device_bound =>
+      'Sign in and approve payments with Face ID or fingerprint on this phone, or with a security key like a YubiKey. You can have up to 2 passkeys.';
+
+  @override
+  String get passkey_device_prompt_enrol =>
+      'Add this phone as your Bringin passkey';
+
+  @override
+  String get passkey_device_prompt_sign => 'Confirm with your Bringin passkey';
+
+  @override
+  String get passkey_device_prompt_cancel => 'Cancel';
+
+  @override
+  String get passkey_error_synced_refused =>
+      'This passkey is saved in a password manager or cloud account, so it isn’t tied to one device. Use a security key (like a YubiKey) or, in the Bringin app, your phone’s Face ID or fingerprint.';
+
+  @override
+  String get passkey_device_error_unverified =>
+      'This phone can’t be used as a passkey. Use SMS or your authenticator app.';
+
+  @override
+  String get passkey_device_error_no_biometrics =>
+      'Set up Face ID, Touch ID or a fingerprint in your phone’s settings first.';
+
+  @override
+  String get passkey_device_error_generic =>
+      'We couldn’t add this phone as a passkey. Please try again.';
+
+  @override
+  String get passkey_badge_this_device => 'This device';
+
+  @override
+  String get passkey_badge_phone => 'Phone';
+
+  @override
+  String get passkey_badge_security_key => 'Security key';
+
+  @override
+  String get passkey_badge_synced => 'Synced';
 }
