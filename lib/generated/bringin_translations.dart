@@ -63,7 +63,7 @@ import 'bringin_translations_en.dart';
 /// property.
 abstract class BringinTranslations {
   BringinTranslations(String locale)
-    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+      : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -86,16 +86,16 @@ abstract class BringinTranslations {
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
-        delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-      ];
+    delegate,
+    GlobalMaterialLocalizations.delegate,
+    GlobalCupertinoLocalizations.delegate,
+    GlobalWidgetsLocalizations.delegate,
+  ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
     Locale('en'),
-    Locale('de'),
+    Locale('de')
   ];
 
   /// No description provided for @amount_form_denomination.
@@ -313,8 +313,7 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Payment is below the limit ({minSats})'**
   String invoice_payment_validator_error_payment_below_invoice_limit(
-    String minSats,
-  );
+      String minSats);
 
   /// No description provided for @invoice_payment_validator_error_insufficient_local_balance.
   ///
@@ -10179,9 +10178,7 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'This invoice is for {invoiceSats} satoshis but we can only send {destinationSats} satoshis. Please use a smaller invoice.'**
   String home_flow_error_invoice_over_sendable(
-    int invoiceSats,
-    int destinationSats,
-  );
+      int invoiceSats, int destinationSats);
 
   /// No description provided for @home_flow_confirming_transfer.
   ///
@@ -15143,12 +15140,8 @@ abstract class BringinTranslations {
   ///
   /// In en, this message translates to:
   /// **'{kycAmount} when your friend passes KYC, {firstTxAmount} on their first transaction of {minAmount} or more, and {proAmount} when they subscribe to Pro.'**
-  String referral_rules_steps(
-    String kycAmount,
-    String firstTxAmount,
-    String minAmount,
-    String proAmount,
-  );
+  String referral_rules_steps(String kycAmount, String firstTxAmount,
+      String minAmount, String proAmount);
 
   /// Rules sheet point 2: how rewards are paid. Rewards are euro amounts (PC, 20 Nov 2026).
   ///
@@ -20147,6 +20140,194 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Synced'**
   String get passkey_badge_synced;
+
+  /// Signup, first required checkbox (ENG-1406). {terms} and {privacy} are the tappable link labels legal_link_terms_of_service and legal_link_privacy_policy.
+  ///
+  /// In en, this message translates to:
+  /// **'I accept Bringin\'s {terms} and {privacy}.'**
+  String signup_consent_bringin(String terms, String privacy);
+
+  /// Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.
+  ///
+  /// In en, this message translates to:
+  /// **'I accept the {terms}, {feeSchedule} and {cardTerms}.'**
+  String signup_consent_lsp_eu(
+      String terms, String feeSchedule, String cardTerms);
+
+  /// Signup, one short line under the LSP EU checkbox linking LSP EU's other documents (ENG-1406). Each placeholder is a link label: signup_link_kid, signup_link_restrictions, signup_link_privacy, signup_link_sid.
+  ///
+  /// In en, this message translates to:
+  /// **'LSP EU documents: {kid} · {restrictions} · {privacy} · {sid}'**
+  String signup_consent_lsp_eu_read(
+      String kid, String restrictions, String privacy, String sid);
+
+  /// Short link label on the signup LSP EU consent: LSP EU Fee Schedule.
+  ///
+  /// In en, this message translates to:
+  /// **'Fee Schedule'**
+  String get signup_link_fee_schedule;
+
+  /// Short link label on the signup LSP EU consent: Card Terms and Conditions (card issuer).
+  ///
+  /// In en, this message translates to:
+  /// **'Card Terms'**
+  String get signup_link_card_terms;
+
+  /// Short link label on the signup LSP EU consent: LSP EU Key Information Document.
+  ///
+  /// In en, this message translates to:
+  /// **'Key information'**
+  String get signup_link_kid;
+
+  /// Short link label on the signup LSP EU consent: LSP EU Restrictions and Limitations.
+  ///
+  /// In en, this message translates to:
+  /// **'Limits'**
+  String get signup_link_restrictions;
+
+  /// Short link label on the signup LSP EU consent: LSP EU Privacy Policy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy'**
+  String get signup_link_privacy;
+
+  /// Short link label on the signup LSP EU consent: LSP EU Statutory Information Sheet for residents of Hungary.
+  ///
+  /// In en, this message translates to:
+  /// **'Hungary info sheet'**
+  String get signup_link_sid;
+
+  /// Link label in signup_consent_bringin: Bringin's Terms of Service.
+  ///
+  /// In en, this message translates to:
+  /// **'Terms of Service'**
+  String get legal_link_terms_of_service;
+
+  /// Link label in signup_consent_bringin: Bringin's Privacy Policy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy Policy'**
+  String get legal_link_privacy_policy;
+
+  /// LSP EU (Lightspark Payments Europe) Terms of Service: link label at signup and row on the Legal screen.
+  ///
+  /// In en, this message translates to:
+  /// **'LSP EU Terms of Service'**
+  String get legal_link_lsp_eu_terms;
+
+  /// LSP EU Fee Schedule: link label at signup and row on the Legal screen.
+  ///
+  /// In en, this message translates to:
+  /// **'LSP EU Fee Schedule'**
+  String get legal_link_lsp_eu_fee_schedule;
+
+  /// Link label in signup_consent_lsp_eu_read.
+  ///
+  /// In en, this message translates to:
+  /// **'LSP EU Key Information Document'**
+  String get legal_link_lsp_eu_kid;
+
+  /// Link label in signup_consent_lsp_eu_read.
+  ///
+  /// In en, this message translates to:
+  /// **'LSP EU Restrictions and Limitations'**
+  String get legal_link_lsp_eu_restrictions;
+
+  /// LSP EU Privacy Policy: link label at signup and row on the Legal screen.
+  ///
+  /// In en, this message translates to:
+  /// **'LSP EU Privacy Policy'**
+  String get legal_link_lsp_eu_privacy;
+
+  /// Link label in signup_consent_lsp_eu_read (for residents of Hungary).
+  ///
+  /// In en, this message translates to:
+  /// **'LSP EU Statutory Information Sheet'**
+  String get legal_link_lsp_eu_sid;
+
+  /// Profile menu row and title of the Legal screen (ENG-1409).
+  ///
+  /// In en, this message translates to:
+  /// **'Legal'**
+  String get legal_title;
+
+  /// Legal screen: section header above Bringin's own documents.
+  ///
+  /// In en, this message translates to:
+  /// **'Bringin'**
+  String get legal_section_bringin;
+
+  /// Legal screen: section header above the LSP EU (Lightspark Payments Europe) documents.
+  ///
+  /// In en, this message translates to:
+  /// **'LSP EU'**
+  String get legal_section_lsp_eu;
+
+  /// Legal screen row.
+  ///
+  /// In en, this message translates to:
+  /// **'Bringin Terms of Service'**
+  String get legal_doc_bringin_terms;
+
+  /// Legal screen row.
+  ///
+  /// In en, this message translates to:
+  /// **'Bringin Privacy Policy'**
+  String get legal_doc_bringin_privacy;
+
+  /// Legal screen row: card terms and conditions.
+  ///
+  /// In en, this message translates to:
+  /// **'Card Terms and Conditions'**
+  String get legal_doc_card_terms;
+
+  /// Legal screen row.
+  ///
+  /// In en, this message translates to:
+  /// **'Key Information Document'**
+  String get legal_doc_kid;
+
+  /// Legal screen row.
+  ///
+  /// In en, this message translates to:
+  /// **'Statutory Information Sheet (Hungary)'**
+  String get legal_doc_sid_hungary;
+
+  /// Legal screen row.
+  ///
+  /// In en, this message translates to:
+  /// **'Restrictions and Limitations'**
+  String get legal_doc_restrictions;
+
+  /// Legal screen row: opens the LSP EU complaints form.
+  ///
+  /// In en, this message translates to:
+  /// **'Complaints form'**
+  String get legal_doc_complaints_form;
+
+  /// Legal screen row.
+  ///
+  /// In en, this message translates to:
+  /// **'Description of the Complaints Handling Procedure'**
+  String get legal_doc_complaints_procedure;
+
+  /// Legal screen row, hidden until the document is published.
+  ///
+  /// In en, this message translates to:
+  /// **'Supported Crypto-Assets'**
+  String get legal_doc_supported_crypto_assets;
+
+  /// Legal screen row, hidden until the document is published.
+  ///
+  /// In en, this message translates to:
+  /// **'Transaction Terms'**
+  String get legal_doc_transaction_terms;
+
+  /// Legal screen row, hidden until the document is published.
+  ///
+  /// In en, this message translates to:
+  /// **'Disclosure of Conflicts of Interest'**
+  String get legal_doc_conflicts_of_interest;
 }
 
 class _BringinTranslationsDelegate
@@ -20156,8 +20337,7 @@ class _BringinTranslationsDelegate
   @override
   Future<BringinTranslations> load(Locale locale) {
     return SynchronousFuture<BringinTranslations>(
-      lookupBringinTranslations(locale),
-    );
+        lookupBringinTranslations(locale));
   }
 
   @override
@@ -20178,9 +20358,8 @@ BringinTranslations lookupBringinTranslations(Locale locale) {
   }
 
   throw FlutterError(
-    'BringinTranslations.delegate failed to load unsupported locale "$locale". This is likely '
-    'an issue with the localizations generation tool. Please file an issue '
-    'on GitHub with a reproducible sample app and the gen-l10n configuration '
-    'that was used.',
-  );
+      'BringinTranslations.delegate failed to load unsupported locale "$locale". This is likely '
+      'an issue with the localizations generation tool. Please file an issue '
+      'on GitHub with a reproducible sample app and the gen-l10n configuration '
+      'that was used.');
 }

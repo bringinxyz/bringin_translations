@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'bringin_translations.dart';
 
 // ignore_for_file: type=lint
@@ -119,15 +118,13 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String invoice_payment_validator_error_payment_exceeded_limit(
-    String maxSats,
-  ) {
+      String maxSats) {
     return 'Die Zahlung überschreitet das Limit ($maxSats)';
   }
 
   @override
   String invoice_payment_validator_error_payment_below_invoice_limit(
-    String minSats,
-  ) {
+      String minSats) {
     return 'Die Zahlung liegt unter dem Limit ($minSats)';
   }
 
@@ -1456,7 +1453,8 @@ class BringinTranslationsDe extends BringinTranslations {
       locale: localeName,
       other:
           'Wir haben $count Transaktionen in deiner alten Wallet gefunden. Da du in ein neues Netzwerk wechselst, ist dieser Verlauf in der App nicht mehr verfügbar. Möchtest du eine Kopie speichern?',
-      one: 'Wir haben 1 Transaktion in deiner alten Wallet gefunden. Da du in ein neues Netzwerk wechselst, ist dieser Verlauf in der App nicht mehr verfügbar. Möchtest du eine Kopie speichern?',
+      one:
+          'Wir haben 1 Transaktion in deiner alten Wallet gefunden. Da du in ein neues Netzwerk wechselst, ist dieser Verlauf in der App nicht mehr verfügbar. Möchtest du eine Kopie speichern?',
     );
     return '$_temp0';
   }
@@ -1471,7 +1469,8 @@ class BringinTranslationsDe extends BringinTranslations {
       locale: localeName,
       other:
           'Deine Liquid-Wallet hatte $count Transaktionen. Da du zu Spark wechselst, kannst du sie in der App nicht mehr ansehen. Möchtest du eine Kopie speichern?',
-      one: 'Deine Liquid-Wallet hatte 1 Transaktion. Da du zu Spark wechselst, kannst du sie in der App nicht mehr ansehen. Möchtest du eine Kopie speichern?',
+      one:
+          'Deine Liquid-Wallet hatte 1 Transaktion. Da du zu Spark wechselst, kannst du sie in der App nicht mehr ansehen. Möchtest du eine Kopie speichern?',
     );
     return '$_temp0';
   }
@@ -5967,9 +5966,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String home_flow_error_invoice_over_sendable(
-    int invoiceSats,
-    int destinationSats,
-  ) {
+      int invoiceSats, int destinationSats) {
     return 'Diese Rechnung lautet über $invoiceSats Satoshis, wir können aber nur $destinationSats Satoshis senden. Bitte verwende eine kleinere Rechnung.';
   }
 
@@ -8988,12 +8985,8 @@ class BringinTranslationsDe extends BringinTranslations {
   String get referral_rules_title => 'So funktionieren Empfehlungsprämien';
 
   @override
-  String referral_rules_steps(
-    String kycAmount,
-    String firstTxAmount,
-    String minAmount,
-    String proAmount,
-  ) {
+  String referral_rules_steps(String kycAmount, String firstTxAmount,
+      String minAmount, String proAmount) {
     return '$kycAmount, wenn dein Freund die KYC-Prüfung besteht, $firstTxAmount bei seiner ersten Transaktion ab $minAmount und $proAmount, wenn er Pro abonniert.';
   }
 
@@ -12104,4 +12097,109 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get passkey_badge_synced => 'Synchronisiert';
+
+  @override
+  String signup_consent_bringin(String terms, String privacy) {
+    return 'Ich akzeptiere die $terms und die $privacy von Bringin.';
+  }
+
+  @override
+  String signup_consent_lsp_eu(
+      String terms, String feeSchedule, String cardTerms) {
+    return 'Ich akzeptiere die $terms, das $feeSchedule und die $cardTerms.';
+  }
+
+  @override
+  String signup_consent_lsp_eu_read(
+      String kid, String restrictions, String privacy, String sid) {
+    return 'Dokumente von LSP EU: $kid · $restrictions · $privacy · $sid';
+  }
+
+  @override
+  String get signup_link_fee_schedule => 'Gebührenverzeichnis';
+
+  @override
+  String get signup_link_card_terms => 'Kartenbedingungen';
+
+  @override
+  String get signup_link_kid => 'Basisinformationen';
+
+  @override
+  String get signup_link_restrictions => 'Limits';
+
+  @override
+  String get signup_link_privacy => 'Datenschutz';
+
+  @override
+  String get signup_link_sid => 'Infoblatt Ungarn';
+
+  @override
+  String get legal_link_terms_of_service => 'Nutzungsbedingungen';
+
+  @override
+  String get legal_link_privacy_policy => 'Datenschutzerklärung';
+
+  @override
+  String get legal_link_lsp_eu_terms => 'Nutzungsbedingungen von LSP EU';
+
+  @override
+  String get legal_link_lsp_eu_fee_schedule => 'Gebührenverzeichnis von LSP EU';
+
+  @override
+  String get legal_link_lsp_eu_kid => 'Basisinformationsblatt von LSP EU';
+
+  @override
+  String get legal_link_lsp_eu_restrictions =>
+      'Einschränkungen und Limits von LSP EU';
+
+  @override
+  String get legal_link_lsp_eu_privacy => 'Datenschutzerklärung von LSP EU';
+
+  @override
+  String get legal_link_lsp_eu_sid =>
+      'Gesetzliches Informationsblatt von LSP EU';
+
+  @override
+  String get legal_title => 'Rechtliches';
+
+  @override
+  String get legal_section_bringin => 'Bringin';
+
+  @override
+  String get legal_section_lsp_eu => 'LSP EU';
+
+  @override
+  String get legal_doc_bringin_terms => 'Nutzungsbedingungen von Bringin';
+
+  @override
+  String get legal_doc_bringin_privacy => 'Datenschutzerklärung von Bringin';
+
+  @override
+  String get legal_doc_card_terms => 'Kartenbedingungen';
+
+  @override
+  String get legal_doc_kid => 'Basisinformationsblatt';
+
+  @override
+  String get legal_doc_sid_hungary => 'Gesetzliches Informationsblatt (Ungarn)';
+
+  @override
+  String get legal_doc_restrictions => 'Einschränkungen und Limits';
+
+  @override
+  String get legal_doc_complaints_form => 'Beschwerdeformular';
+
+  @override
+  String get legal_doc_complaints_procedure =>
+      'Beschreibung des Beschwerdeverfahrens';
+
+  @override
+  String get legal_doc_supported_crypto_assets => 'Unterstützte Kryptowerte';
+
+  @override
+  String get legal_doc_transaction_terms => 'Transaktionsbedingungen';
+
+  @override
+  String get legal_doc_conflicts_of_interest =>
+      'Offenlegung von Interessenkonflikten';
 }
