@@ -8998,4 +8998,2760 @@ class BringinTranslationsEn extends BringinTranslations {
   @override
   String get referral_welcome_paid_body =>
       'Your first transaction fee is back. Fee-free, as promised.';
+
+  @override
+  String get exception_try_again_in_a_moment => 'Please try again in a moment.';
+
+  @override
+  String get exception_user_not_registered =>
+      'User not found. Please check your details or register for a new account.';
+
+  @override
+  String get exception_verify_email_generic =>
+      'Unable to verify the email at this time. Please try again later.';
+
+  @override
+  String get exception_passwordless_login_start_generic =>
+      'Unable to start the passwordless login process. Please try again later.';
+
+  @override
+  String get exception_passwordless_login_verify_generic =>
+      'Unable to verify the passwordless login process. Please try again later.';
+
+  @override
+  String get exception_sign_in_generic =>
+      'An error occurred during sign-in. Please try again later.';
+
+  @override
+  String get exception_sign_up_generic =>
+      'Unable to complete the sign-up process at this time. Please try again later.';
+
+  @override
+  String get exception_start_verification_generic =>
+      'Unable to start the verification process at this time. Please try again later.';
+
+  @override
+  String get exception_invalid_phone_number =>
+      'Please enter a valid phone number.';
+
+  @override
+  String get exception_start_kyc_generic =>
+      'Unable to start the KYC process at this time. Please try again later.';
+
+  @override
+  String get exception_get_user_details_generic =>
+      'Unable to retrieve user details. Please try again later.';
+
+  @override
+  String get exception_get_ln_address_details_generic =>
+      'Unable to retrieve LN address details. Please try again later.';
+
+  @override
+  String get exception_get_ln_address_balance_generic =>
+      'Unable to retrieve LN address balance. Please try again later.';
+
+  @override
+  String get exception_configure_ln_address_generic =>
+      'Unable to configure LN address. Please try again later.';
+
+  @override
+  String get exception_card_wallet_topup_generic =>
+      'Unable to top up your Bitcoin card. Please try again later.';
+
+  @override
+  String get exception_card_wallet_topup_below_minimum =>
+      'This amount is below the minimum top-up.';
+
+  @override
+  String get exception_card_wallet_send_onchain_generic =>
+      'Unable to start on-chain send. Please try again later.';
+
+  @override
+  String get exception_card_link_account_generic =>
+      'Couldn\'t update the linked account. Please try again.';
+
+  @override
+  String get exception_minimum_amount_generic =>
+      'Unable to fetch the minimum purchaseable amount. Please try again later.';
+
+  @override
+  String get exception_validate_invite_code_generic =>
+      'Unable to validate the invite code. Please check and try again later.';
+
+  @override
+  String get exception_get_default_pricing_generic =>
+      'Unable to fetch default pricing information. Please try again later.';
+
+  @override
+  String get exception_get_beneficiary_list_generic =>
+      'Unable to retrieve the beneficiary list at this time. Please try again later.';
+
+  @override
+  String get exception_add_beneficiary_generic =>
+      'Unable to add the beneficiary at this time. Please try again later.';
+
+  @override
+  String get exception_auto_swap_setup_generic =>
+      'Unable to enable auto-swap right now. Please try again later.';
+
+  @override
+  String get exception_beneficiary_trust_confirm_generic =>
+      'Unable to confirm trust for this beneficiary. Please try again later.';
+
+  @override
+  String get exception_initiate_fiat_withdraw_generic =>
+      'Unable to initiate fiat withdrawal at this time. Please try again later.';
+
+  @override
+  String get exception_resend_otp_generic =>
+      'Unable to resend OTP at this time. Please try again later.';
+
+  @override
+  String get exception_resend_email_generic =>
+      'Unable to resend email at this time. Please try again later.';
+
+  @override
+  String get exception_onramp_rate_generic =>
+      'Unable to retrieve on-ramp rate. Please try again later.';
+
+  @override
+  String get exception_get_whitelist_address_list_generic =>
+      'Unable to retrieve the whitelist address list at this time. Please try again later.';
+
+  @override
+  String get exception_whitelist_address_generic =>
+      'Unable to whitelist the address at this time. Please try again later.';
+
+  @override
+  String get exception_estimated_btc_fees_generic =>
+      'Unable to estimate Bitcoin transaction fees at this time. Please try again later.';
+
+  @override
+  String get exception_initiate_onramp_transfer =>
+      'Unable to initiate on-ramp transfer at this time. Please try again later.';
+
+  @override
+  String get exception_initiate_offramp_transfer =>
+      'Unable to initiate off-ramp transfer at this time. Please try again later.';
+
+  @override
+  String get exception_confirm_otp_generic =>
+      'Unable to confirm the OTP at this time. Please try again later.';
+
+  @override
+  String get exception_resend_otp =>
+      'Unable to resend the OTP at this time. Please try again later.';
+
+  @override
+  String get exception_activate_card_generic =>
+      'Unable to activate the card at this time. Please try again later.';
+
+  @override
+  String get exception_conference_card_activation =>
+      'Unable to activate the conference card at this time. Please try again later.';
+
+  @override
+  String get exception_replace_card_generic =>
+      'Unable to replace the card at this time. Please try again later.';
+
+  @override
+  String get exception_create_debit_card_generic =>
+      'Unable to create the debit card at this time. Please try again later.';
+
+  @override
+  String get exception_request_striga_consent_generic =>
+      'Unable to request Striga consent at this time. Please try again later.';
+
+  @override
+  String get exception_logout_generic =>
+      'Unable to log out at this time. Please try again later.';
+
+  @override
+  String get exception_blink_generic =>
+      'You are not authorized to perform this action. Please try again later.';
+
+  @override
+  String get exception_initiate_open_banking_generic =>
+      'Unable to initiate open banking at this time. Please try again later.';
+
+  @override
+  String get exception_validate_user_password_generic =>
+      'Unable to validate user password at this time. Please try again later.';
+
+  @override
+  String get exception_delete_user_account_generic =>
+      'Unable to delete user account at this time. Please try again later.';
+
+  @override
+  String get exception_accept_card_consent_generic =>
+      'Unable to accept card consent at this time. Please try again later.';
+
+  @override
+  String get exception_create_bringin_link_generic =>
+      'Unable to create connection. Please try again later.';
+
+  @override
+  String get exception_confirm_bringin_link_generic =>
+      'Unable to confirm connection. Please try again.';
+
+  @override
+  String get exception_cancel_standing_order_generic =>
+      'Unable to cancel connection. Please try again later.';
+
+  @override
+  String get exception_confirm_cancel_standing_order_generic =>
+      'Unable to confirm cancellation. Please try again.';
+
+  @override
+  String get exception_resume_bringin_link_transaction =>
+      'Unable to resume transaction. Please try again later.';
+
+  @override
+  String get exception_reserve_ln_address_generic =>
+      'Unable to reserve Lightning address. Please try again later.';
+
+  @override
+  String get exception_breez_relay_not_linked =>
+      'No Breez wallet linked yet. Link one first.';
+
+  @override
+  String get exception_claim_free_sats_generic => 'Unable to claim free sats.';
+
+  @override
+  String get exception_complete_signup =>
+      'Unable to complete sign up. Please try again.';
+
+  @override
+  String get exception_submit_limit_increase_generic =>
+      'Unable to submit your limit increase request. Please try again.';
+
+  @override
+  String get exception_get_limit_increase_generic =>
+      'Unable to check your limit increase status. Please try again.';
+
+  @override
+  String get exception_cancel_onramp_order =>
+      'Couldn\'t cancel the previous order.';
+
+  @override
+  String get exception_create_password_generic =>
+      'Unable to create your password. Please try again later.';
+
+  @override
+  String get exception_login_generic =>
+      'Unable to sign in. Please try again later.';
+
+  @override
+  String get exception_sca_ip_address =>
+      'We couldn\'t verify your connection. Please check your internet connection and try again.';
+
+  @override
+  String get exception_forgot_password_generic =>
+      'Unable to complete the password-reset flow. Please try again later.';
+
+  @override
+  String get exception_reset_password_generic =>
+      'Unable to change your password. Please try again later.';
+
+  @override
+  String get exception_forgot_password_limit_exceeded =>
+      'You\'ve hit the daily limit for password-reset attempts. Please try again later.';
+
+  @override
+  String get exception_current_password_incorrect =>
+      'Your current password is incorrect.';
+
+  @override
+  String get exception_totp_already_registered =>
+      'This account already has an authenticator registered. Confirm your identity to replace it.';
+
+  @override
+  String get exception_passkey_delete_challenge_expired =>
+      'This verification has expired. Please start removing your passkey again.';
+
+  @override
+  String get exception_passkey_delete_invalid_code =>
+      'That code isn\'t right. Please try again.';
+
+  @override
+  String get exception_passkey_delete_forbidden =>
+      'Only the account owner can remove the passkey.';
+
+  @override
+  String get exception_sca_resend_generic =>
+      'Couldn\'t send a new code. Try again.';
+
+  @override
+  String get exception_sca_reset_not_found =>
+      'That verification has expired. Please start again.';
+
+  @override
+  String get exception_sca_reset_already_in_progress =>
+      'A check is already in progress. Finish it where you started, or wait 30 minutes and try again.';
+
+  @override
+  String get exception_sca_reset_liveness_pending =>
+      'Still checking your identity. One moment.';
+
+  @override
+  String get exception_sca_reset_expired =>
+      'Your verification window closed before the change was confirmed. You can start again.';
+
+  @override
+  String get exception_sca_reset_rejected =>
+      'The identity check didn\'t pass, so your number hasn\'t changed. Contact support and we\'ll help.';
+
+  @override
+  String get exception_sca_reset_rate_limited =>
+      'You\'ve started this too many times today. Please try again tomorrow.';
+
+  @override
+  String get exception_sca_reset_mobile_required =>
+      'Enter your new phone number to continue.';
+
+  @override
+  String get exception_sca_reset_unavailable =>
+      'Changing your phone number isn\'t available at the moment. Contact support and we\'ll update it for you.';
+
+  @override
+  String get exception_sca_reset_prohibited_mobile =>
+      'Phone numbers from this region are not currently supported.';
+
+  @override
+  String get exception_passkey_already_removed =>
+      'Your passkey has already been removed.';
+
+  @override
+  String get exception_login_factor_not_usable =>
+      'That verification method is not available for your account.';
+
+  @override
+  String get exception_devices_need_fresh_login =>
+      'To manage your devices, log in again on this phone.';
+
+  @override
+  String get exception_devices_generic =>
+      'We couldn\'t load your devices. Please try again.';
+
+  @override
+  String get exception_totp_disable_expired =>
+      'This verification has expired. Please try turning off your authenticator again.';
+
+  @override
+  String get exception_totp_disable_forbidden =>
+      'Only the account owner can turn off the authenticator.';
+
+  @override
+  String get exception_totp_disable_generic =>
+      'We couldn\'t turn off your authenticator. Please try again.';
+
+  @override
+  String get exception_passkey_limit_reached =>
+      'You already have 2 passkeys. Remove one to add another.';
+
+  @override
+  String get exception_totp_enable_expired =>
+      'This verification has expired. Please try turning on your authenticator again.';
+
+  @override
+  String get exception_totp_enable_generic =>
+      'We couldn\'t confirm it\'s you. Please try turning on your authenticator again.';
+
+  @override
+  String get exception_card_wallet_swap_below_minimum =>
+      'This amount is below the minimum Striga accepts for a swap. Try a higher amount.';
+
+  @override
+  String exception_login_codes_paused_wait_minutes(int minutes) {
+    String _temp0 = intl.Intl.pluralLogic(
+      minutes,
+      locale: localeName,
+      other: 'about $minutes minutes',
+      one: 'about 1 minute',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String exception_login_codes_paused_wait_hours(int hours) {
+    return 'about $hours hours';
+  }
+
+  @override
+  String get exception_login_codes_paused_wrong_codes =>
+      'Too many wrong codes.';
+
+  @override
+  String get exception_login_codes_paused_too_many_requested =>
+      'Too many codes requested.';
+
+  @override
+  String get exception_login_codes_paused_try_later =>
+      'Please try again later.';
+
+  @override
+  String exception_login_codes_paused_try_in(String wait) {
+    return 'Try again in $wait.';
+  }
+
+  @override
+  String exception_login_codes_paused_message(String cause, String retry) {
+    return '$cause To keep your account safe, codes are paused for now. $retry';
+  }
+
+  @override
+  String get exception_login_codes_paused_passkey_hint =>
+      'You can still log in with your passkey.';
+
+  @override
+  String exception_account_closed(String email) {
+    return 'This account is closed. If you think this is a mistake, contact $email.';
+  }
+
+  @override
+  String get exception_device_check_failed =>
+      'We couldn\'t confirm this device. Check that your phone\'s date and time are set automatically, then try again.';
+
+  @override
+  String get exception_device_approval_wrong_code =>
+      'That code is not right. Please try again.';
+
+  @override
+  String exception_device_approval_wrong_code_attempts_left(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'That code is not right. $count attempts left.',
+      one: 'That code is not right. 1 attempt left.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get exception_device_approval_too_many_attempts =>
+      'Too many wrong codes. Please log in again to get a new code.';
+
+  @override
+  String get exception_device_approval_expired =>
+      'This code has expired. Please log in again to get a new code.';
+
+  @override
+  String get exception_login_session_too_many_attempts =>
+      'Too many incorrect attempts. Please sign in again.';
+
+  @override
+  String get exception_login_session_expired =>
+      'Your sign-in session expired. Please sign in again.';
+
+  @override
+  String address_input_error_max_length(int maxLength) {
+    return 'Address must be no more than $maxLength characters';
+  }
+
+  @override
+  String address_input_error_invalid_character(String character) {
+    return 'Character \"$character\" is not allowed in address fields';
+  }
+
+  @override
+  String get date_invalid => 'Invalid date';
+
+  @override
+  String sdk_error_invalid_uuid(String details) {
+    return 'Invalid UUID: $details';
+  }
+
+  @override
+  String sdk_error_storage(String details) {
+    return 'Storage error: $details';
+  }
+
+  @override
+  String sdk_error_max_deposit_claim_fee_exceeded(String fee) {
+    return 'Maximum deposit claim fee exceeded. Required: $fee sats';
+  }
+
+  @override
+  String sdk_error_missing_utxo(String tx, String vout) {
+    return 'Missing UTXO: $tx, $vout';
+  }
+
+  @override
+  String sdk_error_signer(String details) {
+    return 'Signer error: $details';
+  }
+
+  @override
+  String sdk_error_funding_utxo_conflict(String txid, String vout) {
+    return 'Funding UTXO conflict: $txid, $vout';
+  }
+
+  @override
+  String get external_browser_opening_link => 'Opening the link.';
+
+  @override
+  String get kyc_limits_tier2_deposit_label => 'Monthly deposit limit';
+
+  @override
+  String get kyc_limits_tier2_withdrawal_label => 'Monthly withdrawal limit';
+
+  @override
+  String get kyc_deadline_month_january => 'January';
+
+  @override
+  String get kyc_deadline_month_february => 'February';
+
+  @override
+  String get kyc_deadline_month_march => 'March';
+
+  @override
+  String get kyc_deadline_month_april => 'April';
+
+  @override
+  String get kyc_deadline_month_may => 'May';
+
+  @override
+  String get kyc_deadline_month_june => 'June';
+
+  @override
+  String get kyc_deadline_month_july => 'July';
+
+  @override
+  String get kyc_deadline_month_august => 'August';
+
+  @override
+  String get kyc_deadline_month_september => 'September';
+
+  @override
+  String get kyc_deadline_month_october => 'October';
+
+  @override
+  String get kyc_deadline_month_november => 'November';
+
+  @override
+  String get kyc_deadline_month_december => 'December';
+
+  @override
+  String kyc_deadline_day_month(int day, String month) {
+    return '$day $month';
+  }
+
+  @override
+  String ln_send_fee_error_balance_too_small(String fee) {
+    return 'Your balance is too small to cover the Lightning network fee of $fee sats.';
+  }
+
+  @override
+  String ln_send_fee_error_reduce_amount(String fee, String shortfall) {
+    return 'The Lightning network fee for this payment is $fee sats, which your balance does not cover. Reduce the amount by at least $shortfall sats and try again.';
+  }
+
+  @override
+  String wallet_sell_limit_destination_maximum(int amount) {
+    return 'This destination accepts at most €$amount per transaction. Lower the amount.';
+  }
+
+  @override
+  String get xpub_error_bip49_unsupported =>
+      'Keys starting with \"ypub\" aren\'t supported yet. Your wallet can usually give you one starting with \"zpub\" or \"xpub\" instead.';
+
+  @override
+  String get xpub_error_not_an_extended_key =>
+      'That doesn\'t look like a wallet key. Paste the account xpub or zpub from your wallet.';
+
+  @override
+  String get xpub_error_invalid =>
+      'This key isn\'t valid. Copy it again from your wallet — it may have been cut off.';
+
+  @override
+  String get xpub_error_wrong_network_mainnet =>
+      'That\'s a testnet key. Paste the key from your main wallet.';
+
+  @override
+  String get xpub_error_wrong_network_testnet =>
+      'That\'s a mainnet key. This build only accepts testnet keys.';
+
+  @override
+  String get tx_card_sentinel_card_transaction => 'Card transaction';
+
+  @override
+  String get tx_stage_awaiting_deposit => 'Waiting for your Bitcoin';
+
+  @override
+  String get tx_stage_awaiting_network_confirmation =>
+      'Waiting for network confirmation';
+
+  @override
+  String get tx_stage_awaiting_remaining_deposit =>
+      'Waiting for the rest of your Bitcoin';
+
+  @override
+  String get tx_stage_exchanging => 'Exchanging now';
+
+  @override
+  String get tx_stage_adjusting_rate => 'Adjusting for the rate change';
+
+  @override
+  String get tx_stage_getting_ready => 'Getting ready to send';
+
+  @override
+  String get tx_stage_confirm_send_bank => 'Confirm to send to your bank';
+
+  @override
+  String get tx_stage_bank_processing => 'Your bank is processing this';
+
+  @override
+  String get tx_stage_confirm_send_bitcoin => 'Confirm to send your Bitcoin';
+
+  @override
+  String get tx_stage_confirm_continue => 'Confirm to continue';
+
+  @override
+  String get tx_stage_need_more_info => 'We need more information';
+
+  @override
+  String get tx_status_started => 'Started';
+
+  @override
+  String get tx_status_partly_paid => 'Partly paid';
+
+  @override
+  String get tx_status_needs_approval => 'Needs your approval';
+
+  @override
+  String get tx_status_on_its_way => 'On its way';
+
+  @override
+  String get tx_status_cancelled => 'Cancelled';
+
+  @override
+  String get tx_status_expired => 'Expired';
+
+  @override
+  String get tx_status_on_hold => 'On hold';
+
+  @override
+  String get tx_status_declined => 'Declined';
+
+  @override
+  String get tx_status_in_progress => 'In progress';
+
+  @override
+  String get tx_failure_lightning_network =>
+      'The Lightning payment couldn\'t go through. Your funds weren\'t sent — you can try again.';
+
+  @override
+  String get tx_failure_swap =>
+      'We couldn\'t complete the exchange. Your funds are safe in your account.';
+
+  @override
+  String get tx_failure_sepa_transfer =>
+      'Your bank couldn\'t accept the transfer. Check your bank details and try again.';
+
+  @override
+  String get tx_failure_compliance_rejection =>
+      'We can\'t complete this transaction. Contact us at support@bringin.xyz and we\'ll help.';
+
+  @override
+  String get tx_failure_generic =>
+      'Something went wrong. Contact us at support@bringin.xyz and we\'ll help.';
+
+  @override
+  String get tx_push_funds_cashback =>
+      'Good news — you\'ve received cashback from us. The credited amount is now available in your account.';
+
+  @override
+  String get tx_push_funds_rewards =>
+      'Congratulations! You\'ve earned a reward from Bringin.';
+
+  @override
+  String get tx_push_funds_refund =>
+      'We\'ve finished processing your refund. The refunded amount is now in your account.';
+
+  @override
+  String get merchant_category_groceries => 'Groceries';
+
+  @override
+  String get merchant_category_butcher => 'Butcher';
+
+  @override
+  String get merchant_category_sweets => 'Sweets';
+
+  @override
+  String get merchant_category_dairy => 'Dairy';
+
+  @override
+  String get merchant_category_bakery => 'Bakery';
+
+  @override
+  String get merchant_category_food_shop => 'Food shop';
+
+  @override
+  String get merchant_category_wholesale_club => 'Wholesale club';
+
+  @override
+  String get merchant_category_discount_store => 'Discount store';
+
+  @override
+  String get merchant_category_department_store => 'Department store';
+
+  @override
+  String get merchant_category_duty_free => 'Duty free';
+
+  @override
+  String get merchant_category_restaurant => 'Restaurant';
+
+  @override
+  String get merchant_category_bar => 'Bar';
+
+  @override
+  String get merchant_category_fast_food => 'Fast food';
+
+  @override
+  String get merchant_category_off_licence => 'Off-licence';
+
+  @override
+  String get merchant_category_fuel => 'Fuel';
+
+  @override
+  String get merchant_category_car_dealer => 'Car dealer';
+
+  @override
+  String get merchant_category_car_parts => 'Car parts';
+
+  @override
+  String get merchant_category_car_service => 'Car service';
+
+  @override
+  String get merchant_category_parking => 'Parking';
+
+  @override
+  String get merchant_category_car_rental => 'Car rental';
+
+  @override
+  String get merchant_category_van_rental => 'Van rental';
+
+  @override
+  String get merchant_category_tolls => 'Tolls';
+
+  @override
+  String get merchant_category_public_transport => 'Public transport';
+
+  @override
+  String get merchant_category_train => 'Train';
+
+  @override
+  String get merchant_category_taxi => 'Taxi';
+
+  @override
+  String get merchant_category_coach => 'Coach';
+
+  @override
+  String get merchant_category_ferry_and_cruise => 'Ferry and cruise';
+
+  @override
+  String get merchant_category_boat_rental => 'Boat rental';
+
+  @override
+  String get merchant_category_airline => 'Airline';
+
+  @override
+  String get merchant_category_airport => 'Airport';
+
+  @override
+  String get merchant_category_travel_agent => 'Travel agent';
+
+  @override
+  String get merchant_category_transport => 'Transport';
+
+  @override
+  String get merchant_category_hotel => 'Hotel';
+
+  @override
+  String get merchant_category_clothing => 'Clothing';
+
+  @override
+  String get merchant_category_shoes => 'Shoes';
+
+  @override
+  String get merchant_category_electronics => 'Electronics';
+
+  @override
+  String get merchant_category_software => 'Software';
+
+  @override
+  String get merchant_category_music => 'Music';
+
+  @override
+  String get merchant_category_pharmacy => 'Pharmacy';
+
+  @override
+  String get merchant_category_sports_shop => 'Sports shop';
+
+  @override
+  String get merchant_category_books => 'Books';
+
+  @override
+  String get merchant_category_stationery => 'Stationery';
+
+  @override
+  String get merchant_category_toys_and_games => 'Toys and games';
+
+  @override
+  String get merchant_category_gifts => 'Gifts';
+
+  @override
+  String get merchant_category_cosmetics => 'Cosmetics';
+
+  @override
+  String get merchant_category_florist => 'Florist';
+
+  @override
+  String get merchant_category_pet_shop => 'Pet shop';
+
+  @override
+  String get merchant_category_shop => 'Shop';
+
+  @override
+  String get merchant_category_home_improvement => 'Home improvement';
+
+  @override
+  String get merchant_category_building_supplies => 'Building supplies';
+
+  @override
+  String get merchant_category_hardware => 'Hardware';
+
+  @override
+  String get merchant_category_garden_centre => 'Garden centre';
+
+  @override
+  String get merchant_category_furniture => 'Furniture';
+
+  @override
+  String get merchant_category_appliances => 'Appliances';
+
+  @override
+  String get merchant_category_mail_order => 'Mail order';
+
+  @override
+  String get merchant_category_digital_media => 'Digital media';
+
+  @override
+  String get merchant_category_games => 'Games';
+
+  @override
+  String get merchant_category_apps => 'Apps';
+
+  @override
+  String get merchant_category_digital_goods => 'Digital goods';
+
+  @override
+  String get merchant_category_phone_and_internet => 'Phone and internet';
+
+  @override
+  String get merchant_category_online_services => 'Online services';
+
+  @override
+  String get merchant_category_tv_and_streaming => 'TV and streaming';
+
+  @override
+  String get merchant_category_utilities => 'Utilities';
+
+  @override
+  String get merchant_category_insurance => 'Insurance';
+
+  @override
+  String get merchant_category_dry_cleaning => 'Dry cleaning';
+
+  @override
+  String get merchant_category_hairdresser => 'Hairdresser';
+
+  @override
+  String get merchant_category_spa => 'Spa';
+
+  @override
+  String get merchant_category_personal_services => 'Personal services';
+
+  @override
+  String get merchant_category_advertising => 'Advertising';
+
+  @override
+  String get merchant_category_it_services => 'IT services';
+
+  @override
+  String get merchant_category_professional_services => 'Professional services';
+
+  @override
+  String get merchant_category_cash_withdrawal => 'Cash withdrawal';
+
+  @override
+  String get merchant_category_financial_services => 'Financial services';
+
+  @override
+  String get merchant_category_prepaid_top_up => 'Prepaid top-up';
+
+  @override
+  String get merchant_category_doctor => 'Doctor';
+
+  @override
+  String get merchant_category_dentist => 'Dentist';
+
+  @override
+  String get merchant_category_optician => 'Optician';
+
+  @override
+  String get merchant_category_podiatrist => 'Podiatrist';
+
+  @override
+  String get merchant_category_hospital => 'Hospital';
+
+  @override
+  String get merchant_category_health_services => 'Health services';
+
+  @override
+  String get merchant_category_medical_lab => 'Medical lab';
+
+  @override
+  String get merchant_category_school => 'School';
+
+  @override
+  String get merchant_category_university => 'University';
+
+  @override
+  String get merchant_category_correspondence_school => 'Correspondence school';
+
+  @override
+  String get merchant_category_education => 'Education';
+
+  @override
+  String get merchant_category_childcare => 'Childcare';
+
+  @override
+  String get merchant_category_cinema => 'Cinema';
+
+  @override
+  String get merchant_category_film_rental => 'Film rental';
+
+  @override
+  String get merchant_category_dance => 'Dance';
+
+  @override
+  String get merchant_category_theatre_and_events => 'Theatre and events';
+
+  @override
+  String get merchant_category_live_music => 'Live music';
+
+  @override
+  String get merchant_category_snooker_and_pool => 'Snooker and pool';
+
+  @override
+  String get merchant_category_bowling => 'Bowling';
+
+  @override
+  String get merchant_category_sports_events => 'Sports events';
+
+  @override
+  String get merchant_category_tourist_attraction => 'Tourist attraction';
+
+  @override
+  String get merchant_category_golf => 'Golf';
+
+  @override
+  String get merchant_category_games_arcade => 'Games arcade';
+
+  @override
+  String get merchant_category_betting => 'Betting';
+
+  @override
+  String get merchant_category_amusement_park => 'Amusement park';
+
+  @override
+  String get merchant_category_members_club => 'Members club';
+
+  @override
+  String get merchant_category_aquarium_and_zoo => 'Aquarium and zoo';
+
+  @override
+  String get merchant_category_recreation => 'Recreation';
+
+  @override
+  String get merchant_category_charity => 'Charity';
+
+  @override
+  String get merchant_category_clubs_and_associations =>
+      'Clubs and associations';
+
+  @override
+  String get merchant_category_religious_organisation =>
+      'Religious organisation';
+
+  @override
+  String get merchant_category_court_fees => 'Court fees';
+
+  @override
+  String get merchant_category_fines => 'Fines';
+
+  @override
+  String get merchant_category_tax => 'Tax';
+
+  @override
+  String get merchant_category_government_services => 'Government services';
+
+  @override
+  String get merchant_category_post_office => 'Post office';
+
+  @override
+  String get merchant_card_used_bitcoin => 'Bitcoin card';
+
+  @override
+  String get merchant_card_used_euro => 'Euro card';
+
+  @override
+  String get btc_address_error_taproot_unsupported =>
+      'Taproot (P2TR) addresses aren\'t supported yet. Please use a different on-chain address.';
+
+  @override
+  String get input_error_parse_failed => 'Could not parse input.';
+
+  @override
+  String get input_error_unsupported_type => 'Unsupported input type';
+
+  @override
+  String get login_error_no_session_token => 'No session token returned.';
+
+  @override
+  String app_error_get_ip_address(String message) {
+    return 'Failed to get IP address. $message';
+  }
+
+  @override
+  String get api_error_invalid_response_format =>
+      'Invalid response format from server. Please try again.';
+
+  @override
+  String api_error_breez_link_read(String status) {
+    return 'Failed to read Breez link (status $status)';
+  }
+
+  @override
+  String get api_field_beneficiary_label => 'beneficiary label';
+
+  @override
+  String api_error_invalid_field(String field) {
+    return 'Invalid $field. Please check and try again.';
+  }
+
+  @override
+  String api_error_tr_declare_wallet(String code) {
+    return 'Failed to declare wallet (HTTP $code)';
+  }
+
+  @override
+  String api_error_tr_declare_invoice(String code) {
+    return 'Failed to declare invoice counterparty (HTTP $code)';
+  }
+
+  @override
+  String api_error_tr_load_actions(String code) {
+    return 'Failed to load travel-rule actions (HTTP $code)';
+  }
+
+  @override
+  String api_error_tr_counterparty_status(String code) {
+    return 'Failed to load counterparty status (HTTP $code)';
+  }
+
+  @override
+  String api_error_tr_search_exchanges(String code) {
+    return 'Failed to search exchanges (HTTP $code)';
+  }
+
+  @override
+  String api_error_tr_declare_exchange(String code) {
+    return 'Failed to declare exchange counterparty (HTTP $code)';
+  }
+
+  @override
+  String api_error_tr_vasp_originator(String code) {
+    return 'Failed to resolve VASP originator info (HTTP $code)';
+  }
+
+  @override
+  String api_error_tr_verify_ownership(String code) {
+    return 'Failed to verify wallet ownership (HTTP $code)';
+  }
+
+  @override
+  String api_error_tr_liveness_start(String code) {
+    return 'Failed to start liveness check (HTTP $code)';
+  }
+
+  @override
+  String get api_error_free_sats_suspicious =>
+      'Your free sats request looks suspicious. Please visit the Bringin booth.';
+
+  @override
+  String get login_2fa_error_factor_unavailable =>
+      'That verification method is not available for your account.';
+
+  @override
+  String get login_error_account_suspended =>
+      'Your account has been suspended. Please contact support to restore access.';
+
+  @override
+  String get login_error_account_locked =>
+      'Your account is temporarily locked. Please try again later.';
+
+  @override
+  String get api_error_passkey_rename =>
+      'We couldn\'t rename your passkey. Please try again.';
+
+  @override
+  String profile_error_open_support_chat(String error) {
+    return 'Failed to open support chat: $error';
+  }
+
+  @override
+  String profile_error_share_logs(String error) {
+    return 'Failed to share logs: $error';
+  }
+
+  @override
+  String get whats_new_security_title => 'Security improvements';
+
+  @override
+  String get whats_new_security_description =>
+      'More security for your account, plus small fixes across the app';
+
+  @override
+  String get passkeys_title => 'Passkeys';
+
+  @override
+  String get passkeys_intro =>
+      'Sign in and approve payments with Face ID, fingerprint or your device PIN. You can have up to 2 passkeys, for example one in iCloud Keychain and one in a password manager.';
+
+  @override
+  String get passkeys_limit_note =>
+      'You have 2 passkeys, the most you can add. Remove one to add another.';
+
+  @override
+  String get passkeys_empty_title => 'No passkeys yet';
+
+  @override
+  String get passkeys_empty_body =>
+      'Add one to sign in and approve payments without a code.';
+
+  @override
+  String get passkeys_action_add => 'Add a passkey';
+
+  @override
+  String get passkeys_action_rename => 'Rename';
+
+  @override
+  String get passkeys_action_remove => 'Remove';
+
+  @override
+  String get passkeys_renamed => 'Passkey renamed';
+
+  @override
+  String get passkeys_removed_one_left =>
+      'Passkey removed. Your other passkey still works.';
+
+  @override
+  String get passkeys_default_name => 'Passkey';
+
+  @override
+  String passkeys_added_on(String date) {
+    return 'Added $date';
+  }
+
+  @override
+  String get passkeys_last_used_today => 'Last used today';
+
+  @override
+  String get passkeys_last_used_yesterday => 'Last used yesterday';
+
+  @override
+  String passkeys_last_used_days_ago(int days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: 'Last used $days days ago',
+      one: 'Last used 1 day ago',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String passkeys_last_used_on(String date) {
+    return 'Last used $date';
+  }
+
+  @override
+  String passkeys_remove_named(String name) {
+    return 'Remove \"$name\"';
+  }
+
+  @override
+  String get passkey_turn_off_title => 'Turn off passkey';
+
+  @override
+  String get passkey_turn_off_body =>
+      'To remove your passkey, confirm with it one last time.';
+
+  @override
+  String get passkey_turn_off_body_named =>
+      'Confirm with this passkey one last time, or remove it with a quick identity check if you can\'t use it.';
+
+  @override
+  String get passkey_turn_off_option_use => 'Use my passkey';
+
+  @override
+  String get passkey_turn_off_option_use_subtitle =>
+      'Confirm with Face ID, fingerprint, your device PIN or the password manager where it\'s saved.';
+
+  @override
+  String get passkey_turn_off_option_cant_use => 'I can\'t use my passkey';
+
+  @override
+  String get passkey_turn_off_option_cant_use_subtitle =>
+      'Lost your device or passkey? Remove it with a quick identity check.';
+
+  @override
+  String get passkeys_rename_title => 'Rename passkey';
+
+  @override
+  String get passkeys_rename_field_label => 'Passkey name';
+
+  @override
+  String get sca_reset_title_in_progress => 'A check is already in progress';
+
+  @override
+  String get passkey_removal_in_progress_body =>
+      'Finish it where you started, or wait 30 minutes and try again.';
+
+  @override
+  String get passkey_removal_already_removed_title => 'Passkey already removed';
+
+  @override
+  String get passkey_removal_already_removed_body =>
+      'Your passkey has already been removed.';
+
+  @override
+  String get sca_reset_title_rejected => 'We couldn\'t verify you';
+
+  @override
+  String get passkey_removal_rejected_body =>
+      'The identity check didn\'t pass, so your passkey is still on your account. Contact support and we\'ll help.';
+
+  @override
+  String get sca_reset_title_expired => 'This took too long';
+
+  @override
+  String get passkey_removal_expired_body =>
+      'Your verification window closed before your passkey was removed. You can start again.';
+
+  @override
+  String get sca_reset_title_unavailable => 'Not available right now';
+
+  @override
+  String get passkey_removal_rate_limited_title => 'Try again tomorrow';
+
+  @override
+  String get passkey_removal_intro_title => 'Remove your passkey';
+
+  @override
+  String get passkey_removal_intro_body =>
+      'First, confirm it\'s you with a quick identity check. Then we\'ll remove your passkey from your account.';
+
+  @override
+  String get sca_reset_liveness_body =>
+      'Follow the steps to confirm it\'s you.';
+
+  @override
+  String get sca_reset_waiting_submitted =>
+      'Checking your identity — this can take a moment. This screen updates on its own.';
+
+  @override
+  String get sca_reset_waiting_unfinished =>
+      'You haven\'t finished the identity check yet. Pick up where you left off.';
+
+  @override
+  String get passkey_removal_removing =>
+      'You\'re verified. Removing your passkey…';
+
+  @override
+  String get passkey_removal_done_title => 'Passkey removed';
+
+  @override
+  String get passkey_removal_done_body_totp =>
+      'Your passkey no longer works for this account. You\'ll sign in and approve payments with your authenticator app. You can add a passkey again anytime in Login & security.';
+
+  @override
+  String get passkey_removal_done_body_sms =>
+      'Your passkey no longer works for this account. You\'ll sign in and approve payments with SMS. You can add a passkey again anytime in Login & security.';
+
+  @override
+  String get passkey_removal_action_start => 'Start identity check';
+
+  @override
+  String get sca_reset_action_continue => 'Continue identity check';
+
+  @override
+  String get passkey_removal_action_start_again => 'Start again';
+
+  @override
+  String get passkey_removal_header => 'Passkey';
+
+  @override
+  String get security_settings_password_title => 'Password';
+
+  @override
+  String get security_settings_password_subtitle =>
+      'Change the password you sign in with.';
+
+  @override
+  String get security_settings_section_sign_in_approval =>
+      'Sign-in & payment approval';
+
+  @override
+  String get security_settings_section_activity => 'Activity';
+
+  @override
+  String get security_settings_passkey_methods =>
+      'Face ID, fingerprint or device PIN';
+
+  @override
+  String get security_settings_activity_subtitle =>
+      'See recent sign-ins and security changes.';
+
+  @override
+  String get security_settings_passkeys_off => 'Off';
+
+  @override
+  String security_settings_passkeys_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count passkeys',
+      one: '1 passkey',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get security_settings_password_changed => 'Password changed.';
+
+  @override
+  String get security_settings_pin_title => 'PIN';
+
+  @override
+  String get security_settings_totp_turned_off => 'Authenticator turned off.';
+
+  @override
+  String get security_activity_signed_in => 'Signed in';
+
+  @override
+  String get security_activity_sign_in_failed => 'Sign-in attempt failed';
+
+  @override
+  String get security_activity_password_accepted => 'Password accepted';
+
+  @override
+  String get security_activity_wrong_password_entered =>
+      'Wrong password entered';
+
+  @override
+  String get security_activity_sign_in_code_sent => 'Sign-in code sent';
+
+  @override
+  String get security_activity_signed_out => 'Signed out';
+
+  @override
+  String get security_activity_passkey_sign_in_forgotten =>
+      'Passkey sign-in turned off on a device';
+
+  @override
+  String get security_activity_device_anomaly =>
+      'Signed-in device looks different';
+
+  @override
+  String get security_activity_device_anomaly_detail =>
+      'Its details changed since it signed in';
+
+  @override
+  String get security_activity_sign_in_codes_paused =>
+      'Sign-in codes paused for 1 hour';
+
+  @override
+  String get security_activity_too_many_wrong_codes => 'Too many wrong codes';
+
+  @override
+  String get security_activity_session_renewed => 'Session renewed';
+
+  @override
+  String get security_activity_session_refresh_failed =>
+      'Session couldn\'t be renewed';
+
+  @override
+  String get security_activity_verification_requested =>
+      'Verification requested';
+
+  @override
+  String get security_activity_verified => 'Verified it\'s you';
+
+  @override
+  String get security_activity_verification_failed => 'Verification failed';
+
+  @override
+  String get security_activity_verification_code_resent =>
+      'Verification code sent again';
+
+  @override
+  String get security_activity_passkey_add_started => 'Adding a passkey';
+
+  @override
+  String get security_activity_passkey_added => 'Passkey added';
+
+  @override
+  String get security_activity_passkey_add_failed =>
+      'Passkey couldn\'t be added';
+
+  @override
+  String get security_activity_passkey_renamed => 'Passkey renamed';
+
+  @override
+  String get security_activity_passkey_rename_failed =>
+      'Passkey couldn\'t be renamed';
+
+  @override
+  String get security_activity_passkey_removal_started => 'Removing a passkey';
+
+  @override
+  String get security_activity_passkey_removed => 'Passkey removed';
+
+  @override
+  String get security_activity_passkey_removal_failed =>
+      'Passkey couldn\'t be removed';
+
+  @override
+  String get security_activity_totp_setup_started => 'Setting up authenticator';
+
+  @override
+  String get security_activity_totp_turned_on => 'Authenticator turned on';
+
+  @override
+  String get security_activity_totp_setup_failed =>
+      'Authenticator couldn\'t be turned on';
+
+  @override
+  String get security_activity_totp_turned_off => 'Authenticator turned off';
+
+  @override
+  String get security_activity_totp_turn_off_failed =>
+      'Authenticator couldn\'t be turned off';
+
+  @override
+  String get security_activity_preferred_factor_changed =>
+      'Default verification method changed';
+
+  @override
+  String get security_activity_preferred_factor_change_failed =>
+      'Default verification method couldn\'t be changed';
+
+  @override
+  String get security_activity_identity_check_started =>
+      'Identity check started';
+
+  @override
+  String get security_activity_identity_check_completed =>
+      'Identity check completed';
+
+  @override
+  String get security_activity_identity_check_failed => 'Identity check failed';
+
+  @override
+  String get security_activity_password_created => 'Password created';
+
+  @override
+  String get security_activity_password_reset_requested =>
+      'Password reset requested';
+
+  @override
+  String get security_activity_password_changed => 'Password changed';
+
+  @override
+  String get security_activity_password_reset => 'Password reset';
+
+  @override
+  String get security_activity_password_change_failed =>
+      'Password couldn\'t be changed';
+
+  @override
+  String get security_activity_phone_verification_started =>
+      'Phone verification code sent';
+
+  @override
+  String get security_activity_phone_verified => 'Phone number verified';
+
+  @override
+  String get security_activity_phone_verification_failed =>
+      'Phone verification failed';
+
+  @override
+  String get security_activity_phone_number_changed => 'Phone number changed';
+
+  @override
+  String get security_activity_beneficiary_added => 'Bank account added';
+
+  @override
+  String get security_activity_beneficiary_updated => 'Bank account updated';
+
+  @override
+  String get security_activity_beneficiary_removed => 'Bank account removed';
+
+  @override
+  String get security_activity_beneficiary_change_failed =>
+      'Bank account couldn\'t be changed';
+
+  @override
+  String get security_activity_beneficiary_trusted => 'Bank account trusted';
+
+  @override
+  String get security_activity_beneficiary_trust_failed =>
+      'Bank account couldn\'t be trusted';
+
+  @override
+  String get security_activity_device_trusted => 'Device remembered';
+
+  @override
+  String get security_activity_device_removed => 'Device removed';
+
+  @override
+  String get security_activity_notification_device_registered =>
+      'Notifications turned on for a device';
+
+  @override
+  String get security_activity_notification_device_removed =>
+      'Notifications turned off for a device';
+
+  @override
+  String get security_activity_withdrawal_address_added =>
+      'Withdrawal address added';
+
+  @override
+  String get security_activity_withdrawal_address_removed =>
+      'Withdrawal address removed';
+
+  @override
+  String get security_activity_withdrawal_address_change_failed =>
+      'Withdrawal address couldn\'t be changed';
+
+  @override
+  String get security_activity_organization_entered =>
+      'Switched to business account';
+
+  @override
+  String get security_activity_organization_enter_failed =>
+      'Couldn\'t switch to business account';
+
+  @override
+  String get security_activity_api_key_created => 'API key created';
+
+  @override
+  String get security_activity_api_key_revoked => 'API key revoked';
+
+  @override
+  String get security_activity_api_key_change_failed =>
+      'API key couldn\'t be changed';
+
+  @override
+  String get security_activity_account_deleted => 'Account deleted';
+
+  @override
+  String get security_activity_account_deletion_failed =>
+      'Account couldn\'t be deleted';
+
+  @override
+  String get security_activity_security_change => 'Security change';
+
+  @override
+  String get security_activity_logged_out_a_device => 'Logged out a device';
+
+  @override
+  String get security_activity_logged_out_other_devices =>
+      'Logged out of other devices';
+
+  @override
+  String get security_activity_logged_out_all_devices =>
+      'Logged out on all devices';
+
+  @override
+  String get security_activity_other_devices_logged_out =>
+      'Other devices logged out';
+
+  @override
+  String get security_activity_reason_password_changed =>
+      'Because your password changed';
+
+  @override
+  String get security_activity_reason_factor_changed =>
+      'Because your sign-in methods changed';
+
+  @override
+  String get security_activity_reason_sign_out_others => 'You logged them out';
+
+  @override
+  String get security_activity_reason_admin => 'By Bringin support';
+
+  @override
+  String get security_activity_reason_account_closed =>
+      'Because the account was closed';
+
+  @override
+  String get security_activity_removed_outside_app => 'removed outside the app';
+
+  @override
+  String get security_activity_removed_with_identity_check =>
+      'with identity check';
+
+  @override
+  String get security_activity_removed_with_passkey => 'confirmed with passkey';
+
+  @override
+  String get security_activity_factor_passkey => 'passkey';
+
+  @override
+  String get security_activity_factor_sms => 'SMS code';
+
+  @override
+  String get security_activity_factor_totp => 'authenticator app';
+
+  @override
+  String get security_activity_factor_identity_check => 'identity check';
+
+  @override
+  String get security_activity_factor_password => 'password';
+
+  @override
+  String get security_activity_factor_email_code => 'email code';
+
+  @override
+  String get security_activity_wrong_password => 'Wrong password';
+
+  @override
+  String get security_activity_wrong_code => 'Wrong code';
+
+  @override
+  String get security_activity_passkey_not_accepted => 'Passkey not accepted';
+
+  @override
+  String get security_activity_purpose_passkey_add => 'to add a passkey';
+
+  @override
+  String get security_activity_purpose_session_restore =>
+      'to keep you signed in';
+
+  @override
+  String get security_activity_purpose_kyc_approved => 'to set up your account';
+
+  @override
+  String get security_activity_purpose_transaction_export =>
+      'to export transactions';
+
+  @override
+  String get security_activity_today => 'Today';
+
+  @override
+  String get security_activity_yesterday => 'Yesterday';
+
+  @override
+  String security_activity_quoted_name(String name) {
+    return '\"$name\"';
+  }
+
+  @override
+  String security_activity_phone_now(String phone) {
+    return 'Now $phone';
+  }
+
+  @override
+  String security_activity_logged_out_device(String device) {
+    return 'Logged out $device';
+  }
+
+  @override
+  String security_activity_with_factor(String method) {
+    return 'With $method';
+  }
+
+  @override
+  String security_activity_confirmed_with(String method) {
+    return 'Confirmed with $method';
+  }
+
+  @override
+  String security_activity_not_accepted_by(String provider) {
+    return 'Not accepted by $provider';
+  }
+
+  @override
+  String get security_activity_title => 'Security activity';
+
+  @override
+  String get security_activity_empty_title => 'No security activity yet';
+
+  @override
+  String get security_activity_empty_body =>
+      'Sign-ins and changes to how you sign in and approve payments will show up here.';
+
+  @override
+  String get security_activity_load_error =>
+      'We couldn\'t load your security activity. Please try again.';
+
+  @override
+  String get change_password_title => 'Change password';
+
+  @override
+  String get change_password_message =>
+      'Enter your current password, then choose a new one. We\'ll log you out on your other devices.';
+
+  @override
+  String get change_password_current_label => 'Current password';
+
+  @override
+  String get change_password_current_hint => 'Enter your current password';
+
+  @override
+  String get change_password_current_empty => 'Enter your current password.';
+
+  @override
+  String get change_password_submit => 'Change password';
+
+  @override
+  String get security_lock_hard_locked =>
+      'Too many incorrect attempts. Reset your PIN to continue.';
+
+  @override
+  String security_lock_cooldown(String time) {
+    return 'Too many attempts. Try again in $time';
+  }
+
+  @override
+  String get security_change_pin_hard_locked =>
+      'Too many incorrect attempts. Reset your PIN instead.';
+
+  @override
+  String security_change_pin_cooldown_seconds(int seconds) {
+    String _temp0 = intl.Intl.pluralLogic(
+      seconds,
+      locale: localeName,
+      other: 'Too many attempts. Try again in $seconds seconds.',
+      one: 'Too many attempts. Try again in 1 second.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String security_change_pin_cooldown_minutes(int minutes) {
+    String _temp0 = intl.Intl.pluralLogic(
+      minutes,
+      locale: localeName,
+      other: 'Too many attempts. Try again in $minutes minutes.',
+      one: 'Too many attempts. Try again in 1 minute.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get sca_reset_title_too_many_attempts => 'Too many attempts';
+
+  @override
+  String get phone_change_enter_number_body =>
+      'You\'re verified. Enter the new number you\'d like to use — we\'ll use it for signing in and for security checks from now on.';
+
+  @override
+  String get phone_change_done_title => 'Phone number updated';
+
+  @override
+  String phone_change_done_body(String phone) {
+    return '$phone is now on your account. We\'ll use it for signing in and for security checks.';
+  }
+
+  @override
+  String get phone_change_confirm_number => 'Confirm new number';
+
+  @override
+  String get phone_change_start_over => 'Start over';
+
+  @override
+  String get phone_change_region_unsupported =>
+      'Phone numbers from this region are not currently supported.';
+
+  @override
+  String get sca_passkey_not_on_device_removal =>
+      'The passkey for this account isn\'t available on this device. If you no longer have it, you can remove it with an identity check.';
+
+  @override
+  String get cashback_withdraw_title =>
+      'How much Bitcoin do you want to withdraw?';
+
+  @override
+  String get cashback_withdraw_balance_label => 'Balance';
+
+  @override
+  String get cashback_withdraw_action_next => 'NEXT';
+
+  @override
+  String get cashback_withdraw_error_invalid_amount => 'Invalid BTC amount';
+
+  @override
+  String get cashback_withdraw_error_not_positive =>
+      'Amount must be greater than 0';
+
+  @override
+  String get cashback_withdraw_error_minimum => 'Minimum amount is 100 sats';
+
+  @override
+  String get backup_cloud_divider_or => 'OR';
+
+  @override
+  String get nearby_self_label => 'You';
+
+  @override
+  String get passkey_setup_name_label => 'Passkey name';
+
+  @override
+  String get passkey_setup_name_hint =>
+      'For example: iCloud Keychain, Google Password Manager, 1Password';
+
+  @override
+  String get passkey_setup_error_already_added =>
+      'You already have a passkey saved there. Choose a different place to save this one, like a password manager.';
+
+  @override
+  String get passkey_setup_step_up_title => 'Verify it\'s you to add a passkey';
+
+  @override
+  String get totp_step_up_on_title => 'Turn on authenticator app';
+
+  @override
+  String get totp_step_up_on_subtitle =>
+      'Confirm it\'s you with your passkey to continue.';
+
+  @override
+  String get totp_step_up_off_title => 'Turn off authenticator app';
+
+  @override
+  String get totp_step_up_off_subtitle =>
+      'Confirm it\'s you with your passkey to turn it off.';
+
+  @override
+  String get totp_reset_blocked_in_progress_title =>
+      'A check is already in progress';
+
+  @override
+  String get totp_reset_blocked_finished_title =>
+      'This reset is already finished';
+
+  @override
+  String get totp_reset_blocked_finished_body =>
+      'Turn the authenticator on again from Login & security.';
+
+  @override
+  String get totp_reset_blocked_not_verified_title => 'We couldn\'t verify you';
+
+  @override
+  String get totp_reset_blocked_expired_title => 'This took too long';
+
+  @override
+  String get totp_reset_blocked_unavailable_title => 'Not available right now';
+
+  @override
+  String get totp_reset_blocked_rate_limited_title => 'Too many attempts';
+
+  @override
+  String get totp_reset_intro_body =>
+      'First, confirm it\'s you with a quick identity check. Then you\'ll scan a QR code with your authenticator app.';
+
+  @override
+  String get totp_reset_liveness_body =>
+      'Follow the steps to confirm it\'s you.';
+
+  @override
+  String get totp_reset_waiting_checking =>
+      'Checking your identity — this can take a moment. This screen updates on its own.';
+
+  @override
+  String get totp_reset_waiting_unfinished =>
+      'You haven\'t finished the identity check yet. Pick up where you left off.';
+
+  @override
+  String get totp_reset_verified_preparing =>
+      'You\'re verified. Preparing your new authenticator…';
+
+  @override
+  String get totp_reset_action_start_check => 'Start identity check';
+
+  @override
+  String get totp_reset_action_continue_check => 'Continue identity check';
+
+  @override
+  String get totp_reset_action_start_over => 'Start over';
+
+  @override
+  String get blink_buy_invoice_default_description => 'Top Up - Buy Bitcoin';
+
+  @override
+  String get blink_send_paste_invoice_description =>
+      'Paste your Lightning invoice below';
+
+  @override
+  String get blink_send_fee_calculating => 'Fee: calculating...';
+
+  @override
+  String get blink_send_fee_unavailable => 'Fee: Cannot fetch';
+
+  @override
+  String blink_send_fee_sats(String fee) {
+    return 'Fee: $fee sats';
+  }
+
+  @override
+  String get blink_send_error_not_enough_balance =>
+      'Not enough balance available';
+
+  @override
+  String get blink_settings_help => 'Help';
+
+  @override
+  String get blink_settings_privacy_policies => 'Privacy Policies';
+
+  @override
+  String get blink_settings_terms => 'Terms and Conditions';
+
+  @override
+  String get blink_settings_join_community => 'Join Bringin Community';
+
+  @override
+  String get blink_settings_disconnecting => 'Disconnecting your wallet.';
+
+  @override
+  String get blink_payment_no_description => 'No description';
+
+  @override
+  String blink_payment_fee_sat(String fee) {
+    return 'Fee: $fee SAT';
+  }
+
+  @override
+  String get blink_payments_empty =>
+      'Bringin <> Blink is ready to receive funds.';
+
+  @override
+  String get input_handler_error_parse => 'Failed to parse input.';
+
+  @override
+  String get input_handler_loader_message => 'This won\'t take long.';
+
+  @override
+  String get wallet_connectivity_offline => 'Bringin Wallet is offline';
+
+  @override
+  String get onchain_status_review_body =>
+      'Your deposit has been flagged for routine compliance review. Our team will review it within 1-2 business days (reviews may take longer on weekends). You\'ll receive an email once approved.';
+
+  @override
+  String get onchain_status_review_note =>
+      'This is a standard security check that happens occasionally based on compliance protocols in place. No action is needed from you.';
+
+  @override
+  String get onchain_received_body_converting =>
+      'We\'ve received your Bitcoin! The transfer is being confirmed on the blockchain. You\'ll be notified once it\'s converted to Euros — ready to spend.';
+
+  @override
+  String get passkey_error_user_verification_skipped =>
+      'Your password manager approved this without Face ID. Lock it and try again, or use SMS.';
+
+  @override
+  String get recaptcha_error_verify => 'Error verifying. Please try again.';
+
+  @override
+  String get xpub_error_wallet_exhausted =>
+      'This wallet has reached its automatic address limit. Paste a new address or a different account key to keep buying.';
+
+  @override
+  String get nearby_user_default_name => 'Bringin user';
+
+  @override
+  String get sca_login_title => 'Verify to continue';
+
+  @override
+  String get sca_login_action_verifying => 'Verifying…';
+
+  @override
+  String get sca_login_title_face_id => 'Verify with Face ID';
+
+  @override
+  String get sca_login_title_touch_id => 'Verify with Touch ID';
+
+  @override
+  String get sca_login_title_passkey => 'Verify with your passkey';
+
+  @override
+  String get sca_login_title_totp => 'Enter your authenticator code';
+
+  @override
+  String get sca_login_title_sms => 'Enter the SMS code';
+
+  @override
+  String get sca_login_passkey_failed =>
+      'Couldn\'t verify with passkey. Try again or use another method.';
+
+  @override
+  String get sca_login_passkey_confirm_signin =>
+      'Confirm on your device to finish signing in.';
+
+  @override
+  String get sca_login_passkey_confirm_continue =>
+      'Confirm on your device to continue.';
+
+  @override
+  String get sca_login_totp_subtitle =>
+      'Open your authenticator app and enter the current 6-digit code for Bringin.';
+
+  @override
+  String get sca_login_sms_subtitle_no_number =>
+      'We\'ve sent a 6-digit code to the phone number on file.';
+
+  @override
+  String sca_login_sms_subtitle(String mobileNumber) {
+    return 'We\'ve sent a 6-digit code to your mobile number $mobileNumber.';
+  }
+
+  @override
+  String get sca_login_otp_label => 'Enter code';
+
+  @override
+  String otp_input_resend_countdown(int seconds) {
+    return 'Resend in $seconds seconds';
+  }
+
+  @override
+  String get sca_login_no_passkey_toast =>
+      'Passkey not available on this device — using SMS instead.';
+
+  @override
+  String sca_login_attempts_left(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count attempts left.',
+      one: '1 attempt left.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get sca_login_error_resend => 'Couldn\'t resend the code.';
+
+  @override
+  String get sca_login_action_use_another_method => 'Use another method';
+
+  @override
+  String get sca_login_action_cant_access_number =>
+      'Can\'t access this number?';
+
+  @override
+  String get sca_login_action_logout => 'Log out';
+
+  @override
+  String get sca_factor_picker_passkey_subtitle =>
+      'Device Biometrics. Faster and phishing-resistant';
+
+  @override
+  String get sca_factor_picker_totp_subtitle =>
+      'Google Authenticator, Microsoft Authenticator etc.';
+
+  @override
+  String get sca_factor_picker_sms_subtitle => 'Send a code to your phone.';
+
+  @override
+  String get sca_factor_picker_title => 'Two factor authentication';
+
+  @override
+  String get sca_factor_picker_body =>
+      'You\'ll use this method when signing in or approving sensitive actions.';
+
+  @override
+  String get nwc_amount_action_creating => 'Creating...';
+
+  @override
+  String get nwc_amount_error_invalid_number => 'Please enter a valid number';
+
+  @override
+  String nwc_amount_error_min(String amount) {
+    return 'Amount must be at least $amount sats';
+  }
+
+  @override
+  String nwc_amount_error_max(String amount) {
+    return 'Amount cannot exceed $amount sats';
+  }
+
+  @override
+  String get nwc_amount_error_invalid_entered => 'Invalid amount entered';
+
+  @override
+  String nwc_payment_error_validating(String error) {
+    return 'Error validating payment: $error';
+  }
+
+  @override
+  String nwc_payment_error_insufficient(String required, String available) {
+    return 'Insufficient funds. Required: $required sats, Available: $available sats';
+  }
+
+  @override
+  String get nwc_payment_error_min => 'Amount must be at least 1 sat';
+
+  @override
+  String get nwc_payment_error_title => 'Payment Error';
+
+  @override
+  String get nwc_payment_label_invoice_amount => 'Invoice Amount';
+
+  @override
+  String get nwc_payment_action_confirm => 'CONFIRM PAYMENT';
+
+  @override
+  String nwc_connect_error_failed(String error) {
+    return 'Failed to establish connection: $error';
+  }
+
+  @override
+  String nwc_exchange_modal_title(String action) {
+    return 'How would you like to $action?';
+  }
+
+  @override
+  String get nwc_exchange_modal_buy_subtitle =>
+      'Do you want to buy Bitcoin to this wallet?';
+
+  @override
+  String get nwc_exchange_modal_sell_subtitle =>
+      'Do you want to sell Bitcoin from this wallet?';
+
+  @override
+  String get nwc_connect_action_connect => 'Connect';
+
+  @override
+  String get nwc_url_error_empty => 'URL cannot be empty';
+
+  @override
+  String get nwc_url_error_format => 'Invalid URL format';
+
+  @override
+  String get nwc_url_error_query_missing => 'Query parameters are missing';
+
+  @override
+  String get nwc_url_error_relay_missing => 'Relay URL is missing';
+
+  @override
+  String get nwc_url_error_secret_missing => 'Secret is missing';
+
+  @override
+  String get nwc_url_nwc_enter_prefix => 'Enter your ';
+
+  @override
+  String get nwc_url_nwc_connection_string => 'NWC connection string ';
+
+  @override
+  String get nwc_url_nwc_enter_suffix => 'below :';
+
+  @override
+  String get nwc_url_ln_step1_prefix => '1. Add a new ';
+
+  @override
+  String get nwc_url_ln_step1_from => 'from ';
+
+  @override
+  String get nwc_url_ln_step1_suffix => 'and copy the connection string.';
+
+  @override
+  String get nwc_url_ln_step2 => '2. Paste the connection string below :';
+
+  @override
+  String get nwc_url_primal_step1_prefix => '1. Go to ';
+
+  @override
+  String get nwc_url_primal_step1_suffix => 'in your Primal mobile app.';
+
+  @override
+  String get nwc_url_primal_step2_prefix => '2. In the ';
+
+  @override
+  String get nwc_url_primal_step2_click => 'section, click on ';
+
+  @override
+  String get nwc_url_primal_step2_suffix => 'and copy the connection string.';
+
+  @override
+  String get nwc_url_primal_step3 => '3. Paste the connection string below :';
+
+  @override
+  String get nwc_settings_help => 'Help';
+
+  @override
+  String get nwc_settings_wallet_info => 'Wallet Information';
+
+  @override
+  String get nwc_settings_privacy => 'Privacy Policies';
+
+  @override
+  String get nwc_settings_terms => 'Terms and Conditions';
+
+  @override
+  String get nwc_settings_community => 'Join Bringin Community';
+
+  @override
+  String get nwc_settings_disconnecting => 'Disconnecting your wallet.';
+
+  @override
+  String get nwc_payments_title => 'Previous Transactions';
+
+  @override
+  String get nwc_payment_item_no_description => 'No description';
+
+  @override
+  String get nwc_payments_empty => 'Bringin <> NWC is ready to receive funds.';
+
+  @override
+  String get card_add_ln_limit_loading =>
+      'Loading current Lightning deposit limit.';
+
+  @override
+  String get card_add_ln_limit_failed =>
+      'We couldn\'t load the current Lightning deposit limit.';
+
+  @override
+  String get card_add_ln_invoice_failed =>
+      'We couldn\'t create the invoice. Please try again.';
+
+  @override
+  String get card_create_burner_title => 'Burner card';
+
+  @override
+  String get card_create_burner_body =>
+      'Would you like this to be a one time use card?';
+
+  @override
+  String get card_tx_label_to_card_balance => 'To Card balance';
+
+  @override
+  String get buy_wallet_badge_new => 'New';
+
+  @override
+  String get buy_address_action_paste => 'PASTE';
+
+  @override
+  String get buy_address_action_scan => 'SCAN';
+
+  @override
+  String get buy_address_action_next => 'NEXT';
+
+  @override
+  String error_prefixed(String error) {
+    return 'Error: $error';
+  }
+
+  @override
+  String buy_whitelisted_error_fetch(String error) {
+    return 'Failed to fetch address details: $error';
+  }
+
+  @override
+  String get buy_sca_action_topup => 'Verify and top up';
+
+  @override
+  String buy_topup_status_reason(String status) {
+    return 'Top-up $status';
+  }
+
+  @override
+  String get buy_divider_or => 'OR';
+
+  @override
+  String buy_amount_error_try_higher(String amount) {
+    return 'Try a higher amount than $amount';
+  }
+
+  @override
+  String buy_amount_error_after_fees_too_low(String amount) {
+    return 'Amount after fees is too low. Try a higher amount than $amount';
+  }
+
+  @override
+  String buy_amount_error_minimum(String amount) {
+    return 'The minimum amount for this transaction is $amount';
+  }
+
+  @override
+  String get buy_topup_error_failed => 'Top-up failed. Try again.';
+
+  @override
+  String get app_update_patch_title => 'New update available';
+
+  @override
+  String get app_update_patch_body_android =>
+      'Tap Update to install it. Bringin will restart in a moment.';
+
+  @override
+  String get app_update_patch_body_ios =>
+      'Bringin will close to install it. Just open it again to finish.';
+
+  @override
+  String get app_update_action_update_close => 'Update and close';
+
+  @override
+  String get app_update_required_title => 'Update required';
+
+  @override
+  String get app_update_required_body =>
+      'This version of Bringin is no longer supported. Update to the latest version to keep using the app.';
+
+  @override
+  String get app_update_whats_new_title => 'What\'s new';
+
+  @override
+  String get disconnect_wallet_dialog_title => 'Disconnect Wallet';
+
+  @override
+  String get disconnect_wallet_dialog_body =>
+      'Are you sure you want to disconnect this wallet from Bringin?';
+
+  @override
+  String get use_all_funds_balance_label => 'Balance';
+
+  @override
+  String get use_all_funds_net_amount_label => 'Net amount';
+
+  @override
+  String get action_card_note_prefix => 'Note: ';
+
+  @override
+  String get country_picker_search_hint => 'Search country';
+
+  @override
+  String get shareable_payment_url_copied => 'URL copied to clipboard';
+
+  @override
+  String home_flow_we_will_send_sats(String sats) {
+    return 'We will send: $sats satoshis';
+  }
+
+  @override
+  String home_flow_withdrawable_amount_sats(String sats) {
+    return 'Withdrawable amount: $sats satoshis';
+  }
+
+  @override
+  String get home_deeplink_loader_opening => 'Opening…';
+
+  @override
+  String get home_deeplink_action_not_pending =>
+      'This action is no longer waiting on you.';
+
+  @override
+  String get home_deeplink_tx_not_found => 'Couldn’t find that transaction.';
+
+  @override
+  String get tx_label_to_card_balance => 'To Card balance';
+
+  @override
+  String get home_action_needed_refresh_failed =>
+      'Couldn’t refresh — pull down to retry.';
+
+  @override
+  String home_action_needed_item_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count items',
+      one: '1 item',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get home_action_needed_dac_description =>
+      'Keeps your account in good standing — about two minutes';
+
+  @override
+  String get home_action_needed_dac_start => 'Start now';
+
+  @override
+  String get home_action_needed_tfr_verification_needed =>
+      'Verification needed';
+
+  @override
+  String get home_action_needed_all_done => 'Everything is up to date.';
+
+  @override
+  String receive_error_track_payment(String error) {
+    return 'Failed to track payment: $error';
+  }
+
+  @override
+  String sell_amount_error_reference_too_short(int min) {
+    return 'Reference must be at least $min characters.';
+  }
+
+  @override
+  String sell_amount_error_reference_too_long(int max) {
+    return 'Reference must be $max characters or less.';
+  }
+
+  @override
+  String sell_amount_error_minimum_eur(String amount) {
+    return 'Minimum amount is $amount';
+  }
+
+  @override
+  String get sell_amount_error_below_link_minimum =>
+      'Amount is below the minimum this address accepts';
+
+  @override
+  String sell_amount_error_insufficient_funds_btc(String amount) {
+    return 'Insufficient funds. Available: ₿$amount';
+  }
+
+  @override
+  String sell_amount_fee_discount(String percent) {
+    return 'Discount ($percent%)';
+  }
+
+  @override
+  String get sell_error_transaction_canceled => 'Transaction canceled';
+
+  @override
+  String sell_exchange_rate_btc_value(String rate) {
+    return '₿1 at $rate';
+  }
+
+  @override
+  String sell_qr_limits_description(String min, String max) {
+    return 'Minimum €$min. Maximum €$max per transaction. Manage limits in your profile. We charge 1% fee on the transaction.';
+  }
+
+  @override
+  String get fund_btc_ln_limit_loading =>
+      'Loading current Lightning deposit limit.';
+
+  @override
+  String get fund_btc_ln_limit_error =>
+      'We couldn\'t load the current Lightning deposit limit.';
+
+  @override
+  String get qr_pay_with_title => 'Pay with';
+
+  @override
+  String qr_pay_enter_amount_range(String min, String max) {
+    return 'Enter amount ($min – $max sats)';
+  }
+
+  @override
+  String get qr_pay_login_required =>
+      'Please login to your Bringin account to use scan & pay';
+
+  @override
+  String get qr_pay_option_lightning_wallet => 'Bitcoin Lightning Wallet';
+
+  @override
+  String get bootstrap_error_title => 'Initialization Error';
+
+  @override
+  String get bootstrap_error_exit_app => 'Exit App';
+
+  @override
+  String get bootstrap_error_details => 'Error Details';
+
+  @override
+  String get bootstrap_error_stack_trace => 'Stack Trace';
+
+  @override
+  String get bootstrap_error_exit_confirm =>
+      'Are you sure you want to exit the app?';
+
+  @override
+  String get bootstrap_error_exit => 'Exit';
+
+  @override
+  String get login_error_log_in_again => 'Please log in again to continue.';
+
+  @override
+  String tr_error_first_name_min_chars(int count) {
+    return 'First name must be at least $count characters';
+  }
+
+  @override
+  String tr_error_last_name_min_chars(int count) {
+    return 'Last name must be at least $count characters';
+  }
+
+  @override
+  String tr_error_legal_name_min_chars(int count) {
+    return 'Legal name must be at least $count characters';
+  }
+
+  @override
+  String tr_error_lei_length(int count) {
+    return 'LEI must be exactly $count characters';
+  }
+
+  @override
+  String tr_error_address_min_chars(int count) {
+    return 'Address must be at least $count characters';
+  }
+
+  @override
+  String tr_third_party_for_vasp(String vaspName) {
+    return 'For $vaspName';
+  }
+
+  @override
+  String tr_exchange_who_sent(String vaspName) {
+    return 'Who sent this from $vaspName?';
+  }
+
+  @override
+  String tr_manual_step_label(int step) {
+    return 'STEP $step';
+  }
+
+  @override
+  String get tr_poo_error_trezor_no_key =>
+      'Trezor didn\'t return a wallet key. Please try again.';
+
+  @override
+  String get tr_poo_error_address_not_in_trezor =>
+      'This address isn\'t part of the connected Trezor account. Try another method below.';
+
+  @override
+  String get tr_poo_error_trezor_suite_missing =>
+      'Trezor Suite isn\'t installed. Please install it from your app store and try again.';
+
+  @override
+  String get tr_poo_error_trezor_read =>
+      'Couldn\'t read your Trezor wallet. Please try again.';
+
+  @override
+  String get tr_poo_error_trezor_check =>
+      'Couldn\'t check this address with your Trezor. Please try again.';
+
+  @override
+  String get tr_poo_badge_new => 'New';
+
+  @override
+  String get buy_order_confirm_prompt =>
+      'Do you want to confirm the following details? ';
+
+  @override
+  String get buy_order_label_transaction_fee => 'Transaction Fee';
+
+  @override
+  String get buy_order_label_processing_fee => 'Processing Fee';
+
+  @override
+  String get buy_order_label_network_fee => 'Network Fee';
+
+  @override
+  String buy_order_label_discount(String percentage) {
+    return 'Discount - Transaction Fee ($percentage%)';
+  }
+
+  @override
+  String buy_order_for_sats(String sats) {
+    return ' for $sats SAT';
+  }
+
+  @override
+  String get buy_order_action_confirm_payment => 'CONFIRM PAYMENT';
+
+  @override
+  String get buy_order_fetching => 'Fetching...';
+
+  @override
+  String get buy_order_error_status_failed => 'Transaction status failed!';
+
+  @override
+  String get buy_order_status_finishing => 'Looking good! Finishing up.';
+
+  @override
+  String get buy_order_status_on_the_way =>
+      'Your Bitcoin is on its way. Hang tight!';
+
+  @override
+  String get buy_order_success_purchase_complete => 'Purchase Complete!';
+
+  @override
+  String get buy_sca_title_buy_bitcoin => 'Verify to buy Bitcoin';
+
+  @override
+  String get buy_sca_subtitle_passkey =>
+      'Verify it\'s you with your face or fingerprint.';
+
+  @override
+  String get buy_sca_subtitle_sms =>
+      'Enter the SMS code sent to the phone number on file.';
+
+  @override
+  String get buy_sca_action_verify_send_money => 'Verify and send money';
+
+  @override
+  String get buy_ln_error_invalid_invoice => 'Invalid lightning invoice';
+
+  @override
+  String get buy_ln_error_zero_sat_invoice =>
+      'We don\'t support zero-sat invoices';
+
+  @override
+  String get buy_ln_invoice_headline =>
+      'Please enter your lightning invoice or address';
+
+  @override
+  String get buy_ln_field_invoice_or_address => 'Invoice or address';
+
+  @override
+  String get buy_ln_action_next => 'NEXT';
+
+  @override
+  String get buy_ln_wallet_choose_title => 'Choose Your Wallet';
+
+  @override
+  String get buy_ln_wallet_section_connected => 'Connected Wallets';
+
+  @override
+  String get buy_ln_wallet_section_external => 'External Wallet';
+
+  @override
+  String get buy_ln_wallet_section_available => 'Available Options';
+
+  @override
+  String get buy_ln_wallet_spending_title => 'Bitcoin Spending Wallet';
+
+  @override
+  String buy_ln_wallet_balance_sats(String sats) {
+    return 'Balance: $sats sats';
+  }
+
+  @override
+  String buy_ln_wallet_name(String name) {
+    return '$name Wallet';
+  }
+
+  @override
+  String get buy_ln_wallet_other_title => 'Other Wallet';
+
+  @override
+  String get buy_ln_wallet_other_subtitle => 'Buy to any wallet you control';
+
+  @override
+  String get buy_onchain_error_unsupported_input_type =>
+      'Unsupported input type';
+
+  @override
+  String get buy_onchain_error_invalid_address => 'Invalid Bitcoin Address';
+
+  @override
+  String get buy_onchain_address_headline => 'Enter Bitcoin address:';
+
+  @override
+  String get buy_onchain_error_address_required => 'Address is required';
+
+  @override
+  String buy_onchain_error_label_min_chars(int count) {
+    return 'Label must be at least $count characters';
+  }
+
+  @override
+  String buy_onchain_error_label_max_chars(int count) {
+    return 'Label cannot exceed $count characters';
+  }
+
+  @override
+  String get buy_onchain_saving_address => 'Saving your Bitcoin address.';
+
+  @override
+  String get buy_onchain_high_fee_title => 'High Fee Alert';
+
+  @override
+  String buy_onchain_high_fee_body(String fee) {
+    return 'Network fee is € $fee, is more than usual.';
+  }
+
+  @override
+  String get buy_onchain_high_fee_question => 'Are you sure want to proceed?';
+
+  @override
+  String get buy_onchain_high_fee_confirm => 'I am 100% sure';
+
+  @override
+  String get buy_onchain_choose_address_default =>
+      'Choose an address you would like to buy Bitcoin on';
+
+  @override
+  String buy_onchain_choose_address(String action) {
+    return 'Choose an address you would like to $action';
+  }
+
+  @override
+  String get buy_onchain_add_new_address => 'Add new address';
+
+  @override
+  String buy_onchain_error_fetch_addresses(String error) {
+    return 'Failed to fetch address details: $error';
+  }
+
+  @override
+  String get beneficiary_field_nickname_hint_eg => 'eg; Home, Office';
+
+  @override
+  String get beneficiary_field_bic_label_long => 'Bank Identification Code';
+
+  @override
+  String get beneficiary_note_iban_own_name =>
+      'The beneficiary IBAN account should be in your name. If you are trying to withdraw to an IBAN account that is not in your name, the transfer could fail.';
+
+  @override
+  String get beneficiary_action_submit => 'SUBMIT';
+
+  @override
+  String get blink_error_connection_cancelled =>
+      'You cancelled the connection!';
+
+  @override
+  String get tx_badge_need_action => 'Need action';
+
+  @override
+  String get card_hero_action_freeze => 'Freeze';
+
+  @override
+  String get card_hero_action_unfreeze => 'Unfreeze';
+
+  @override
+  String get date_field_error_empty => 'Please select a date';
+
+  @override
+  String get rating_card_thanks_title => 'Thanks for your feedback!';
+
+  @override
+  String get rating_card_thanks_subtitle =>
+      'It helps us improve your experience.';
+
+  @override
+  String get rating_card_feedback_label => 'Could you tell us more';
+
+  @override
+  String get rating_card_feedback_hint => 'Add your feedback here...';
 }
