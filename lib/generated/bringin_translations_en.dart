@@ -11764,4 +11764,108 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get rating_card_feedback_hint => 'Add your feedback here...';
+
+  @override
+  String signup_consent_bringin(String terms, String privacy) {
+    return 'I accept Bringin\'s $terms and $privacy.';
+  }
+
+  @override
+  String signup_consent_lsp_eu(
+      String terms, String feeSchedule, String cardTerms) {
+    return 'I accept the $terms, $feeSchedule and $cardTerms.';
+  }
+
+  @override
+  String signup_consent_lsp_eu_read(
+      String kid, String restrictions, String privacy, String sid) {
+    return 'LSP EU documents: $kid · $restrictions · $privacy · $sid';
+  }
+
+  @override
+  String get signup_link_fee_schedule => 'Fee Schedule';
+
+  @override
+  String get signup_link_card_terms => 'Card Terms';
+
+  @override
+  String get signup_link_kid => 'Key information';
+
+  @override
+  String get signup_link_restrictions => 'Limits';
+
+  @override
+  String get signup_link_privacy => 'Privacy';
+
+  @override
+  String get signup_link_sid => 'Hungary info sheet';
+
+  @override
+  String get legal_link_terms_of_service => 'Terms of Service';
+
+  @override
+  String get legal_link_privacy_policy => 'Privacy Policy';
+
+  @override
+  String get legal_link_lsp_eu_terms => 'LSP EU Terms of Service';
+
+  @override
+  String get legal_link_lsp_eu_fee_schedule => 'LSP EU Fee Schedule';
+
+  @override
+  String get legal_link_lsp_eu_kid => 'LSP EU Key Information Document';
+
+  @override
+  String get legal_link_lsp_eu_restrictions =>
+      'LSP EU Restrictions and Limitations';
+
+  @override
+  String get legal_link_lsp_eu_privacy => 'LSP EU Privacy Policy';
+
+  @override
+  String get legal_link_lsp_eu_sid => 'LSP EU Statutory Information Sheet';
+
+  @override
+  String get legal_title => 'Legal';
+
+  @override
+  String get legal_section_bringin => 'Bringin';
+
+  @override
+  String get legal_section_lsp_eu => 'LSP EU';
+
+  @override
+  String get legal_doc_bringin_terms => 'Bringin Terms of Service';
+
+  @override
+  String get legal_doc_bringin_privacy => 'Bringin Privacy Policy';
+
+  @override
+  String get legal_doc_card_terms => 'Card Terms and Conditions';
+
+  @override
+  String get legal_doc_kid => 'Key Information Document';
+
+  @override
+  String get legal_doc_sid_hungary => 'Statutory Information Sheet (Hungary)';
+
+  @override
+  String get legal_doc_restrictions => 'Restrictions and Limitations';
+
+  @override
+  String get legal_doc_complaints_form => 'Complaints form';
+
+  @override
+  String get legal_doc_complaints_procedure =>
+      'Description of the Complaints Handling Procedure';
+
+  @override
+  String get legal_doc_supported_crypto_assets => 'Supported Crypto-Assets';
+
+  @override
+  String get legal_doc_transaction_terms => 'Transaction Terms';
+
+  @override
+  String get legal_doc_conflicts_of_interest =>
+      'Disclosure of Conflicts of Interest';
 }
