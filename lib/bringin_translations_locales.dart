@@ -4,6 +4,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'generated/bringin_translations.dart';
+import 'generated/bringin_translations_de.dart';
 import 'generated/bringin_translations_en.dart';
 
 /// Adding a locale means editing this file in three places, all marked with
@@ -28,6 +29,7 @@ Iterable<LocalizationsDelegate<dynamic>> localizationsDelegates() {
 Iterable<Locale> supportedLocales() {
   return [
     const Locale("en", ""),
+    const Locale("de", ""),
     // ADD LOCALE HERE (2/3)
   ];
 }
@@ -49,6 +51,8 @@ Locale getSystemLocale() {
 BringinTranslations getSystemAppLocalizations() {
   switch (getSystemLocale().languageCode) {
     // ADD LOCALE HERE (3/3)
+    case "de":
+      return BringinTranslationsDe();
     case "en":
     default:
       return BringinTranslationsEn();

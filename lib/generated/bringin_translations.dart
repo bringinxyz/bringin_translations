@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
+import 'bringin_translations_de.dart';
 import 'bringin_translations_en.dart';
 
 // ignore_for_file: type=lint
@@ -92,7 +93,10 @@ abstract class BringinTranslations {
   ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[Locale('en')];
+  static const List<Locale> supportedLocales = <Locale>[
+    Locale('en'),
+    Locale('de')
+  ];
 
   /// No description provided for @amount_form_denomination.
   ///
@@ -15458,7 +15462,7 @@ class _BringinTranslationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['en'].contains(locale.languageCode);
+      <String>['de', 'en'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_BringinTranslationsDelegate old) => false;
@@ -15467,6 +15471,8 @@ class _BringinTranslationsDelegate
 BringinTranslations lookupBringinTranslations(Locale locale) {
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
+    case 'de':
+      return BringinTranslationsDe();
     case 'en':
       return BringinTranslationsEn();
   }
