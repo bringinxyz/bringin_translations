@@ -7348,5 +7348,119 @@
   "rating_card_thanks_title": "Thanks for your feedback!",
   "rating_card_thanks_subtitle": "It helps us improve your experience.",
   "rating_card_feedback_label": "Could you tell us more",
-  "rating_card_feedback_hint": "Add your feedback here..."
+  "rating_card_feedback_hint": "Add your feedback here...",
+  "signup_consent_bringin": "I accept Bringin's {terms} and {privacy}.",
+  "@signup_consent_bringin": {
+    "description": "Signup, first required checkbox (ENG-1406). {terms} and {privacy} are the tappable link labels legal_link_terms_of_service and legal_link_privacy_policy.",
+    "placeholders": {
+      "terms": {"type": "String", "example": "Terms of Service"},
+      "privacy": {"type": "String", "example": "Privacy Policy"}
+    }
+  },
+  "signup_consent_lsp_eu": "I accept the {terms} and {feeSchedule} for my payment account and crypto-asset services.",
+  "@signup_consent_lsp_eu": {
+    "description": "Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406). {terms} and {feeSchedule} are the link labels legal_link_lsp_eu_terms and legal_link_lsp_eu_fee_schedule.",
+    "placeholders": {
+      "terms": {"type": "String", "example": "LSP EU Terms of Service"},
+      "feeSchedule": {"type": "String", "example": "LSP EU Fee Schedule"}
+    }
+  },
+  "signup_consent_lsp_eu_read": "Please also read the {kid}, {restrictions} and {privacy}. Residents of Hungary: {sid}.",
+  "@signup_consent_lsp_eu_read": {
+    "description": "Signup, line under the LSP EU checkbox (ENG-1406). Each placeholder is a link label: legal_link_lsp_eu_kid, legal_link_lsp_eu_restrictions, legal_link_lsp_eu_privacy, legal_link_lsp_eu_sid.",
+    "placeholders": {
+      "kid": {"type": "String", "example": "LSP EU Key Information Document"},
+      "restrictions": {"type": "String", "example": "LSP EU Restrictions and Limitations"},
+      "privacy": {"type": "String", "example": "LSP EU Privacy Policy"},
+      "sid": {"type": "String", "example": "LSP EU Statutory Information Sheet"}
+    }
+  },
+  "legal_link_terms_of_service": "Terms of Service",
+  "@legal_link_terms_of_service": {
+    "description": "Link label in signup_consent_bringin: Bringin's Terms of Service."
+  },
+  "legal_link_privacy_policy": "Privacy Policy",
+  "@legal_link_privacy_policy": {
+    "description": "Link label in signup_consent_bringin: Bringin's Privacy Policy."
+  },
+  "legal_link_lsp_eu_terms": "LSP EU Terms of Service",
+  "@legal_link_lsp_eu_terms": {
+    "description": "LSP EU (Lightspark Payments Europe) Terms of Service: link label at signup and row on the Legal screen."
+  },
+  "legal_link_lsp_eu_fee_schedule": "LSP EU Fee Schedule",
+  "@legal_link_lsp_eu_fee_schedule": {
+    "description": "LSP EU Fee Schedule: link label at signup and row on the Legal screen."
+  },
+  "legal_link_lsp_eu_kid": "LSP EU Key Information Document",
+  "@legal_link_lsp_eu_kid": {
+    "description": "Link label in signup_consent_lsp_eu_read."
+  },
+  "legal_link_lsp_eu_restrictions": "LSP EU Restrictions and Limitations",
+  "@legal_link_lsp_eu_restrictions": {
+    "description": "Link label in signup_consent_lsp_eu_read."
+  },
+  "legal_link_lsp_eu_privacy": "LSP EU Privacy Policy",
+  "@legal_link_lsp_eu_privacy": {
+    "description": "LSP EU Privacy Policy: link label at signup and row on the Legal screen."
+  },
+  "legal_link_lsp_eu_sid": "LSP EU Statutory Information Sheet",
+  "@legal_link_lsp_eu_sid": {
+    "description": "Link label in signup_consent_lsp_eu_read (for residents of Hungary)."
+  },
+  "legal_title": "Legal",
+  "@legal_title": {
+    "description": "Profile menu row and title of the Legal screen (ENG-1409)."
+  },
+  "legal_section_bringin": "Bringin",
+  "@legal_section_bringin": {
+    "description": "Legal screen: section header above Bringin's own documents."
+  },
+  "legal_section_lsp_eu": "LSP EU",
+  "@legal_section_lsp_eu": {
+    "description": "Legal screen: section header above the LSP EU (Lightspark Payments Europe) documents."
+  },
+  "legal_doc_bringin_terms": "Bringin Terms of Service",
+  "@legal_doc_bringin_terms": {
+    "description": "Legal screen row."
+  },
+  "legal_doc_bringin_privacy": "Bringin Privacy Policy",
+  "@legal_doc_bringin_privacy": {
+    "description": "Legal screen row."
+  },
+  "legal_doc_card_terms": "Card Terms and Conditions",
+  "@legal_doc_card_terms": {
+    "description": "Legal screen row: card terms and conditions."
+  },
+  "legal_doc_kid": "Key Information Document",
+  "@legal_doc_kid": {
+    "description": "Legal screen row."
+  },
+  "legal_doc_sid_hungary": "Statutory Information Sheet (Hungary)",
+  "@legal_doc_sid_hungary": {
+    "description": "Legal screen row."
+  },
+  "legal_doc_restrictions": "Restrictions and Limitations",
+  "@legal_doc_restrictions": {
+    "description": "Legal screen row."
+  },
+  "legal_doc_complaints_form": "Complaints form",
+  "@legal_doc_complaints_form": {
+    "description": "Legal screen row: opens the LSP EU complaints form."
+  },
+  "legal_doc_complaints_procedure": "Description of the Complaints Handling Procedure",
+  "@legal_doc_complaints_procedure": {
+    "description": "Legal screen row."
+  },
+  "legal_doc_supported_crypto_assets": "Supported Crypto-Assets",
+  "@legal_doc_supported_crypto_assets": {
+    "description": "Legal screen row, hidden until the document is published."
+  },
+  "legal_doc_transaction_terms": "Transaction Terms",
+  "@legal_doc_transaction_terms": {
+    "description": "Legal screen row, hidden until the document is published."
+  },
+  "legal_doc_conflicts_of_interest": "Disclosure of Conflicts of Interest",
+  "@legal_doc_conflicts_of_interest": {
+    "description": "Legal screen row, hidden until the document is published."
+  }
 }

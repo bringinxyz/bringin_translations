@@ -11991,4 +11991,90 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get rating_card_feedback_hint => 'Schreib dein Feedback hier …';
+
+  @override
+  String signup_consent_bringin(String terms, String privacy) {
+    return 'Ich akzeptiere die $terms und die $privacy von Bringin.';
+  }
+
+  @override
+  String signup_consent_lsp_eu(String terms, String feeSchedule) {
+    return 'Ich akzeptiere die $terms und das $feeSchedule für mein Zahlungskonto und meine Kryptowerte-Dienstleistungen.';
+  }
+
+  @override
+  String signup_consent_lsp_eu_read(
+      String kid, String restrictions, String privacy, String sid) {
+    return 'Bitte lies auch das $kid, die $restrictions und die $privacy. Für Personen mit Wohnsitz in Ungarn: $sid.';
+  }
+
+  @override
+  String get legal_link_terms_of_service => 'Nutzungsbedingungen';
+
+  @override
+  String get legal_link_privacy_policy => 'Datenschutzerklärung';
+
+  @override
+  String get legal_link_lsp_eu_terms => 'Nutzungsbedingungen von LSP EU';
+
+  @override
+  String get legal_link_lsp_eu_fee_schedule => 'Gebührenverzeichnis von LSP EU';
+
+  @override
+  String get legal_link_lsp_eu_kid => 'Basisinformationsblatt von LSP EU';
+
+  @override
+  String get legal_link_lsp_eu_restrictions =>
+      'Einschränkungen und Limits von LSP EU';
+
+  @override
+  String get legal_link_lsp_eu_privacy => 'Datenschutzerklärung von LSP EU';
+
+  @override
+  String get legal_link_lsp_eu_sid =>
+      'Gesetzliches Informationsblatt von LSP EU';
+
+  @override
+  String get legal_title => 'Rechtliches';
+
+  @override
+  String get legal_section_bringin => 'Bringin';
+
+  @override
+  String get legal_section_lsp_eu => 'LSP EU';
+
+  @override
+  String get legal_doc_bringin_terms => 'Nutzungsbedingungen von Bringin';
+
+  @override
+  String get legal_doc_bringin_privacy => 'Datenschutzerklärung von Bringin';
+
+  @override
+  String get legal_doc_card_terms => 'Kartenbedingungen';
+
+  @override
+  String get legal_doc_kid => 'Basisinformationsblatt';
+
+  @override
+  String get legal_doc_sid_hungary => 'Gesetzliches Informationsblatt (Ungarn)';
+
+  @override
+  String get legal_doc_restrictions => 'Einschränkungen und Limits';
+
+  @override
+  String get legal_doc_complaints_form => 'Beschwerdeformular';
+
+  @override
+  String get legal_doc_complaints_procedure =>
+      'Beschreibung des Beschwerdeverfahrens';
+
+  @override
+  String get legal_doc_supported_crypto_assets => 'Unterstützte Kryptowerte';
+
+  @override
+  String get legal_doc_transaction_terms => 'Transaktionsbedingungen';
+
+  @override
+  String get legal_doc_conflicts_of_interest =>
+      'Offenlegung von Interessenkonflikten';
 }
