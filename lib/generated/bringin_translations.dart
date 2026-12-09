@@ -19973,18 +19973,55 @@ abstract class BringinTranslations {
   /// **'I accept Bringin's {terms} and {privacy}.'**
   String signup_consent_bringin(String terms, String privacy);
 
-  /// Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406). {terms} and {feeSchedule} are the link labels legal_link_lsp_eu_terms and legal_link_lsp_eu_fee_schedule.
+  /// Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.
   ///
   /// In en, this message translates to:
-  /// **'I accept the {terms} and {feeSchedule} for my payment account and crypto-asset services.'**
-  String signup_consent_lsp_eu(String terms, String feeSchedule);
+  /// **'I accept the {terms}, {feeSchedule} and {cardTerms}.'**
+  String signup_consent_lsp_eu(
+      String terms, String feeSchedule, String cardTerms);
 
-  /// Signup, line under the LSP EU checkbox (ENG-1406). Each placeholder is a link label: legal_link_lsp_eu_kid, legal_link_lsp_eu_restrictions, legal_link_lsp_eu_privacy, legal_link_lsp_eu_sid.
+  /// Signup, one short line under the LSP EU checkbox linking LSP EU's other documents (ENG-1406). Each placeholder is a link label: signup_link_kid, signup_link_restrictions, signup_link_privacy, signup_link_sid.
   ///
   /// In en, this message translates to:
-  /// **'Please also read the {kid}, {restrictions} and {privacy}. Residents of Hungary: {sid}.'**
+  /// **'LSP EU documents: {kid} · {restrictions} · {privacy} · {sid}'**
   String signup_consent_lsp_eu_read(
       String kid, String restrictions, String privacy, String sid);
+
+  /// Short link label on the signup LSP EU consent: LSP EU Fee Schedule.
+  ///
+  /// In en, this message translates to:
+  /// **'Fee Schedule'**
+  String get signup_link_fee_schedule;
+
+  /// Short link label on the signup LSP EU consent: Card Terms and Conditions (card issuer).
+  ///
+  /// In en, this message translates to:
+  /// **'Card Terms'**
+  String get signup_link_card_terms;
+
+  /// Short link label on the signup LSP EU consent: LSP EU Key Information Document.
+  ///
+  /// In en, this message translates to:
+  /// **'Key information'**
+  String get signup_link_kid;
+
+  /// Short link label on the signup LSP EU consent: LSP EU Restrictions and Limitations.
+  ///
+  /// In en, this message translates to:
+  /// **'Limits'**
+  String get signup_link_restrictions;
+
+  /// Short link label on the signup LSP EU consent: LSP EU Privacy Policy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy'**
+  String get signup_link_privacy;
+
+  /// Short link label on the signup LSP EU consent: LSP EU Statutory Information Sheet for residents of Hungary.
+  ///
+  /// In en, this message translates to:
+  /// **'Hungary info sheet'**
+  String get signup_link_sid;
 
   /// Link label in signup_consent_bringin: Bringin's Terms of Service.
   ///

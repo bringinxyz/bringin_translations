@@ -6700,23 +6700,48 @@
       "privacy": {"type": "String", "example": "Privacy Policy"}
     }
   },
-  "signup_consent_lsp_eu": "Ich akzeptiere die {terms} und das {feeSchedule} für mein Zahlungskonto und meine Kryptowerte-Dienstleistungen.",
+  "signup_consent_lsp_eu": "Ich akzeptiere die {terms}, das {feeSchedule} und die {cardTerms}.",
   "@signup_consent_lsp_eu": {
-    "description": "Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406). {terms} and {feeSchedule} are the link labels legal_link_lsp_eu_terms and legal_link_lsp_eu_fee_schedule.",
+    "description": "Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.",
     "placeholders": {
       "terms": {"type": "String", "example": "LSP EU Terms of Service"},
-      "feeSchedule": {"type": "String", "example": "LSP EU Fee Schedule"}
+      "feeSchedule": {"type": "String", "example": "Fee Schedule"},
+      "cardTerms": {"type": "String", "example": "Card Terms"}
     }
   },
-  "signup_consent_lsp_eu_read": "Bitte lies auch das {kid}, die {restrictions} und die {privacy}. Für Personen mit Wohnsitz in Ungarn: {sid}.",
+  "signup_consent_lsp_eu_read": "Dokumente von LSP EU: {kid} · {restrictions} · {privacy} · {sid}",
   "@signup_consent_lsp_eu_read": {
-    "description": "Signup, line under the LSP EU checkbox (ENG-1406). Each placeholder is a link label: legal_link_lsp_eu_kid, legal_link_lsp_eu_restrictions, legal_link_lsp_eu_privacy, legal_link_lsp_eu_sid.",
+    "description": "Signup, one short line under the LSP EU checkbox linking LSP EU's other documents (ENG-1406). Each placeholder is a link label: signup_link_kid, signup_link_restrictions, signup_link_privacy, signup_link_sid.",
     "placeholders": {
-      "kid": {"type": "String", "example": "LSP EU Key Information Document"},
-      "restrictions": {"type": "String", "example": "LSP EU Restrictions and Limitations"},
-      "privacy": {"type": "String", "example": "LSP EU Privacy Policy"},
-      "sid": {"type": "String", "example": "LSP EU Statutory Information Sheet"}
+      "kid": {"type": "String", "example": "Key information"},
+      "restrictions": {"type": "String", "example": "Limits"},
+      "privacy": {"type": "String", "example": "Privacy"},
+      "sid": {"type": "String", "example": "Hungary info sheet"}
     }
+  },
+  "signup_link_fee_schedule": "Gebührenverzeichnis",
+  "@signup_link_fee_schedule": {
+    "description": "Short link label on the signup LSP EU consent: LSP EU Fee Schedule."
+  },
+  "signup_link_card_terms": "Kartenbedingungen",
+  "@signup_link_card_terms": {
+    "description": "Short link label on the signup LSP EU consent: Card Terms and Conditions (card issuer)."
+  },
+  "signup_link_kid": "Basisinformationen",
+  "@signup_link_kid": {
+    "description": "Short link label on the signup LSP EU consent: LSP EU Key Information Document."
+  },
+  "signup_link_restrictions": "Limits",
+  "@signup_link_restrictions": {
+    "description": "Short link label on the signup LSP EU consent: LSP EU Restrictions and Limitations."
+  },
+  "signup_link_privacy": "Datenschutz",
+  "@signup_link_privacy": {
+    "description": "Short link label on the signup LSP EU consent: LSP EU Privacy Policy."
+  },
+  "signup_link_sid": "Infoblatt Ungarn",
+  "@signup_link_sid": {
+    "description": "Short link label on the signup LSP EU consent: LSP EU Statutory Information Sheet for residents of Hungary."
   },
   "legal_link_terms_of_service": "Nutzungsbedingungen",
   "@legal_link_terms_of_service": {

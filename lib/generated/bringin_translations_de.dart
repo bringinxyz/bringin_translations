@@ -11998,15 +11998,34 @@ class BringinTranslationsDe extends BringinTranslations {
   }
 
   @override
-  String signup_consent_lsp_eu(String terms, String feeSchedule) {
-    return 'Ich akzeptiere die $terms und das $feeSchedule für mein Zahlungskonto und meine Kryptowerte-Dienstleistungen.';
+  String signup_consent_lsp_eu(
+      String terms, String feeSchedule, String cardTerms) {
+    return 'Ich akzeptiere die $terms, das $feeSchedule und die $cardTerms.';
   }
 
   @override
   String signup_consent_lsp_eu_read(
       String kid, String restrictions, String privacy, String sid) {
-    return 'Bitte lies auch das $kid, die $restrictions und die $privacy. Für Personen mit Wohnsitz in Ungarn: $sid.';
+    return 'Dokumente von LSP EU: $kid · $restrictions · $privacy · $sid';
   }
+
+  @override
+  String get signup_link_fee_schedule => 'Gebührenverzeichnis';
+
+  @override
+  String get signup_link_card_terms => 'Kartenbedingungen';
+
+  @override
+  String get signup_link_kid => 'Basisinformationen';
+
+  @override
+  String get signup_link_restrictions => 'Limits';
+
+  @override
+  String get signup_link_privacy => 'Datenschutz';
+
+  @override
+  String get signup_link_sid => 'Infoblatt Ungarn';
 
   @override
   String get legal_link_terms_of_service => 'Nutzungsbedingungen';
