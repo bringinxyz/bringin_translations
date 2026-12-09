@@ -756,7 +756,7 @@ abstract class BringinTranslations {
   /// No description provided for @home_showcase_balance_description.
   ///
   /// In en, this message translates to:
-  /// **'All your Bitcoin, Euro, and card balances in one place. Tap the eye to hide.'**
+  /// **'All your Bitcoin, Euro, and card balances in one place.'**
   String get home_showcase_balance_description;
 
   /// No description provided for @home_showcase_actions_title.
@@ -794,6 +794,12 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Connect'**
   String get home_nav_label_connect;
+
+  /// No description provided for @deposit_connect_bank_action.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect'**
+  String get deposit_connect_bank_action;
 
   /// No description provided for @home_nav_label_cards.
   ///

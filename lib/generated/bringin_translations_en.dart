@@ -384,7 +384,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_showcase_balance_description =>
-      'All your Bitcoin, Euro, and card balances in one place. Tap the eye to hide.';
+      'All your Bitcoin, Euro, and card balances in one place.';
 
   @override
   String get home_showcase_actions_title => 'Move money fast';
@@ -405,6 +405,9 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get home_nav_label_connect => 'Connect';
+
+  @override
+  String get deposit_connect_bank_action => 'Connect';
 
   @override
   String get home_nav_label_cards => 'Cards';

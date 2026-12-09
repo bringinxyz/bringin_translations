@@ -388,7 +388,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get home_showcase_balance_description =>
-      'Alle deine Bitcoin-, Euro- und Kartenguthaben an einem Ort. Tippe auf das Auge, um sie auszublenden.';
+      'Alle deine Bitcoin-, Euro- und Kartenguthaben an einem Ort.';
 
   @override
   String get home_showcase_actions_title => 'Geld schnell bewegen';
@@ -409,6 +409,9 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get home_nav_label_connect => 'Connect';
+
+  @override
+  String get deposit_connect_bank_action => 'Verbinden';
 
   @override
   String get home_nav_label_cards => 'Karten';
@@ -520,15 +523,15 @@ class BringinTranslationsDe extends BringinTranslations {
   String get home_transactions_title => 'Alle Transaktionen';
 
   @override
-  String get home_action_needed_title => 'Handlung erforderlich';
+  String get home_action_needed_title => 'Zu erledigen';
 
   @override
   String home_action_needed_description(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count Punkte müssen von dir geprüft werden.',
-      one: '1 Punkt muss von dir geprüft werden.',
+      other: '$count Aufgaben müssen von dir geprüft werden.',
+      one: '1 Aufgabe muss von dir geprüft werden.',
     );
     return '$_temp0';
   }
@@ -2657,7 +2660,7 @@ class BringinTranslationsDe extends BringinTranslations {
       'Wenn du jetzt zurückgehst, wird die Einrichtung der Connection abgebrochen. Du kannst jederzeit neu beginnen.';
 
   @override
-  String get connect_verify_cancel_dialog_confirm => 'Einrichtung abbrechen';
+  String get connect_verify_cancel_dialog_confirm => 'Abbrechen';
 
   @override
   String get connect_sell_setup_title => 'Sell-Connection einrichten';
@@ -11610,8 +11613,8 @@ class BringinTranslationsDe extends BringinTranslations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count Punkte',
-      one: '1 Punkt',
+      other: '$count Aufgaben',
+      one: '1 Aufgabe',
     );
     return '$_temp0';
   }
