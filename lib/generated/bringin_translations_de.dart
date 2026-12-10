@@ -8280,7 +8280,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get send_third_party_review_note =>
-      'Diese Zahlung geht an eine andere Person und wird daher vor dem Versand geprüft. Das dauert meist ein paar Minuten.';
+      'Zahlungen an andere Banken kommen meist innerhalb weniger Minuten an.';
 
   @override
   String send_upgrade_first_for(String name) {

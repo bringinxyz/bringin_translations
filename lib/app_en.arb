@@ -4834,7 +4834,7 @@
   "add_recipient_error_own_only": "You can only sell to a bank account in your name. Check the name matches the account holder.",
   "add_recipient_sell_third_party_title": "Saved for Send euros",
   "add_recipient_sell_third_party_body": "This account isn’t in your name, so you can’t sell to it. You can still pay it from Send euros.",
-  "send_third_party_review_note": "This payment goes to someone else, so it’s reviewed before it’s sent. This usually takes a few minutes.",
+  "send_third_party_review_note": "Payments to other banks usually arrive within minutes.",
   "@send_third_party_review_note": {
     "description": "Send euros verify step, paying a third party (3rd Party Payment, ENG-1146): Striga holds these payouts for a compliance review."
   },

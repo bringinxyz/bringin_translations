@@ -4846,7 +4846,7 @@
   "add_recipient_error_own_only": "Du kannst nur auf ein Bankkonto auf deinen Namen verkaufen. Prüfe, ob der Name mit dem Kontoinhaber übereinstimmt.",
   "add_recipient_sell_third_party_title": "Für Euro-Überweisungen gespeichert",
   "add_recipient_sell_third_party_body": "Dieses Konto lautet nicht auf deinen Namen, daher kannst du nicht darauf verkaufen. Du kannst aber weiterhin Euro dorthin überweisen.",
-  "send_third_party_review_note": "Diese Zahlung geht an eine andere Person und wird daher vor dem Versand geprüft. Das dauert meist ein paar Minuten.",
+  "send_third_party_review_note": "Zahlungen an andere Banken kommen meist innerhalb weniger Minuten an.",
   "@send_third_party_review_note": {
     "description": "Send euros verify step, paying a third party (3rd Party Payment, ENG-1146): Striga holds these payouts for a compliance review."
   },

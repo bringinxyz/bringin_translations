@@ -14017,7 +14017,7 @@ abstract class BringinTranslations {
   /// Send euros verify step, paying a third party (3rd Party Payment, ENG-1146): Striga holds these payouts for a compliance review.
   ///
   /// In en, this message translates to:
-  /// **'This payment goes to someone else, so it’s reviewed before it’s sent. This usually takes a few minutes.'**
+  /// **'Payments to other banks usually arrive within minutes.'**
   String get send_third_party_review_note;
 
   /// No description provided for @send_upgrade_first_for.
