@@ -20078,13 +20078,13 @@ abstract class BringinTranslations {
   /// Passkey setup body when only device-bound passkeys are accepted.
   ///
   /// In en, this message translates to:
-  /// **'Your passkey stays on this phone or on your security key. Passkeys saved in iCloud Keychain, Google Password Manager or another password manager can’t be used.'**
+  /// **'Your passkey stays on this phone or your security key.'**
   String get passkey_setup_body_device_bound;
 
-  /// Passkey setup: name field helper when only device-bound passkeys are accepted.
+  /// Passkey setup: placeholder inside the name field when only device-bound passkeys are accepted.
   ///
   /// In en, this message translates to:
-  /// **'For example: My iPhone, YubiKey'**
+  /// **'For example: My iPhone'**
   String get passkey_setup_name_hint_device_bound;
 
   /// Passkeys page intro when only device-bound passkeys are accepted.

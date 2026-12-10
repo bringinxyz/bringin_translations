@@ -6714,11 +6714,11 @@
   "@passkey_security_key_hint": {
     "description": "Passkey setup: helper line under the security key button."
   },
-  "passkey_setup_body_device_bound": "Dein Passkey bleibt auf diesem Handy oder auf deinem Sicherheitsschlüssel. Passkeys im iCloud-Schlüsselbund, im Google Passwortmanager oder in einem anderen Passwort-Manager können nicht genutzt werden.",
+  "passkey_setup_body_device_bound": "Dein Passkey bleibt auf diesem Handy oder deinem Sicherheitsschlüssel.",
   "@passkey_setup_body_device_bound": {
     "description": "Passkey setup body when only device-bound passkeys are accepted."
   },
-  "passkey_setup_name_hint_device_bound": "Zum Beispiel: Mein iPhone, YubiKey",
+  "passkey_setup_name_hint_device_bound": "Zum Beispiel: Mein iPhone",
   "@passkey_setup_name_hint_device_bound": {
     "description": "Passkey setup: name field helper when only device-bound passkeys are accepted."
   },

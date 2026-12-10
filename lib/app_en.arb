@@ -7412,13 +7412,13 @@
   "@passkey_security_key_hint": {
     "description": "Passkey setup: helper line under the security key button."
   },
-  "passkey_setup_body_device_bound": "Your passkey stays on this phone or on your security key. Passkeys saved in iCloud Keychain, Google Password Manager or another password manager can’t be used.",
+  "passkey_setup_body_device_bound": "Your passkey stays on this phone or your security key.",
   "@passkey_setup_body_device_bound": {
     "description": "Passkey setup body when only device-bound passkeys are accepted."
   },
-  "passkey_setup_name_hint_device_bound": "For example: My iPhone, YubiKey",
+  "passkey_setup_name_hint_device_bound": "For example: My iPhone",
   "@passkey_setup_name_hint_device_bound": {
-    "description": "Passkey setup: name field helper when only device-bound passkeys are accepted."
+    "description": "Passkey setup: placeholder inside the name field when only device-bound passkeys are accepted."
   },
   "passkeys_intro_device_bound": "Sign in and approve payments with Face ID or fingerprint on this phone, or with a security key like a YubiKey. You can have up to 2 passkeys.",
   "@passkeys_intro_device_bound": {

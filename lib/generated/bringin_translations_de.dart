@@ -12059,11 +12059,11 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get passkey_setup_body_device_bound =>
-      'Dein Passkey bleibt auf diesem Handy oder auf deinem Sicherheitsschlüssel. Passkeys im iCloud-Schlüsselbund, im Google Passwortmanager oder in einem anderen Passwort-Manager können nicht genutzt werden.';
+      'Dein Passkey bleibt auf diesem Handy oder deinem Sicherheitsschlüssel.';
 
   @override
   String get passkey_setup_name_hint_device_bound =>
-      'Zum Beispiel: Mein iPhone, YubiKey';
+      'Zum Beispiel: Mein iPhone';
 
   @override
   String get passkeys_intro_device_bound =>
