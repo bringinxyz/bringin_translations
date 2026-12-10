@@ -7815,11 +7815,11 @@ class BringinTranslationsEn extends BringinTranslations {
       'Upgrade your Euro account to a payment account to accept transfers from other people and pay third parties. Same IBAN, same balance.';
 
   @override
-  String get payment_account_consent_title => 'Upgrade your Euro account';
+  String get payment_account_consent_title => 'Switch to an e-money account';
 
   @override
   String get payment_account_consent_intro =>
-      'Your Euro account becomes a payment account. Your IBAN and balance stay exactly the same. Here’s what changes:';
+      'Your euro account becomes an e-money account provided by Lightspark Payments Europe AS. Your euro balance moves over 1:1, free of charge. You can then send euros to anyone and receive euros from anyone.';
 
   @override
   String get payment_account_benefit_receive_title =>
@@ -7846,19 +7846,33 @@ class BringinTranslationsEn extends BringinTranslations {
       'Payments to or from other people can be held briefly for a compliance check. We’ll let you know.';
 
   @override
-  String get payment_account_consent_agree_prefix =>
-      'I have read and agree to the ';
-
-  @override
-  String get payment_account_consent_terms_link => 'Payment Account Terms';
-
-  @override
-  String payment_account_consent_agree_suffix(String version) {
-    return ' (version $version)';
+  String payment_account_consent_documents(
+    String kid,
+    String fees,
+    String sid,
+  ) {
+    return 'Before you accept, read the $kid, the $fees and, if you live in Hungary, the $sid.';
   }
 
   @override
-  String get payment_account_consent_accept => 'Accept and upgrade';
+  String get payment_account_consent_link_kid => 'Key Information Document';
+
+  @override
+  String get payment_account_consent_link_fee_schedule => 'LSP EU Fee Schedule';
+
+  @override
+  String get payment_account_consent_link_sid => 'Statutory Information Sheet';
+
+  @override
+  String payment_account_consent_accept_clause(String terms) {
+    return 'I accept clause 10 (E-Money Services) of the $terms.';
+  }
+
+  @override
+  String get payment_account_consent_link_terms => 'LSP EU End User Terms';
+
+  @override
+  String get payment_account_consent_accept => 'Switch account';
 
   @override
   String get payment_account_upgraded_toast =>

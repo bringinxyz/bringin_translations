@@ -4733,27 +4733,68 @@
     "description": "Home banner inviting the user to upgrade their Euro account to a Payment Account (third-party payments)."
   },
   "payment_account_prompt_body": "Wandle dein Euro-Konto in ein Zahlungskonto um, um Überweisungen von anderen Personen zu empfangen und Dritte zu bezahlen. Gleiche IBAN, gleiches Guthaben.",
-  "payment_account_consent_title": "Euro-Konto upgraden",
-  "payment_account_consent_intro": "Dein Euro-Konto wird zu einem Zahlungskonto. Deine IBAN und dein Guthaben bleiben genau gleich. Das ändert sich:",
+  "payment_account_consent_title": "Zu einem E-Geld-Konto wechseln",
+  "@payment_account_consent_title": {
+    "description": "E-money account upgrade sheet (existing users, ENG-1407): title."
+  },
+  "payment_account_consent_intro": "Dein Euro-Konto wird zu einem E-Geld-Konto, das von Lightspark Payments Europe AS bereitgestellt wird. Dein Euro-Guthaben wird 1:1 und kostenlos übertragen. Danach kannst du Euro an alle senden und von allen empfangen.",
+  "@payment_account_consent_intro": {
+    "description": "E-money account upgrade sheet: what changes. LSP EU review form row 5.2 requires naming Lightspark Payments Europe AS as the provider of the e-money account."
+  },
   "payment_account_benefit_receive_title": "Euro von allen empfangen",
   "payment_account_benefit_receive_body": "Kunden, Arbeitgeber, Freunde. Überweisungen müssen nicht mehr von einem Konto auf deinen Namen kommen.",
   "payment_account_benefit_pay_title": "Andere Personen und Unternehmen bezahlen",
   "payment_account_benefit_pay_body": "Sende Euro an jede IBAN. Du gibst an, wer der Kontoinhaber ist.",
   "payment_account_benefit_checks_title": "Manche Zahlungen werden geprüft",
   "payment_account_benefit_checks_body": "Zahlungen an oder von anderen Personen können für eine Compliance-Prüfung kurz zurückgehalten werden. Wir informieren dich darüber.",
-  "payment_account_consent_agree_prefix": "Ich habe die ",
-  "payment_account_consent_terms_link": "Bedingungen für das Zahlungskonto",
-  "payment_account_consent_agree_suffix": " (Version {version}) gelesen und stimme ihnen zu",
-  "@payment_account_consent_agree_suffix": {
-    "description": "Follows the terms link in the consent checkbox. The version is the terms document version shown to the user.",
+  "payment_account_consent_documents": "Bevor du zustimmst, lies das {kid}, das {fees} und, falls du in Ungarn wohnst, das {sid}.",
+  "@payment_account_consent_documents": {
+    "description": "E-money account upgrade sheet, shown before the checkbox (LSP EU review form row 5.2 (e)). {kid}, {fees} and {sid} are the link labels payment_account_consent_link_kid, payment_account_consent_link_fee_schedule and payment_account_consent_link_sid.",
     "placeholders": {
-      "version": {
+      "kid": {
         "type": "String",
-        "example": "2026-08-v1"
+        "example": "Key Information Document"
+      },
+      "fees": {
+        "type": "String",
+        "example": "LSP EU Fee Schedule"
+      },
+      "sid": {
+        "type": "String",
+        "example": "Statutory Information Sheet"
       }
     }
   },
-  "payment_account_consent_accept": "Akzeptieren und upgraden",
+  "payment_account_consent_link_kid": "Basisinformationsblatt",
+  "@payment_account_consent_link_kid": {
+    "description": "Link label in payment_account_consent_documents: LSP EU Key Information Document."
+  },
+  "payment_account_consent_link_fee_schedule": "LSP EU Preisverzeichnis",
+  "@payment_account_consent_link_fee_schedule": {
+    "description": "Link label in payment_account_consent_documents: LSP EU Fee Schedule."
+  },
+  "payment_account_consent_link_sid": "gesetzliche Informationsblatt",
+  "@payment_account_consent_link_sid": {
+    "description": "Link label in payment_account_consent_documents: Statutory Information Sheet for residents of Hungary. Reads inside the sentence (German: inflected after \"das\")."
+  },
+  "payment_account_consent_accept_clause": "Ich akzeptiere Klausel 10 (E-Geld-Dienste) der {terms}.",
+  "@payment_account_consent_accept_clause": {
+    "description": "E-money account upgrade sheet, the required checkbox (LSP EU review form row 5.2 (a)). {terms} is the link label payment_account_consent_link_terms.",
+    "placeholders": {
+      "terms": {
+        "type": "String",
+        "example": "LSP EU End User Terms"
+      }
+    }
+  },
+  "payment_account_consent_link_terms": "LSP EU Endnutzerbedingungen",
+  "@payment_account_consent_link_terms": {
+    "description": "Link label in payment_account_consent_accept_clause: the LSP EU End User Terms."
+  },
+  "payment_account_consent_accept": "Konto wechseln",
+  "@payment_account_consent_accept": {
+    "description": "E-money account upgrade sheet: primary button, enabled once the box is ticked."
+  },
   "payment_account_upgraded_toast": "Dein Euro-Konto ist jetzt ein Zahlungskonto",
   "profile_row_payment_account": "Zahlungskonto",
   "payment_account_page_title": "Zahlungskonto",

@@ -13531,16 +13531,16 @@ abstract class BringinTranslations {
   /// **'Upgrade your Euro account to a payment account to accept transfers from other people and pay third parties. Same IBAN, same balance.'**
   String get payment_account_prompt_body;
 
-  /// No description provided for @payment_account_consent_title.
+  /// E-money account upgrade sheet (existing users, ENG-1407): title.
   ///
   /// In en, this message translates to:
-  /// **'Upgrade your Euro account'**
+  /// **'Switch to an e-money account'**
   String get payment_account_consent_title;
 
-  /// No description provided for @payment_account_consent_intro.
+  /// E-money account upgrade sheet: what changes. LSP EU review form row 5.2 requires naming Lightspark Payments Europe AS as the provider of the e-money account.
   ///
   /// In en, this message translates to:
-  /// **'Your Euro account becomes a payment account. Your IBAN and balance stay exactly the same. Here’s what changes:'**
+  /// **'Your euro account becomes an e-money account provided by Lightspark Payments Europe AS. Your euro balance moves over 1:1, free of charge. You can then send euros to anyone and receive euros from anyone.'**
   String get payment_account_consent_intro;
 
   /// No description provided for @payment_account_benefit_receive_title.
@@ -13579,28 +13579,46 @@ abstract class BringinTranslations {
   /// **'Payments to or from other people can be held briefly for a compliance check. We’ll let you know.'**
   String get payment_account_benefit_checks_body;
 
-  /// No description provided for @payment_account_consent_agree_prefix.
+  /// E-money account upgrade sheet, shown before the checkbox (LSP EU review form row 5.2 (e)). {kid}, {fees} and {sid} are the link labels payment_account_consent_link_kid, payment_account_consent_link_fee_schedule and payment_account_consent_link_sid.
   ///
   /// In en, this message translates to:
-  /// **'I have read and agree to the '**
-  String get payment_account_consent_agree_prefix;
+  /// **'Before you accept, read the {kid}, the {fees} and, if you live in Hungary, the {sid}.'**
+  String payment_account_consent_documents(String kid, String fees, String sid);
 
-  /// No description provided for @payment_account_consent_terms_link.
+  /// Link label in payment_account_consent_documents: LSP EU Key Information Document.
   ///
   /// In en, this message translates to:
-  /// **'Payment Account Terms'**
-  String get payment_account_consent_terms_link;
+  /// **'Key Information Document'**
+  String get payment_account_consent_link_kid;
 
-  /// Follows the terms link in the consent checkbox. The version is the terms document version shown to the user.
+  /// Link label in payment_account_consent_documents: LSP EU Fee Schedule.
   ///
   /// In en, this message translates to:
-  /// **' (version {version})'**
-  String payment_account_consent_agree_suffix(String version);
+  /// **'LSP EU Fee Schedule'**
+  String get payment_account_consent_link_fee_schedule;
 
-  /// No description provided for @payment_account_consent_accept.
+  /// Link label in payment_account_consent_documents: Statutory Information Sheet for residents of Hungary. Reads inside the sentence (German: inflected after "das").
   ///
   /// In en, this message translates to:
-  /// **'Accept and upgrade'**
+  /// **'Statutory Information Sheet'**
+  String get payment_account_consent_link_sid;
+
+  /// E-money account upgrade sheet, the required checkbox (LSP EU review form row 5.2 (a)). {terms} is the link label payment_account_consent_link_terms.
+  ///
+  /// In en, this message translates to:
+  /// **'I accept clause 10 (E-Money Services) of the {terms}.'**
+  String payment_account_consent_accept_clause(String terms);
+
+  /// Link label in payment_account_consent_accept_clause: the LSP EU End User Terms.
+  ///
+  /// In en, this message translates to:
+  /// **'LSP EU End User Terms'**
+  String get payment_account_consent_link_terms;
+
+  /// E-money account upgrade sheet: primary button, enabled once the box is ticked.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch account'**
   String get payment_account_consent_accept;
 
   /// No description provided for @payment_account_upgraded_toast.

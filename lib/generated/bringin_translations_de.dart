@@ -7992,11 +7992,11 @@ class BringinTranslationsDe extends BringinTranslations {
       'Wandle dein Euro-Konto in ein Zahlungskonto um, um Überweisungen von anderen Personen zu empfangen und Dritte zu bezahlen. Gleiche IBAN, gleiches Guthaben.';
 
   @override
-  String get payment_account_consent_title => 'Euro-Konto upgraden';
+  String get payment_account_consent_title => 'Zu einem E-Geld-Konto wechseln';
 
   @override
   String get payment_account_consent_intro =>
-      'Dein Euro-Konto wird zu einem Zahlungskonto. Deine IBAN und dein Guthaben bleiben genau gleich. Das ändert sich:';
+      'Dein Euro-Konto wird zu einem E-Geld-Konto, das von Lightspark Payments Europe AS bereitgestellt wird. Dein Euro-Guthaben wird 1:1 und kostenlos übertragen. Danach kannst du Euro an alle senden und von allen empfangen.';
 
   @override
   String get payment_account_benefit_receive_title =>
@@ -8023,19 +8023,36 @@ class BringinTranslationsDe extends BringinTranslations {
       'Zahlungen an oder von anderen Personen können für eine Compliance-Prüfung kurz zurückgehalten werden. Wir informieren dich darüber.';
 
   @override
-  String get payment_account_consent_agree_prefix => 'Ich habe die ';
-
-  @override
-  String get payment_account_consent_terms_link =>
-      'Bedingungen für das Zahlungskonto';
-
-  @override
-  String payment_account_consent_agree_suffix(String version) {
-    return ' (Version $version) gelesen und stimme ihnen zu';
+  String payment_account_consent_documents(
+    String kid,
+    String fees,
+    String sid,
+  ) {
+    return 'Bevor du zustimmst, lies das $kid, das $fees und, falls du in Ungarn wohnst, das $sid.';
   }
 
   @override
-  String get payment_account_consent_accept => 'Akzeptieren und upgraden';
+  String get payment_account_consent_link_kid => 'Basisinformationsblatt';
+
+  @override
+  String get payment_account_consent_link_fee_schedule =>
+      'LSP EU Preisverzeichnis';
+
+  @override
+  String get payment_account_consent_link_sid =>
+      'gesetzliche Informationsblatt';
+
+  @override
+  String payment_account_consent_accept_clause(String terms) {
+    return 'Ich akzeptiere Klausel 10 (E-Geld-Dienste) der $terms.';
+  }
+
+  @override
+  String get payment_account_consent_link_terms =>
+      'LSP EU Endnutzerbedingungen';
+
+  @override
+  String get payment_account_consent_accept => 'Konto wechseln';
 
   @override
   String get payment_account_upgraded_toast =>
