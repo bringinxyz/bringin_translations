@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'bringin_translations.dart';
 
 // ignore_for_file: type=lint
@@ -117,13 +118,15 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String invoice_payment_validator_error_payment_exceeded_limit(
-      String maxSats) {
+    String maxSats,
+  ) {
     return 'Payment exceeds the limit ($maxSats)';
   }
 
   @override
   String invoice_payment_validator_error_payment_below_invoice_limit(
-      String minSats) {
+    String minSats,
+  ) {
     return 'Payment is below the limit ($minSats)';
   }
 
@@ -1428,8 +1431,7 @@ class BringinTranslationsEn extends BringinTranslations {
       locale: localeName,
       other:
           'We found $count transactions on your old wallet. Since you’re moving to a new network, this history won’t be available in the app. Do you want to save a copy?',
-      one:
-          'We found 1 transaction on your old wallet. Since you’re moving to a new network, this history won’t be available in the app. Do you want to save a copy?',
+      one: 'We found 1 transaction on your old wallet. Since you’re moving to a new network, this history won’t be available in the app. Do you want to save a copy?',
     );
     return '$_temp0';
   }
@@ -1444,8 +1446,7 @@ class BringinTranslationsEn extends BringinTranslations {
       locale: localeName,
       other:
           'Your Liquid wallet had $count transactions. Since you’re moving to Spark, you won’t be able to view these in the app. Would you like to save a copy?',
-      one:
-          'Your Liquid wallet had 1 transaction. Since you’re moving to Spark, you won’t be able to view these in the app. Would you like to save a copy?',
+      one: 'Your Liquid wallet had 1 transaction. Since you’re moving to Spark, you won’t be able to view these in the app. Would you like to save a copy?',
     );
     return '$_temp0';
   }
@@ -5847,7 +5848,9 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String home_flow_error_invoice_over_sendable(
-      int invoiceSats, int destinationSats) {
+    int invoiceSats,
+    int destinationSats,
+  ) {
     return 'This invoice is for $invoiceSats satoshis but we can only send $destinationSats satoshis. Please use a smaller invoice.';
   }
 
@@ -6550,7 +6553,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get deposit_label_bank_name => 'Account provider';
 
   @override
-  String get deposit_label_bank_address => 'Bank address';
+  String get deposit_label_bank_address => 'Provider address';
 
   @override
   String get deposit_label_account_number => 'Account number';
@@ -8771,8 +8774,12 @@ class BringinTranslationsEn extends BringinTranslations {
   String get referral_rules_title => 'How referral rewards work';
 
   @override
-  String referral_rules_steps(String kycAmount, String firstTxAmount,
-      String minAmount, String proAmount) {
+  String referral_rules_steps(
+    String kycAmount,
+    String firstTxAmount,
+    String minAmount,
+    String proAmount,
+  ) {
     return '$kycAmount when your friend passes KYC, $firstTxAmount on their first transaction of $minAmount or more, and $proAmount when they subscribe to Pro.';
   }
 
@@ -11782,13 +11789,20 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String signup_consent_lsp_eu(
-      String terms, String feeSchedule, String cardTerms) {
+    String terms,
+    String feeSchedule,
+    String cardTerms,
+  ) {
     return 'I accept the $terms, $feeSchedule and $cardTerms.';
   }
 
   @override
   String signup_consent_lsp_eu_read(
-      String kid, String restrictions, String privacy, String sid) {
+    String kid,
+    String restrictions,
+    String privacy,
+    String sid,
+  ) {
     return 'LSP EU documents: $kid · $restrictions · $privacy · $sid';
   }
 

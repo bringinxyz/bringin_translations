@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'bringin_translations.dart';
 
 // ignore_for_file: type=lint
@@ -118,13 +119,15 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String invoice_payment_validator_error_payment_exceeded_limit(
-      String maxSats) {
+    String maxSats,
+  ) {
     return 'Die Zahlung überschreitet das Limit ($maxSats)';
   }
 
   @override
   String invoice_payment_validator_error_payment_below_invoice_limit(
-      String minSats) {
+    String minSats,
+  ) {
     return 'Die Zahlung liegt unter dem Limit ($minSats)';
   }
 
@@ -514,10 +517,10 @@ class BringinTranslationsDe extends BringinTranslations {
   String get home_swaps_title => 'Bitcoin-Swaps';
 
   @override
-  String get home_swaps_buy_to_wallets => 'In Wallets kaufen';
+  String get home_swaps_buy_to_wallets => 'BTC kaufen';
 
   @override
-  String get home_swaps_sell_to_banks => 'Auf Bankkonten verkaufen';
+  String get home_swaps_sell_to_banks => 'BTC verkaufen';
 
   @override
   String get home_transactions_title => 'Alle Transaktionen';
@@ -1453,8 +1456,7 @@ class BringinTranslationsDe extends BringinTranslations {
       locale: localeName,
       other:
           'Wir haben $count Transaktionen in deiner alten Wallet gefunden. Da du in ein neues Netzwerk wechselst, ist dieser Verlauf in der App nicht mehr verfügbar. Möchtest du eine Kopie speichern?',
-      one:
-          'Wir haben 1 Transaktion in deiner alten Wallet gefunden. Da du in ein neues Netzwerk wechselst, ist dieser Verlauf in der App nicht mehr verfügbar. Möchtest du eine Kopie speichern?',
+      one: 'Wir haben 1 Transaktion in deiner alten Wallet gefunden. Da du in ein neues Netzwerk wechselst, ist dieser Verlauf in der App nicht mehr verfügbar. Möchtest du eine Kopie speichern?',
     );
     return '$_temp0';
   }
@@ -1469,8 +1471,7 @@ class BringinTranslationsDe extends BringinTranslations {
       locale: localeName,
       other:
           'Deine Liquid-Wallet hatte $count Transaktionen. Da du zu Spark wechselst, kannst du sie in der App nicht mehr ansehen. Möchtest du eine Kopie speichern?',
-      one:
-          'Deine Liquid-Wallet hatte 1 Transaktion. Da du zu Spark wechselst, kannst du sie in der App nicht mehr ansehen. Möchtest du eine Kopie speichern?',
+      one: 'Deine Liquid-Wallet hatte 1 Transaktion. Da du zu Spark wechselst, kannst du sie in der App nicht mehr ansehen. Möchtest du eine Kopie speichern?',
     );
     return '$_temp0';
   }
@@ -6694,7 +6695,7 @@ class BringinTranslationsDe extends BringinTranslations {
   String get deposit_label_bank_name => 'Kontoanbieter';
 
   @override
-  String get deposit_label_bank_address => 'Adresse der Bank';
+  String get deposit_label_bank_address => 'Adresse des Anbieters';
 
   @override
   String get deposit_label_account_number => 'Kontonummer';
@@ -8962,8 +8963,12 @@ class BringinTranslationsDe extends BringinTranslations {
   String get referral_rules_title => 'So funktionieren Empfehlungsprämien';
 
   @override
-  String referral_rules_steps(String kycAmount, String firstTxAmount,
-      String minAmount, String proAmount) {
+  String referral_rules_steps(
+    String kycAmount,
+    String firstTxAmount,
+    String minAmount,
+    String proAmount,
+  ) {
     return '$kycAmount, wenn dein Freund die KYC-Prüfung besteht, $firstTxAmount bei seiner ersten Transaktion ab $minAmount und $proAmount, wenn er Pro abonniert.';
   }
 
@@ -12019,13 +12024,20 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String signup_consent_lsp_eu(
-      String terms, String feeSchedule, String cardTerms) {
+    String terms,
+    String feeSchedule,
+    String cardTerms,
+  ) {
     return 'Ich akzeptiere die $terms, das $feeSchedule und die $cardTerms.';
   }
 
   @override
   String signup_consent_lsp_eu_read(
-      String kid, String restrictions, String privacy, String sid) {
+    String kid,
+    String restrictions,
+    String privacy,
+    String sid,
+  ) {
     return 'Dokumente von LSP EU: $kid · $restrictions · $privacy · $sid';
   }
 
