@@ -6534,13 +6534,13 @@ class BringinTranslationsEn extends BringinTranslations {
   String get deposit_no_details => 'No deposit details available';
 
   @override
-  String get deposit_copy_bank_details => 'Copy your bank details';
+  String get deposit_copy_bank_details => 'Copy your account details';
 
   @override
   String get deposit_label_account_holder => 'Account holder name';
 
   @override
-  String get deposit_label_bank_name => 'Bank name';
+  String get deposit_label_bank_name => 'Account provider';
 
   @override
   String get deposit_label_bank_address => 'Bank address';

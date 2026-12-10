@@ -11395,7 +11395,7 @@ abstract class BringinTranslations {
   /// Section heading above the IBAN/BIC rows the user copies into their bank.
   ///
   /// In en, this message translates to:
-  /// **'Copy your bank details'**
+  /// **'Copy your account details'**
   String get deposit_copy_bank_details;
 
   /// Detail-row label on the euro-deposit screen.
@@ -11407,7 +11407,7 @@ abstract class BringinTranslations {
   /// Detail-row label on the euro-deposit screen.
   ///
   /// In en, this message translates to:
-  /// **'Bank name'**
+  /// **'Account provider'**
   String get deposit_label_bank_name;
 
   /// Detail-row label on the euro-deposit screen. The address itself is a postal address and is not translated.
