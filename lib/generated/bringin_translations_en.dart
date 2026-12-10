@@ -8128,7 +8128,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get send_third_party_review_note =>
-      'This payment goes to someone else, so it’s reviewed before it’s sent. This usually takes a few minutes.';
+      'Payments to other banks usually arrive within minutes.';
 
   @override
   String send_upgrade_first_for(String name) {
