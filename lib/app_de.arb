@@ -727,6 +727,8 @@
   "send_label_network_fee": "Netzwerkgebühr",
   "send_label_total_payable": "Zu zahlender Gesamtbetrag",
   "send_success_title": "Gesendet",
+  "send_initiated_title": "Zahlung veranlasst",
+  "send_initiated_note": "Sie kommt meist innerhalb weniger Minuten an. Wir schicken dir eine E-Mail, sobald sie angekommen ist.",
   "send_pay_to_bringin_address": "An meine Bringin-Adresse zahlen",
   "send_sent_to_bringin": "An Bringin gesendet",
   "send_to_bringin": "An Bringin",
@@ -3187,7 +3189,7 @@
   "@deposit_no_details": {
     "description": "Empty state when the backend returns no bank details to deposit into."
   },
-  "deposit_copy_bank_details": "Bankverbindung kopieren",
+  "deposit_copy_bank_details": "Kontodaten kopieren",
   "@deposit_copy_bank_details": {
     "description": "Section heading above the IBAN/BIC rows the user copies into their bank."
   },
@@ -3195,7 +3197,7 @@
   "@deposit_label_account_holder": {
     "description": "Detail-row label on the euro-deposit screen."
   },
-  "deposit_label_bank_name": "Name der Bank",
+  "deposit_label_bank_name": "Kontoanbieter",
   "@deposit_label_bank_name": {
     "description": "Detail-row label on the euro-deposit screen."
   },
@@ -4844,7 +4846,7 @@
   "add_recipient_error_own_only": "Du kannst nur auf ein Bankkonto auf deinen Namen verkaufen. Prüfe, ob der Name mit dem Kontoinhaber übereinstimmt.",
   "add_recipient_sell_third_party_title": "Für Euro-Überweisungen gespeichert",
   "add_recipient_sell_third_party_body": "Dieses Konto lautet nicht auf deinen Namen, daher kannst du nicht darauf verkaufen. Du kannst aber weiterhin Euro dorthin überweisen.",
-  "send_third_party_review_note": "Diese Zahlung geht an eine andere Person und wird daher vor dem Versand geprüft. Das dauert meist ein paar Minuten.",
+  "send_third_party_review_note": "Zahlungen an andere Banken kommen meist innerhalb weniger Minuten an.",
   "@send_third_party_review_note": {
     "description": "Send euros verify step, paying a third party (3rd Party Payment, ENG-1146): Striga holds these payouts for a compliance review."
   },
@@ -6096,6 +6098,7 @@
   "tx_status_partly_paid": "Teilweise bezahlt",
   "tx_status_needs_approval": "Wartet auf deine Bestätigung",
   "tx_status_on_its_way": "Unterwegs",
+  "tx_status_initiated": "Veranlasst",
   "tx_status_cancelled": "Storniert",
   "tx_status_expired": "Abgelaufen",
   "tx_status_on_hold": "Angehalten",

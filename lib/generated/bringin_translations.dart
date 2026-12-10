@@ -2817,6 +2817,18 @@ abstract class BringinTranslations {
   /// **'Sent'**
   String get send_success_title;
 
+  /// Green success screen title after paying someone else's IBAN. The money has left the account; the bank may still be delivering it.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment initiated'**
+  String get send_initiated_title;
+
+  /// Line under send_initiated_title.
+  ///
+  /// In en, this message translates to:
+  /// **'It usually arrives within minutes. We\'ll email you once it\'s delivered.'**
+  String get send_initiated_note;
+
   /// No description provided for @send_pay_to_bringin_address.
   ///
   /// In en, this message translates to:
@@ -11395,7 +11407,7 @@ abstract class BringinTranslations {
   /// Section heading above the IBAN/BIC rows the user copies into their bank.
   ///
   /// In en, this message translates to:
-  /// **'Copy your bank details'**
+  /// **'Copy your account details'**
   String get deposit_copy_bank_details;
 
   /// Detail-row label on the euro-deposit screen.
@@ -11407,7 +11419,7 @@ abstract class BringinTranslations {
   /// Detail-row label on the euro-deposit screen.
   ///
   /// In en, this message translates to:
-  /// **'Bank name'**
+  /// **'Account provider'**
   String get deposit_label_bank_name;
 
   /// Detail-row label on the euro-deposit screen. The address itself is a postal address and is not translated.
@@ -14005,7 +14017,7 @@ abstract class BringinTranslations {
   /// Send euros verify step, paying a third party (3rd Party Payment, ENG-1146): Striga holds these payouts for a compliance review.
   ///
   /// In en, this message translates to:
-  /// **'This payment goes to someone else, so it’s reviewed before it’s sent. This usually takes a few minutes.'**
+  /// **'Payments to other banks usually arrive within minutes.'**
   String get send_third_party_review_note;
 
   /// No description provided for @send_upgrade_first_for.
@@ -16390,6 +16402,12 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'On its way'**
   String get tx_status_on_its_way;
+
+  /// Status of a payment to someone else that has left the account but isn't delivered yet. Transaction list badge and details status row.
+  ///
+  /// In en, this message translates to:
+  /// **'Initiated'**
+  String get tx_status_initiated;
 
   /// No description provided for @tx_status_cancelled.
   ///

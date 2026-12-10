@@ -727,6 +727,14 @@
   "send_label_network_fee": "Network fee",
   "send_label_total_payable": "Total payable",
   "send_success_title": "Sent",
+  "send_initiated_title": "Payment initiated",
+  "@send_initiated_title": {
+    "description": "Green success screen title after paying someone else's IBAN. The money has left the account; the bank may still be delivering it."
+  },
+  "send_initiated_note": "It usually arrives within minutes. We'll email you once it's delivered.",
+  "@send_initiated_note": {
+    "description": "Line under send_initiated_title."
+  },
   "send_pay_to_bringin_address": "Pay to my Bringin address",
   "send_sent_to_bringin": "Sent to Bringin",
   "send_to_bringin": "To Bringin",
@@ -3187,7 +3195,7 @@
   "@deposit_no_details": {
     "description": "Empty state when the backend returns no bank details to deposit into."
   },
-  "deposit_copy_bank_details": "Copy your bank details",
+  "deposit_copy_bank_details": "Copy your account details",
   "@deposit_copy_bank_details": {
     "description": "Section heading above the IBAN/BIC rows the user copies into their bank."
   },
@@ -3195,7 +3203,7 @@
   "@deposit_label_account_holder": {
     "description": "Detail-row label on the euro-deposit screen."
   },
-  "deposit_label_bank_name": "Bank name",
+  "deposit_label_bank_name": "Account provider",
   "@deposit_label_bank_name": {
     "description": "Detail-row label on the euro-deposit screen."
   },
@@ -4826,7 +4834,7 @@
   "add_recipient_error_own_only": "You can only sell to a bank account in your name. Check the name matches the account holder.",
   "add_recipient_sell_third_party_title": "Saved for Send euros",
   "add_recipient_sell_third_party_body": "This account isn’t in your name, so you can’t sell to it. You can still pay it from Send euros.",
-  "send_third_party_review_note": "This payment goes to someone else, so it’s reviewed before it’s sent. This usually takes a few minutes.",
+  "send_third_party_review_note": "Payments to other banks usually arrive within minutes.",
   "@send_third_party_review_note": {
     "description": "Send euros verify step, paying a third party (3rd Party Payment, ENG-1146): Striga holds these payouts for a compliance review."
   },
@@ -6219,6 +6227,10 @@
   "tx_status_partly_paid": "Partly paid",
   "tx_status_needs_approval": "Needs your approval",
   "tx_status_on_its_way": "On its way",
+  "tx_status_initiated": "Initiated",
+  "@tx_status_initiated": {
+    "description": "Status of a payment to someone else that has left the account but isn't delivered yet. Transaction list badge and details status row."
+  },
   "tx_status_cancelled": "Cancelled",
   "tx_status_expired": "Expired",
   "tx_status_on_hold": "On hold",

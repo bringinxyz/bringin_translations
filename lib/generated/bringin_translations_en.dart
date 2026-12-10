@@ -1579,6 +1579,13 @@ class BringinTranslationsEn extends BringinTranslations {
   String get send_success_title => 'Sent';
 
   @override
+  String get send_initiated_title => 'Payment initiated';
+
+  @override
+  String get send_initiated_note =>
+      'It usually arrives within minutes. We\'ll email you once it\'s delivered.';
+
+  @override
   String get send_pay_to_bringin_address => 'Pay to my Bringin address';
 
   @override
@@ -6534,13 +6541,13 @@ class BringinTranslationsEn extends BringinTranslations {
   String get deposit_no_details => 'No deposit details available';
 
   @override
-  String get deposit_copy_bank_details => 'Copy your bank details';
+  String get deposit_copy_bank_details => 'Copy your account details';
 
   @override
   String get deposit_label_account_holder => 'Account holder name';
 
   @override
-  String get deposit_label_bank_name => 'Bank name';
+  String get deposit_label_bank_name => 'Account provider';
 
   @override
   String get deposit_label_bank_address => 'Bank address';
@@ -8094,7 +8101,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get send_third_party_review_note =>
-      'This payment goes to someone else, so it’s reviewed before it’s sent. This usually takes a few minutes.';
+      'Payments to other banks usually arrive within minutes.';
 
   @override
   String send_upgrade_first_for(String name) {
@@ -9623,6 +9630,9 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get tx_status_on_its_way => 'On its way';
+
+  @override
+  String get tx_status_initiated => 'Initiated';
 
   @override
   String get tx_status_cancelled => 'Cancelled';
