@@ -727,6 +727,14 @@
   "send_label_network_fee": "Network fee",
   "send_label_total_payable": "Total payable",
   "send_success_title": "Sent",
+  "send_initiated_title": "Payment initiated",
+  "@send_initiated_title": {
+    "description": "Green success screen title after paying someone else's IBAN. The money has left the account; the bank may still be delivering it."
+  },
+  "send_initiated_note": "It usually arrives within minutes. We'll email you once it's delivered.",
+  "@send_initiated_note": {
+    "description": "Line under send_initiated_title."
+  },
   "send_pay_to_bringin_address": "Pay to my Bringin address",
   "send_sent_to_bringin": "Sent to Bringin",
   "send_to_bringin": "To Bringin",
@@ -6219,6 +6227,10 @@
   "tx_status_partly_paid": "Partly paid",
   "tx_status_needs_approval": "Needs your approval",
   "tx_status_on_its_way": "On its way",
+  "tx_status_initiated": "Initiated",
+  "@tx_status_initiated": {
+    "description": "Status of a payment to someone else that has left the account but isn't delivered yet. Transaction list badge and details status row."
+  },
   "tx_status_cancelled": "Cancelled",
   "tx_status_expired": "Expired",
   "tx_status_on_hold": "On hold",

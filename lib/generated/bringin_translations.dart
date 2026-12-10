@@ -2817,6 +2817,18 @@ abstract class BringinTranslations {
   /// **'Sent'**
   String get send_success_title;
 
+  /// Green success screen title after paying someone else's IBAN. The money has left the account; the bank may still be delivering it.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment initiated'**
+  String get send_initiated_title;
+
+  /// Line under send_initiated_title.
+  ///
+  /// In en, this message translates to:
+  /// **'It usually arrives within minutes. We\'ll email you once it\'s delivered.'**
+  String get send_initiated_note;
+
   /// No description provided for @send_pay_to_bringin_address.
   ///
   /// In en, this message translates to:
@@ -16390,6 +16402,12 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'On its way'**
   String get tx_status_on_its_way;
+
+  /// Status of a payment to someone else that has left the account but isn't delivered yet. Transaction list badge and details status row.
+  ///
+  /// In en, this message translates to:
+  /// **'Initiated'**
+  String get tx_status_initiated;
 
   /// No description provided for @tx_status_cancelled.
   ///

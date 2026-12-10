@@ -1606,6 +1606,13 @@ class BringinTranslationsDe extends BringinTranslations {
   String get send_success_title => 'Gesendet';
 
   @override
+  String get send_initiated_title => 'Zahlung veranlasst';
+
+  @override
+  String get send_initiated_note =>
+      'Sie kommt meist innerhalb weniger Minuten an. Wir schicken dir eine E-Mail, sobald sie angekommen ist.';
+
+  @override
   String get send_pay_to_bringin_address => 'An meine Bringin-Adresse zahlen';
 
   @override
@@ -9821,6 +9828,9 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get tx_status_on_its_way => 'Unterwegs';
+
+  @override
+  String get tx_status_initiated => 'Veranlasst';
 
   @override
   String get tx_status_cancelled => 'Storniert';
