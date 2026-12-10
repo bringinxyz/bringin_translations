@@ -12018,7 +12018,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get vop_action_continue_anyway => 'Continue anyway';
 
   @override
-  String get vop_action_edit => 'Edit details';
+  String get vop_action_remove => 'Remove';
 
   @override
   String vop_verify_close(String name) {

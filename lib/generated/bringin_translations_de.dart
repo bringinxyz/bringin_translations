@@ -12258,7 +12258,7 @@ class BringinTranslationsDe extends BringinTranslations {
   String get vop_action_continue_anyway => 'Trotzdem fortfahren';
 
   @override
-  String get vop_action_edit => 'Angaben bearbeiten';
+  String get vop_action_remove => 'Entfernen';
 
   @override
   String vop_verify_close(String name) {
