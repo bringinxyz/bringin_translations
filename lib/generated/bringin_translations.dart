@@ -20253,11 +20253,11 @@ abstract class BringinTranslations {
   /// **'Continue anyway'**
   String get vop_action_continue_anyway;
 
-  /// Verification of Payee sheet: remove the saved recipient and go back to the form.
+  /// Verification of Payee sheet: delete the recipient that was just saved. The same IBAN can’t be saved again under another name.
   ///
   /// In en, this message translates to:
-  /// **'Edit details'**
-  String get vop_action_edit;
+  /// **'Remove'**
+  String get vop_action_remove;
 
   /// Review screen before paying, close match. {name} is the account holder's name from the bank.
   ///

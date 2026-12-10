@@ -6866,7 +6866,7 @@
   },
   "vop_action_continue": "Weiter",
   "vop_action_continue_anyway": "Trotzdem fortfahren",
-  "vop_action_edit": "Angaben bearbeiten",
+  "vop_action_remove": "Entfernen",
   "vop_verify_close": "Die Bank führt dieses Konto unter {name}. Deine Zahlung geht an diesen Namen.",
   "@vop_verify_close": {
     "placeholders": {

@@ -7550,9 +7550,9 @@
   "@vop_action_continue_anyway": {
     "description": "Verification of Payee sheet: keep the recipient despite the warning."
   },
-  "vop_action_edit": "Edit details",
-  "@vop_action_edit": {
-    "description": "Verification of Payee sheet: remove the saved recipient and go back to the form."
+  "vop_action_remove": "Remove",
+  "@vop_action_remove": {
+    "description": "Verification of Payee sheet: delete the recipient that was just saved. The same IBAN can’t be saved again under another name."
   },
   "vop_verify_close": "The bank has this account under {name}. Your payment goes to that name.",
   "@vop_verify_close": {
