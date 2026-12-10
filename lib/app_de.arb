@@ -9,7 +9,7 @@
       }
     }
   },
-  "amount_form_insert_hint": "Bitte gib den Betrag in {denomination} ein",
+  "amount_form_insert_hint": "Bitte gib den Betrag in {denomination} ein.",
   "@amount_form_insert_hint": {
     "placeholders": {
       "denomination": {
@@ -39,8 +39,8 @@
   "bringin_type_exchange_rate_change": "Kursänderung",
   "bringin_type_deposit": "Einzahlung",
   "bringin_type_ln_address_deposit": "Lightning-Einzahlung",
-  "bringin_type_crypto_deposit": "Erhaltene Bitcoin",
-  "bringin_type_swap_currency": "Swap von Bitcoin zu Euro",
+  "bringin_type_crypto_deposit": "Bitcoin erhalten",
+  "bringin_type_swap_currency": "Bitcoin-Euro-Swap",
   "bringin_type_card_creation_fee": "Gebühr für die Kartenerstellung",
   "bringin_card_type_physical": "Physisch",
   "bringin_card_type_virtual": "Virtuell",
@@ -78,7 +78,7 @@
       }
     }
   },
-  "enter_backup_phrase_error": "Die Wiederherstellung aus dem Backup ist fehlgeschlagen. Prüfe, ob du die Backup-Phrase richtig eingegeben hast, und versuche es erneut.",
+  "enter_backup_phrase_error": "Die Wiederherstellung aus dem Backup ist fehlgeschlagen. Prüfe, ob du die Wiederherstellungsphrase richtig eingegeben hast, und versuche es erneut.",
   "keyboard_done_action": "Fertig",
   "lsp_error_cannot_open_channel": "Bringin kann gerade keine neuen Kanäle öffnen. Bitte versuche es später erneut.",
   "lnurl_fetch_invoice_min": "Erlaubter Betrag: {min}",
@@ -99,7 +99,7 @@
       }
     }
   },
-  "lnurl_payment_page_error_exceeds_limit": "Überschreitet den maximal sendbaren Betrag: {amount}",
+  "lnurl_payment_page_error_exceeds_limit": "Überschreitet den maximalen Sendebetrag: {amount}",
   "@lnurl_payment_page_error_exceeds_limit": {
     "placeholders": {
       "amount": {
@@ -117,7 +117,7 @@
       }
     }
   },
-  "link_launcher_failed_to_launch": "{url} konnte nicht geöffnet werden",
+  "link_launcher_failed_to_launch": "{url} konnte nicht geöffnet werden.",
   "@link_launcher_failed_to_launch": {
     "placeholders": {
       "url": {
@@ -162,10 +162,10 @@
   "payment_info_title_pending_opened_channel": "Kanal wird geöffnet",
   "payment_info_dialog_error_unsupported_input": "Nicht unterstützte Eingabe",
   "payment_info_dialog_error_qrcode": "Es wurde kein QR-Code erkannt.",
-  "payment_request_dialog_requested": "Du wirst aufgefordert zu zahlen:",
+  "payment_request_dialog_requested": "Bitte zahle:",
   "payment_request_dialog_action_cancel": "Abbrechen",
   "payment_request_dialog_action_approve": "Freigeben",
-  "processing_payment_dialog_wait": "Bitte warte, während deine Zahlung bearbeitet wird",
+  "processing_payment_dialog_wait": "Bitte warte, während deine Zahlung bearbeitet wird.",
   "payment_confirmation_dialog_title": "Zahlungsbestätigung",
   "payment_confirmation_dialog_confirmation": "Möchtest du wirklich diesen Betrag zahlen:",
   "payment_confirmation_dialog_confirmation_end": "?",
@@ -222,9 +222,9 @@
   "home_showcase_nav_description": "Wechsle zwischen Home, Connect, Karten und Profil, um alle Bereiche der App zu erreichen.",
   "home_showcase_balance_title": "Dein Gesamtguthaben",
   "home_showcase_balance_description": "Alle deine Bitcoin-, Euro- und Kartenguthaben an einem Ort.",
-  "home_showcase_actions_title": "Geld schnell bewegen",
+  "home_showcase_actions_title": "Schnell Geld senden",
   "home_showcase_actions_description": "Zahle Geld ein oder sende Bitcoin bzw. Euro mit wenigen Fingertipps.",
-  "home_showcase_swaps_title": "Bitcoin ↔ Euro Swaps",
+  "home_showcase_swaps_title": "Bitcoin ↔ Euro-Swaps",
   "home_showcase_swaps_description": "Kaufe Bitcoin in deine Wallet oder verkaufe direkt zurück auf dein Bankkonto.",
   "home_nav_label_home": "Home",
   "home_nav_label_connect": "Connect",
@@ -714,9 +714,9 @@
   "login_required_title": "Anmeldung erforderlich",
   "login_required_message": "Um die Swap-Funktion zu nutzen, musst du dich bei deinem Bringin-Konto anmelden. Damit kannst du zwischen Bitcoin und Euro tauschen.",
   "login_required_action_login_title": "Bei Bringin anmelden",
-  "login_required_action_login_subtitle": "Zugriff auf alle Funktionen, inklusive Euro-Konto und Swap",
+  "login_required_action_login_subtitle": "Zugriff auf alle Funktionen, einschließlich Euro-Konto und Swap",
   "login_required_action_bitcoin_only_title": "Nur mit Bitcoin fortfahren",
-  "login_required_action_bitcoin_only_subtitle": "Nutze deine Bitcoin-Wallet weiter, ohne Euro-Funktionen",
+  "login_required_action_bitcoin_only_subtitle": "Nutze deine Bitcoin-Wallet weiter, ohne Euro-Funktionen.",
   "wallet_bitcoin_label": "Bitcoin-Wallet",
   "send_title": "Geld senden",
   "send_action_swipe": "Zum Senden wischen",
@@ -867,7 +867,7 @@
   "mnemonics_word_index": "Wort {index}",
   "verify_backup_title": "Backup überprüfen",
   "verify_backup_heading": "Bestätige deine Wiederherstellungsphrase.",
-  "verify_backup_description": "Gib die angefragten Wörter aus deiner 12-Wörter-Phrase ein, um zu prüfen, dass du sie richtig gesichert hast.",
+  "verify_backup_description": "Gib die angeforderten Wörter aus deiner 12-Wörter-Phrase ein, um zu prüfen, ob du sie richtig gesichert hast.",
   "verify_backup_hint_word": "Wort {index} eingeben",
   "@verify_backup_hint_word": {
     "placeholders": {
@@ -1025,7 +1025,7 @@
       }
     }
   },
-  "fees_type_payment_request": "Zahlungsanforderung",
+  "fees_type_payment_request": "Zahlungsaufforderung",
   "fees_message": "Für diese {type} fällt eine Gebühr von {fee} Sats an.{warning}",
   "@fees_message": {
     "placeholders": {
@@ -1057,7 +1057,7 @@
     }
   },
   "create_invoice_error_description_required": "Beschreibung ist erforderlich",
-  "create_invoice_error_description_too_long": "Die Beschreibung darf höchstens 280 Zeichen lang sein",
+  "create_invoice_error_description_too_long": "Die Beschreibung darf höchstens 280 Zeichen lang sein.",
   "create_invoice_action_creating": "Wird erstellt…",
   "receive_address_generating": "Bitcoin-Adresse wird erstellt…",
   "receive_address_error_generate": "Die Adresse konnte nicht erstellt werden",
@@ -1180,7 +1180,7 @@
   "connect_copied_iban": "IBAN in die Zwischenablage kopiert",
   "connect_destination_bank": "deine Bank",
   "connect_destination_wallet": "deine Wallet",
-  "connect_success_title": "Alles erledigt",
+  "connect_success_title": "Alles bereit",
   "connect_success_message": "Du hast eine dauerhafte Connection erstellt.",
   "connect_success_instruction_lightning": "Sende Bitcoin über Lightning an diese Adresse – das Geld kommt sofort als Euro auf deinem Bankkonto an.",
   "connect_success_label_lightning_address": "Deine Lightning-Adresse:",
@@ -1318,12 +1318,12 @@
   "connect_sell_error_ln_address_charset": "Nur Kleinbuchstaben, Ziffern, Bindestriche und Unterstriche erlaubt",
   "connect_sell_ln_address_heading": "Lightning-Adresse erstellen",
   "connect_sell_ln_address_description": "Sichere dir eine eindeutige Lightning-Adresse für deine Bank. Wir empfehlen, zur besseren Übersicht den Namen deiner Bank aufzunehmen (z. B. deinname_bankname).",
-  "connect_sell_ln_address_hint": "Benutzername/Handle eingeben",
+  "connect_sell_ln_address_hint": "Benutzername eingeben",
   "connect_sell_network_type": "Netzwerktyp",
   "connect_sell_network_onchain_title": "On-Chain",
   "connect_sell_network_onchain_description": "Wir erstellen die Adresse für dich.",
   "connect_sell_network_lightning_title": "Lightning",
-  "connect_sell_network_lightning_description": "Du kannst deinen eigenen Benutzernamen oder Handle erstellen.",
+  "connect_sell_network_lightning_description": "Du kannst deinen eigenen Benutzernamen erstellen.",
   "connect_sell_select_bank": "Bank auswählen/hinzufügen",
   "connect_sell_error_load_banks": "Die Bankkonten konnten nicht geladen werden",
   "connect_sell_no_banks": "Noch keine Bankkonten. Tippe auf +, um eines hinzuzufügen.",
@@ -1394,7 +1394,7 @@
   "exception_fiat_setup_generic": "Die Einrichtung deines Euro-Kontos konnte nicht abgeschlossen werden. Versuche es später erneut.",
   "exception_fiat_setup_in_progress": "Die Einrichtung läuft bereits.",
   "exception_fiat_setup_requires_session": "Bitte schließe die Verifizierung ab und versuche es erneut.",
-  "exception_forgot_password_session_expired": "Die Sitzung zum Zurücksetzen des Passworts ist abgelaufen. Bitte beginne erneut.",
+  "exception_forgot_password_session_expired": "Die Sitzung zum Zurücksetzen des Passworts ist abgelaufen. Bitte starte den Vorgang erneut.",
   "exception_freeze_card_generic": "Die Karte kann gerade nicht gesperrt werden. Bitte versuche es später erneut.",
   "exception_get_affiliate_participation_generic": "Die Teilnahme am Partnerprogramm kann gerade nicht abgerufen werden. Bitte versuche es später erneut.",
   "exception_get_affiliate_program_generic": "Das Partnerprogramm kann gerade nicht abgerufen werden. Bitte versuche es später erneut.",
@@ -1409,7 +1409,7 @@
   "exception_get_card_wallet_balance_generic": "Das Kartenguthaben kann nicht abgerufen werden. Bitte versuche es später erneut.",
   "exception_get_details_by_email_generic": "Die Angaben zu dieser E-Mail-Adresse können gerade nicht abgerufen werden. Bitte versuche es später erneut.",
   "exception_get_offramp_order_status_generic": "Der Status des Verkaufsauftrags kann gerade nicht abgerufen werden. Bitte versuche es später erneut.",
-  "exception_get_onboarding_info_params_generic": "Die Onboarding-Informationen können gerade nicht abgerufen werden. Bitte versuche es später erneut.",
+  "exception_get_onboarding_info_params_generic": "Die Angaben zur Kontoeröffnung können gerade nicht abgerufen werden. Bitte versuche es später erneut.",
   "exception_get_onramp_order_status_generic": "Der Status des Kaufauftrags kann gerade nicht abgerufen werden. Bitte versuche es später erneut.",
   "exception_get_transaction_generic": "Die Transaktionsdetails können nicht abgerufen werden. Bitte versuche es später erneut.",
   "exception_host_lookup": "Bitte prüfe deine Internetverbindung oder versuche es später erneut.",
@@ -1420,7 +1420,7 @@
   "exception_lightning_address_invalid": "Das ist keine gültige Lightning-Adresse. Prüfe sie und versuche es erneut.",
   "exception_lightning_address_invoice_mismatch": "Die Empfänger-Wallet hat eine Rechnung mit falschem Betrag zurückgegeben. Bitte versuche es erneut.",
   "exception_lightning_address_is_bringin": "Du kannst nicht an eine Bringin-Lightning-Adresse senden. Verwende die Adresse einer externen Wallet.",
-  "exception_lightning_address_not_declared": "Diese Lightning-Adresse wurde noch nicht erklärt. Speichere sie erneut über den Bildschirm „Wallet hinzufügen“ und versuche es nochmal.",
+  "exception_lightning_address_not_declared": "Diese Lightning-Adresse wurde noch nicht erklärt. Speichere sie erneut über den Bildschirm „Wallet hinzufügen“ und versuche es erneut.",
   "exception_lightning_address_provider_unreachable": "Der Wallet-Anbieter des Empfängers hat nicht geantwortet. Versuche es erneut oder bitte den Empfänger stattdessen um eine Rechnung.",
   "exception_lightning_travel_rule_cap": "Lightning-Überweisungen sind auf €990 begrenzt. Verringere den Betrag oder wähle eine On-Chain-Wallet.",
   "exception_limit_increase_not_tier2": "Limiterhöhungen sind nur für Nutzer auf Stufe 2 verfügbar.",
@@ -1442,7 +1442,7 @@
   "exception_request_wallet_access_generic": "Der Wallet-Zugriff kann gerade nicht angefordert werden. Bitte versuche es später erneut.",
   "exception_restricted_jurisdiction": "Die Transaktion ist von deinem aktuellen Standort aus nicht möglich.",
   "exception_resume_offramp_swap_generic": "Der Verkaufs-Swap kann gerade nicht fortgesetzt werden. Bitte versuche es später erneut.",
-  "exception_sca_read_window_expired": "Bitte bestätige dich, um Transaktionen zu exportieren, die älter als 90 Tage sind.",
+  "exception_sca_read_window_expired": "Bitte bestätige deine Identität, um Transaktionen zu exportieren, die älter als 90 Tage sind.",
   "exception_sca_resend_challenge_not_found": "Diese Bestätigungssitzung ist abgelaufen. Beginne erneut.",
   "exception_sca_volume_limit": "Du hast das Transaktionslimit deines Kontos erreicht. Wende dich an den Support, um dein Limit prüfen und erhöhen zu lassen.",
   "exception_send_blink_ln_payment_generic": "Diese Lightning-Zahlung kann gerade nicht gesendet werden. Bitte versuche es später erneut.",
@@ -1454,7 +1454,7 @@
   "exception_unfreeze_card_generic": "Die Karte kann gerade nicht entsperrt werden. Bitte versuche es später erneut.",
   "exception_unregister_push_token_generic": "Das Push-Token konnte nicht abgemeldet werden. Bitte versuche es später erneut.",
   "exception_update_card_limits_generic": "Die Kartenlimits können gerade nicht aktualisiert werden. Bitte versuche es später erneut.",
-  "exception_update_card_method_generic": "Die Kartenmethode kann gerade nicht aktualisiert werden. Bitte versuche es später erneut.",
+  "exception_update_card_method_generic": "Die Zahlungsmethode der Karte kann gerade nicht aktualisiert werden. Bitte versuche es später erneut.",
   "exception_update_travel_rule_options_generic": "Deine Einstellung zur automatischen Erklärung konnte nicht gespeichert werden. Versuche es gleich erneut.",
   "exception_update_user_details_generic": "Die Nutzerdaten können gerade nicht aktualisiert werden. Bitte versuche es später erneut.",
   "exception_validate_ip_generic": "Die IP-Adresse kann gerade nicht geprüft werden. Bitte versuche es später erneut.",
@@ -1838,14 +1838,14 @@
   "card_prepayment_error_bank_app": "Die App deiner Bank konnte nicht geöffnet werden. Versuche stattdessen, im Browser freizugeben.",
   "profile_anon_card_error": "Wir konnten deine Karte nicht aktivieren. Prüfe deine Angaben und versuche es erneut.",
   "profile_anon_card_title": "Anonyme Karte aktivieren",
-  "profile_anon_card_subtitle": "Verknüpfe deine kostenlose Debitkarte ohne Zusatzkosten mit deinem Konto",
+  "profile_anon_card_subtitle": "Verknüpfe deine kostenlose Debitkarte ohne Zusatzkosten mit deinem Konto.",
   "profile_anon_card_field_code": "Aktivierungscode",
   "profile_anon_card_field_code_hint": "Code auf deinem Umschlag",
   "profile_anon_card_action": "Karte verknüpfen",
   "profile_auto_decl_error": "Diese Änderung konnte nicht gespeichert werden. Versuche es gleich erneut.",
   "profile_auto_decl_title": "Automatische Wallet-Erklärung",
   "profile_auto_decl_subtitle": "Speichere deine Wallet-Einstellungen",
-  "profile_auto_decl_intro": "Sag uns, ob du normalerweise in Wallets kaufst und aus Wallets verkaufst, die dir gehören. Wir nutzen deine Auswahl als Standard, damit du das nicht jedes Mal bestätigen musst. Bei Überweisungen über €1.000 müssen wir gemäß EU-Vorschriften eventuell trotzdem prüfen, ob du die Wallet kontrollierst.",
+  "profile_auto_decl_intro": "Sag uns, ob du normalerweise in Wallets kaufst und aus Wallets verkaufst, die dir gehören. Wir nutzen deine Auswahl als Standard, damit du das nicht jedes Mal bestätigen musst. Bei Überweisungen über €1.000 müssen wir gemäß EU-Vorschriften eventuell trotzdem prüfen, ob die Wallet dir gehört.",
   "profile_auto_decl_buy_title": "Kauf in meine eigene Wallet",
   "profile_auto_decl_buy_subtitle": "Neue Bitcoin-Käufe automatisch als Käufe in eine Wallet behandeln, die mir gehört.",
   "profile_auto_decl_sell_title": "Verkauf aus meiner eigenen Wallet",
@@ -1868,7 +1868,7 @@
   "profile_delete_error_password_invalid": "Ungültiges Passwort",
   "profile_export_title": "Kontoauszug",
   "profile_export_intro": "Wähle Zeitraum und Format für deinen Kontoauszug. Wir schicken dir den Export per E-Mail an deine registrierte Adresse ",
-  "profile_export_label_format": "Download-Format",
+  "profile_export_label_format": "Dateiformat",
   "profile_export_action_select_date": "Datum auswählen",
   "profile_export_action": "Exportieren",
   "profile_export_toast_sent": "E-Mail gesendet.",
@@ -1910,15 +1910,15 @@
   "profile_kyc_increase_note": "Bitte beachte: Sobald du die nächste KYC-Stufe startest, musst du sie innerhalb von 30 Tagen abschließen.",
   "profile_kyc_increase_prepare": "Halte deinen Adressnachweis bereit und mach Angaben zur Herkunft deiner Mittel.",
   "profile_kyc_email_prefix": "Schreib uns an ",
-  "profile_kyc_email_suffix": ", wenn du deine KYC-Stufe upgraden möchtest.",
+  "profile_kyc_email_suffix": ", wenn du deine KYC-Stufe erhöhen möchtest.",
   "profile_kyc_band_100k_500k": "€100.000 bis €500.000",
   "profile_kyc_band_500k_1m": "€500.000 bis €1 Mio.",
   "profile_kyc_band_above_1m": "Über €1 Mio.",
-  "profile_kyc_review_pending": "Deine Anfrage wird geprüft – ein Account Manager meldet sich in Kürze.",
-  "profile_kyc_choose_limit": "Wähle das monatliche Auszahlungslimit, das du brauchst. Ein Account Manager meldet sich in Kürze bei dir.",
-  "profile_kyc_action_notify": "Manager benachrichtigen",
+  "profile_kyc_review_pending": "Deine Anfrage wird geprüft – ein Kundenbetreuer meldet sich in Kürze.",
+  "profile_kyc_choose_limit": "Wähle das monatliche Auszahlungslimit, das du brauchst. Ein Kundenbetreuer meldet sich in Kürze bei dir.",
+  "profile_kyc_action_notify": "Kundenbetreuer benachrichtigen",
   "profile_kyc_notified_title": "Benachrichtigung erhalten",
-  "profile_kyc_notified_body": "Wir haben deine Anfrage zur Erhöhung deines monatlichen Auszahlungslimits erhalten. Dein Account Manager meldet sich in Kürze per E-Mail mit einem Update. Bei Fragen wende dich an ",
+  "profile_kyc_notified_body": "Wir haben deine Anfrage zur Erhöhung deines monatlichen Auszahlungslimits erhalten. Dein Kundenbetreuer meldet sich in Kürze per E-Mail. Bei Fragen wende dich an ",
   "profile_pro_title": "Bringin Pro",
   "profile_pro_benefit_card": "Zugang zur Debitkarte",
   "profile_pro_benefit_fx": "0 % Fremdwährungsgebühr",
@@ -1953,9 +1953,9 @@
   "profile_ln_action_claim_address": "Adresse sichern",
   "profile_ln_action_claim_username": "Benutzernamen sichern",
   "profile_ln_toast_copied": "Adresse kopiert",
-  "profile_shortcut_referral": "Empfehlungs-\nprogramm",
-  "profile_shortcut_bank_accounts": "Gespeicherte\nBankkonten",
-  "profile_shortcut_external_wallets": "Alle externen\nWallets",
+  "profile_shortcut_referral": "Freunde\neinladen",
+  "profile_shortcut_bank_accounts": "Meine\nBankkonten",
+  "profile_shortcut_external_wallets": "Externe\nWallets",
   "profile_row_support": "Kundensupport",
   "profile_row_auto_declaration": "Automatische Erklärung",
   "profile_row_statements": "Kontoauszüge",
@@ -1965,10 +1965,10 @@
   "phone_change_intro": "Wir verifizieren zuerst deine Identität, danach kannst du deine neue Nummer eingeben. Das dauert meist ein paar Minuten.",
   "phone_change_cta": "Telefonnummer ändern",
   "profile_row_feedback": "Feedback",
-  "profile_row_share_logs": "Logs teilen",
+  "profile_row_share_logs": "Protokolle teilen",
   "profile_row_logout": "Abmelden",
   "profile_link_terms": "AGB",
-  "profile_logs_preparing": "Deine Logs werden vorbereitet.",
+  "profile_logs_preparing": "Deine Protokolle werden vorbereitet.",
   "profile_logs_subject": "Logs",
   "profile_kyc_required": "Bitte schließe deine KYC-Verifizierung ab, um diese Funktion zu nutzen.",
   "profile_signing_out": "Du wirst abgemeldet.",
@@ -1990,7 +1990,7 @@
   "profile_kyc_limit_label_withdrawal": "Auszahlungen",
   "profile_kyc_limit_label_deposits": "Einzahlungen",
   "sell_autoswap_title": "Auto-Swap ist nicht aktiviert",
-  "sell_autoswap_description": "Auto-Swap tauscht deine Bitcoin in Euro um. Du brauchst es, bevor du auf dein Bankkonto verkaufen kannst.",
+  "sell_autoswap_description": "Auto-Swap tauscht deine Bitcoin in Euro um. Du brauchst ihn, bevor du auf dein Bankkonto verkaufen kannst.",
   "sell_autoswap_action": "Auto-Swap aktivieren",
   "sell_title": "Auf Bankkonto verkaufen",
   "sell_source_blink": "Blink-Wallet",
@@ -2025,8 +2025,8 @@
   "sell_connect_onetime_notice": "Einmalige Einrichtung – bei künftigen Überweisungen an diesen Empfänger fragen wir nicht mehr nach einem Code.",
   "sell_connect_passkey_prompt": "Bestätige mit Gesicht oder Fingerabdruck, dass du es bist, um diese Connection zu autorisieren.",
   "sell_connect_first_time_prefix": "Erste Überweisung an ",
-  "sell_connect_code_sent_mobile": "Gib den Code ein, den wir gesendet haben an deine Handynummer ",
-  "sell_connect_code_sent_email": " oder E-Mail-Adresse ",
+  "sell_connect_code_sent_mobile": "Gib den Code ein, den wir an deine Handynummer ",
+  "sell_connect_code_sent_email": " oder deine E-Mail-Adresse gesendet haben.",
   "sell_connect_support_checking": "Wird geprüft… Immer noch kein Code? Support kontaktieren",
   "sell_connect_support_prompt": "Keinen Code erhalten? Support kontaktieren",
   "sell_label_bank_account": "Bankkonto",
@@ -2044,7 +2044,7 @@
   "sell_error_lightning_only": "Dieser Verkauf kann nur über Lightning gesendet werden. Geh zurück und gib den Betrag erneut ein.",
   "sell_error_load_deposit_address": "Wir konnten deine Einzahlungsadresse nicht laden. Tippe, um es erneut zu versuchen.",
   "sell_qr_scan_prompt": "Mit deiner Bitcoin-Wallet scannen",
-  "sell_qr_footer": "Scanne den QR-Code oder kopiere die Adresse in deine Quell-Wallet, um den Verkauf abzuschließen.",
+  "sell_qr_footer": "Scanne den QR-Code oder kopiere die Adresse in deine Wallet, um den Verkauf abzuschließen.",
   "sell_qr_scan_add_euros": "Scanne den QR-Code oder kopiere den Code, um Euro einzuzahlen.",
   "sell_qr_scan_add_money": "Scanne den QR-Code oder kopiere den Code, um Geld einzuzahlen.",
   "sell_qr_limits_link": "Limits & Kurse",
@@ -2072,7 +2072,7 @@
   "tr_option_exchange": "Eine Börse oder ein Verwahrer",
   "tr_option_exchange_hint": "Regulierte Plattform wie Coinbase, Kraken usw.",
   "tr_option_own_wallet": "Deine eigene Wallet",
-  "tr_option_own_wallet_hint": "Du kontrollierst die privaten Schlüssel selbst.",
+  "tr_option_own_wallet_hint": "Die privaten Schlüssel liegen bei dir.",
   "tr_option_own_wallet_below": "Deine eigene Wallet für Transaktionen unter €1.000",
   "tr_option_own_wallet_above": "Deine eigene Wallet für Transaktionen über €1.000",
   "tr_option_someone_else_wallet": "Die Wallet einer anderen Person",
@@ -2216,7 +2216,7 @@
   "buy_xpub_title": "Bestätige deine Wallet",
   "buy_xpub_check_note": "Prüfe, ob das mit der ersten Adresse in deiner Wallet übereinstimmt.",
   "buy_xpub_label_first_address": "Erste Adresse",
-  "buy_xpub_fresh_address_note": "Jeder Kauf verwendet eine neue Adresse aus dieser Wallet, du musst sie also nie wieder hinzufügen.",
+  "buy_xpub_fresh_address_note": "Jeder Kauf verwendet eine neue Adresse aus dieser Wallet. Du musst sie also nie wieder hinzufügen.",
   "buy_xpub_status_connected": "Verbunden",
   "buy_xpub_device_trezor": "Trezor",
   "buy_xpub_checking": "Wird geprüft…",
@@ -2234,26 +2234,26 @@
     }
   },
   "buy_ln_option_own": "Meine eigene Wallet",
-  "buy_ln_option_own_hint": "Du kontrollierst diese Lightning-Wallet.",
+  "buy_ln_option_own_hint": "Diese Lightning-Wallet verwaltest du selbst.",
   "buy_ln_option_someone_hint": "Die Wallet gehört einer anderen Person.",
   "buy_address_error_invalid_input": "Ungültige Eingabe",
   "buy_address_error_unsupported_format": "Nicht unterstütztes Rechnungsformat",
   "buy_address_hint": "Gib eine Bitcoin-Adresse, Lightning-Adresse oder Lightning-Rechnung (bolt11) ein oder füge sie ein",
   "buy_address_formats": "Bitcoin-Adresse | Lightning-Adresse | Rechnung (bolt11)",
-  "buy_address_label_nickname": "Spitzname",
-  "buy_address_error_nickname_length": "Der Spitzname muss zwischen 3 und 30 Zeichen lang sein",
+  "buy_address_label_nickname": "Bezeichnung",
+  "buy_address_error_nickname_length": "Die Bezeichnung muss zwischen 3 und 30 Zeichen lang sein",
   "buy_whitelist_new_address": "An eine neue Adresse kaufen",
   "buy_whitelist_recent": "Zuletzt verwendete Adressen",
   "buy_whitelist_no_details": "Keine Adressdetails verfügbar",
   "buy_whitelist_empty": "Keine Adressen vorhanden",
   "buy_invoice_unreadable_title": "Wir konnten diese Rechnung nicht lesen",
-  "buy_invoice_unreadable_body": "Der Link enthielt keine gültige Lightning-Rechnung. Bitte um eine neue oder füge hier eine Rechnung ein.",
+  "buy_invoice_unreadable_body": "Der Link enthielt keine gültige Lightning-Rechnung. Bitte fordere eine neue an oder füge hier eine Rechnung ein.",
   "buy_invoice_not_mainnet_title": "Diese Rechnung ist nicht im Bitcoin-Mainnet",
-  "buy_invoice_not_mainnet_body": "Bringin kann nur Mainnet-Rechnungen bezahlen. Bitte um eine Mainnet-Rechnung oder füge hier eine andere Rechnung ein.",
+  "buy_invoice_not_mainnet_body": "Bringin kann nur Mainnet-Rechnungen bezahlen. Bitte fordere eine Mainnet-Rechnung an oder füge hier eine andere Rechnung ein.",
   "buy_invoice_no_amount_title": "Diese Rechnung hat keinen Betrag",
-  "buy_invoice_no_amount_body": "Bringin braucht eine Rechnung mit festem Betrag. Bitte um eine mit festgelegtem Betrag oder füge hier eine andere Rechnung ein.",
+  "buy_invoice_no_amount_body": "Bringin braucht eine Rechnung mit festem Betrag. Bitte fordere eine mit festgelegtem Betrag an oder füge hier eine andere Rechnung ein.",
   "buy_invoice_expired_title": "Diese Rechnung ist abgelaufen",
-  "buy_invoice_expired_body": "Lightning-Rechnungen sind nur kurz gültig. Bitte um eine neue oder füge hier eine andere Rechnung ein.",
+  "buy_invoice_expired_body": "Lightning-Rechnungen sind nur kurz gültig. Bitte fordere eine neue an oder füge hier eine andere Rechnung ein.",
   "buy_invoice_no_amount_short": "Diese Rechnung hat keinen Betrag. Fordere eine mit festem Betrag an.",
   "buy_sca_title_conversion": "Umtausch von Euro in Bitcoin bestätigen",
   "buy_sca_action_conversion": "Bestätigen und Bitcoin kaufen",
@@ -2275,7 +2275,7 @@
   "buy_error_declaration_refresh": "Erklärung eingereicht, aber wir konnten nicht aktualisieren – zum Aktualisieren nach unten ziehen und erneut versuchen.",
   "buy_error_address_not_declared": "Die Adresse wurde noch nicht erklärt – bitte versuche es erneut.",
   "buy_error_saved_wallet_not_found": "Gespeicherte Wallet nicht gefunden",
-  "buy_error_missing_declaration": "Die Wallet-Erklärung fehlt. Speichere die Wallet erneut über den Bildschirm „Wallet hinzufügen“ und versuche es nochmal.",
+  "buy_error_missing_declaration": "Die Wallet-Erklärung fehlt. Speichere die Wallet erneut über den Bildschirm „Wallet hinzufügen“ und versuche es erneut.",
   "buy_error_verification_required": "Für Überweisungen ab €1.000 ist eine Wallet-Verifizierung erforderlich. Versuche es erneut, sobald sie abgeschlossen ist.",
   "buy_error_start_verification": "Die Wallet-Verifizierung konnte nicht gestartet werden. Versuche es erneut.",
   "buy_verification_complete_retry": "Verifizierung abgeschlossen – bitte versuche es erneut.",
@@ -2419,11 +2419,11 @@
   "home_cards_atm_first_title": "Nutze deine Karte zuerst an einem Geldautomaten",
   "home_cards_atm_first_body": "Frage an einem beliebigen Geldautomaten deinen Kontostand ab, um deine Karte zu nutzen. Das ist nur beim ersten Mal nötig.",
   "home_cards_promo_spend_title": "Überall und jederzeit bezahlen",
-  "home_cards_promo_spend_body": "Kaufe im Geschäft ein oder hebe weltweit Bargeld an Geldautomaten ab – mit der Flexibilität von Euro- und Krypto-Konto.",
+  "home_cards_promo_spend_body": "Kaufe im Geschäft ein oder hebe weltweit Bargeld an Geldautomaten ab – mit der Flexibilität von Euro- und Krypto-Konten.",
   "home_cards_promo_dual_title": "Eine Karte, doppelte Power",
   "home_cards_promo_dual_body": "Wechsle mühelos zwischen Euro- und Krypto-Guthaben und behalte die volle Kontrolle darüber, wie du bezahlst.",
   "home_cards_promo_order_title": "Jetzt bestellen, in 13 Tagen erhalten",
-  "home_cards_promo_order_body": "Verlass dich auf eine physische Karte, die überall dort akzeptiert wird, wo die großen Kartennetzwerke akzeptiert werden.",
+  "home_cards_promo_order_body": "Verlass dich auf eine physische Karte, die überall dort gilt, wo die großen Kartennetzwerke akzeptiert werden.",
   "home_cards_promo_instant_title": "Sofort ausgestellt & flexibel",
   "home_cards_promo_instant_body": "Erstelle und nutze Karten sofort und verknüpfe sie frei mit jedem deiner Konten.",
   "home_cards_promo_security_title": "Mehr Sicherheit",
@@ -2457,19 +2457,19 @@
   "home_action_label_source_amount": "Ausgangsbetrag",
   "home_action_label_destination_amount": "Zielbetrag",
   "home_action_label_time": "Uhrzeit",
-  "home_action_reason_offramp_held": "Deine Euro wurden in Bitcoin umgetauscht, die auf deinem Bringin-Konto verwahrt werden. Die Überweisung an deine Wallet wurde nie gestartet – tippe unten, um sie abzuschließen.",
+  "home_action_reason_offramp_held": "Deine Euro wurden in Bitcoin umgetauscht. Die Bitcoin werden auf deinem Bringin-Konto verwahrt. Die Überweisung an deine Wallet wurde nie gestartet – tippe unten, um sie abzuschließen.",
   "home_action_reason_needs_verification": "Diese Überweisung braucht eine kurze Bestätigung. Tippe unten, um sie abzuschließen.",
   "home_action_reason_ln_failed": "Deine Zahlung über das Lightning-Netzwerk wurde nicht abgeschlossen. Gib eine neue Lightning-Rechnung oder -Adresse an.",
   "home_action_reason_euro_ready": "Deine Bitcoin wurden in Euro umgetauscht. Die Euro sind auf deinem Bringin-Konto. Starte die Banküberweisung, um sie an deine Bank zu senden.",
   "home_action_reason_withdraw_failed": "Deine automatische Euro-Auszahlung wurde nicht abgeschlossen. Tippe unten, um es erneut zu versuchen.",
   "home_action_reason_buy_failed": "Dein automatischer Bitcoin-Kauf wurde nicht abgeschlossen. Tippe unten, um es erneut zu versuchen.",
   "home_action_reason_below_minimum": "Deine Bitcoin-Einzahlung ist auf deinem Bringin-Konto eingegangen, liegt aber unter dem Mindestbetrag für den Umtausch in Euro. Sende mehr Bitcoin an dieselbe Einzahlungsadresse, um den Umtausch zu starten, oder schreib uns an support@bringin.xyz, um die Bitcoin zurückzuholen.",
-  "home_action_reason_not_verified_in_time": "Dieser Kauf wurde nicht rechtzeitig bestätigt und ist daher nicht durchgegangen. Es hat kein Geld dein Konto verlassen. Starte einen neuen Kauf, um es erneut zu versuchen.",
+  "home_action_reason_not_verified_in_time": "Dieser Kauf wurde nicht rechtzeitig bestätigt und ist daher nicht durchgegangen. Dein Konto wurde nicht belastet. Starte einen neuen Kauf, um es erneut zu versuchen.",
   "home_action_reason_partial": "Diese Transaktion wurde teilweise abgeschlossen und braucht deine Aufmerksamkeit.",
   "home_flow_verify_bank_transfer": "Banküberweisung bestätigen",
   "home_flow_error_verification_failed": "Die Bestätigung ist fehlgeschlagen. Bitte versuche es erneut.",
   "home_flow_error_verification_failed_short": "Bestätigung fehlgeschlagen. Versuche es erneut.",
-  "home_flow_otp_prompt": "Bitte gib den Bestätigungscode ein, der an deine Handynummer gesendet wurde",
+  "home_flow_otp_prompt": "Bitte gib den Bestätigungscode ein, der an deine Handynummer gesendet wurde.",
   "home_flow_label_mobile_number": "Handynummer ",
   "home_flow_label_verification_code": "Bestätigungscode",
   "home_flow_action_confirm_send": "Bestätigen und senden",
@@ -2490,7 +2490,7 @@
   "home_flow_send_onchain_instead": "Stattdessen On-Chain senden",
   "home_flow_above_ln_limit": "Diese Überweisung liegt über dem Lightning-Limit von €1.000 gemäß der EU-Travel-Rule. Gib eine Bitcoin-Adresse ein und wir schließen sie On-Chain ab.",
   "home_flow_action_continue_onchain": "On-Chain fortfahren",
-  "home_flow_error_invoice_over_held": "Diese Rechnung lautet über {invoiceSats} Satoshis, wir verwahren aber {heldSats} Satoshis. Bitte erstelle eine neue Rechnung über genau {heldSats} Satoshis.",
+  "home_flow_error_invoice_over_held": "Diese Rechnung lautet über {invoiceSats} Sats, wir verwahren aber {heldSats} Sats. Bitte erstelle eine neue Rechnung über genau {heldSats} Sats.",
   "@home_flow_error_invoice_over_held": {
     "placeholders": {
       "invoiceSats": {
@@ -2503,7 +2503,7 @@
       }
     }
   },
-  "home_flow_error_invoice_over_sendable": "Diese Rechnung lautet über {invoiceSats} Satoshis, wir können aber nur {destinationSats} Satoshis senden. Bitte verwende eine kleinere Rechnung.",
+  "home_flow_error_invoice_over_sendable": "Diese Rechnung lautet über {invoiceSats} Sats, wir können aber nur {destinationSats} Sats senden. Bitte verwende eine kleinere Rechnung.",
   "@home_flow_error_invoice_over_sendable": {
     "placeholders": {
       "invoiceSats": {
@@ -2524,7 +2524,7 @@
   "home_flow_refund_in_progress": "Deine Lightning-Zahlung wird noch erstattet. Bitte versuche es gleich erneut.",
   "home_flow_recover_bitcoin": "Deine Bitcoin zurückholen",
   "home_flow_ln_blocked_title": "Lightning-Überweisung blockiert",
-  "home_flow_ln_blocked_body": "Der Betrag liegt über dem Lightning-Limit von €1.000 gemäß der EU-Travel-Rule. Gib eine Bitcoin-Adresse an und wir senden deine Bitcoin stattdessen On-Chain – nur einen Bestätigungscode entfernt.",
+  "home_flow_ln_blocked_body": "Der Betrag liegt über dem Lightning-Limit von €1.000 gemäß der EU-Travel-Rule. Gib eine Bitcoin-Adresse an und wir senden deine Bitcoin stattdessen On-Chain – es fehlt nur noch ein Bestätigungscode.",
   "home_flow_hint_paste_btc_address": "Bitcoin-Adresse einfügen",
   "home_flow_resume_payment": "Zahlung fortsetzen",
   "home_flow_invoice_still_valid": "Deine Rechnung ist noch gültig. Tippe auf „Weiter“, um fortzufahren, oder füge unten eine andere Lightning-Rechnung oder -Adresse ein.",
@@ -2564,13 +2564,13 @@
   "home_nearby_get_paid": "Geld empfangen",
   "home_nearby_get_paid_hint": "Für Nutzer in der Nähe sichtbar werden",
   "home_passkey_do_it_later": "Später erledigen – vorerst SMS verwenden",
-  "home_passkey_method_note": "Diese Methode nutzt du bei der Anmeldung und zur Freigabe sensibler Aktionen.",
+  "home_passkey_method_note": "Diese Methode nutzt du bei der Anmeldung und zur Freigabe sicherheitsrelevanter Aktionen.",
   "home_passkey_option_passkey": "Passkey",
   "home_passkey_option_passkey_hint": "Biometrie deines Geräts. Schneller und sicher gegen Phishing.",
   "home_passkey_option_totp": "Authenticator-App",
   "home_passkey_option_totp_hint": "Google Authenticator, Microsoft Authenticator usw.",
   "home_send_error_zero_amount": "Rechnungen ohne Betrag werden nicht unterstützt",
-  "pro_unavailable_title": "Danke für deine Unterstützung von Bringin",
+  "pro_unavailable_title": "Danke, dass du Bringin unterstützt",
   "@pro_unavailable_title": {
     "description": "Title of the screen shown in place of the Cards tab for users in a country where cards are not offered."
   },
@@ -2628,7 +2628,7 @@
       }
     }
   },
-  "pro_benefit_free_cards": "1 kostenlose physische & virtuelle Debitkarte.",
+  "pro_benefit_free_cards": "Je eine kostenlose physische und virtuelle Debitkarte.",
   "@pro_benefit_free_cards": {
     "description": "Pro feature bullet."
   },
@@ -2684,7 +2684,7 @@
   "@pro_pay_external_subtitle": {
     "description": "Subtitle of the external-wallets payment row."
   },
-  "pro_eur_error_sms_switch_restart": "Wechsel zu SMS fehlgeschlagen. Starte den Kauf erneut.",
+  "pro_eur_error_sms_switch_restart": "Der Wechsel zu SMS ist fehlgeschlagen. Starte den Kauf erneut.",
   "@pro_eur_error_sms_switch_restart": {
     "description": "Toast when falling back from passkey to SMS needs a fresh invoice and the replacement priced differently, so the purchase has to be restarted."
   },
@@ -3022,7 +3022,7 @@
   "@totp_enabled_title": {
     "description": "Title of the sheet shown after authenticator sign-in was turned on."
   },
-  "totp_enabled_body": "Du nutzt Bestätigungscodes bei der Anmeldung und zur Freigabe sensibler Aktionen.",
+  "totp_enabled_body": "Du nutzt Bestätigungscodes bei der Anmeldung und zur Freigabe sicherheitsrelevanter Aktionen.",
   "@totp_enabled_body": {
     "description": "Body of the authenticator-enabled sheet."
   },
@@ -3078,7 +3078,7 @@
   "@totp_confirm_action_primary": {
     "description": "Primary button of the confirmation sheet."
   },
-  "totp_confirm_factor_change_has_passkey": "Dein Passkey bestätigt weiterhin Zahlungen und Anmeldungen. Der Authenticator dient dahinter als zweite Option.",
+  "totp_confirm_factor_change_has_passkey": "Dein Passkey bestätigt weiterhin Zahlungen und Anmeldungen. Der Authenticator steht zusätzlich als zweite Option zur Verfügung.",
   "@totp_confirm_factor_change_has_passkey": {
     "description": "Confirmation-sheet line for a user who already has a passkey. The server resolves factors passkey > totp > sms, so turning the authenticator on changes nothing about how they confirm payments."
   },
@@ -3086,7 +3086,7 @@
   "@totp_confirm_factor_change_no_passkey": {
     "description": "Confirmation-sheet line for a user with no passkey, whose confirmations move from SMS to the authenticator."
   },
-  "totp_confirm_recovery_adopt": "Auf diesem Weg gibt es keine Wiederherstellungscodes – wenn du den Authenticator verlierst, wende dich an den Support, um wieder Zugang zu erhalten.",
+  "totp_confirm_recovery_adopt": "Bei diesem Ablauf gibt es keine Wiederherstellungscodes – wenn du den Authenticator verlierst, wende dich an den Support, um wieder Zugang zu erhalten.",
   "@totp_confirm_recovery_adopt": {
     "description": "Confirmation-sheet line when adopting an authenticator the account already has. Recovery codes need the enrolment secret, which cannot exist for a credential we did not mint."
   },
@@ -3098,7 +3098,7 @@
   "@totp_adopt_title": {
     "description": "Heading of the entry screen when the account already has an authenticator registered."
   },
-  "totp_adopt_subtitle": "Für dieses Konto ist bereits ein Authenticator registriert, du musst also nichts Neues scannen. Gib einen Code daraus ein und wir aktivieren ihn.",
+  "totp_adopt_subtitle": "Für dieses Konto ist bereits ein Authenticator registriert, du musst also nichts Neues scannen. Gib einen Code daraus ein. Wir aktivieren ihn dann.",
   "@totp_adopt_subtitle": {
     "description": "Body of the adopt entry screen."
   },
@@ -3272,7 +3272,7 @@
   "@open_banking_field_amount": {
     "description": "Label of the amount field on the open-banking form."
   },
-  "declaration_banner_verify_wallet": "Verifiziere deine Quell-Wallet, um diese Einzahlung freizugeben.",
+  "declaration_banner_verify_wallet": "Verifiziere die Wallet, von der diese Bitcoin stammen, um die Einzahlung freizugeben.",
   "@declaration_banner_verify_wallet": {
     "description": "Banner offering the user a chance to declare the source wallet before the deposit is held."
   },
@@ -3406,7 +3406,7 @@
       }
     }
   },
-  "send_euros_error_exceeds_limits": "Du überschreitest anscheinend dein Überweisungslimit von €{limit}. Erhöhe die Limits im Profil.",
+  "send_euros_error_exceeds_limits": "Du überschreitest das Überweisungslimit von €{limit}. Erhöhe die Limits im Profil.",
   "@send_euros_error_exceeds_limits": {
     "description": "Alert when the amount is over the user's KYC transfer limit. {limit} is a pre-formatted number.",
     "placeholders": {
@@ -3553,7 +3553,7 @@
   "@api_error_resume_withdrawal": {
     "description": "Error when a pending withdrawal cannot be resumed."
   },
-  "api_error_confirm_trust": "Das Vertrauen konnte nicht bestätigt werden. Bitte versuche es später erneut.",
+  "api_error_confirm_trust": "Dieses Konto konnte nicht als vertrauenswürdig bestätigt werden. Bitte versuche es später erneut.",
   "@api_error_confirm_trust": {
     "description": "Error when confirming a beneficiary as trusted fails."
   },
@@ -3613,7 +3613,7 @@
   "@lnurl_error_input_format": {
     "description": "Error when the entered value is neither a Lightning address nor an LNURL."
   },
-  "lnurl_error_empty_payment_request": "Leere Zahlungsanforderung erhalten",
+  "lnurl_error_empty_payment_request": "Leere Zahlungsaufforderung erhalten",
   "@lnurl_error_empty_payment_request": {
     "description": "Error when the LNURL service returned no invoice."
   },
@@ -3629,7 +3629,7 @@
   "@wallet_error_spark_sync_timeout": {
     "description": "Error when the Spark wallet did not finish syncing in time."
   },
-  "wallet_error_restore_mnemonics": "Die Wiederherstellungsphrase konnte nicht wiederhergestellt werden.",
+  "wallet_error_restore_mnemonics": "Die Wallet konnte nicht mit der Wiederherstellungsphrase wiederhergestellt werden.",
   "@wallet_error_restore_mnemonics": {
     "description": "Error when the recovery phrase could not be restored from storage."
   },
@@ -3701,7 +3701,7 @@
   "@action_copy": {
     "description": "Label of the copy affordance on a copyable detail row."
   },
-  "kyc_limit_note": "Dein verfügbares Überweisungslimit für diesen Monat beträgt €{limit}",
+  "kyc_limit_note": "Dein verfügbares Überweisungslimit für diesen Monat beträgt €{limit}.",
   "@kyc_limit_note": {
     "description": "Note under an amount field showing how much of the monthly KYC limit is left. {limit} is a pre-formatted number.",
     "placeholders": {
@@ -3760,7 +3760,7 @@
   "@sdk_error_amount_too_small": {
     "description": "Shown when the amount is under the on-chain dust limit and no figure could be parsed from the SDK error."
   },
-  "sdk_error_generic_share_logs": "Etwas ist schiefgelaufen. Bitte versuche es erneut. Wenn das Problem weiterhin besteht, teile deine Logs über Profil → Logs teilen und schick sie per E-Mail an support@bringin.xyz.",
+  "sdk_error_generic_share_logs": "Etwas ist schiefgelaufen. Bitte versuche es erneut. Wenn das Problem weiterhin besteht, teile deine Protokolle über Profil → Protokolle teilen und schick sie per E-Mail an support@bringin.xyz.",
   "@sdk_error_generic_share_logs": {
     "description": "Fallback when an SDK error cannot be mapped to a known message. 'Profile > Share Logs' names an in-app path, so it must match the translated menu labels."
   },
@@ -3968,7 +3968,7 @@
   "@walkthrough_3_title_accent": {
     "description": "The highlighted final word of the third walkthrough headline."
   },
-  "walkthrough_3_body": "Bewege Geld zwischen deiner Bitcoin-Wallet und deinem Bankkonto. Bringin verbindet beide ganz ohne Reibung.",
+  "walkthrough_3_body": "Bewege Geld zwischen deiner Bitcoin-Wallet und deinem Bankkonto. Bringin verbindet beide ganz reibungslos.",
   "@walkthrough_3_body": {
     "description": "Body of the third walkthrough page."
   },
@@ -4004,7 +4004,7 @@
   "@dac_error_title_generic": {
     "description": "Title of the tax-info error sheet for any other failure."
   },
-  "dac_error_body_not_eligible": "Dein Konto ist derzeit nicht für die Erfassung von Steuerinformationen in der App berechtigt. Schreib an support@bringin.xyz und wir helfen dir, das abzuschließen.",
+  "dac_error_body_not_eligible": "Dein Konto ist derzeit nicht für die Erfassung von Steuerinformationen in der App berechtigt. Schreib an support@bringin.xyz. Wir helfen dir, das abzuschließen.",
   "@dac_error_body_not_eligible": {
     "description": "Body of the not-eligible tax-info error."
   },
@@ -4029,7 +4029,7 @@
   "@dac_intro_body": {
     "description": "Intro body of the tax-info page."
   },
-  "dac_done_title": "Alles erledigt",
+  "dac_done_title": "Alles bereit",
   "@dac_done_title": {
     "description": "Heading when the tax info has already been submitted."
   },
@@ -4081,7 +4081,7 @@
   "@dac_kyc_rejected_retry": {
     "description": "Tax-info gate: verification failed but can be retried."
   },
-  "dac_kyc_rejected_final": "Wir konnten deine Identität nicht verifizieren. Schreib an support@bringin.xyz und wir helfen dir, das zu klären.",
+  "dac_kyc_rejected_final": "Wir konnten deine Identität nicht verifizieren. Schreib an support@bringin.xyz. Wir helfen dir, das zu klären.",
   "@dac_kyc_rejected_final": {
     "description": "Tax-info gate: verification failed terminally."
   },
@@ -4101,7 +4101,7 @@
   "@withdraw_passkey_only_notice": {
     "description": "Explains why no SMS arrives for a passkey-bound withdrawal."
   },
-  "withdraw_verify_subtitle": "Bestätige diese Auszahlung, um deine Euro zu senden",
+  "withdraw_verify_subtitle": "Bestätige diese Auszahlung, um deine Euro zu senden.",
   "@withdraw_verify_subtitle": {
     "description": "Subtitle of the withdrawal verification page."
   },
@@ -4260,7 +4260,7 @@
   "@onchain_status_received_body": {
     "description": "First part of the received-waiting body; a tappable link follows. Keep the trailing space."
   },
-  "onchain_status_click_here": "hier tippen.",
+  "onchain_status_click_here": "tippe hier.",
   "@onchain_status_click_here": {
     "description": "Tappable link that follows onchain_status_received_body."
   },
@@ -4272,7 +4272,7 @@
   "@onchain_status_waiting_body": {
     "description": "First part of the waiting body; a tappable link follows. Keep the trailing space."
   },
-  "onchain_status_track_here": "Hier verfolgen.",
+  "onchain_status_track_here": "Verfolge sie hier.",
   "@onchain_status_track_here": {
     "description": "Tappable link that follows onchain_status_waiting_body."
   },
@@ -4300,7 +4300,7 @@
   "@onchain_scan_remaining": {
     "description": "Prompt when part of the on-chain amount has already arrived."
   },
-  "onchain_received_title": "Erhaltene Bitcoin",
+  "onchain_received_title": "Bitcoin erhalten",
   "@onchain_received_title": {
     "description": "Heading once the deposit lands."
   },
@@ -4456,15 +4456,15 @@
   "@beneficiary_details_title": {
     "description": "Heading of the add/edit beneficiary form."
   },
-  "beneficiary_field_nickname_hint": "z. B. Privat, Büro",
+  "beneficiary_field_nickname_hint": "z. B. Zuhause, Büro",
   "@beneficiary_field_nickname_hint": {
     "description": "Hint of the nickname field."
   },
-  "beneficiary_error_nickname_empty": "Dein Spitzname darf nicht leer sein.",
+  "beneficiary_error_nickname_empty": "Die Bezeichnung darf nicht leer sein.",
   "@beneficiary_error_nickname_empty": {
     "description": "Validation error on the nickname field."
   },
-  "beneficiary_error_nickname_invalid": "Dieser Spitzname ist ungültig.",
+  "beneficiary_error_nickname_invalid": "Diese Bezeichnung ist ungültig.",
   "@beneficiary_error_nickname_invalid": {
     "description": "Validation error when the nickname fails its format check."
   },
@@ -4480,7 +4480,7 @@
   "@beneficiary_error_iban_invalid_period": {
     "description": "Validation error when the IBAN fails its checksum, older form."
   },
-  "beneficiary_field_bic_label": "BIC (Bankleitcode)",
+  "beneficiary_field_bic_label": "BIC (SWIFT-Code)",
   "@beneficiary_field_bic_label": {
     "description": "Label of the BIC field on the older beneficiary form."
   },
@@ -4726,14 +4726,14 @@
   "@migration_step_awaiting_confirmation": {
     "description": "Migration progress step."
   },
-  "payment_account_prompt_title": "Geld von allen empfangen",
+  "payment_account_prompt_title": "Geld von jedem empfangen",
   "@payment_account_prompt_title": {
     "description": "Home banner inviting the user to upgrade their Euro account to a Payment Account (third-party payments)."
   },
   "payment_account_prompt_body": "Wandle dein Euro-Konto in ein Zahlungskonto um, um Überweisungen von anderen Personen zu empfangen und Dritte zu bezahlen. Gleiche IBAN, gleiches Guthaben.",
-  "payment_account_consent_title": "Euro-Konto upgraden",
+  "payment_account_consent_title": "Euro-Konto umwandeln",
   "payment_account_consent_intro": "Dein Euro-Konto wird zu einem Zahlungskonto. Deine IBAN und dein Guthaben bleiben genau gleich. Das ändert sich:",
-  "payment_account_benefit_receive_title": "Euro von allen empfangen",
+  "payment_account_benefit_receive_title": "Euro von jedem empfangen",
   "payment_account_benefit_receive_body": "Kunden, Arbeitgeber, Freunde. Überweisungen müssen nicht mehr von einem Konto auf deinen Namen kommen.",
   "payment_account_benefit_pay_title": "Andere Personen und Unternehmen bezahlen",
   "payment_account_benefit_pay_body": "Sende Euro an jede IBAN. Du gibst an, wer der Kontoinhaber ist.",
@@ -4751,24 +4751,24 @@
       }
     }
   },
-  "payment_account_consent_accept": "Akzeptieren und upgraden",
+  "payment_account_consent_accept": "Akzeptieren und umwandeln",
   "payment_account_upgraded_toast": "Dein Euro-Konto ist jetzt ein Zahlungskonto",
   "profile_row_payment_account": "Zahlungskonto",
   "payment_account_page_title": "Zahlungskonto",
   "payment_account_status_active": "Aktiv",
-  "payment_account_status_not_upgraded": "Nicht upgegradet",
+  "payment_account_status_not_upgraded": "Nicht umgewandelt",
   "payment_account_row_capabilities": "Was du damit tun kannst",
-  "payment_account_row_capabilities_value": "Von allen empfangen · Dritte bezahlen",
+  "payment_account_row_capabilities_value": "Von jedem empfangen · Dritte bezahlen",
   "payment_account_row_accepted_on": "Akzeptiert am",
   "payment_account_row_terms_version": "Version der Bedingungen",
-  "payment_account_active_body": "Wenn du widerrufst, gelten für dein Euro-Konto wieder die Standardregeln: Du kannst nur an Konten auf deinen eigenen Namen senden und von ihnen empfangen. Deine IBAN und dein Guthaben ändern sich nicht.",
-  "payment_account_not_upgraded_body": "Dein Euro-Konto akzeptiert nur Überweisungen an und von Konten auf deinen eigenen Namen. Wandle es in ein Zahlungskonto um, um Euro von allen zu empfangen und andere Personen und Unternehmen zu bezahlen. Gleiche IBAN, gleiches Guthaben.",
-  "payment_account_upgrade_cta": "Mein Euro-Konto upgraden",
+  "payment_account_active_body": "Wenn du die Zustimmung widerrufst, gelten für dein Euro-Konto wieder die Standardregeln: Du kannst nur an Konten auf deinen eigenen Namen senden und von ihnen empfangen. Deine IBAN und dein Guthaben ändern sich nicht.",
+  "payment_account_not_upgraded_body": "Dein Euro-Konto akzeptiert nur Überweisungen an und von Konten auf deinen eigenen Namen. Wandle es in ein Zahlungskonto um, um Euro von jedem zu empfangen und andere Personen und Unternehmen zu bezahlen. Gleiche IBAN, gleiches Guthaben.",
+  "payment_account_upgrade_cta": "Mein Euro-Konto umwandeln",
   "payment_account_withdraw_cta": "Zustimmung widerrufen",
   "payment_account_unavailable_body": "Zahlungen an und von beliebigen Personen sind noch nicht verfügbar. Wir sagen dir Bescheid, sobald es so weit ist.",
   "payment_account_load_error": "Wir konnten dein Zahlungskonto nicht laden. Bitte versuche es erneut.",
   "payment_account_withdraw_title": "Zustimmung widerrufen?",
-  "payment_account_withdraw_body": "Ab sofort werden Überweisungen von anderen Personen zur Prüfung zurückgehalten statt gutgeschrieben, und du kannst keine Dritten mehr bezahlen. Bereits laufende Zahlungen sind nicht betroffen. Du kannst jederzeit wieder upgraden.",
+  "payment_account_withdraw_body": "Ab sofort werden Überweisungen von anderen Personen zur Prüfung zurückgehalten statt gutgeschrieben, und du kannst keine Dritten mehr bezahlen. Bereits laufende Zahlungen sind nicht betroffen. Du kannst es jederzeit wieder umwandeln.",
   "payment_account_withdraw_keep": "Zahlungskonto behalten",
   "payment_account_withdraw_confirm": "Widerrufen",
   "exception_payment_account_unavailable": "Zahlungen an und von beliebigen Personen sind noch nicht verfügbar. Bitte versuche es später erneut.",
@@ -4807,7 +4807,7 @@
   "add_recipient_error_bic_empty": "Gib die BIC ein.",
   "add_recipient_error_bic_invalid": "Diese BIC scheint nicht zu stimmen. Prüfe sie und versuche es erneut.",
   "add_recipient_error_bic_required": "Wir konnten diese Bank nicht finden. Gib ihre BIC ein, um fortzufahren.",
-  "add_recipient_error_upgrade_first": "Um andere Personen und Unternehmen zu bezahlen, musst du zuerst dein Euro-Konto upgraden.",
+  "add_recipient_error_upgrade_first": "Um andere Personen und Unternehmen zu bezahlen, musst du zuerst dein Euro-Konto umwandeln.",
   "add_recipient_error_unavailable": "Zahlungen an andere Personen und Unternehmen sind noch nicht verfügbar.",
   "add_recipient_error_unavailable_later": "Zahlungen an andere Personen und Unternehmen sind noch nicht verfügbar. Bitte versuche es später erneut.",
   "add_recipient_error_generic": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
@@ -4823,9 +4823,9 @@
     }
   },
   "add_recipient_exists_deleted": "Du hast sie früher gelöscht. Um sie wieder zu verwenden, füge sie mit denselben Angaben hinzu.",
-  "recipient_notice_upgraded": "Bezahle alle in Euro. Du brauchst nur ihre IBAN.",
-  "recipient_notice_not_upgraded": "Sende an ein Bankkonto auf deinen Namen. Upgrade dein Euro-Konto, um alle in Euro zu bezahlen.",
-  "recipient_notice_upgrade_action": "Upgraden",
+  "recipient_notice_upgraded": "Bezahle jeden in Euro. Du brauchst nur die IBAN.",
+  "recipient_notice_not_upgraded": "Sende an ein Bankkonto auf deinen Namen. Wandle dein Euro-Konto um, um jeden in Euro zu bezahlen.",
+  "recipient_notice_upgrade_action": "Umwandeln",
   "recipient_notice_off": "Sende an ein Bankkonto auf deinen Namen.",
   "recipient_subtitle_own": "Dein Konto · {details}",
   "@recipient_subtitle_own": {
@@ -4848,7 +4848,7 @@
   "@send_third_party_review_note": {
     "description": "Send euros verify step, paying a third party (3rd Party Payment, ENG-1146): Striga holds these payouts for a compliance review."
   },
-  "send_upgrade_first_for": "Um {name} zu bezahlen, musst du zuerst dein Euro-Konto upgraden.",
+  "send_upgrade_first_for": "Um {name} zu bezahlen, musst du zuerst dein Euro-Konto umwandeln.",
   "@send_upgrade_first_for": {
     "placeholders": {
       "name": {
@@ -4864,8 +4864,8 @@
   "send_under_review_note": "Zahlungen an andere Personen werden geprüft, bevor sie das Konto verlassen. Das dauert meist ein paar Minuten, gelegentlich länger. Wir sagen dir Bescheid, sobald sie gesendet ist.",
   "tx_badge_under_review": "In Prüfung",
   "payment_details_payout_denied": "Diese Zahlung hat eine Compliance-Prüfung nicht bestanden und wurde daher nicht gesendet. Das Geld ist wieder auf deinem Euro-Konto.",
-  "deposit_notice_upgraded": "Empfange Euro von allen. Teile deine IBAN und lass dich bezahlen.",
-  "deposit_notice_not_upgraded": "Zahle von einem Bankkonto auf deinen Namen ein. Upgrade dein Euro-Konto, um Euro von allen zu empfangen.",
+  "deposit_notice_upgraded": "Empfange Euro von jedem. Teile deine IBAN und lass dich bezahlen.",
+  "deposit_notice_not_upgraded": "Zahle von einem Bankkonto auf deinen Namen ein. Wandle dein Euro-Konto um, um Euro von jedem zu empfangen.",
   "send_reference_helper": "5 bis 15 Buchstaben oder Ziffern",
   "@send_reference_helper": {
     "description": "Send euros amount step, under the optional Reference field."
@@ -4937,7 +4937,7 @@
   "kyc_upgrade_resubmit_title": "Die Verifizierung konnte nicht genehmigt werden",
   "kyc_upgrade_resubmit_body": "Einige Angaben müssen noch einmal geprüft werden. Prüfe sie und reiche sie erneut ein.",
   "kyc_upgrade_support_title": "Wende dich an den Support, um fortzufahren",
-  "kyc_upgrade_support_body": "Wir können diese Verifizierung nicht online fortsetzen. Schreib uns an {email} und wir helfen dir.",
+  "kyc_upgrade_support_body": "Wir können diese Verifizierung nicht online fortsetzen. Schreib uns an {email}. Wir helfen dir.",
   "@kyc_upgrade_support_body": {
     "placeholders": {
       "email": {
@@ -4946,7 +4946,7 @@
       }
     }
   },
-  "kyc_upgrade_expired_body": "Dein Konto ist pausiert, weil die Verifizierung nicht rechtzeitig abgeschlossen wurde. Schreib uns an {email} und wir helfen dir.",
+  "kyc_upgrade_expired_body": "Dein Konto ist pausiert, weil die Verifizierung nicht rechtzeitig abgeschlossen wurde. Schreib uns an {email}. Wir helfen dir.",
   "@kyc_upgrade_expired_body": {
     "placeholders": {
       "email": {
@@ -5054,7 +5054,7 @@
   "kyc_limit_reached_monthly_verify": "Es steigt nächsten Monat wieder an. Verifiziere dein Konto, um es jetzt zu erhöhen.",
   "kyc_limit_reached_monthly": "Es steigt nächsten Monat wieder an.",
   "kyc_limit_reached_total": "Verifiziere dein Konto, um weiter ein- und auszuzahlen.",
-  "kyc_limit_error_left": "Du kannst derzeit bis zu {amount} bewegen. Versuche einen kleineren Betrag.",
+  "kyc_limit_error_left": "Du kannst derzeit bis zu {amount} ein- oder auszahlen. Versuche einen kleineren Betrag.",
   "@kyc_limit_error_left": {
     "description": "bringin-core 1117: the amount is more than the user can move right now.",
     "placeholders": {
@@ -5085,7 +5085,7 @@
     }
   },
   "kyc_upgrade_sheet_poa_title": "Adressnachweis",
-  "kyc_upgrade_sheet_poa_body": "Eine Versorgerrechnung oder ein Bank- bzw. Zahlungskontoauszug auf deinen Namen, ausgestellt in den letzten 3 Monaten. Handyrechnungen und Screenshots werden nicht akzeptiert.",
+  "kyc_upgrade_sheet_poa_body": "Eine Strom-, Gas- oder Wasserrechnung oder ein Bank- bzw. Zahlungskontoauszug auf deinen Namen, ausgestellt in den letzten 3 Monaten. Handyrechnungen und Screenshots werden nicht akzeptiert.",
   "kyc_upgrade_sheet_sof_title": "Mittelherkunft",
   "kyc_upgrade_sheet_sof_body": "Zum Beispiel Gehaltsabrechnungen, Steuerbescheide, Kontoauszüge oder Nachweise deiner Kryptokäufe.",
   "kyc_upgrade_sheet_outcome": "Nach der Genehmigung entfällt dein Einzahlungslimit und deine Auszahlungslimits steigen.",
@@ -5103,7 +5103,7 @@
     }
   },
   "kyc_row_expired_title": "Dein Konto ist pausiert",
-  "kyc_row_expired_subtitle": "Wende dich an den Support, um es wiederherzustellen",
+  "kyc_row_expired_subtitle": "Wende dich an den Support, um es wiederherzustellen.",
   "kyc_row_not_approved_title": "Die Verifizierung konnte nicht genehmigt werden",
   "kyc_row_resubmit_subtitle": "Prüfe die Angaben und reiche sie erneut ein",
   "kyc_row_resubmit_cta": "Erneut einreichen",
@@ -5180,7 +5180,7 @@
       }
     }
   },
-  "devices_confirm_one_body": "Bringin muss sich auf diesem Gerät erneut anmelden.",
+  "devices_confirm_one_body": "Bringin muss sich auf dem anderen Gerät erneut anmelden.",
   "@devices_confirm_one_body": {
     "description": "Confirmation text before logging out one device."
   },
@@ -5470,7 +5470,7 @@
       }
     }
   },
-  "referral_friend_waiting_kyc": "Warte auf KYC",
+  "referral_friend_waiting_kyc": "Wartet auf KYC",
   "@referral_friend_waiting_kyc": {
     "description": "Friend status: signed up, not verified yet."
   },
@@ -5606,7 +5606,7 @@
       }
     }
   },
-  "referral_rules_signup": "Dein Freund muss bei der Registrierung deinen Link oder Code verwenden. Prämien zählen {months} Monate lang ab seinem Beitritt.",
+  "referral_rules_signup": "Dein Freund muss bei der Registrierung deinen Link oder Code verwenden. Prämien gelten {months} Monate lang ab seinem Beitritt.",
   "@referral_rules_signup": {
     "description": "Rules sheet point 4. {months} is the referral validity, e.g. \"6\".",
     "placeholders": {
@@ -5615,7 +5615,7 @@
       }
     }
   },
-  "referral_rules_caps": "Bis zu {count} neue prämierte Freunde pro Monat. Selbstempfehlungen oder Empfehlungen eines eigenen Zweitkontos sind nicht erlaubt und führen zum Verfall der Prämien.",
+  "referral_rules_caps": "Bis zu {count} neue Freunde mit Prämie pro Monat. Selbstempfehlungen oder Empfehlungen eines eigenen Zweitkontos sind nicht erlaubt und führen zum Verfall der Prämien.",
   "@referral_rules_caps": {
     "description": "Rules sheet point 5. {count} is the monthly cap, e.g. \"10\".",
     "placeholders": {
@@ -5856,7 +5856,7 @@
       }
     }
   },
-  "referral_signup_offer": "Deine erste Transaktionsgebühr übernehmen wir, bis zu {cap}.",
+  "referral_signup_offer": "Wir übernehmen deine erste Transaktionsgebühr, bis zu {cap}.",
   "@referral_signup_offer": {
     "description": "Signup banner body for a valid code. {cap} is the welcome cashback cap, e.g. \"€10\".",
     "placeholders": {
@@ -5877,7 +5877,7 @@
   "@referral_signup_code_invalid": {
     "description": "Signup: under the field when the code is unknown. Signup still works."
   },
-  "referral_welcome_title": "Deine erste Transaktionsgebühr übernehmen wir",
+  "referral_welcome_title": "Wir übernehmen deine erste Transaktionsgebühr",
   "@referral_welcome_title": {
     "description": "Home card for a referred friend before their first transaction."
   },
@@ -5936,12 +5936,12 @@
       }
     }
   },
-  "referral_welcome_paid_body": "Deine erste Transaktionsgebühr ist zurück. Gebührenfrei, wie versprochen.",
+  "referral_welcome_paid_body": "Deine erste Transaktionsgebühr wurde erstattet. Gebührenfrei, wie versprochen.",
   "@referral_welcome_paid_body": {
     "description": "Body under referral_welcome_paid_title."
   },
   "exception_try_again_in_a_moment": "Bitte versuche es gleich noch einmal.",
-  "exception_user_not_registered": "Nutzer nicht gefunden. Bitte prüfe deine Angaben oder registriere ein neues Konto.",
+  "exception_user_not_registered": "Nutzer nicht gefunden. Bitte prüfe deine Angaben oder lege ein neues Konto an.",
   "exception_verify_email_generic": "Die E-Mail-Adresse kann gerade nicht bestätigt werden. Bitte versuche es später erneut.",
   "exception_passwordless_login_start_generic": "Die Anmeldung ohne Passwort kann gerade nicht gestartet werden. Bitte versuche es später erneut.",
   "exception_passwordless_login_verify_generic": "Die Anmeldung ohne Passwort kann gerade nicht bestätigt werden. Bitte versuche es später erneut.",
@@ -5964,7 +5964,7 @@
   "exception_get_beneficiary_list_generic": "Die Empfängerliste kann gerade nicht abgerufen werden. Bitte versuche es später erneut.",
   "exception_add_beneficiary_generic": "Der Empfänger kann gerade nicht hinzugefügt werden. Bitte versuche es später erneut.",
   "exception_auto_swap_setup_generic": "Auto-Swap kann gerade nicht aktiviert werden. Bitte versuche es später erneut.",
-  "exception_beneficiary_trust_confirm_generic": "Das Vertrauen für diesen Empfänger kann nicht bestätigt werden. Bitte versuche es später erneut.",
+  "exception_beneficiary_trust_confirm_generic": "Dieser Empfänger kann nicht als vertrauenswürdig markiert werden. Bitte versuche es später erneut.",
   "exception_initiate_fiat_withdraw_generic": "Die Auszahlung kann gerade nicht gestartet werden. Bitte versuche es später erneut.",
   "exception_resend_otp_generic": "Der Code kann gerade nicht erneut gesendet werden. Bitte versuche es später erneut.",
   "exception_resend_email_generic": "Die E-Mail kann gerade nicht erneut gesendet werden. Bitte versuche es später erneut.",
@@ -6001,7 +6001,7 @@
   "exception_cancel_onramp_order": "Der vorherige Auftrag konnte nicht storniert werden.",
   "exception_create_password_generic": "Dein Passwort kann nicht erstellt werden. Bitte versuche es später erneut.",
   "exception_login_generic": "Die Anmeldung ist nicht möglich. Bitte versuche es später erneut.",
-  "exception_sca_ip_address": "Wir konnten deine Verbindung nicht prüfen. Bitte prüfe deine Internetverbindung und versuche es erneut.",
+  "exception_sca_ip_address": "Wir konnten deine Verbindung nicht bestätigen. Bitte prüfe deine Internetverbindung und versuche es erneut.",
   "exception_forgot_password_generic": "Das Zurücksetzen des Passworts kann nicht abgeschlossen werden. Bitte versuche es später erneut.",
   "exception_reset_password_generic": "Dein Passwort kann nicht geändert werden. Bitte versuche es später erneut.",
   "exception_forgot_password_limit_exceeded": "Du hast das tägliche Limit für das Zurücksetzen des Passworts erreicht. Bitte versuche es später erneut.",
@@ -6014,11 +6014,11 @@
   "exception_sca_reset_not_found": "Diese Bestätigung ist abgelaufen. Bitte starte erneut.",
   "exception_sca_reset_already_in_progress": "Es läuft bereits eine Prüfung. Schließe sie dort ab, wo du sie gestartet hast, oder warte 30 Minuten und versuche es erneut.",
   "exception_sca_reset_liveness_pending": "Wir prüfen deine Identität noch. Einen Moment.",
-  "exception_sca_reset_expired": "Dein Zeitfenster für die Bestätigung ist abgelaufen, bevor die Änderung bestätigt wurde. Du kannst erneut starten.",
-  "exception_sca_reset_rejected": "Die Identitätsprüfung war nicht erfolgreich, deshalb wurde deine Nummer nicht geändert. Kontaktiere den Support, wir helfen dir.",
+  "exception_sca_reset_expired": "Dein Zeitfenster für die Bestätigung ist abgelaufen, bevor die Änderung bestätigt wurde. Du kannst neu beginnen.",
+  "exception_sca_reset_rejected": "Die Identitätsprüfung war nicht erfolgreich, deshalb wurde deine Nummer nicht geändert. Kontaktiere den Support. Wir helfen dir.",
   "exception_sca_reset_rate_limited": "Du hast das heute zu oft gestartet. Bitte versuche es morgen erneut.",
   "exception_sca_reset_mobile_required": "Gib deine neue Telefonnummer ein, um fortzufahren.",
-  "exception_sca_reset_unavailable": "Das Ändern deiner Telefonnummer ist gerade nicht möglich. Kontaktiere den Support, wir ändern sie für dich.",
+  "exception_sca_reset_unavailable": "Das Ändern deiner Telefonnummer ist gerade nicht möglich. Kontaktiere den Support. Wir ändern sie für dich.",
   "exception_sca_reset_prohibited_mobile": "Telefonnummern aus dieser Region werden derzeit nicht unterstützt.",
   "exception_passkey_already_removed": "Dein Passkey wurde bereits entfernt.",
   "exception_login_factor_not_usable": "Diese Bestätigungsmethode ist für dein Konto nicht verfügbar.",
@@ -6046,7 +6046,7 @@
   "exception_device_approval_too_many_attempts": "Zu viele falsche Codes. Bitte melde dich erneut an, um einen neuen Code zu erhalten.",
   "exception_device_approval_expired": "Dieser Code ist abgelaufen. Bitte melde dich erneut an, um einen neuen Code zu erhalten.",
   "exception_login_session_too_many_attempts": "Zu viele falsche Versuche. Bitte melde dich erneut an.",
-  "exception_login_session_expired": "Deine Anmeldesitzung ist abgelaufen. Bitte melde dich erneut an.",
+  "exception_login_session_expired": "Deine Sitzung ist abgelaufen. Bitte melde dich erneut an.",
   "address_input_error_max_length": "Die Adresse darf höchstens {maxLength} Zeichen lang sein",
   "address_input_error_invalid_character": "Das Zeichen „{character}“ ist in Adressfeldern nicht erlaubt",
   "date_invalid": "Ungültiges Datum",
@@ -6104,8 +6104,8 @@
   "tx_failure_lightning_network": "Die Lightning-Zahlung ist nicht durchgegangen. Dein Geld wurde nicht gesendet – du kannst es erneut versuchen.",
   "tx_failure_swap": "Wir konnten den Umtausch nicht abschließen. Dein Geld ist sicher auf deinem Konto.",
   "tx_failure_sepa_transfer": "Deine Bank konnte die Überweisung nicht annehmen. Prüfe deine Bankdaten und versuche es erneut.",
-  "tx_failure_compliance_rejection": "Wir können diese Transaktion nicht abschließen. Schreib uns an support@bringin.xyz, wir helfen dir.",
-  "tx_failure_generic": "Etwas ist schiefgelaufen. Schreib uns an support@bringin.xyz, wir helfen dir.",
+  "tx_failure_compliance_rejection": "Wir können diese Transaktion nicht abschließen. Schreib uns an support@bringin.xyz. Wir helfen dir.",
+  "tx_failure_generic": "Etwas ist schiefgelaufen. Schreib uns an support@bringin.xyz. Wir helfen dir.",
   "tx_push_funds_cashback": "Gute Nachricht – du hast Cashback von uns erhalten. Der gutgeschriebene Betrag ist jetzt auf deinem Konto verfügbar.",
   "tx_push_funds_rewards": "Glückwunsch! Du hast eine Belohnung von Bringin erhalten.",
   "tx_push_funds_refund": "Deine Rückerstattung ist abgeschlossen. Der erstattete Betrag ist jetzt auf deinem Konto.",
@@ -6245,11 +6245,11 @@
   "login_error_account_locked": "Dein Konto ist vorübergehend gesperrt. Bitte versuche es später erneut.",
   "api_error_passkey_rename": "Der Passkey konnte nicht umbenannt werden. Bitte versuche es erneut.",
   "profile_error_open_support_chat": "Der Support-Chat konnte nicht geöffnet werden: {error}",
-  "profile_error_share_logs": "Die Logs konnten nicht geteilt werden: {error}",
+  "profile_error_share_logs": "Die Protokolle konnten nicht geteilt werden: {error}",
   "whats_new_security_title": "Mehr Sicherheit",
-  "whats_new_security_description": "Mehr Sicherheit für dein Konto, dazu kleine Verbesserungen in der ganzen App",
+  "whats_new_security_description": "Mehr Sicherheit für dein Konto, dazu kleine Verbesserungen in der ganzen App.",
   "whats_new_german_title": "Bringin gibt es jetzt auf Deutsch",
-  "whats_new_german_description": "Ist dein Handy auf Deutsch eingestellt, ist die App jetzt auch auf Deutsch. Dazu kleine Verbesserungen in der ganzen App.",
+  "whats_new_german_description": "Ist dein Handy auf Deutsch eingestellt, ist die App jetzt auch auf Deutsch. Dazu kommen kleine Verbesserungen in der ganzen App.",
   "passkeys_title": "Passkeys",
   "passkeys_intro": "Melde dich an und gib Zahlungen frei – mit Face ID, Fingerabdruck oder deiner Geräte-PIN. Du kannst bis zu 2 Passkeys haben, zum Beispiel einen im iCloud-Schlüsselbund und einen in einem Passwort-Manager.",
   "passkeys_limit_note": "Du hast 2 Passkeys, mehr sind nicht möglich. Entferne einen, um einen anderen hinzuzufügen.",
@@ -6281,7 +6281,7 @@
   "passkey_removal_already_removed_title": "Passkey bereits entfernt",
   "passkey_removal_already_removed_body": "Dein Passkey wurde bereits entfernt.",
   "sca_reset_title_rejected": "Wir konnten dich nicht verifizieren",
-  "passkey_removal_rejected_body": "Die Identitätsprüfung war nicht erfolgreich, daher ist dein Passkey weiterhin mit deinem Konto verknüpft. Kontaktiere den Support, wir helfen dir.",
+  "passkey_removal_rejected_body": "Die Identitätsprüfung war nicht erfolgreich, daher ist dein Passkey weiterhin mit deinem Konto verknüpft. Kontaktiere den Support. Wir helfen dir.",
   "sca_reset_title_expired": "Das hat zu lange gedauert",
   "passkey_removal_expired_body": "Dein Zeitfenster für die Verifizierung ist abgelaufen, bevor dein Passkey entfernt wurde. Du kannst neu beginnen.",
   "sca_reset_title_unavailable": "Gerade nicht verfügbar",
@@ -6304,7 +6304,7 @@
   "security_settings_section_sign_in_approval": "Anmeldung & Zahlungsfreigabe",
   "security_settings_section_activity": "Aktivität",
   "security_settings_passkey_methods": "Face ID, Fingerabdruck oder Geräte-PIN",
-  "security_settings_activity_subtitle": "Sieh dir letzte Anmeldungen und Sicherheitsänderungen an.",
+  "security_settings_activity_subtitle": "Sieh dir die letzten Anmeldungen und Sicherheitsänderungen an.",
   "security_settings_passkeys_off": "Aus",
   "security_settings_passkeys_count": "{count, plural, =1{1 Passkey} other{{count} Passkeys}}",
   "security_settings_password_changed": "Passwort geändert.",
@@ -6419,7 +6419,7 @@
   "change_password_current_empty": "Gib dein aktuelles Passwort ein.",
   "change_password_submit": "Passwort ändern",
   "security_lock_hard_locked": "Zu viele falsche Versuche. Setze deine PIN zurück, um fortzufahren.",
-  "security_lock_cooldown": "Zu viele Versuche. Versuche es erneut in {time}",
+  "security_lock_cooldown": "Zu viele Versuche. Versuche es in {time} erneut",
   "security_change_pin_hard_locked": "Zu viele falsche Versuche. Setze stattdessen deine PIN zurück.",
   "security_change_pin_cooldown_seconds": "{seconds, plural, =1{Zu viele Versuche. Versuche es in 1 Sekunde erneut.} other{Zu viele Versuche. Versuche es in {seconds} Sekunden erneut.}}",
   "security_change_pin_cooldown_minutes": "{minutes, plural, =1{Zu viele Versuche. Versuche es in 1 Minute erneut.} other{Zu viele Versuche. Versuche es in {minutes} Minuten erneut.}}",
@@ -6441,7 +6441,7 @@
   "nearby_self_label": "Du",
   "passkey_setup_name_label": "Name des Passkeys",
   "passkey_setup_name_hint": "Zum Beispiel: iCloud-Schlüsselbund, Google Passwortmanager, 1Password",
-  "passkey_setup_error_already_added": "Dort ist bereits ein Passkey gespeichert. Wähle einen anderen Ort für diesen, zum Beispiel einen Passwortmanager.",
+  "passkey_setup_error_already_added": "Dort ist bereits ein Passkey gespeichert. Wähle einen anderen Speicherort, zum Beispiel einen Passwort-Manager.",
   "passkey_setup_step_up_title": "Bestätige, dass du es bist, um einen Passkey hinzuzufügen",
   "totp_step_up_on_title": "Authenticator-App einschalten",
   "totp_step_up_on_subtitle": "Bestätige mit deinem Passkey, dass du es bist, um fortzufahren.",
@@ -6458,13 +6458,13 @@
   "totp_reset_liveness_body": "Folge den Schritten, um zu bestätigen, dass du es bist.",
   "totp_reset_waiting_checking": "Wir prüfen deine Identität – das kann einen Moment dauern. Dieser Bildschirm aktualisiert sich von selbst.",
   "totp_reset_waiting_unfinished": "Du hast die Identitätsprüfung noch nicht abgeschlossen. Mach dort weiter, wo du aufgehört hast.",
-  "totp_reset_verified_preparing": "Du bist verifiziert. Wir bereiten deine neue Authenticator-App vor …",
+  "totp_reset_verified_preparing": "Du bist verifiziert. Wir bereiten deine neue Authenticator-App vor…",
   "totp_reset_action_start_check": "Identitätsprüfung starten",
   "totp_reset_action_continue_check": "Identitätsprüfung fortsetzen",
   "totp_reset_action_start_over": "Neu beginnen",
   "blink_buy_invoice_default_description": "Aufladung – Bitcoin kaufen",
   "blink_send_paste_invoice_description": "Füge unten deine Lightning-Rechnung ein",
-  "blink_send_fee_calculating": "Gebühr: wird berechnet …",
+  "blink_send_fee_calculating": "Gebühr: wird berechnet…",
   "blink_send_fee_unavailable": "Gebühr: nicht abrufbar",
   "blink_send_fee_sats": "Gebühr: {fee} Sats",
   "blink_send_error_not_enough_balance": "Nicht genug Guthaben verfügbar",
@@ -6474,8 +6474,8 @@
   "blink_settings_join_community": "Tritt der Bringin-Community bei",
   "blink_settings_disconnecting": "Deine Wallet wird getrennt.",
   "blink_payment_no_description": "Keine Beschreibung",
-  "blink_payment_fee_sat": "Gebühr: {fee} SAT",
-  "blink_payments_empty": "Bringin <> Blink ist bereit, Zahlungen zu empfangen.",
+  "blink_payment_fee_sat": "Gebühr: {fee} Sats",
+  "blink_payments_empty": "Bringin <> Blink ist bereit, Geld zu empfangen.",
   "input_handler_error_parse": "Die Eingabe konnte nicht gelesen werden.",
   "input_handler_loader_message": "Das dauert nicht lange.",
   "wallet_connectivity_offline": "Bringin Wallet ist offline",
@@ -6487,7 +6487,7 @@
   "xpub_error_wallet_exhausted": "Diese Wallet hat ihr Limit für automatische Adressen erreicht. Füge eine neue Adresse oder einen anderen Kontoschlüssel ein, um weiter zu kaufen.",
   "nearby_user_default_name": "Bringin-Nutzer",
   "sca_login_title": "Bestätige, um fortzufahren",
-  "sca_login_action_verifying": "Wird bestätigt …",
+  "sca_login_action_verifying": "Wird bestätigt…",
   "sca_login_title_face_id": "Mit Face ID bestätigen",
   "sca_login_title_touch_id": "Mit Touch ID bestätigen",
   "sca_login_title_passkey": "Mit deinem Passkey bestätigen",
@@ -6507,12 +6507,12 @@
   "sca_login_action_use_another_method": "Andere Methode nutzen",
   "sca_login_action_cant_access_number": "Kein Zugriff auf diese Nummer?",
   "sca_login_action_logout": "Abmelden",
-  "sca_factor_picker_passkey_subtitle": "Biometrie deines Geräts. Schneller und sicher vor Phishing",
+  "sca_factor_picker_passkey_subtitle": "Biometrie deines Geräts. Schneller und sicher vor Phishing.",
   "sca_factor_picker_totp_subtitle": "Google Authenticator, Microsoft Authenticator usw.",
-  "sca_factor_picker_sms_subtitle": "Sende einen Code an dein Telefon.",
+  "sca_factor_picker_sms_subtitle": "Wir senden einen Code an dein Telefon.",
   "sca_factor_picker_title": "Zwei-Faktor-Authentifizierung",
-  "sca_factor_picker_body": "Du nutzt diese Methode bei der Anmeldung und zum Bestätigen sensibler Aktionen.",
-  "nwc_amount_action_creating": "Wird erstellt ...",
+  "sca_factor_picker_body": "Du nutzt diese Methode bei der Anmeldung und zum Bestätigen sicherheitsrelevanter Aktionen.",
+  "nwc_amount_action_creating": "Wird erstellt…",
   "nwc_amount_error_invalid_number": "Bitte gib eine gültige Zahl ein",
   "nwc_amount_error_min": "Der Betrag muss mindestens {amount} Sats betragen",
   "nwc_amount_error_max": "Der Betrag darf {amount} Sats nicht überschreiten",
@@ -6559,7 +6559,7 @@
   "card_add_ln_limit_failed": "Wir konnten das aktuelle Lightning-Einzahlungslimit nicht laden.",
   "card_add_ln_invoice_failed": "Wir konnten die Rechnung nicht erstellen. Bitte versuche es erneut.",
   "card_create_burner_title": "Einwegkarte",
-  "card_create_burner_body": "Soll das eine Karte für die einmalige Nutzung sein?",
+  "card_create_burner_body": "Soll diese Karte nur einmal verwendbar sein?",
   "card_tx_label_to_card_balance": "Auf Kartenguthaben",
   "buy_wallet_badge_new": "Neu",
   "buy_address_action_paste": "EINFÜGEN",
@@ -6571,7 +6571,7 @@
   "buy_topup_status_reason": "Aufladung {status}",
   "buy_divider_or": "ODER",
   "buy_amount_error_try_higher": "Versuche einen höheren Betrag als {amount}",
-  "buy_amount_error_after_fees_too_low": "Der Betrag nach Gebühren ist zu niedrig. Versuche einen höheren Betrag als {amount}",
+  "buy_amount_error_after_fees_too_low": "Der Betrag nach Gebühren ist zu niedrig. Versuche einen höheren Betrag als {amount}.",
   "buy_amount_error_minimum": "Der Mindestbetrag für diese Transaktion ist {amount}",
   "buy_topup_error_failed": "Aufladung fehlgeschlagen. Versuche es erneut.",
   "app_update_patch_title": "Neues Update verfügbar",
@@ -6588,15 +6588,15 @@
   "action_card_note_prefix": "Hinweis: ",
   "country_picker_search_hint": "Land suchen",
   "shareable_payment_url_copied": "URL in die Zwischenablage kopiert",
-  "home_flow_we_will_send_sats": "Wir senden: {sats} Satoshis",
-  "home_flow_withdrawable_amount_sats": "Auszahlbarer Betrag: {sats} Satoshis",
+  "home_flow_we_will_send_sats": "Wir senden: {sats} Sats",
+  "home_flow_withdrawable_amount_sats": "Auszahlbarer Betrag: {sats} Sats",
   "home_deeplink_loader_opening": "Wird geöffnet…",
   "home_deeplink_action_not_pending": "Diese Aktion wartet nicht mehr auf dich.",
   "home_deeplink_tx_not_found": "Diese Transaktion wurde nicht gefunden.",
   "tx_label_to_card_balance": "Auf Kartenguthaben",
   "home_action_needed_refresh_failed": "Aktualisierung fehlgeschlagen – zum Wiederholen nach unten ziehen.",
   "home_action_needed_item_count": "{count, plural, =1{1 Aufgabe} other{{count} Aufgaben}}",
-  "home_action_needed_dac_description": "Damit dein Konto in Ordnung bleibt – dauert etwa zwei Minuten",
+  "home_action_needed_dac_description": "Damit dein Konto in Ordnung bleibt – dauert etwa zwei Minuten.",
   "home_action_needed_dac_start": "Jetzt starten",
   "home_action_needed_tfr_verification_needed": "Verifizierung erforderlich",
   "home_action_needed_all_done": "Alles ist auf dem neuesten Stand.",
@@ -6604,7 +6604,7 @@
   "sell_amount_error_reference_too_short": "Der Verwendungszweck muss mindestens {min} Zeichen lang sein.",
   "sell_amount_error_reference_too_long": "Der Verwendungszweck darf höchstens {max} Zeichen lang sein.",
   "sell_amount_error_minimum_eur": "Der Mindestbetrag ist {amount}",
-  "sell_amount_error_below_link_minimum": "Der Betrag liegt unter dem Minimum, das diese Adresse akzeptiert",
+  "sell_amount_error_below_link_minimum": "Der Betrag liegt unter dem Mindestbetrag, den diese Adresse akzeptiert.",
   "sell_amount_error_insufficient_funds_btc": "Nicht genügend Guthaben. Verfügbar: ₿{amount}",
   "sell_amount_fee_discount": "Rabatt ({percent} %)",
   "sell_error_transaction_canceled": "Transaktion abgebrochen",
@@ -6614,7 +6614,7 @@
   "fund_btc_ln_limit_error": "Wir konnten das aktuelle Lightning-Einzahlungslimit nicht laden.",
   "qr_pay_with_title": "Bezahlen mit",
   "qr_pay_enter_amount_range": "Betrag eingeben ({min} – {max} Sats)",
-  "qr_pay_login_required": "Bitte melde dich bei deinem Bringin-Konto an, um Scannen & Bezahlen zu nutzen",
+  "qr_pay_login_required": "Bitte melde dich bei Bringin an, um Scannen und Bezahlen zu nutzen.",
   "qr_pay_option_lightning_wallet": "Bitcoin-Lightning-Wallet",
   "bootstrap_error_title": "Fehler beim Starten",
   "bootstrap_error_exit_app": "App beenden",
@@ -6642,9 +6642,9 @@
   "buy_order_label_processing_fee": "Bearbeitungsgebühr",
   "buy_order_label_network_fee": "Netzwerkgebühr",
   "buy_order_label_discount": "Rabatt – Transaktionsgebühr ({percentage} %)",
-  "buy_order_for_sats": " für {sats} SAT",
+  "buy_order_for_sats": " für {sats} Sats",
   "buy_order_action_confirm_payment": "ZAHLUNG BESTÄTIGEN",
-  "buy_order_fetching": "Wird geladen...",
+  "buy_order_fetching": "Wird geladen…",
   "buy_order_error_status_failed": "Transaktion fehlgeschlagen!",
   "buy_order_status_finishing": "Sieht gut aus! Wird abgeschlossen.",
   "buy_order_status_on_the_way": "Deine Bitcoin sind unterwegs. Nur noch einen Moment!",
@@ -6654,7 +6654,7 @@
   "buy_sca_subtitle_sms": "Gib den SMS-Code ein, den wir an deine hinterlegte Telefonnummer gesendet haben.",
   "buy_sca_action_verify_send_money": "Bestätigen und Geld senden",
   "buy_ln_error_invalid_invoice": "Ungültige Lightning-Rechnung",
-  "buy_ln_error_zero_sat_invoice": "Rechnungen über 0 Sats werden nicht unterstützt",
+  "buy_ln_error_zero_sat_invoice": "Rechnungen mit 0 Sats werden nicht unterstützt.",
   "buy_ln_invoice_headline": "Bitte gib deine Lightning-Rechnung oder -Adresse ein",
   "buy_ln_field_invoice_or_address": "Rechnung oder Adresse",
   "buy_ln_action_next": "WEITER",
@@ -6666,7 +6666,7 @@
   "buy_ln_wallet_balance_sats": "Guthaben: {sats} Sats",
   "buy_ln_wallet_name": "{name}-Wallet",
   "buy_ln_wallet_other_title": "Andere Wallet",
-  "buy_ln_wallet_other_subtitle": "Kaufe in jede Wallet, die du kontrollierst",
+  "buy_ln_wallet_other_subtitle": "Kaufe in eine Wallet, die du selbst verwaltest.",
   "buy_onchain_error_unsupported_input_type": "Nicht unterstützter Eingabetyp",
   "buy_onchain_error_invalid_address": "Ungültige Bitcoin-Adresse",
   "buy_onchain_address_headline": "Bitcoin-Adresse eingeben:",
@@ -6678,12 +6678,12 @@
   "buy_onchain_high_fee_body": "Die Netzwerkgebühr beträgt € {fee} und ist höher als üblich.",
   "buy_onchain_high_fee_question": "Möchtest du wirklich fortfahren?",
   "buy_onchain_high_fee_confirm": "Ich bin mir 100 % sicher",
-  "buy_onchain_choose_address_default": "Wähle die Adresse, an die du Bitcoin kaufen möchtest",
+  "buy_onchain_choose_address_default": "Wähle die Adresse, an die deine Bitcoin gesendet werden sollen.",
   "buy_onchain_choose_address": "Wähle eine Adresse für: {action}",
   "buy_onchain_add_new_address": "Neue Adresse hinzufügen",
   "buy_onchain_error_fetch_addresses": "Adressdetails konnten nicht geladen werden: {error}",
-  "beneficiary_field_nickname_hint_eg": "z. B. Privat, Büro",
-  "beneficiary_field_bic_label_long": "BIC (Bankleitcode)",
+  "beneficiary_field_nickname_hint_eg": "z. B. Zuhause, Büro",
+  "beneficiary_field_bic_label_long": "BIC (SWIFT-Code)",
   "beneficiary_note_iban_own_name": "Das IBAN-Konto des Empfängers sollte auf deinen Namen lauten. Wenn du auf ein IBAN-Konto auszahlen möchtest, das nicht auf deinen Namen lautet, kann die Überweisung fehlschlagen.",
   "beneficiary_action_submit": "ABSENDEN",
   "blink_error_connection_cancelled": "Du hast die Verbindung abgebrochen!",
@@ -6694,7 +6694,7 @@
   "rating_card_thanks_title": "Danke für dein Feedback!",
   "rating_card_thanks_subtitle": "Es hilft uns, Bringin für dich besser zu machen.",
   "rating_card_feedback_label": "Erzähl uns gern mehr",
-  "rating_card_feedback_hint": "Schreib dein Feedback hier …",
+  "rating_card_feedback_hint": "Schreib dein Feedback hier…",
   "signup_consent_bringin": "Ich akzeptiere die {terms} und die {privacy} von Bringin.",
   "@signup_consent_bringin": {
     "description": "Signup, first required checkbox (ENG-1406). {terms} and {privacy} are the tappable link labels legal_link_terms_of_service and legal_link_privacy_policy.",
