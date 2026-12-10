@@ -272,8 +272,8 @@
   "home_action_send": "Senden",
   "home_action_scan": "Scannen",
   "home_swaps_title": "Bitcoin-Swaps",
-  "home_swaps_buy_to_wallets": "In Wallets kaufen",
-  "home_swaps_sell_to_banks": "Auf Bankkonten verkaufen",
+  "home_swaps_buy_to_wallets": "BTC kaufen",
+  "home_swaps_sell_to_banks": "BTC verkaufen",
   "home_transactions_title": "Alle Transaktionen",
   "home_action_needed_title": "Zu erledigen",
   "home_action_needed_description": "{count, plural, =1{1 Aufgabe muss von dir geprüft werden.} other{{count} Aufgaben müssen von dir geprüft werden.}}",
@@ -3201,7 +3201,7 @@
   "@deposit_label_bank_name": {
     "description": "Detail-row label on the euro-deposit screen."
   },
-  "deposit_label_bank_address": "Adresse der Bank",
+  "deposit_label_bank_address": "Adresse des Anbieters",
   "@deposit_label_bank_address": {
     "description": "Detail-row label on the euro-deposit screen. The address itself is a postal address and is not translated."
   },

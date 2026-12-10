@@ -63,7 +63,7 @@ import 'bringin_translations_en.dart';
 /// property.
 abstract class BringinTranslations {
   BringinTranslations(String locale)
-      : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -86,16 +86,16 @@ abstract class BringinTranslations {
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
-    delegate,
-    GlobalMaterialLocalizations.delegate,
-    GlobalCupertinoLocalizations.delegate,
-    GlobalWidgetsLocalizations.delegate,
-  ];
+        delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+      ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
     Locale('en'),
-    Locale('de')
+    Locale('de'),
   ];
 
   /// No description provided for @amount_form_denomination.
@@ -313,7 +313,8 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Payment is below the limit ({minSats})'**
   String invoice_payment_validator_error_payment_below_invoice_limit(
-      String minSats);
+    String minSats,
+  );
 
   /// No description provided for @invoice_payment_validator_error_insufficient_local_balance.
   ///
@@ -10190,7 +10191,9 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'This invoice is for {invoiceSats} satoshis but we can only send {destinationSats} satoshis. Please use a smaller invoice.'**
   String home_flow_error_invoice_over_sendable(
-      int invoiceSats, int destinationSats);
+    int invoiceSats,
+    int destinationSats,
+  );
 
   /// No description provided for @home_flow_confirming_transfer.
   ///
@@ -11425,7 +11428,7 @@ abstract class BringinTranslations {
   /// Detail-row label on the euro-deposit screen. The address itself is a postal address and is not translated.
   ///
   /// In en, this message translates to:
-  /// **'Bank address'**
+  /// **'Provider address'**
   String get deposit_label_bank_address;
 
   /// Detail-row label on the euro-deposit screen.
@@ -15152,8 +15155,12 @@ abstract class BringinTranslations {
   ///
   /// In en, this message translates to:
   /// **'{kycAmount} when your friend passes KYC, {firstTxAmount} on their first transaction of {minAmount} or more, and {proAmount} when they subscribe to Pro.'**
-  String referral_rules_steps(String kycAmount, String firstTxAmount,
-      String minAmount, String proAmount);
+  String referral_rules_steps(
+    String kycAmount,
+    String firstTxAmount,
+    String minAmount,
+    String proAmount,
+  );
 
   /// Rules sheet point 2: how rewards are paid. Rewards are euro amounts (PC, 20 Nov 2026).
   ///
@@ -20170,14 +20177,21 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'I accept the {terms}, {feeSchedule} and {cardTerms}.'**
   String signup_consent_lsp_eu(
-      String terms, String feeSchedule, String cardTerms);
+    String terms,
+    String feeSchedule,
+    String cardTerms,
+  );
 
   /// Signup, one short line under the LSP EU checkbox linking LSP EU's other documents (ENG-1406). Each placeholder is a link label: signup_link_kid, signup_link_restrictions, signup_link_privacy, signup_link_sid.
   ///
   /// In en, this message translates to:
   /// **'LSP EU documents: {kid} · {restrictions} · {privacy} · {sid}'**
   String signup_consent_lsp_eu_read(
-      String kid, String restrictions, String privacy, String sid);
+    String kid,
+    String restrictions,
+    String privacy,
+    String sid,
+  );
 
   /// Short link label on the signup LSP EU consent: LSP EU Fee Schedule.
   ///
@@ -20355,7 +20369,8 @@ class _BringinTranslationsDelegate
   @override
   Future<BringinTranslations> load(Locale locale) {
     return SynchronousFuture<BringinTranslations>(
-        lookupBringinTranslations(locale));
+      lookupBringinTranslations(locale),
+    );
   }
 
   @override
@@ -20376,8 +20391,9 @@ BringinTranslations lookupBringinTranslations(Locale locale) {
   }
 
   throw FlutterError(
-      'BringinTranslations.delegate failed to load unsupported locale "$locale". This is likely '
-      'an issue with the localizations generation tool. Please file an issue '
-      'on GitHub with a reproducible sample app and the gen-l10n configuration '
-      'that was used.');
+    'BringinTranslations.delegate failed to load unsupported locale "$locale". This is likely '
+    'an issue with the localizations generation tool. Please file an issue '
+    'on GitHub with a reproducible sample app and the gen-l10n configuration '
+    'that was used.',
+  );
 }
