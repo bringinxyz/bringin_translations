@@ -7633,5 +7633,83 @@
   "legal_doc_conflicts_of_interest": "Disclosure of Conflicts of Interest",
   "@legal_doc_conflicts_of_interest": {
     "description": "Legal screen row, hidden until the document is published."
+  },
+  "vop_close_title": "Check the name",
+  "@vop_close_title": {
+    "description": "Verification of Payee: sheet title when the bank returned a slightly different account holder name."
+  },
+  "vop_close_body": "The bank has this account under {name}. Did you mean {name}? Your payments go to the account holder’s name.",
+  "@vop_close_body": {
+    "description": "Verification of Payee close match. {name} is the account holder's name from the bank.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "vop_no_match_title": "Name doesn’t match",
+  "@vop_no_match_title": {
+    "description": "Verification of Payee: the bank says the IBAN isn't held by the typed name."
+  },
+  "vop_no_match_body": "The bank says this IBAN isn’t held by {name}. If you continue, the money may go to an account that doesn’t belong to them, and we may not be able to get it back.",
+  "@vop_no_match_body": {
+    "description": "Verification of Payee no match, after adding a recipient. {name} is the name the user typed.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "vop_unavailable_title": "We couldn’t check the name",
+  "@vop_unavailable_title": {
+    "description": "Verification of Payee: the check was not possible."
+  },
+  "vop_unavailable_body": "The bank couldn’t confirm who holds this IBAN right now. If you continue, the money may go to an account that doesn’t belong to {name}, and we may not be able to get it back.",
+  "@vop_unavailable_body": {
+    "description": "Verification of Payee not possible, after adding a recipient. {name} is the name the user typed.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "vop_action_continue": "Continue",
+  "@vop_action_continue": {
+    "description": "Verification of Payee sheet: keep the recipient (close match)."
+  },
+  "vop_action_continue_anyway": "Continue anyway",
+  "@vop_action_continue_anyway": {
+    "description": "Verification of Payee sheet: keep the recipient despite the warning."
+  },
+  "vop_action_edit": "Edit details",
+  "@vop_action_edit": {
+    "description": "Verification of Payee sheet: remove the saved recipient and go back to the form."
+  },
+  "vop_verify_close": "The bank has this account under {name}. Your payment goes to that name.",
+  "@vop_verify_close": {
+    "description": "Review screen before paying, close match. {name} is the account holder's name from the bank.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "vop_verify_no_match": "The bank says this IBAN isn’t held by {name}. The money may go to an account that doesn’t belong to them.",
+  "@vop_verify_no_match": {
+    "description": "Review screen before paying, no match (under the title Name doesn't match).",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "vop_verify_unavailable": "The money may go to an account that doesn’t belong to {name}.",
+  "@vop_verify_unavailable": {
+    "description": "Review screen before paying, check not possible (under the title We couldn't check the name).",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
   }
 }
