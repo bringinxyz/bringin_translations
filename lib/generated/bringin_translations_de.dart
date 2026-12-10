@@ -12130,4 +12130,52 @@ class BringinTranslationsDe extends BringinTranslations {
   @override
   String get legal_doc_conflicts_of_interest =>
       'Offenlegung von Interessenkonflikten';
+
+  @override
+  String get vop_close_title => 'Namen prüfen';
+
+  @override
+  String vop_close_body(String name) {
+    return 'Die Bank führt dieses Konto unter $name. Meintest du $name? Deine Zahlungen gehen an den Namen des Kontoinhabers.';
+  }
+
+  @override
+  String get vop_no_match_title => 'Name stimmt nicht überein';
+
+  @override
+  String vop_no_match_body(String name) {
+    return 'Laut der Bank gehört diese IBAN nicht $name. Wenn du fortfährst, kann das Geld auf einem Konto landen, das nicht dieser Person gehört, und wir können es eventuell nicht zurückholen.';
+  }
+
+  @override
+  String get vop_unavailable_title => 'Wir konnten den Namen nicht prüfen';
+
+  @override
+  String vop_unavailable_body(String name) {
+    return 'Die Bank konnte gerade nicht bestätigen, wem diese IBAN gehört. Wenn du fortfährst, kann das Geld auf einem Konto landen, das nicht $name gehört, und wir können es eventuell nicht zurückholen.';
+  }
+
+  @override
+  String get vop_action_continue => 'Weiter';
+
+  @override
+  String get vop_action_continue_anyway => 'Trotzdem fortfahren';
+
+  @override
+  String get vop_action_edit => 'Angaben bearbeiten';
+
+  @override
+  String vop_verify_close(String name) {
+    return 'Die Bank führt dieses Konto unter $name. Deine Zahlung geht an diesen Namen.';
+  }
+
+  @override
+  String vop_verify_no_match(String name) {
+    return 'Laut der Bank gehört diese IBAN nicht $name. Das Geld kann auf einem Konto landen, das nicht dieser Person gehört.';
+  }
+
+  @override
+  String vop_verify_unavailable(String name) {
+    return 'Das Geld kann auf einem Konto landen, das nicht $name gehört.';
+  }
 }

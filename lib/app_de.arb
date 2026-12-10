@@ -6836,5 +6836,59 @@
   "legal_doc_conflicts_of_interest": "Offenlegung von Interessenkonflikten",
   "@legal_doc_conflicts_of_interest": {
     "description": "Legal screen row, hidden until the document is published."
+  },
+  "vop_close_title": "Namen prüfen",
+  "vop_close_body": "Die Bank führt dieses Konto unter {name}. Meintest du {name}? Deine Zahlungen gehen an den Namen des Kontoinhabers.",
+  "@vop_close_body": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "vop_no_match_title": "Name stimmt nicht überein",
+  "vop_no_match_body": "Laut der Bank gehört diese IBAN nicht {name}. Wenn du fortfährst, kann das Geld auf einem Konto landen, das nicht dieser Person gehört, und wir können es eventuell nicht zurückholen.",
+  "@vop_no_match_body": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "vop_unavailable_title": "Wir konnten den Namen nicht prüfen",
+  "vop_unavailable_body": "Die Bank konnte gerade nicht bestätigen, wem diese IBAN gehört. Wenn du fortfährst, kann das Geld auf einem Konto landen, das nicht {name} gehört, und wir können es eventuell nicht zurückholen.",
+  "@vop_unavailable_body": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "vop_action_continue": "Weiter",
+  "vop_action_continue_anyway": "Trotzdem fortfahren",
+  "vop_action_edit": "Angaben bearbeiten",
+  "vop_verify_close": "Die Bank führt dieses Konto unter {name}. Deine Zahlung geht an diesen Namen.",
+  "@vop_verify_close": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "vop_verify_no_match": "Laut der Bank gehört diese IBAN nicht {name}. Das Geld kann auf einem Konto landen, das nicht dieser Person gehört.",
+  "@vop_verify_no_match": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "vop_verify_unavailable": "Das Geld kann auf einem Konto landen, das nicht {name} gehört.",
+  "@vop_verify_unavailable": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
   }
 }
