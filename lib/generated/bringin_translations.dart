@@ -20450,6 +20450,168 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'The money may go to an account that doesn’t belong to {name}.'**
   String vop_verify_unavailable(String name);
+
+  /// No description provided for @sepa_instant_limit_title.
+  ///
+  /// In en, this message translates to:
+  /// **'SEPA Instant limit'**
+  String get sepa_instant_limit_title;
+
+  /// No description provided for @sepa_instant_limit_intro.
+  ///
+  /// In en, this message translates to:
+  /// **'Set the most you can send by SEPA Instant. It helps protect your money if someone gets into your account.'**
+  String get sepa_instant_limit_intro;
+
+  /// No description provided for @sepa_instant_limit_current_label.
+  ///
+  /// In en, this message translates to:
+  /// **'Current limit'**
+  String get sepa_instant_limit_current_label;
+
+  /// No description provided for @sepa_instant_limit_none.
+  ///
+  /// In en, this message translates to:
+  /// **'No limit'**
+  String get sepa_instant_limit_none;
+
+  /// The SEPA Instant limit in Settings.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} per day'**
+  String sepa_instant_limit_per_day(String amount);
+
+  /// The SEPA Instant limit in Settings.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} per payment'**
+  String sepa_instant_limit_per_payment(String amount);
+
+  /// No description provided for @sepa_instant_limit_type_daily.
+  ///
+  /// In en, this message translates to:
+  /// **'Per day'**
+  String get sepa_instant_limit_type_daily;
+
+  /// No description provided for @sepa_instant_limit_type_per_payment.
+  ///
+  /// In en, this message translates to:
+  /// **'Per payment'**
+  String get sepa_instant_limit_type_per_payment;
+
+  /// No description provided for @sepa_instant_limit_daily_help.
+  ///
+  /// In en, this message translates to:
+  /// **'Counts what you send each day, from midnight UTC.'**
+  String get sepa_instant_limit_daily_help;
+
+  /// No description provided for @sepa_instant_limit_per_payment_help.
+  ///
+  /// In en, this message translates to:
+  /// **'The most you can send in one payment.'**
+  String get sepa_instant_limit_per_payment_help;
+
+  /// No description provided for @sepa_instant_limit_amount_label.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount'**
+  String get sepa_instant_limit_amount_label;
+
+  /// No description provided for @sepa_instant_limit_amount_help.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to €100,000'**
+  String get sepa_instant_limit_amount_help;
+
+  /// No description provided for @sepa_instant_limit_error_amount.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter an amount.'**
+  String get sepa_instant_limit_error_amount;
+
+  /// No description provided for @sepa_instant_limit_error_max.
+  ///
+  /// In en, this message translates to:
+  /// **'The limit can be at most €100,000.'**
+  String get sepa_instant_limit_error_max;
+
+  /// No description provided for @sepa_instant_limit_action_save.
+  ///
+  /// In en, this message translates to:
+  /// **'Save limit'**
+  String get sepa_instant_limit_action_save;
+
+  /// No description provided for @sepa_instant_limit_action_remove.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove limit'**
+  String get sepa_instant_limit_action_remove;
+
+  /// No description provided for @sepa_instant_limit_saved.
+  ///
+  /// In en, this message translates to:
+  /// **'Limit saved'**
+  String get sepa_instant_limit_saved;
+
+  /// No description provided for @sepa_instant_limit_removed.
+  ///
+  /// In en, this message translates to:
+  /// **'Limit removed'**
+  String get sepa_instant_limit_removed;
+
+  /// No description provided for @sepa_instant_limit_error_load.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t load your limit. Please try again.'**
+  String get sepa_instant_limit_error_load;
+
+  /// No description provided for @sepa_instant_limit_needs_emoney.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch to an e-money account to set a limit.'**
+  String get sepa_instant_limit_needs_emoney;
+
+  /// No description provided for @sepa_instant_limit_owner_only.
+  ///
+  /// In en, this message translates to:
+  /// **'Only an owner can change the limit.'**
+  String get sepa_instant_limit_owner_only;
+
+  /// No description provided for @sepa_instant_limit_verify_subtitle_set.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm it’s you to save the new limit.'**
+  String get sepa_instant_limit_verify_subtitle_set;
+
+  /// No description provided for @sepa_instant_limit_verify_subtitle_remove.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm it’s you to remove the limit.'**
+  String get sepa_instant_limit_verify_subtitle_remove;
+
+  /// No description provided for @sepa_instant_limit_error_generic.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t change your limit. Please try again.'**
+  String get sepa_instant_limit_error_generic;
+
+  /// No description provided for @sepa_instant_limit_error_expired.
+  ///
+  /// In en, this message translates to:
+  /// **'This change has expired. Please start again.'**
+  String get sepa_instant_limit_error_expired;
+
+  /// No description provided for @send_error_sepa_instant_limit.
+  ///
+  /// In en, this message translates to:
+  /// **'This payment is above your SEPA Instant limit. Send a smaller amount or change the limit in Settings.'**
+  String get send_error_sepa_instant_limit;
+
+  /// No description provided for @send_error_sepa_instant_limit_action.
+  ///
+  /// In en, this message translates to:
+  /// **'Change limit'**
+  String get send_error_sepa_instant_limit_action;
 }
 
 class _BringinTranslationsDelegate

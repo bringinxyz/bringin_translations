@@ -7030,5 +7030,32 @@
         "type": "String"
       }
     }
-  }
+  },
+  "sepa_instant_limit_title": "SEPA-Instant-Limit",
+  "sepa_instant_limit_intro": "Lege fest, wie viel du höchstens per SEPA Instant senden kannst. Das schützt dein Geld, falls jemand Zugriff auf dein Konto bekommt.",
+  "sepa_instant_limit_current_label": "Aktuelles Limit",
+  "sepa_instant_limit_none": "Kein Limit",
+  "sepa_instant_limit_per_day": "{amount} pro Tag",
+  "sepa_instant_limit_per_payment": "{amount} pro Zahlung",
+  "sepa_instant_limit_type_daily": "Pro Tag",
+  "sepa_instant_limit_type_per_payment": "Pro Zahlung",
+  "sepa_instant_limit_daily_help": "Zählt, was du pro Tag sendest, ab Mitternacht UTC.",
+  "sepa_instant_limit_per_payment_help": "Der höchste Betrag für eine einzelne Zahlung.",
+  "sepa_instant_limit_amount_label": "Betrag",
+  "sepa_instant_limit_amount_help": "Bis zu 100.000 €",
+  "sepa_instant_limit_error_amount": "Gib einen Betrag ein.",
+  "sepa_instant_limit_error_max": "Das Limit darf höchstens 100.000 € betragen.",
+  "sepa_instant_limit_action_save": "Limit speichern",
+  "sepa_instant_limit_action_remove": "Limit entfernen",
+  "sepa_instant_limit_saved": "Limit gespeichert",
+  "sepa_instant_limit_removed": "Limit entfernt",
+  "sepa_instant_limit_error_load": "Wir konnten dein Limit nicht laden. Bitte versuche es erneut.",
+  "sepa_instant_limit_needs_emoney": "Wechsle zu einem E-Geld-Konto, um ein Limit festzulegen.",
+  "sepa_instant_limit_owner_only": "Nur ein Inhaber kann das Limit ändern.",
+  "sepa_instant_limit_verify_subtitle_set": "Bestätige, dass du es bist, um das neue Limit zu speichern.",
+  "sepa_instant_limit_verify_subtitle_remove": "Bestätige, dass du es bist, um das Limit zu entfernen.",
+  "sepa_instant_limit_error_generic": "Wir konnten dein Limit nicht ändern. Bitte versuche es erneut.",
+  "sepa_instant_limit_error_expired": "Diese Änderung ist abgelaufen. Bitte starte erneut.",
+  "send_error_sepa_instant_limit": "Diese Zahlung liegt über deinem SEPA-Instant-Limit. Sende einen kleineren Betrag oder ändere das Limit in den Einstellungen.",
+  "send_error_sepa_instant_limit_action": "Limit ändern"
 }

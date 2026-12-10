@@ -12291,4 +12291,101 @@ class BringinTranslationsDe extends BringinTranslations {
   String vop_verify_unavailable(String name) {
     return 'Das Geld kann auf einem Konto landen, das nicht $name gehört.';
   }
+
+  @override
+  String get sepa_instant_limit_title => 'SEPA-Instant-Limit';
+
+  @override
+  String get sepa_instant_limit_intro =>
+      'Lege fest, wie viel du höchstens per SEPA Instant senden kannst. Das schützt dein Geld, falls jemand Zugriff auf dein Konto bekommt.';
+
+  @override
+  String get sepa_instant_limit_current_label => 'Aktuelles Limit';
+
+  @override
+  String get sepa_instant_limit_none => 'Kein Limit';
+
+  @override
+  String sepa_instant_limit_per_day(String amount) {
+    return '$amount pro Tag';
+  }
+
+  @override
+  String sepa_instant_limit_per_payment(String amount) {
+    return '$amount pro Zahlung';
+  }
+
+  @override
+  String get sepa_instant_limit_type_daily => 'Pro Tag';
+
+  @override
+  String get sepa_instant_limit_type_per_payment => 'Pro Zahlung';
+
+  @override
+  String get sepa_instant_limit_daily_help =>
+      'Zählt, was du pro Tag sendest, ab Mitternacht UTC.';
+
+  @override
+  String get sepa_instant_limit_per_payment_help =>
+      'Der höchste Betrag für eine einzelne Zahlung.';
+
+  @override
+  String get sepa_instant_limit_amount_label => 'Betrag';
+
+  @override
+  String get sepa_instant_limit_amount_help => 'Bis zu 100.000 €';
+
+  @override
+  String get sepa_instant_limit_error_amount => 'Gib einen Betrag ein.';
+
+  @override
+  String get sepa_instant_limit_error_max =>
+      'Das Limit darf höchstens 100.000 € betragen.';
+
+  @override
+  String get sepa_instant_limit_action_save => 'Limit speichern';
+
+  @override
+  String get sepa_instant_limit_action_remove => 'Limit entfernen';
+
+  @override
+  String get sepa_instant_limit_saved => 'Limit gespeichert';
+
+  @override
+  String get sepa_instant_limit_removed => 'Limit entfernt';
+
+  @override
+  String get sepa_instant_limit_error_load =>
+      'Wir konnten dein Limit nicht laden. Bitte versuche es erneut.';
+
+  @override
+  String get sepa_instant_limit_needs_emoney =>
+      'Wechsle zu einem E-Geld-Konto, um ein Limit festzulegen.';
+
+  @override
+  String get sepa_instant_limit_owner_only =>
+      'Nur ein Inhaber kann das Limit ändern.';
+
+  @override
+  String get sepa_instant_limit_verify_subtitle_set =>
+      'Bestätige, dass du es bist, um das neue Limit zu speichern.';
+
+  @override
+  String get sepa_instant_limit_verify_subtitle_remove =>
+      'Bestätige, dass du es bist, um das Limit zu entfernen.';
+
+  @override
+  String get sepa_instant_limit_error_generic =>
+      'Wir konnten dein Limit nicht ändern. Bitte versuche es erneut.';
+
+  @override
+  String get sepa_instant_limit_error_expired =>
+      'Diese Änderung ist abgelaufen. Bitte starte erneut.';
+
+  @override
+  String get send_error_sepa_instant_limit =>
+      'Diese Zahlung liegt über deinem SEPA-Instant-Limit. Sende einen kleineren Betrag oder ändere das Limit in den Einstellungen.';
+
+  @override
+  String get send_error_sepa_instant_limit_action => 'Limit ändern';
 }

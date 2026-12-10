@@ -11845,8 +11845,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Your passkey stays on this phone or your security key.';
 
   @override
-  String get passkey_setup_name_hint_device_bound =>
-      'For example: My iPhone';
+  String get passkey_setup_name_hint_device_bound => 'For example: My iPhone';
 
   @override
   String get passkeys_intro_device_bound =>
@@ -12048,4 +12047,101 @@ class BringinTranslationsEn extends BringinTranslations {
   String vop_verify_unavailable(String name) {
     return 'The money may go to an account that doesn’t belong to $name.';
   }
+
+  @override
+  String get sepa_instant_limit_title => 'SEPA Instant limit';
+
+  @override
+  String get sepa_instant_limit_intro =>
+      'Set the most you can send by SEPA Instant. It helps protect your money if someone gets into your account.';
+
+  @override
+  String get sepa_instant_limit_current_label => 'Current limit';
+
+  @override
+  String get sepa_instant_limit_none => 'No limit';
+
+  @override
+  String sepa_instant_limit_per_day(String amount) {
+    return '$amount per day';
+  }
+
+  @override
+  String sepa_instant_limit_per_payment(String amount) {
+    return '$amount per payment';
+  }
+
+  @override
+  String get sepa_instant_limit_type_daily => 'Per day';
+
+  @override
+  String get sepa_instant_limit_type_per_payment => 'Per payment';
+
+  @override
+  String get sepa_instant_limit_daily_help =>
+      'Counts what you send each day, from midnight UTC.';
+
+  @override
+  String get sepa_instant_limit_per_payment_help =>
+      'The most you can send in one payment.';
+
+  @override
+  String get sepa_instant_limit_amount_label => 'Amount';
+
+  @override
+  String get sepa_instant_limit_amount_help => 'Up to €100,000';
+
+  @override
+  String get sepa_instant_limit_error_amount => 'Enter an amount.';
+
+  @override
+  String get sepa_instant_limit_error_max =>
+      'The limit can be at most €100,000.';
+
+  @override
+  String get sepa_instant_limit_action_save => 'Save limit';
+
+  @override
+  String get sepa_instant_limit_action_remove => 'Remove limit';
+
+  @override
+  String get sepa_instant_limit_saved => 'Limit saved';
+
+  @override
+  String get sepa_instant_limit_removed => 'Limit removed';
+
+  @override
+  String get sepa_instant_limit_error_load =>
+      'We couldn’t load your limit. Please try again.';
+
+  @override
+  String get sepa_instant_limit_needs_emoney =>
+      'Switch to an e-money account to set a limit.';
+
+  @override
+  String get sepa_instant_limit_owner_only =>
+      'Only an owner can change the limit.';
+
+  @override
+  String get sepa_instant_limit_verify_subtitle_set =>
+      'Confirm it’s you to save the new limit.';
+
+  @override
+  String get sepa_instant_limit_verify_subtitle_remove =>
+      'Confirm it’s you to remove the limit.';
+
+  @override
+  String get sepa_instant_limit_error_generic =>
+      'We couldn’t change your limit. Please try again.';
+
+  @override
+  String get sepa_instant_limit_error_expired =>
+      'This change has expired. Please start again.';
+
+  @override
+  String get send_error_sepa_instant_limit =>
+      'This payment is above your SEPA Instant limit. Send a smaller amount or change the limit in Settings.';
+
+  @override
+  String get send_error_sepa_instant_limit_action => 'Change limit';
 }

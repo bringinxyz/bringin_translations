@@ -7752,5 +7752,50 @@
         "type": "String"
       }
     }
-  }
+  },
+  "sepa_instant_limit_title": "SEPA Instant limit",
+  "sepa_instant_limit_intro": "Set the most you can send by SEPA Instant. It helps protect your money if someone gets into your account.",
+  "sepa_instant_limit_current_label": "Current limit",
+  "sepa_instant_limit_none": "No limit",
+  "sepa_instant_limit_per_day": "{amount} per day",
+  "@sepa_instant_limit_per_day": {
+    "description": "The SEPA Instant limit in Settings.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€5,000.00"
+      }
+    }
+  },
+  "sepa_instant_limit_per_payment": "{amount} per payment",
+  "@sepa_instant_limit_per_payment": {
+    "description": "The SEPA Instant limit in Settings.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€500.00"
+      }
+    }
+  },
+  "sepa_instant_limit_type_daily": "Per day",
+  "sepa_instant_limit_type_per_payment": "Per payment",
+  "sepa_instant_limit_daily_help": "Counts what you send each day, from midnight UTC.",
+  "sepa_instant_limit_per_payment_help": "The most you can send in one payment.",
+  "sepa_instant_limit_amount_label": "Amount",
+  "sepa_instant_limit_amount_help": "Up to €100,000",
+  "sepa_instant_limit_error_amount": "Enter an amount.",
+  "sepa_instant_limit_error_max": "The limit can be at most €100,000.",
+  "sepa_instant_limit_action_save": "Save limit",
+  "sepa_instant_limit_action_remove": "Remove limit",
+  "sepa_instant_limit_saved": "Limit saved",
+  "sepa_instant_limit_removed": "Limit removed",
+  "sepa_instant_limit_error_load": "We couldn’t load your limit. Please try again.",
+  "sepa_instant_limit_needs_emoney": "Switch to an e-money account to set a limit.",
+  "sepa_instant_limit_owner_only": "Only an owner can change the limit.",
+  "sepa_instant_limit_verify_subtitle_set": "Confirm it’s you to save the new limit.",
+  "sepa_instant_limit_verify_subtitle_remove": "Confirm it’s you to remove the limit.",
+  "sepa_instant_limit_error_generic": "We couldn’t change your limit. Please try again.",
+  "sepa_instant_limit_error_expired": "This change has expired. Please start again.",
+  "send_error_sepa_instant_limit": "This payment is above your SEPA Instant limit. Send a smaller amount or change the limit in Settings.",
+  "send_error_sepa_instant_limit_action": "Change limit"
 }
