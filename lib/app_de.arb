@@ -3201,7 +3201,7 @@
   "@deposit_label_bank_name": {
     "description": "Detail-row label on the euro-deposit screen."
   },
-  "deposit_label_bank_address": "Adresse der Bank",
+  "deposit_label_bank_address": "Adresse des Anbieters",
   "@deposit_label_bank_address": {
     "description": "Detail-row label on the euro-deposit screen. The address itself is a postal address and is not translated."
   },

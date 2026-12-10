@@ -11428,7 +11428,7 @@ abstract class BringinTranslations {
   /// Detail-row label on the euro-deposit screen. The address itself is a postal address and is not translated.
   ///
   /// In en, this message translates to:
-  /// **'Bank address'**
+  /// **'Provider address'**
   String get deposit_label_bank_address;
 
   /// Detail-row label on the euro-deposit screen.

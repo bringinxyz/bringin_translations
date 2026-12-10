@@ -6553,7 +6553,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get deposit_label_bank_name => 'Account provider';
 
   @override
-  String get deposit_label_bank_address => 'Bank address';
+  String get deposit_label_bank_address => 'Provider address';
 
   @override
   String get deposit_label_account_number => 'Account number';

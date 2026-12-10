@@ -6697,7 +6697,7 @@ class BringinTranslationsDe extends BringinTranslations {
   String get deposit_label_bank_name => 'Kontoanbieter';
 
   @override
-  String get deposit_label_bank_address => 'Adresse der Bank';
+  String get deposit_label_bank_address => 'Adresse des Anbieters';
 
   @override
   String get deposit_label_account_number => 'Kontonummer';
