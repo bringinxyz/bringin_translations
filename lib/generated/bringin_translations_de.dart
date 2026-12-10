@@ -6678,13 +6678,13 @@ class BringinTranslationsDe extends BringinTranslations {
   String get deposit_no_details => 'Keine Einzahlungsdetails verfügbar';
 
   @override
-  String get deposit_copy_bank_details => 'Bankverbindung kopieren';
+  String get deposit_copy_bank_details => 'Kontodaten kopieren';
 
   @override
   String get deposit_label_account_holder => 'Name des Kontoinhabers';
 
   @override
-  String get deposit_label_bank_name => 'Name der Bank';
+  String get deposit_label_bank_name => 'Kontoanbieter';
 
   @override
   String get deposit_label_bank_address => 'Adresse der Bank';

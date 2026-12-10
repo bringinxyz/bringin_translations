@@ -3187,7 +3187,7 @@
   "@deposit_no_details": {
     "description": "Empty state when the backend returns no bank details to deposit into."
   },
-  "deposit_copy_bank_details": "Copy your bank details",
+  "deposit_copy_bank_details": "Copy your account details",
   "@deposit_copy_bank_details": {
     "description": "Section heading above the IBAN/BIC rows the user copies into their bank."
   },
@@ -3195,7 +3195,7 @@
   "@deposit_label_account_holder": {
     "description": "Detail-row label on the euro-deposit screen."
   },
-  "deposit_label_bank_name": "Bank name",
+  "deposit_label_bank_name": "Account provider",
   "@deposit_label_bank_name": {
     "description": "Detail-row label on the euro-deposit screen."
   },
