@@ -20460,7 +20460,7 @@ abstract class BringinTranslations {
   /// No description provided for @sepa_instant_limit_intro.
   ///
   /// In en, this message translates to:
-  /// **'Set the most you can send by SEPA Instant. It helps protect your money if someone gets into your account.'**
+  /// **'You can limit your instant payments either per day or per payment. Only one limit can be active at a time.'**
   String get sepa_instant_limit_intro;
 
   /// No description provided for @sepa_instant_limit_current_label.
@@ -20502,7 +20502,7 @@ abstract class BringinTranslations {
   /// No description provided for @sepa_instant_limit_daily_help.
   ///
   /// In en, this message translates to:
-  /// **'Counts what you send each day, from midnight UTC.'**
+  /// **'The most you can send in one day.'**
   String get sepa_instant_limit_daily_help;
 
   /// No description provided for @sepa_instant_limit_per_payment_help.
@@ -20517,35 +20517,11 @@ abstract class BringinTranslations {
   /// **'Amount'**
   String get sepa_instant_limit_amount_label;
 
-  /// No description provided for @sepa_instant_limit_amount_help.
-  ///
-  /// In en, this message translates to:
-  /// **'Up to €100,000'**
-  String get sepa_instant_limit_amount_help;
-
-  /// No description provided for @sepa_instant_limit_error_amount.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter an amount.'**
-  String get sepa_instant_limit_error_amount;
-
-  /// No description provided for @sepa_instant_limit_error_max.
-  ///
-  /// In en, this message translates to:
-  /// **'The limit can be at most €100,000.'**
-  String get sepa_instant_limit_error_max;
-
   /// No description provided for @sepa_instant_limit_action_save.
   ///
   /// In en, this message translates to:
   /// **'Save limit'**
   String get sepa_instant_limit_action_save;
-
-  /// No description provided for @sepa_instant_limit_action_remove.
-  ///
-  /// In en, this message translates to:
-  /// **'Remove limit'**
-  String get sepa_instant_limit_action_remove;
 
   /// No description provided for @sepa_instant_limit_saved.
   ///
@@ -20604,7 +20580,7 @@ abstract class BringinTranslations {
   /// No description provided for @send_error_sepa_instant_limit.
   ///
   /// In en, this message translates to:
-  /// **'This payment is above your SEPA Instant limit. Send a smaller amount or change the limit in Settings.'**
+  /// **'This payment is above your SEPA Instant limit. Send a smaller amount or change your limit.'**
   String get send_error_sepa_instant_limit;
 
   /// No description provided for @send_error_sepa_instant_limit_action.
@@ -20612,6 +20588,36 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Change limit'**
   String get send_error_sepa_instant_limit_action;
+
+  /// Right-hand label above a SEPA Instant limit slider: the highest stop.
+  ///
+  /// In en, this message translates to:
+  /// **'Max {amount}'**
+  String sepa_instant_limit_slider_max(String amount);
+
+  /// Title of the sheet when a euro send is above the user's SEPA Instant limit.
+  ///
+  /// In en, this message translates to:
+  /// **'Above your SEPA Instant limit'**
+  String get send_sepa_limit_title;
+
+  /// Body of the sheet when a euro send is above the SEPA Instant limit. limit is sepa_instant_limit_per_day or sepa_instant_limit_per_payment.
+  ///
+  /// In en, this message translates to:
+  /// **'Your limit is {limit}. Send a smaller amount or change your limit.'**
+  String send_sepa_limit_body(String limit);
+
+  /// Extra line on the SEPA Instant limit sheet when the send failed at the verification step (the code is used up).
+  ///
+  /// In en, this message translates to:
+  /// **'Start the payment again after changing the amount or limit.'**
+  String get send_sepa_limit_restart;
+
+  /// Button on the SEPA Instant limit sheet: back to the amount step.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit amount'**
+  String get send_sepa_limit_action_edit_amount;
 }
 
 class _BringinTranslationsDelegate

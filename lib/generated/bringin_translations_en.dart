@@ -12053,7 +12053,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get sepa_instant_limit_intro =>
-      'Set the most you can send by SEPA Instant. It helps protect your money if someone gets into your account.';
+      'You can limit your instant payments either per day or per payment. Only one limit can be active at a time.';
 
   @override
   String get sepa_instant_limit_current_label => 'Current limit';
@@ -12079,7 +12079,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get sepa_instant_limit_daily_help =>
-      'Counts what you send each day, from midnight UTC.';
+      'The most you can send in one day.';
 
   @override
   String get sepa_instant_limit_per_payment_help =>
@@ -12089,20 +12089,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get sepa_instant_limit_amount_label => 'Amount';
 
   @override
-  String get sepa_instant_limit_amount_help => 'Up to €100,000';
-
-  @override
-  String get sepa_instant_limit_error_amount => 'Enter an amount.';
-
-  @override
-  String get sepa_instant_limit_error_max =>
-      'The limit can be at most €100,000.';
-
-  @override
   String get sepa_instant_limit_action_save => 'Save limit';
-
-  @override
-  String get sepa_instant_limit_action_remove => 'Remove limit';
 
   @override
   String get sepa_instant_limit_saved => 'Limit saved';
@@ -12140,8 +12127,28 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get send_error_sepa_instant_limit =>
-      'This payment is above your SEPA Instant limit. Send a smaller amount or change the limit in Settings.';
+      'This payment is above your SEPA Instant limit. Send a smaller amount or change your limit.';
 
   @override
   String get send_error_sepa_instant_limit_action => 'Change limit';
+
+  @override
+  String sepa_instant_limit_slider_max(String amount) {
+    return 'Max $amount';
+  }
+
+  @override
+  String get send_sepa_limit_title => 'Above your SEPA Instant limit';
+
+  @override
+  String send_sepa_limit_body(String limit) {
+    return 'Your limit is $limit. Send a smaller amount or change your limit.';
+  }
+
+  @override
+  String get send_sepa_limit_restart =>
+      'Start the payment again after changing the amount or limit.';
+
+  @override
+  String get send_sepa_limit_action_edit_amount => 'Edit amount';
 }

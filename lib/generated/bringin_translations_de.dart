@@ -12297,7 +12297,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get sepa_instant_limit_intro =>
-      'Lege fest, wie viel du höchstens per SEPA Instant senden kannst. Das schützt dein Geld, falls jemand Zugriff auf dein Konto bekommt.';
+      'Du kannst deine Instant-Zahlungen entweder pro Tag oder pro Zahlung begrenzen. Es kann immer nur ein Limit aktiv sein.';
 
   @override
   String get sepa_instant_limit_current_label => 'Aktuelles Limit';
@@ -12323,30 +12323,17 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get sepa_instant_limit_daily_help =>
-      'Zählt, was du pro Tag sendest, ab Mitternacht UTC.';
+      'Der höchste Betrag, den du an einem Tag senden kannst.';
 
   @override
   String get sepa_instant_limit_per_payment_help =>
-      'Der höchste Betrag für eine einzelne Zahlung.';
+      'Der höchste Betrag, den du mit einer Zahlung senden kannst.';
 
   @override
   String get sepa_instant_limit_amount_label => 'Betrag';
 
   @override
-  String get sepa_instant_limit_amount_help => 'Bis zu 100.000 €';
-
-  @override
-  String get sepa_instant_limit_error_amount => 'Gib einen Betrag ein.';
-
-  @override
-  String get sepa_instant_limit_error_max =>
-      'Das Limit darf höchstens 100.000 € betragen.';
-
-  @override
   String get sepa_instant_limit_action_save => 'Limit speichern';
-
-  @override
-  String get sepa_instant_limit_action_remove => 'Limit entfernen';
 
   @override
   String get sepa_instant_limit_saved => 'Limit gespeichert';
@@ -12384,8 +12371,28 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get send_error_sepa_instant_limit =>
-      'Diese Zahlung liegt über deinem SEPA-Instant-Limit. Sende einen kleineren Betrag oder ändere das Limit in den Einstellungen.';
+      'Diese Zahlung liegt über deinem SEPA-Instant-Limit. Sende einen kleineren Betrag oder ändere dein Limit.';
 
   @override
   String get send_error_sepa_instant_limit_action => 'Limit ändern';
+
+  @override
+  String sepa_instant_limit_slider_max(String amount) {
+    return 'Max. $amount';
+  }
+
+  @override
+  String get send_sepa_limit_title => 'Über deinem SEPA-Instant-Limit';
+
+  @override
+  String send_sepa_limit_body(String limit) {
+    return 'Dein Limit liegt bei $limit. Sende einen kleineren Betrag oder ändere dein Limit.';
+  }
+
+  @override
+  String get send_sepa_limit_restart =>
+      'Starte die Zahlung neu, nachdem du den Betrag oder das Limit geändert hast.';
+
+  @override
+  String get send_sepa_limit_action_edit_amount => 'Betrag ändern';
 }
