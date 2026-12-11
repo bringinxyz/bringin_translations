@@ -3249,6 +3249,30 @@ abstract class BringinTranslations {
   /// **'Bitcoin address detected'**
   String get send_sheet_detected_btc_address;
 
+  /// Divider between the paste field and the bank-account option on the Bitcoin wallet's Send sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'or'**
+  String get send_sheet_divider_or;
+
+  /// Bitcoin wallet Send sheet: row that opens Sell to bank with the Bitcoin wallet as the source.
+  ///
+  /// In en, this message translates to:
+  /// **'To a bank account'**
+  String get send_sheet_to_bank_title;
+
+  /// Bitcoin wallet Send sheet: under To a bank account.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid out in euros'**
+  String get send_sheet_to_bank_subtitle;
+
+  /// Title of Sell to bank when opened from the Bitcoin wallet's Send, with the Bitcoin wallet fixed as the source.
+  ///
+  /// In en, this message translates to:
+  /// **'Send to a bank account'**
+  String get sell_from_wallet_title;
+
   /// No description provided for @payment_details_title.
   ///
   /// In en, this message translates to:

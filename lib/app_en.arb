@@ -900,6 +900,22 @@
   "send_sheet_detected_ln_invoice": "Lightning invoice detected",
   "send_sheet_detected_ln_address": "Lightning address detected",
   "send_sheet_detected_btc_address": "Bitcoin address detected",
+  "send_sheet_divider_or": "or",
+  "@send_sheet_divider_or": {
+    "description": "Divider between the paste field and the bank-account option on the Bitcoin wallet's Send sheet."
+  },
+  "send_sheet_to_bank_title": "To a bank account",
+  "@send_sheet_to_bank_title": {
+    "description": "Bitcoin wallet Send sheet: row that opens Sell to bank with the Bitcoin wallet as the source."
+  },
+  "send_sheet_to_bank_subtitle": "Paid out in euros",
+  "@send_sheet_to_bank_subtitle": {
+    "description": "Bitcoin wallet Send sheet: under To a bank account."
+  },
+  "sell_from_wallet_title": "Send to a bank account",
+  "@sell_from_wallet_title": {
+    "description": "Title of Sell to bank when opened from the Bitcoin wallet's Send, with the Bitcoin wallet fixed as the source."
+  },
   "payment_details_title": "Transaction details",
   "payment_details_label_payment_type": "Payment type",
   "payment_details_label_fee": "Fee",

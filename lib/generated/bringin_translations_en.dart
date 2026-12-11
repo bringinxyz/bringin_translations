@@ -1826,6 +1826,18 @@ class BringinTranslationsEn extends BringinTranslations {
   String get send_sheet_detected_btc_address => 'Bitcoin address detected';
 
   @override
+  String get send_sheet_divider_or => 'or';
+
+  @override
+  String get send_sheet_to_bank_title => 'To a bank account';
+
+  @override
+  String get send_sheet_to_bank_subtitle => 'Paid out in euros';
+
+  @override
+  String get sell_from_wallet_title => 'Send to a bank account';
+
+  @override
   String get payment_details_title => 'Transaction details';
 
   @override
