@@ -10353,6 +10353,13 @@ class BringinTranslationsDe extends BringinTranslations {
       'Ist dein Handy auf Deutsch eingestellt, ist die App jetzt auch auf Deutsch. Dazu kleine Verbesserungen in der ganzen App.';
 
   @override
+  String get whats_new_login_title => 'Login-Fehlerbehebungen';
+
+  @override
+  String get whats_new_login_description =>
+      'Fehlerbehebungen bei der Login-Sicherheit.';
+
+  @override
   String get passkeys_title => 'Passkeys';
 
   @override

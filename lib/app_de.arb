@@ -6253,6 +6253,8 @@
   "whats_new_security_description": "Mehr Sicherheit für dein Konto, dazu kleine Verbesserungen in der ganzen App",
   "whats_new_german_title": "Bringin gibt es jetzt auf Deutsch",
   "whats_new_german_description": "Ist dein Handy auf Deutsch eingestellt, ist die App jetzt auch auf Deutsch. Dazu kleine Verbesserungen in der ganzen App.",
+  "whats_new_login_title": "Login-Fehlerbehebungen",
+  "whats_new_login_description": "Fehlerbehebungen bei der Login-Sicherheit.",
   "passkeys_title": "Passkeys",
   "passkeys_intro": "Melde dich an und gib Zahlungen frei – mit Face ID, Fingerabdruck oder deiner Geräte-PIN. Du kannst bis zu 2 Passkeys haben, zum Beispiel einen im iCloud-Schlüsselbund und einen in einem Passwort-Manager.",
   "passkeys_limit_note": "Du hast 2 Passkeys, mehr sind nicht möglich. Entferne einen, um einen anderen hinzuzufügen.",

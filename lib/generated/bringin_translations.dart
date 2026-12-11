@@ -17340,6 +17340,18 @@ abstract class BringinTranslations {
   /// **'If your phone is set to German, the app is now in German too. Plus small fixes across the app.'**
   String get whats_new_german_description;
 
+  /// No description provided for @whats_new_login_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Login fixes'**
+  String get whats_new_login_title;
+
+  /// No description provided for @whats_new_login_description.
+  ///
+  /// In en, this message translates to:
+  /// **'Login security issue fixes.'**
+  String get whats_new_login_description;
+
   /// No description provided for @passkeys_title.
   ///
   /// In en, this message translates to:
