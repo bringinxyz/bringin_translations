@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'bringin_translations.dart';
 
 // ignore_for_file: type=lint
@@ -119,15 +118,13 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String invoice_payment_validator_error_payment_exceeded_limit(
-    String maxSats,
-  ) {
+      String maxSats) {
     return 'Die Zahlung überschreitet das Limit ($maxSats)';
   }
 
   @override
   String invoice_payment_validator_error_payment_below_invoice_limit(
-    String minSats,
-  ) {
+      String minSats) {
     return 'Die Zahlung liegt unter dem Limit ($minSats)';
   }
 
@@ -1456,7 +1453,8 @@ class BringinTranslationsDe extends BringinTranslations {
       locale: localeName,
       other:
           'Wir haben $count Transaktionen in deiner alten Wallet gefunden. Da du in ein neues Netzwerk wechselst, ist dieser Verlauf in der App nicht mehr verfügbar. Möchtest du eine Kopie speichern?',
-      one: 'Wir haben 1 Transaktion in deiner alten Wallet gefunden. Da du in ein neues Netzwerk wechselst, ist dieser Verlauf in der App nicht mehr verfügbar. Möchtest du eine Kopie speichern?',
+      one:
+          'Wir haben 1 Transaktion in deiner alten Wallet gefunden. Da du in ein neues Netzwerk wechselst, ist dieser Verlauf in der App nicht mehr verfügbar. Möchtest du eine Kopie speichern?',
     );
     return '$_temp0';
   }
@@ -1471,7 +1469,8 @@ class BringinTranslationsDe extends BringinTranslations {
       locale: localeName,
       other:
           'Deine Liquid-Wallet hatte $count Transaktionen. Da du zu Spark wechselst, kannst du sie in der App nicht mehr ansehen. Möchtest du eine Kopie speichern?',
-      one: 'Deine Liquid-Wallet hatte 1 Transaktion. Da du zu Spark wechselst, kannst du sie in der App nicht mehr ansehen. Möchtest du eine Kopie speichern?',
+      one:
+          'Deine Liquid-Wallet hatte 1 Transaktion. Da du zu Spark wechselst, kannst du sie in der App nicht mehr ansehen. Möchtest du eine Kopie speichern?',
     );
     return '$_temp0';
   }
@@ -5974,9 +5973,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String home_flow_error_invoice_over_sendable(
-    int invoiceSats,
-    int destinationSats,
-  ) {
+      int invoiceSats, int destinationSats) {
     return 'Diese Rechnung lautet über $invoiceSats Satoshis, wir können aber nur $destinationSats Satoshis senden. Bitte verwende eine kleinere Rechnung.';
   }
 
@@ -8024,10 +8021,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String payment_account_consent_documents(
-    String kid,
-    String fees,
-    String sid,
-  ) {
+      String kid, String fees, String sid) {
     return 'Bevor du zustimmst, lies das $kid, das $fees und, falls du in Ungarn wohnst, das $sid.';
   }
 
@@ -9012,12 +9006,8 @@ class BringinTranslationsDe extends BringinTranslations {
   String get referral_rules_title => 'So funktionieren Empfehlungsprämien';
 
   @override
-  String referral_rules_steps(
-    String kycAmount,
-    String firstTxAmount,
-    String minAmount,
-    String proAmount,
-  ) {
+  String referral_rules_steps(String kycAmount, String firstTxAmount,
+      String minAmount, String proAmount) {
     return '$kycAmount, wenn dein Freund die KYC-Prüfung besteht, $firstTxAmount bei seiner ersten Transaktion ab $minAmount und $proAmount, wenn er Pro abonniert.';
   }
 
@@ -12139,20 +12129,13 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String signup_consent_lsp_eu(
-    String terms,
-    String feeSchedule,
-    String cardTerms,
-  ) {
+      String terms, String feeSchedule, String cardTerms) {
     return 'Ich akzeptiere die $terms, das $feeSchedule und die $cardTerms.';
   }
 
   @override
   String signup_consent_lsp_eu_read(
-    String kid,
-    String restrictions,
-    String privacy,
-    String sid,
-  ) {
+      String kid, String restrictions, String privacy, String sid) {
     return 'Dokumente von LSP EU: $kid · $restrictions · $privacy · $sid';
   }
 
@@ -12395,4 +12378,36 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get send_sepa_limit_action_edit_amount => 'Betrag ändern';
+
+  @override
+  String get sell_recipient_needs_emoney =>
+      'Wechsle zu einem E-Geld-Konto, um es zu nutzen';
+
+  @override
+  String get sell_error_add_account_again =>
+      'Wir konnten nicht bestätigen, wem dieses Bankkonto gehört. Füge es erneut als Empfänger hinzu und versuche es noch einmal.';
+
+  @override
+  String get connection_turned_off_tag => 'Ausgeschaltet';
+
+  @override
+  String get connection_turned_off_body =>
+      'Wechsle zu einem E-Geld-Konto, um sie wieder zu nutzen. Geld, das du jetzt dorthin sendest, wird gehalten, bis sich unser Team bei dir meldet.';
+
+  @override
+  String get payment_account_withdraw_connections_title =>
+      'Verbindungen zu anderen Personen werden ausgeschaltet';
+
+  @override
+  String payment_account_withdraw_connections_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count Verbindungen zu Konten anderer Personen sind ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.',
+      one:
+          '1 Verbindung zum Konto einer anderen Person ist ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.',
+    );
+    return '$_temp0';
+  }
 }

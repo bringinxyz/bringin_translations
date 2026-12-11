@@ -7825,5 +7825,34 @@
   "send_sepa_limit_action_edit_amount": "Edit amount",
   "@send_sepa_limit_action_edit_amount": {
     "description": "Button on the SEPA Instant limit sheet: back to the amount step."
+  },
+  "sell_recipient_needs_emoney": "Switch to an e-money account to use it",
+  "@sell_recipient_needs_emoney": {
+    "description": "Sell to bank recipient list: second line on someone else's account while the e-money account is off. Tapping it opens the switch sheet."
+  },
+  "sell_error_add_account_again": "We couldn’t confirm who owns this bank account. Add it again as a recipient and try once more.",
+  "@sell_error_add_account_again": {
+    "description": "Sell to bank / Connect sell create failed with 1341 or 1342: the account holder couldn't be confirmed."
+  },
+  "connection_turned_off_tag": "Turned off",
+  "@connection_turned_off_tag": {
+    "description": "Tag on a sell connection to someone else's account while the e-money account is off."
+  },
+  "connection_turned_off_body": "Switch to an e-money account to use it again. Money sent to it now is held until our team contacts you.",
+  "@connection_turned_off_body": {
+    "description": "Line under a turned-off sell connection (pays someone else, e-money account off). Tapping opens the switch sheet."
+  },
+  "payment_account_withdraw_connections_title": "Connections to other people are turned off",
+  "@payment_account_withdraw_connections_title": {
+    "description": "Turn-off sheet: row shown when the user has sell connections to someone else's account."
+  },
+  "payment_account_withdraw_connections_body": "{count, plural, =1{1 connection to someone else’s account is turned off until you switch back. Money sent to it is held.} other{{count} connections to someone else’s account are turned off until you switch back. Money sent to them is held.}}",
+  "@payment_account_withdraw_connections_body": {
+    "description": "Turn-off sheet: how many sell connections to other people's accounts get turned off.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

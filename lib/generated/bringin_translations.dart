@@ -63,7 +63,7 @@ import 'bringin_translations_en.dart';
 /// property.
 abstract class BringinTranslations {
   BringinTranslations(String locale)
-    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+      : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -86,16 +86,16 @@ abstract class BringinTranslations {
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
-        delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-      ];
+    delegate,
+    GlobalMaterialLocalizations.delegate,
+    GlobalCupertinoLocalizations.delegate,
+    GlobalWidgetsLocalizations.delegate,
+  ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
     Locale('en'),
-    Locale('de'),
+    Locale('de')
   ];
 
   /// No description provided for @amount_form_denomination.
@@ -313,8 +313,7 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Payment is below the limit ({minSats})'**
   String invoice_payment_validator_error_payment_below_invoice_limit(
-    String minSats,
-  );
+      String minSats);
 
   /// No description provided for @invoice_payment_validator_error_insufficient_local_balance.
   ///
@@ -10191,9 +10190,7 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'This invoice is for {invoiceSats} satoshis but we can only send {destinationSats} satoshis. Please use a smaller invoice.'**
   String home_flow_error_invoice_over_sendable(
-    int invoiceSats,
-    int destinationSats,
-  );
+      int invoiceSats, int destinationSats);
 
   /// No description provided for @home_flow_confirming_transfer.
   ///
@@ -15173,12 +15170,8 @@ abstract class BringinTranslations {
   ///
   /// In en, this message translates to:
   /// **'{kycAmount} when your friend passes KYC, {firstTxAmount} on their first transaction of {minAmount} or more, and {proAmount} when they subscribe to Pro.'**
-  String referral_rules_steps(
-    String kycAmount,
-    String firstTxAmount,
-    String minAmount,
-    String proAmount,
-  );
+  String referral_rules_steps(String kycAmount, String firstTxAmount,
+      String minAmount, String proAmount);
 
   /// Rules sheet point 2: how rewards are paid. Rewards are euro amounts (PC, 20 Nov 2026).
   ///
@@ -20195,21 +20188,14 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'I accept the {terms}, {feeSchedule} and {cardTerms}.'**
   String signup_consent_lsp_eu(
-    String terms,
-    String feeSchedule,
-    String cardTerms,
-  );
+      String terms, String feeSchedule, String cardTerms);
 
   /// Signup, one short line under the LSP EU checkbox linking LSP EU's other documents (ENG-1406). Each placeholder is a link label: signup_link_kid, signup_link_restrictions, signup_link_privacy, signup_link_sid.
   ///
   /// In en, this message translates to:
   /// **'LSP EU documents: {kid} · {restrictions} · {privacy} · {sid}'**
   String signup_consent_lsp_eu_read(
-    String kid,
-    String restrictions,
-    String privacy,
-    String sid,
-  );
+      String kid, String restrictions, String privacy, String sid);
 
   /// Short link label on the signup LSP EU consent: LSP EU Fee Schedule.
   ///
@@ -20618,6 +20604,42 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Edit amount'**
   String get send_sepa_limit_action_edit_amount;
+
+  /// Sell to bank recipient list: second line on someone else's account while the e-money account is off. Tapping it opens the switch sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch to an e-money account to use it'**
+  String get sell_recipient_needs_emoney;
+
+  /// Sell to bank / Connect sell create failed with 1341 or 1342: the account holder couldn't be confirmed.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t confirm who owns this bank account. Add it again as a recipient and try once more.'**
+  String get sell_error_add_account_again;
+
+  /// Tag on a sell connection to someone else's account while the e-money account is off.
+  ///
+  /// In en, this message translates to:
+  /// **'Turned off'**
+  String get connection_turned_off_tag;
+
+  /// Line under a turned-off sell connection (pays someone else, e-money account off). Tapping opens the switch sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch to an e-money account to use it again. Money sent to it now is held until our team contacts you.'**
+  String get connection_turned_off_body;
+
+  /// Turn-off sheet: row shown when the user has sell connections to someone else's account.
+  ///
+  /// In en, this message translates to:
+  /// **'Connections to other people are turned off'**
+  String get payment_account_withdraw_connections_title;
+
+  /// Turn-off sheet: how many sell connections to other people's accounts get turned off.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 connection to someone else’s account is turned off until you switch back. Money sent to it is held.} other{{count} connections to someone else’s account are turned off until you switch back. Money sent to them is held.}}'**
+  String payment_account_withdraw_connections_body(int count);
 }
 
 class _BringinTranslationsDelegate
@@ -20627,8 +20649,7 @@ class _BringinTranslationsDelegate
   @override
   Future<BringinTranslations> load(Locale locale) {
     return SynchronousFuture<BringinTranslations>(
-      lookupBringinTranslations(locale),
-    );
+        lookupBringinTranslations(locale));
   }
 
   @override
@@ -20649,9 +20670,8 @@ BringinTranslations lookupBringinTranslations(Locale locale) {
   }
 
   throw FlutterError(
-    'BringinTranslations.delegate failed to load unsupported locale "$locale". This is likely '
-    'an issue with the localizations generation tool. Please file an issue '
-    'on GitHub with a reproducible sample app and the gen-l10n configuration '
-    'that was used.',
-  );
+      'BringinTranslations.delegate failed to load unsupported locale "$locale". This is likely '
+      'an issue with the localizations generation tool. Please file an issue '
+      'on GitHub with a reproducible sample app and the gen-l10n configuration '
+      'that was used.');
 }
