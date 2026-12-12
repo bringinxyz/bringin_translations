@@ -6888,7 +6888,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_anon_card_title.
   ///
   /// In en, this message translates to:
-  /// **'Activate anonymous card'**
+  /// **'Activate card without name'**
   String get profile_anon_card_title;
 
   /// No description provided for @profile_anon_card_subtitle.
@@ -7926,13 +7926,13 @@ abstract class BringinTranslations {
   /// No description provided for @sell_qr_onchain_limits.
   ///
   /// In en, this message translates to:
-  /// **'Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.'**
+  /// **'Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. A 1% fee applies to the transaction.'**
   String get sell_qr_onchain_limits;
 
   /// No description provided for @sell_qr_ln_limits.
   ///
   /// In en, this message translates to:
-  /// **'Minimum €{min}. Maximum €{max} per transaction — a fixed EU Travel Rule cap that can’t be increased. We charge a 1% fee on the transaction.'**
+  /// **'Minimum €{min}. Maximum €{max} per transaction — a fixed EU Travel Rule cap that can’t be increased. A 1% fee applies to the transaction.'**
   String sell_qr_ln_limits(String min, String max);
 
   /// No description provided for @tr_error_declaration_timeout.
@@ -11491,7 +11491,7 @@ abstract class BringinTranslations {
   /// Limits note on the on-chain deposit tab. {min} and {max} are pre-formatted euro amounts.
   ///
   /// In en, this message translates to:
-  /// **'Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.'**
+  /// **'Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. A 1% fee applies to the transaction.'**
   String deposit_limits_manage_profile(String min, String max);
 
   /// Validation error on the open-banking amount field.
@@ -12727,7 +12727,7 @@ abstract class BringinTranslations {
   /// Fee note under the withdraw amount field. {fee} is a pre-formatted amount. The double space is in the original.
   ///
   /// In en, this message translates to:
-  /// **'We charge €{fee} for withdrawing euros to your bank account.'**
+  /// **'A fee of €{fee} applies to withdrawals of euros to your bank account.'**
   String withdraw_fee_note(String fee);
 
   /// Heading when the device's Bluetooth adapter is not usable.
@@ -13561,7 +13561,7 @@ abstract class BringinTranslations {
   /// E-money account upgrade sheet: what changes. LSP EU review form row 5.2 requires naming Lightspark Payments Europe AS as the provider of the e-money account.
   ///
   /// In en, this message translates to:
-  /// **'Your euro account becomes an e-money account provided by Lightspark Payments Europe AS. Your euro balance moves over 1:1, free of charge. You can then send euros to anyone and receive euros from anyone.'**
+  /// **'Your euro account becomes an e-money account provided by Lightspark Payments Europe AS, under clause 10 (E-Money Services) of the LSP EU Terms. Your euro balance moves over 1:1, free of charge. You can then send euros to anyone and receive euros from anyone.'**
   String get payment_account_consent_intro;
 
   /// No description provided for @payment_account_benefit_receive_title.
@@ -13624,11 +13624,17 @@ abstract class BringinTranslations {
   /// **'Statutory Information Sheet'**
   String get payment_account_consent_link_sid;
 
-  /// E-money account upgrade sheet, the required checkbox (LSP EU review form row 5.2 (a)). {terms} is the link label payment_account_consent_link_terms.
+  /// No longer shown: replaced by payment_account_consent_accept_terms (LSP EU second review, ENG-1414). Kept for app builds pinned to an older commit. {terms} is the link label payment_account_consent_link_terms.
   ///
   /// In en, this message translates to:
   /// **'I accept clause 10 (E-Money Services) of the {terms}.'**
   String payment_account_consent_accept_clause(String terms);
+
+  /// E-money account upgrade sheet, the required checkbox (LSP EU review form rows 1.1 and 5.2, second review 12 Dec, ENG-1414). Wording set by LSP EU; same as bringin-web. {terms} and {fees} are the link labels legal_link_lsp_eu_terms and payment_account_consent_link_fee_schedule.
+  ///
+  /// In en, this message translates to:
+  /// **'I accept the {terms} and {fees} for my payment account and crypto-asset services.'**
+  String payment_account_consent_accept_terms(String terms, String fees);
 
   /// Link label in payment_account_consent_accept_clause: the LSP EU End User Terms.
   ///
@@ -19580,7 +19586,7 @@ abstract class BringinTranslations {
   /// No description provided for @sell_qr_limits_description.
   ///
   /// In en, this message translates to:
-  /// **'Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. We charge 1% fee on the transaction.'**
+  /// **'Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. A 1% fee applies to the transaction.'**
   String sell_qr_limits_description(String min, String max);
 
   /// No description provided for @fund_btc_ln_limit_loading.
@@ -20207,10 +20213,10 @@ abstract class BringinTranslations {
   /// **'I accept Bringin\'s {terms} and {privacy}.'**
   String signup_consent_bringin(String terms, String privacy);
 
-  /// Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.
+  /// Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1; wording from LSP EU second review, ENG-1417). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.
   ///
   /// In en, this message translates to:
-  /// **'I accept the {terms}, {feeSchedule} and {cardTerms}.'**
+  /// **'I accept the {terms}, including clause 10 (E-Money Services), the {feeSchedule} and the {cardTerms} for my payment account and crypto-asset services.'**
   String signup_consent_lsp_eu(
       String terms, String feeSchedule, String cardTerms);
 
@@ -20371,19 +20377,25 @@ abstract class BringinTranslations {
   /// **'Description of the Complaints Handling Procedure'**
   String get legal_doc_complaints_procedure;
 
-  /// Legal screen row, hidden until the document is published.
+  /// No longer shown: LSP EU publishes this as one document, legal_doc_supported_crypto_assets_and_transaction_terms (ENG-1409).
   ///
   /// In en, this message translates to:
   /// **'Supported Crypto-Assets'**
   String get legal_doc_supported_crypto_assets;
 
-  /// Legal screen row, hidden until the document is published.
+  /// No longer shown: LSP EU publishes this as one document, legal_doc_supported_crypto_assets_and_transaction_terms (ENG-1409).
   ///
   /// In en, this message translates to:
   /// **'Transaction Terms'**
   String get legal_doc_transaction_terms;
 
-  /// Legal screen row, hidden until the document is published.
+  /// Legal screen row (ENG-1409): LSP EU's Supported Crypto-Assets and Transaction Terms, one document.
+  ///
+  /// In en, this message translates to:
+  /// **'Supported Crypto-Assets and Transaction Terms'**
+  String get legal_doc_supported_crypto_assets_and_transaction_terms;
+
+  /// Legal screen row (ENG-1409).
   ///
   /// In en, this message translates to:
   /// **'Disclosure of Conflicts of Interest'**

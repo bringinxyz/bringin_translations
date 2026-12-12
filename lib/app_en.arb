@@ -1861,7 +1861,7 @@
   "card_prepayment_success_title": "Thank you for your card prepayment",
   "card_prepayment_error_bank_app": "Couldn’t open your bank’s app. Try approving in the browser instead.",
   "profile_anon_card_error": "We couldn’t activate your card. Please check your details and try again.",
-  "profile_anon_card_title": "Activate anonymous card",
+  "profile_anon_card_title": "Activate card without name",
   "profile_anon_card_subtitle": "Link your free debit card to your account with no extra cost",
   "profile_anon_card_field_code": "Activation code",
   "profile_anon_card_field_code_hint": "Code on your envelope",
@@ -2074,8 +2074,8 @@
   "sell_qr_limits_link": "Limits & rates",
   "sell_qr_one_in_progress": "One transaction in progress",
   "sell_qr_ln_not_ready": "Lightning isn’t ready for this connection yet. Use the on-chain address, or tap to retry.",
-  "sell_qr_onchain_limits": "Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.",
-  "sell_qr_ln_limits": "Minimum €{min}. Maximum €{max} per transaction — a fixed EU Travel Rule cap that can’t be increased. We charge a 1% fee on the transaction.",
+  "sell_qr_onchain_limits": "Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. A 1% fee applies to the transaction.",
+  "sell_qr_ln_limits": "Minimum €{min}. Maximum €{max} per transaction — a fixed EU Travel Rule cap that can’t be increased. A 1% fee applies to the transaction.",
   "@sell_qr_ln_limits": {
     "placeholders": {
       "min": {
@@ -3256,7 +3256,7 @@
   "@deposit_error_load_address": {
     "description": "Shown in place of the QR code when the deposit address could not be fetched."
   },
-  "deposit_limits_manage_profile": "Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.",
+  "deposit_limits_manage_profile": "Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. A 1% fee applies to the transaction.",
   "@deposit_limits_manage_profile": {
     "description": "Limits note on the on-chain deposit tab. {min} and {max} are pre-formatted euro amounts.",
     "placeholders": {
@@ -4161,7 +4161,7 @@
   "@withdraw_error_under_limit": {
     "description": "Validation error when the withdrawal is below the allowed minimum."
   },
-  "withdraw_fee_note": "We charge €{fee} for withdrawing euros to your bank account.",
+  "withdraw_fee_note": "A fee of €{fee} applies to withdrawals of euros to your bank account.",
   "@withdraw_fee_note": {
     "description": "Fee note under the withdraw amount field. {fee} is a pre-formatted amount. The double space is in the original.",
     "placeholders": {
@@ -4759,7 +4759,7 @@
   "@payment_account_consent_title": {
     "description": "E-money account upgrade sheet (existing users, ENG-1407): title."
   },
-  "payment_account_consent_intro": "Your euro account becomes an e-money account provided by Lightspark Payments Europe AS. Your euro balance moves over 1:1, free of charge. You can then send euros to anyone and receive euros from anyone.",
+  "payment_account_consent_intro": "Your euro account becomes an e-money account provided by Lightspark Payments Europe AS, under clause 10 (E-Money Services) of the LSP EU Terms. Your euro balance moves over 1:1, free of charge. You can then send euros to anyone and receive euros from anyone.",
   "@payment_account_consent_intro": {
     "description": "E-money account upgrade sheet: what changes. LSP EU review form row 5.2 requires naming Lightspark Payments Europe AS as the provider of the e-money account."
   },
@@ -4801,11 +4801,25 @@
   },
   "payment_account_consent_accept_clause": "I accept clause 10 (E-Money Services) of the {terms}.",
   "@payment_account_consent_accept_clause": {
-    "description": "E-money account upgrade sheet, the required checkbox (LSP EU review form row 5.2 (a)). {terms} is the link label payment_account_consent_link_terms.",
+    "description": "No longer shown: replaced by payment_account_consent_accept_terms (LSP EU second review, ENG-1414). Kept for app builds pinned to an older commit. {terms} is the link label payment_account_consent_link_terms.",
     "placeholders": {
       "terms": {
         "type": "String",
         "example": "LSP EU End User Terms"
+      }
+    }
+  },
+  "payment_account_consent_accept_terms": "I accept the {terms} and {fees} for my payment account and crypto-asset services.",
+  "@payment_account_consent_accept_terms": {
+    "description": "E-money account upgrade sheet, the required checkbox (LSP EU review form rows 1.1 and 5.2, second review 12 Dec, ENG-1414). Wording set by LSP EU; same as bringin-web. {terms} and {fees} are the link labels legal_link_lsp_eu_terms and payment_account_consent_link_fee_schedule.",
+    "placeholders": {
+      "terms": {
+        "type": "String",
+        "example": "LSP EU Terms of Service"
+      },
+      "fees": {
+        "type": "String",
+        "example": "LSP EU Fee Schedule"
       }
     }
   },
@@ -7228,7 +7242,7 @@
       }
     }
   },
-  "sell_qr_limits_description": "Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. We charge 1% fee on the transaction.",
+  "sell_qr_limits_description": "Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. A 1% fee applies to the transaction.",
   "@sell_qr_limits_description": {
     "placeholders": {
       "min": {
@@ -7539,9 +7553,9 @@
       }
     }
   },
-  "signup_consent_lsp_eu": "I accept the {terms}, {feeSchedule} and {cardTerms}.",
+  "signup_consent_lsp_eu": "I accept the {terms}, including clause 10 (E-Money Services), the {feeSchedule} and the {cardTerms} for my payment account and crypto-asset services.",
   "@signup_consent_lsp_eu": {
-    "description": "Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.",
+    "description": "Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1; wording from LSP EU second review, ENG-1417). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.",
     "placeholders": {
       "terms": {
         "type": "String",
@@ -7681,15 +7695,19 @@
   },
   "legal_doc_supported_crypto_assets": "Supported Crypto-Assets",
   "@legal_doc_supported_crypto_assets": {
-    "description": "Legal screen row, hidden until the document is published."
+    "description": "No longer shown: LSP EU publishes this as one document, legal_doc_supported_crypto_assets_and_transaction_terms (ENG-1409)."
   },
   "legal_doc_transaction_terms": "Transaction Terms",
   "@legal_doc_transaction_terms": {
-    "description": "Legal screen row, hidden until the document is published."
+    "description": "No longer shown: LSP EU publishes this as one document, legal_doc_supported_crypto_assets_and_transaction_terms (ENG-1409)."
+  },
+  "legal_doc_supported_crypto_assets_and_transaction_terms": "Supported Crypto-Assets and Transaction Terms",
+  "@legal_doc_supported_crypto_assets_and_transaction_terms": {
+    "description": "Legal screen row (ENG-1409): LSP EU's Supported Crypto-Assets and Transaction Terms, one document."
   },
   "legal_doc_conflicts_of_interest": "Disclosure of Conflicts of Interest",
   "@legal_doc_conflicts_of_interest": {
-    "description": "Legal screen row, hidden until the document is published."
+    "description": "Legal screen row (ENG-1409)."
   },
   "vop_close_title": "Check the name",
   "@vop_close_title": {

@@ -3964,7 +3964,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'We couldn’t activate your card. Please check your details and try again.';
 
   @override
-  String get profile_anon_card_title => 'Activate anonymous card';
+  String get profile_anon_card_title => 'Activate card without name';
 
   @override
   String get profile_anon_card_subtitle =>
@@ -4557,11 +4557,11 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get sell_qr_onchain_limits =>
-      'Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.';
+      'Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. A 1% fee applies to the transaction.';
 
   @override
   String sell_qr_ln_limits(String min, String max) {
-    return 'Minimum €$min. Maximum €$max per transaction — a fixed EU Travel Rule cap that can’t be increased. We charge a 1% fee on the transaction.';
+    return 'Minimum €$min. Maximum €$max per transaction — a fixed EU Travel Rule cap that can’t be increased. A 1% fee applies to the transaction.';
   }
 
   @override
@@ -6589,7 +6589,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String deposit_limits_manage_profile(String min, String max) {
-    return 'Minimum €$min. Maximum €$max per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.';
+    return 'Minimum €$min. Maximum €$max per transaction. Manage limits in your profile. A 1% fee applies to the transaction.';
   }
 
   @override
@@ -7343,7 +7343,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String withdraw_fee_note(String fee) {
-    return 'We charge €$fee for withdrawing euros to your bank account.';
+    return 'A fee of €$fee applies to withdrawals of euros to your bank account.';
   }
 
   @override
@@ -7828,7 +7828,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get payment_account_consent_intro =>
-      'Your euro account becomes an e-money account provided by Lightspark Payments Europe AS. Your euro balance moves over 1:1, free of charge. You can then send euros to anyone and receive euros from anyone.';
+      'Your euro account becomes an e-money account provided by Lightspark Payments Europe AS, under clause 10 (E-Money Services) of the LSP EU Terms. Your euro balance moves over 1:1, free of charge. You can then send euros to anyone and receive euros from anyone.';
 
   @override
   String get payment_account_benefit_receive_title =>
@@ -7872,6 +7872,11 @@ class BringinTranslationsEn extends BringinTranslations {
   @override
   String payment_account_consent_accept_clause(String terms) {
     return 'I accept clause 10 (E-Money Services) of the $terms.';
+  }
+
+  @override
+  String payment_account_consent_accept_terms(String terms, String fees) {
+    return 'I accept the $terms and $fees for my payment account and crypto-asset services.';
   }
 
   @override
@@ -11514,7 +11519,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String sell_qr_limits_description(String min, String max) {
-    return 'Minimum €$min. Maximum €$max per transaction. Manage limits in your profile. We charge 1% fee on the transaction.';
+    return 'Minimum €$min. Maximum €$max per transaction. Manage limits in your profile. A 1% fee applies to the transaction.';
   }
 
   @override
@@ -11899,7 +11904,7 @@ class BringinTranslationsEn extends BringinTranslations {
   @override
   String signup_consent_lsp_eu(
       String terms, String feeSchedule, String cardTerms) {
-    return 'I accept the $terms, $feeSchedule and $cardTerms.';
+    return 'I accept the $terms, including clause 10 (E-Money Services), the $feeSchedule and the $cardTerms for my payment account and crypto-asset services.';
   }
 
   @override
@@ -11990,6 +11995,10 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get legal_doc_transaction_terms => 'Transaction Terms';
+
+  @override
+  String get legal_doc_supported_crypto_assets_and_transaction_terms =>
+      'Supported Crypto-Assets and Transaction Terms';
 
   @override
   String get legal_doc_conflicts_of_interest =>

@@ -1843,7 +1843,7 @@
   "card_prepayment_success_title": "Danke für deine Kartenvorauszahlung",
   "card_prepayment_error_bank_app": "Die App deiner Bank konnte nicht geöffnet werden. Versuche stattdessen, im Browser freizugeben.",
   "profile_anon_card_error": "Wir konnten deine Karte nicht aktivieren. Prüfe deine Angaben und versuche es erneut.",
-  "profile_anon_card_title": "Anonyme Karte aktivieren",
+  "profile_anon_card_title": "Karte ohne Namen aktivieren",
   "profile_anon_card_subtitle": "Verknüpfe deine kostenlose Debitkarte ohne Zusatzkosten mit deinem Konto",
   "profile_anon_card_field_code": "Aktivierungscode",
   "profile_anon_card_field_code_hint": "Code auf deinem Umschlag",
@@ -2056,8 +2056,8 @@
   "sell_qr_limits_link": "Limits & Kurse",
   "sell_qr_one_in_progress": "Eine Transaktion in Bearbeitung",
   "sell_qr_ln_not_ready": "Lightning ist für diese Connection noch nicht bereit. Verwende die On-Chain-Adresse oder tippe, um es erneut zu versuchen.",
-  "sell_qr_onchain_limits": "Mindestens €10. Höchstens €10.000 pro Transaktion. Limits verwaltest du in deinem Profil. Wir berechnen eine Gebühr von 1 % auf die Transaktion.",
-  "sell_qr_ln_limits": "Mindestens €{min}. Höchstens €{max} pro Transaktion – eine feste Obergrenze gemäß der EU-Travel-Rule, die nicht erhöht werden kann. Wir berechnen eine Gebühr von 1 % auf die Transaktion.",
+  "sell_qr_onchain_limits": "Mindestens €10. Höchstens €10.000 pro Transaktion. Limits verwaltest du in deinem Profil. Es fällt eine Gebühr von 1 % auf die Transaktion an.",
+  "sell_qr_ln_limits": "Mindestens €{min}. Höchstens €{max} pro Transaktion – eine feste Obergrenze gemäß der EU-Travel-Rule, die nicht erhöht werden kann. Es fällt eine Gebühr von 1 % auf die Transaktion an.",
   "@sell_qr_ln_limits": {
     "placeholders": {
       "min": {
@@ -3238,7 +3238,7 @@
   "@deposit_error_load_address": {
     "description": "Shown in place of the QR code when the deposit address could not be fetched."
   },
-  "deposit_limits_manage_profile": "Mindestens €{min}. Höchstens €{max} pro Transaktion. Limits verwaltest du in deinem Profil. Wir berechnen eine Gebühr von 1 % auf die Transaktion.",
+  "deposit_limits_manage_profile": "Mindestens €{min}. Höchstens €{max} pro Transaktion. Limits verwaltest du in deinem Profil. Es fällt eine Gebühr von 1 % auf die Transaktion an.",
   "@deposit_limits_manage_profile": {
     "description": "Limits note on the on-chain deposit tab. {min} and {max} are pre-formatted euro amounts.",
     "placeholders": {
@@ -4143,7 +4143,7 @@
   "@withdraw_error_under_limit": {
     "description": "Validation error when the withdrawal is below the allowed minimum."
   },
-  "withdraw_fee_note": "Für Auszahlungen in Euro auf dein Bankkonto berechnen wir €{fee}.",
+  "withdraw_fee_note": "Für Auszahlungen in Euro auf dein Bankkonto fällt eine Gebühr von €{fee} an.",
   "@withdraw_fee_note": {
     "description": "Fee note under the withdraw amount field. {fee} is a pre-formatted amount. The double space is in the original.",
     "placeholders": {
@@ -4741,7 +4741,7 @@
   "@payment_account_consent_title": {
     "description": "E-money account upgrade sheet (existing users, ENG-1407): title."
   },
-  "payment_account_consent_intro": "Dein Euro-Konto wird zu einem E-Geld-Konto, das von Lightspark Payments Europe AS bereitgestellt wird. Dein Euro-Guthaben wird 1:1 und kostenlos übertragen. Danach kannst du Euro an alle senden und von allen empfangen.",
+  "payment_account_consent_intro": "Dein Euro-Konto wird gemäß Klausel 10 (E-Geld-Dienste) der LSP EU Nutzungsbedingungen zu einem E-Geld-Konto, das von Lightspark Payments Europe AS bereitgestellt wird. Dein Euro-Guthaben wird 1:1 und kostenlos übertragen. Danach kannst du Euro an alle senden und von allen empfangen.",
   "@payment_account_consent_intro": {
     "description": "E-money account upgrade sheet: what changes. LSP EU review form row 5.2 requires naming Lightspark Payments Europe AS as the provider of the e-money account."
   },
@@ -4783,11 +4783,25 @@
   },
   "payment_account_consent_accept_clause": "Ich akzeptiere Klausel 10 (E-Geld-Dienste) der {terms}.",
   "@payment_account_consent_accept_clause": {
-    "description": "E-money account upgrade sheet, the required checkbox (LSP EU review form row 5.2 (a)). {terms} is the link label payment_account_consent_link_terms.",
+    "description": "No longer shown: replaced by payment_account_consent_accept_terms (LSP EU second review, ENG-1414). Kept for app builds pinned to an older commit. {terms} is the link label payment_account_consent_link_terms.",
     "placeholders": {
       "terms": {
         "type": "String",
         "example": "LSP EU End User Terms"
+      }
+    }
+  },
+  "payment_account_consent_accept_terms": "Ich akzeptiere die {terms} und das {fees} für mein Zahlungskonto und meine Kryptowerte-Dienstleistungen.",
+  "@payment_account_consent_accept_terms": {
+    "description": "E-money account upgrade sheet, the required checkbox (LSP EU review form rows 1.1 and 5.2, second review 12 Dec, ENG-1414). Wording set by LSP EU; same as bringin-web. {terms} and {fees} are the link labels legal_link_lsp_eu_terms and payment_account_consent_link_fee_schedule.",
+    "placeholders": {
+      "terms": {
+        "type": "String",
+        "example": "LSP EU Terms of Service"
+      },
+      "fees": {
+        "type": "String",
+        "example": "LSP EU Fee Schedule"
       }
     }
   },
@@ -6657,7 +6671,7 @@
   "sell_amount_fee_discount": "Rabatt ({percent} %)",
   "sell_error_transaction_canceled": "Transaktion abgebrochen",
   "sell_exchange_rate_btc_value": "₿1 zu {rate}",
-  "sell_qr_limits_description": "Minimum €{min}. Maximum €{max} pro Transaktion. Deine Limits verwaltest du in deinem Profil. Wir berechnen 1 % Gebühr auf die Transaktion.",
+  "sell_qr_limits_description": "Minimum €{min}. Maximum €{max} pro Transaktion. Deine Limits verwaltest du in deinem Profil. Es fällt eine Gebühr von 1 % auf die Transaktion an.",
   "fund_btc_ln_limit_loading": "Aktuelles Lightning-Einzahlungslimit wird geladen.",
   "fund_btc_ln_limit_error": "Wir konnten das aktuelle Lightning-Einzahlungslimit nicht laden.",
   "qr_pay_with_title": "Bezahlen mit",
@@ -6829,9 +6843,9 @@
       }
     }
   },
-  "signup_consent_lsp_eu": "Ich akzeptiere die {terms}, das {feeSchedule} und die {cardTerms}.",
+  "signup_consent_lsp_eu": "Ich akzeptiere die {terms}, einschließlich Klausel 10 (E-Geld-Dienste), das {feeSchedule} und die {cardTerms} für mein Zahlungskonto und meine Kryptowerte-Dienstleistungen.",
   "@signup_consent_lsp_eu": {
-    "description": "Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.",
+    "description": "Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1; wording from LSP EU second review, ENG-1417). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.",
     "placeholders": {
       "terms": {
         "type": "String",
@@ -6971,15 +6985,19 @@
   },
   "legal_doc_supported_crypto_assets": "Unterstützte Kryptowerte",
   "@legal_doc_supported_crypto_assets": {
-    "description": "Legal screen row, hidden until the document is published."
+    "description": "No longer shown: LSP EU publishes this as one document, legal_doc_supported_crypto_assets_and_transaction_terms (ENG-1409)."
   },
   "legal_doc_transaction_terms": "Transaktionsbedingungen",
   "@legal_doc_transaction_terms": {
-    "description": "Legal screen row, hidden until the document is published."
+    "description": "No longer shown: LSP EU publishes this as one document, legal_doc_supported_crypto_assets_and_transaction_terms (ENG-1409)."
+  },
+  "legal_doc_supported_crypto_assets_and_transaction_terms": "Unterstützte Kryptowerte und Transaktionsbedingungen",
+  "@legal_doc_supported_crypto_assets_and_transaction_terms": {
+    "description": "Legal screen row (ENG-1409): LSP EU's Supported Crypto-Assets and Transaction Terms, one document."
   },
   "legal_doc_conflicts_of_interest": "Offenlegung von Interessenkonflikten",
   "@legal_doc_conflicts_of_interest": {
-    "description": "Legal screen row, hidden until the document is published."
+    "description": "Legal screen row (ENG-1409)."
   },
   "vop_close_title": "Namen prüfen",
   "vop_close_body": "Die Bank führt dieses Konto unter {name}. Meintest du {name}? Deine Zahlungen gehen an den Namen des Kontoinhabers.",

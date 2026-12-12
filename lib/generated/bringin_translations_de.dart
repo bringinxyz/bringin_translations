@@ -4051,7 +4051,7 @@ class BringinTranslationsDe extends BringinTranslations {
       'Wir konnten deine Karte nicht aktivieren. Prüfe deine Angaben und versuche es erneut.';
 
   @override
-  String get profile_anon_card_title => 'Anonyme Karte aktivieren';
+  String get profile_anon_card_title => 'Karte ohne Namen aktivieren';
 
   @override
   String get profile_anon_card_subtitle =>
@@ -4656,11 +4656,11 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get sell_qr_onchain_limits =>
-      'Mindestens €10. Höchstens €10.000 pro Transaktion. Limits verwaltest du in deinem Profil. Wir berechnen eine Gebühr von 1 % auf die Transaktion.';
+      'Mindestens €10. Höchstens €10.000 pro Transaktion. Limits verwaltest du in deinem Profil. Es fällt eine Gebühr von 1 % auf die Transaktion an.';
 
   @override
   String sell_qr_ln_limits(String min, String max) {
-    return 'Mindestens €$min. Höchstens €$max pro Transaktion – eine feste Obergrenze gemäß der EU-Travel-Rule, die nicht erhöht werden kann. Wir berechnen eine Gebühr von 1 % auf die Transaktion.';
+    return 'Mindestens €$min. Höchstens €$max pro Transaktion – eine feste Obergrenze gemäß der EU-Travel-Rule, die nicht erhöht werden kann. Es fällt eine Gebühr von 1 % auf die Transaktion an.';
   }
 
   @override
@@ -6733,7 +6733,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String deposit_limits_manage_profile(String min, String max) {
-    return 'Mindestens €$min. Höchstens €$max pro Transaktion. Limits verwaltest du in deinem Profil. Wir berechnen eine Gebühr von 1 % auf die Transaktion.';
+    return 'Mindestens €$min. Höchstens €$max pro Transaktion. Limits verwaltest du in deinem Profil. Es fällt eine Gebühr von 1 % auf die Transaktion an.';
   }
 
   @override
@@ -7506,7 +7506,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String withdraw_fee_note(String fee) {
-    return 'Für Auszahlungen in Euro auf dein Bankkonto berechnen wir €$fee.';
+    return 'Für Auszahlungen in Euro auf dein Bankkonto fällt eine Gebühr von €$fee an.';
   }
 
   @override
@@ -8005,7 +8005,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get payment_account_consent_intro =>
-      'Dein Euro-Konto wird zu einem E-Geld-Konto, das von Lightspark Payments Europe AS bereitgestellt wird. Dein Euro-Guthaben wird 1:1 und kostenlos übertragen. Danach kannst du Euro an alle senden und von allen empfangen.';
+      'Dein Euro-Konto wird gemäß Klausel 10 (E-Geld-Dienste) der LSP EU Nutzungsbedingungen zu einem E-Geld-Konto, das von Lightspark Payments Europe AS bereitgestellt wird. Dein Euro-Guthaben wird 1:1 und kostenlos übertragen. Danach kannst du Euro an alle senden und von allen empfangen.';
 
   @override
   String get payment_account_benefit_receive_title =>
@@ -8051,6 +8051,11 @@ class BringinTranslationsDe extends BringinTranslations {
   @override
   String payment_account_consent_accept_clause(String terms) {
     return 'Ich akzeptiere Klausel 10 (E-Geld-Dienste) der $terms.';
+  }
+
+  @override
+  String payment_account_consent_accept_terms(String terms, String fees) {
+    return 'Ich akzeptiere die $terms und das $fees für mein Zahlungskonto und meine Kryptowerte-Dienstleistungen.';
   }
 
   @override
@@ -11750,7 +11755,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String sell_qr_limits_description(String min, String max) {
-    return 'Minimum €$min. Maximum €$max pro Transaktion. Deine Limits verwaltest du in deinem Profil. Wir berechnen 1 % Gebühr auf die Transaktion.';
+    return 'Minimum €$min. Maximum €$max pro Transaktion. Deine Limits verwaltest du in deinem Profil. Es fällt eine Gebühr von 1 % auf die Transaktion an.';
   }
 
   @override
@@ -12142,7 +12147,7 @@ class BringinTranslationsDe extends BringinTranslations {
   @override
   String signup_consent_lsp_eu(
       String terms, String feeSchedule, String cardTerms) {
-    return 'Ich akzeptiere die $terms, das $feeSchedule und die $cardTerms.';
+    return 'Ich akzeptiere die $terms, einschließlich Klausel 10 (E-Geld-Dienste), das $feeSchedule und die $cardTerms für mein Zahlungskonto und meine Kryptowerte-Dienstleistungen.';
   }
 
   @override
@@ -12234,6 +12239,10 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get legal_doc_transaction_terms => 'Transaktionsbedingungen';
+
+  @override
+  String get legal_doc_supported_crypto_assets_and_transaction_terms =>
+      'Unterstützte Kryptowerte und Transaktionsbedingungen';
 
   @override
   String get legal_doc_conflicts_of_interest =>
