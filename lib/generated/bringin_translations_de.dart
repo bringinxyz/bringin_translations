@@ -8005,7 +8005,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get payment_account_consent_intro =>
-      'Dein Euro-Konto wird zu einem E-Geld-Konto, das von Lightspark Payments Europe AS bereitgestellt wird, gemäß Klausel 10 (E-Geld-Dienste) der Nutzungsbedingungen von LSP EU. Dein Euro-Guthaben wird 1:1 und kostenlos übertragen. Danach kannst du Euro an alle senden und von allen empfangen.';
+      'Dein Euro-Konto wird gemäß Klausel 10 (E-Geld-Dienste) der LSP EU Nutzungsbedingungen zu einem E-Geld-Konto, das von Lightspark Payments Europe AS bereitgestellt wird. Dein Euro-Guthaben wird 1:1 und kostenlos übertragen. Danach kannst du Euro an alle senden und von allen empfangen.';
 
   @override
   String get payment_account_benefit_receive_title =>
