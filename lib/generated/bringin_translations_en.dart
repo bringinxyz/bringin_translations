@@ -9716,7 +9716,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get tx_failure_sepa_transfer =>
-      'Your bank couldn\'t accept the transfer. Check your bank details and try again.';
+      'The receiving bank couldn\'t accept the transfer. Check the account details and try again.';
 
   @override
   String get tx_failure_compliance_rejection =>

@@ -9917,7 +9917,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get tx_failure_sepa_transfer =>
-      'Deine Bank konnte die Überweisung nicht annehmen. Prüfe deine Bankdaten und versuche es erneut.';
+      'Die Empfängerbank konnte die Überweisung nicht annehmen. Prüfe die Kontodaten und versuche es erneut.';
 
   @override
   String get tx_failure_compliance_rejection =>

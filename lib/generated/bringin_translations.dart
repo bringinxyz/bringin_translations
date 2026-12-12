@@ -16550,7 +16550,7 @@ abstract class BringinTranslations {
   /// No description provided for @tx_failure_sepa_transfer.
   ///
   /// In en, this message translates to:
-  /// **'Your bank couldn\'t accept the transfer. Check your bank details and try again.'**
+  /// **'The receiving bank couldn\'t accept the transfer. Check the account details and try again.'**
   String get tx_failure_sepa_transfer;
 
   /// No description provided for @tx_failure_compliance_rejection.

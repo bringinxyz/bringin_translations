@@ -6337,7 +6337,7 @@
   "tx_status_in_progress": "In progress",
   "tx_failure_lightning_network": "The Lightning payment couldn't go through. Your funds weren't sent — you can try again.",
   "tx_failure_swap": "We couldn't complete the exchange. Your funds are safe in your account.",
-  "tx_failure_sepa_transfer": "Your bank couldn't accept the transfer. Check your bank details and try again.",
+  "tx_failure_sepa_transfer": "The receiving bank couldn't accept the transfer. Check the account details and try again.",
   "tx_failure_compliance_rejection": "We can't complete this transaction. Contact us at support@bringin.xyz and we'll help.",
   "tx_failure_generic": "Something went wrong. Contact us at support@bringin.xyz and we'll help.",
   "tx_push_funds_cashback": "Good news — you've received cashback from us. The credited amount is now available in your account.",
