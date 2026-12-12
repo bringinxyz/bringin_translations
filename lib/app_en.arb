@@ -4759,7 +4759,7 @@
   "@payment_account_consent_title": {
     "description": "E-money account upgrade sheet (existing users, ENG-1407): title."
   },
-  "payment_account_consent_intro": "Your euro account becomes an e-money account provided by Lightspark Payments Europe AS, under clause 10 (E-Money Services) of the LSP EU Terms. Your euro balance moves over 1:1, free of charge. You can then send euros to anyone and receive euros from anyone.",
+  "payment_account_consent_intro": "Your euro account becomes an e-money account provided by Lightspark Payments Europe AS, under clause 10 (E-Money Services) of the LSP EU Terms. Your IBAN and balance stay the same.",
   "@payment_account_consent_intro": {
     "description": "E-money account upgrade sheet: what changes. LSP EU review form row 5.2 requires naming Lightspark Payments Europe AS as the provider of the e-money account."
   },
@@ -4769,17 +4769,13 @@
   "payment_account_benefit_pay_body": "Send euros to any IBAN. You tell us who the account holder is.",
   "payment_account_benefit_checks_title": "Some payments are checked",
   "payment_account_benefit_checks_body": "Payments to or from other people can be held briefly for a compliance check. We’ll let you know.",
-  "payment_account_consent_documents": "Before you accept, read the {kid}, the {fees} and, if you live in Hungary, the {sid}.",
+  "payment_account_consent_documents": "Please read the {kid} and, if you live in Hungary, the {sid}.",
   "@payment_account_consent_documents": {
-    "description": "E-money account upgrade sheet, shown before the checkbox (LSP EU review form row 5.2 (e)). {kid}, {fees} and {sid} are the link labels payment_account_consent_link_kid, payment_account_consent_link_fee_schedule and payment_account_consent_link_sid.",
+    "description": "E-money account upgrade sheet, shown before the checkbox (LSP EU review form row 5.2 (e)). {kid} and {sid} are the link labels payment_account_consent_link_kid and payment_account_consent_link_sid. The Fee Schedule is linked in the checkbox (payment_account_consent_accept_terms), not here.",
     "placeholders": {
       "kid": {
         "type": "String",
         "example": "Key Information Document"
-      },
-      "fees": {
-        "type": "String",
-        "example": "LSP EU Fee Schedule"
       },
       "sid": {
         "type": "String",
@@ -4793,7 +4789,7 @@
   },
   "payment_account_consent_link_fee_schedule": "LSP EU Fee Schedule",
   "@payment_account_consent_link_fee_schedule": {
-    "description": "Link label in payment_account_consent_documents: LSP EU Fee Schedule."
+    "description": "Link label in payment_account_consent_accept_terms: LSP EU Fee Schedule."
   },
   "payment_account_consent_link_sid": "Statutory Information Sheet",
   "@payment_account_consent_link_sid": {
