@@ -13561,7 +13561,7 @@ abstract class BringinTranslations {
   /// E-money account upgrade sheet: what changes. LSP EU review form row 5.2 requires naming Lightspark Payments Europe AS as the provider of the e-money account.
   ///
   /// In en, this message translates to:
-  /// **'Your euro account becomes an e-money account provided by Lightspark Payments Europe AS, under clause 10 (E-Money Services) of the LSP EU Terms. Your euro balance moves over 1:1, free of charge. You can then send euros to anyone and receive euros from anyone.'**
+  /// **'Your euro account becomes an e-money account provided by Lightspark Payments Europe AS, under clause 10 (E-Money Services) of the LSP EU Terms. Your IBAN and balance stay the same.'**
   String get payment_account_consent_intro;
 
   /// No description provided for @payment_account_benefit_receive_title.
@@ -13600,11 +13600,11 @@ abstract class BringinTranslations {
   /// **'Payments to or from other people can be held briefly for a compliance check. We’ll let you know.'**
   String get payment_account_benefit_checks_body;
 
-  /// E-money account upgrade sheet, shown before the checkbox (LSP EU review form row 5.2 (e)). {kid}, {fees} and {sid} are the link labels payment_account_consent_link_kid, payment_account_consent_link_fee_schedule and payment_account_consent_link_sid.
+  /// E-money account upgrade sheet, shown before the checkbox (LSP EU review form row 5.2 (e)). {kid} and {sid} are the link labels payment_account_consent_link_kid and payment_account_consent_link_sid. The Fee Schedule is linked in the checkbox (payment_account_consent_accept_terms), not here.
   ///
   /// In en, this message translates to:
-  /// **'Before you accept, read the {kid}, the {fees} and, if you live in Hungary, the {sid}.'**
-  String payment_account_consent_documents(String kid, String fees, String sid);
+  /// **'Please read the {kid} and, if you live in Hungary, the {sid}.'**
+  String payment_account_consent_documents(String kid, String sid);
 
   /// Link label in payment_account_consent_documents: LSP EU Key Information Document.
   ///
@@ -13612,7 +13612,7 @@ abstract class BringinTranslations {
   /// **'Key Information Document'**
   String get payment_account_consent_link_kid;
 
-  /// Link label in payment_account_consent_documents: LSP EU Fee Schedule.
+  /// Link label in payment_account_consent_accept_terms: LSP EU Fee Schedule.
   ///
   /// In en, this message translates to:
   /// **'LSP EU Fee Schedule'**

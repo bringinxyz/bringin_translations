@@ -7828,7 +7828,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get payment_account_consent_intro =>
-      'Your euro account becomes an e-money account provided by Lightspark Payments Europe AS, under clause 10 (E-Money Services) of the LSP EU Terms. Your euro balance moves over 1:1, free of charge. You can then send euros to anyone and receive euros from anyone.';
+      'Your euro account becomes an e-money account provided by Lightspark Payments Europe AS, under clause 10 (E-Money Services) of the LSP EU Terms. Your IBAN and balance stay the same.';
 
   @override
   String get payment_account_benefit_receive_title =>
@@ -7855,9 +7855,8 @@ class BringinTranslationsEn extends BringinTranslations {
       'Payments to or from other people can be held briefly for a compliance check. We’ll let you know.';
 
   @override
-  String payment_account_consent_documents(
-      String kid, String fees, String sid) {
-    return 'Before you accept, read the $kid, the $fees and, if you live in Hungary, the $sid.';
+  String payment_account_consent_documents(String kid, String sid) {
+    return 'Please read the $kid and, if you live in Hungary, the $sid.';
   }
 
   @override

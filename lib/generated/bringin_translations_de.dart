@@ -8005,7 +8005,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get payment_account_consent_intro =>
-      'Dein Euro-Konto wird gemäß Klausel 10 (E-Geld-Dienste) der LSP EU Nutzungsbedingungen zu einem E-Geld-Konto, das von Lightspark Payments Europe AS bereitgestellt wird. Dein Euro-Guthaben wird 1:1 und kostenlos übertragen. Danach kannst du Euro an alle senden und von allen empfangen.';
+      'Dein Euro-Konto wird gemäß Klausel 10 (E-Geld-Dienste) der LSP EU Nutzungsbedingungen zu einem E-Geld-Konto, das von Lightspark Payments Europe AS bereitgestellt wird. Deine IBAN und dein Guthaben bleiben gleich.';
 
   @override
   String get payment_account_benefit_receive_title =>
@@ -8032,9 +8032,8 @@ class BringinTranslationsDe extends BringinTranslations {
       'Zahlungen an oder von anderen Personen können für eine Compliance-Prüfung kurz zurückgehalten werden. Wir informieren dich darüber.';
 
   @override
-  String payment_account_consent_documents(
-      String kid, String fees, String sid) {
-    return 'Bevor du zustimmst, lies das $kid, das $fees und, falls du in Ungarn wohnst, das $sid.';
+  String payment_account_consent_documents(String kid, String sid) {
+    return 'Bitte lies das $kid und, falls du in Ungarn wohnst, das $sid.';
   }
 
   @override
