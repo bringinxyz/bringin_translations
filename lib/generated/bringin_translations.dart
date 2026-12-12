@@ -17531,6 +17531,60 @@ abstract class BringinTranslations {
   /// **'Remove \"{name}\"'**
   String passkeys_remove_named(String name);
 
+  /// No description provided for @home_needed_passkey_move_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Move your passkey to this phone'**
+  String get home_needed_passkey_move_title;
+
+  /// No description provided for @home_needed_passkey_move_body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your passkey syncs across your devices, so it can’t approve payments anymore. Add one that stays on this phone.'**
+  String get home_needed_passkey_move_body;
+
+  /// No description provided for @home_needed_passkey_move_action.
+  ///
+  /// In en, this message translates to:
+  /// **'Set it up'**
+  String get home_needed_passkey_move_action;
+
+  /// No description provided for @passkey_move_make_room_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Make room for this phone'**
+  String get passkey_move_make_room_title;
+
+  /// No description provided for @passkey_move_make_room_body.
+  ///
+  /// In en, this message translates to:
+  /// **'You can have up to 2 passkeys, and both of yours sync across devices. Remove one, then add this phone.'**
+  String get passkey_move_make_room_body;
+
+  /// No description provided for @passkey_move_remove_old_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Now remove your old passkey'**
+  String get passkey_move_remove_old_title;
+
+  /// No description provided for @passkey_move_remove_old_body.
+  ///
+  /// In en, this message translates to:
+  /// **'“{name}” syncs across devices, so it can’t stay on your account. Remove it to finish.'**
+  String passkey_move_remove_old_body(String name);
+
+  /// No description provided for @passkey_move_remove_old_action.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove old passkey'**
+  String get passkey_move_remove_old_action;
+
+  /// No description provided for @passkey_move_done.
+  ///
+  /// In en, this message translates to:
+  /// **'Done. This phone now approves your payments.'**
+  String get passkey_move_done;
+
   /// No description provided for @passkey_turn_off_title.
   ///
   /// In en, this message translates to:

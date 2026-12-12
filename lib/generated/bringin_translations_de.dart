@@ -10475,6 +10475,40 @@ class BringinTranslationsDe extends BringinTranslations {
   }
 
   @override
+  String get home_needed_passkey_move_title =>
+      'Verschiebe deinen Passkey auf dieses Handy';
+
+  @override
+  String get home_needed_passkey_move_body =>
+      'Dein Passkey wird zwischen deinen Geräten synchronisiert und kann deshalb keine Zahlungen mehr freigeben. Füge einen hinzu, der auf diesem Handy bleibt.';
+
+  @override
+  String get home_needed_passkey_move_action => 'Einrichten';
+
+  @override
+  String get passkey_move_make_room_title => 'Mach Platz für dieses Handy';
+
+  @override
+  String get passkey_move_make_room_body =>
+      'Du kannst bis zu 2 Passkeys haben, und beide werden zwischen Geräten synchronisiert. Entferne einen und füge dann dieses Handy hinzu.';
+
+  @override
+  String get passkey_move_remove_old_title =>
+      'Entferne jetzt deinen alten Passkey';
+
+  @override
+  String passkey_move_remove_old_body(String name) {
+    return '„$name“ wird zwischen Geräten synchronisiert und kann nicht auf deinem Konto bleiben. Entferne ihn, um fertig zu werden.';
+  }
+
+  @override
+  String get passkey_move_remove_old_action => 'Alten Passkey entfernen';
+
+  @override
+  String get passkey_move_done =>
+      'Fertig. Dieses Handy gibt jetzt deine Zahlungen frei.';
+
+  @override
   String get passkey_turn_off_title => 'Passkey deaktivieren';
 
   @override

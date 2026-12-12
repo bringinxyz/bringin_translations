@@ -10270,6 +10270,39 @@ class BringinTranslationsEn extends BringinTranslations {
   }
 
   @override
+  String get home_needed_passkey_move_title =>
+      'Move your passkey to this phone';
+
+  @override
+  String get home_needed_passkey_move_body =>
+      'Your passkey syncs across your devices, so it can’t approve payments anymore. Add one that stays on this phone.';
+
+  @override
+  String get home_needed_passkey_move_action => 'Set it up';
+
+  @override
+  String get passkey_move_make_room_title => 'Make room for this phone';
+
+  @override
+  String get passkey_move_make_room_body =>
+      'You can have up to 2 passkeys, and both of yours sync across devices. Remove one, then add this phone.';
+
+  @override
+  String get passkey_move_remove_old_title => 'Now remove your old passkey';
+
+  @override
+  String passkey_move_remove_old_body(String name) {
+    return '“$name” syncs across devices, so it can’t stay on your account. Remove it to finish.';
+  }
+
+  @override
+  String get passkey_move_remove_old_action => 'Remove old passkey';
+
+  @override
+  String get passkey_move_done =>
+      'Done. This phone now approves your payments.';
+
+  @override
   String get passkey_turn_off_title => 'Turn off passkey';
 
   @override

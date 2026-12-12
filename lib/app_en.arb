@@ -6627,6 +6627,22 @@
       }
     }
   },
+  "home_needed_passkey_move_title": "Move your passkey to this phone",
+  "home_needed_passkey_move_body": "Your passkey syncs across your devices, so it can’t approve payments anymore. Add one that stays on this phone.",
+  "home_needed_passkey_move_action": "Set it up",
+  "passkey_move_make_room_title": "Make room for this phone",
+  "passkey_move_make_room_body": "You can have up to 2 passkeys, and both of yours sync across devices. Remove one, then add this phone.",
+  "passkey_move_remove_old_title": "Now remove your old passkey",
+  "passkey_move_remove_old_body": "“{name}” syncs across devices, so it can’t stay on your account. Remove it to finish.",
+  "@passkey_move_remove_old_body": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "passkey_move_remove_old_action": "Remove old passkey",
+  "passkey_move_done": "Done. This phone now approves your payments.",
   "passkey_turn_off_title": "Turn off passkey",
   "passkey_turn_off_body": "To remove your passkey, confirm with it one last time.",
   "passkey_turn_off_body_named": "Confirm with this passkey one last time, or remove it with a quick identity check if you can't use it.",
