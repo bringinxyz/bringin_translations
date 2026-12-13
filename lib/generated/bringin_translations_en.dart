@@ -10151,6 +10151,12 @@ class BringinTranslationsEn extends BringinTranslations {
       'If your phone is set to German, the app is now in German too. Plus small fixes across the app.';
 
   @override
+  String get whats_new_login_title => 'Login fixes';
+
+  @override
+  String get whats_new_login_description => 'Login security issue fixes.';
+
+  @override
   String get passkeys_title => 'Passkeys';
 
   @override
@@ -11892,4 +11898,52 @@ class BringinTranslationsEn extends BringinTranslations {
   @override
   String get legal_doc_conflicts_of_interest =>
       'Disclosure of Conflicts of Interest';
+
+  @override
+  String get vop_close_title => 'Check the name';
+
+  @override
+  String vop_close_body(String name) {
+    return 'The bank has this account under $name. Did you mean $name? Your payments go to the account holder’s name.';
+  }
+
+  @override
+  String get vop_no_match_title => 'Name doesn’t match';
+
+  @override
+  String vop_no_match_body(String name) {
+    return 'The bank says this IBAN isn’t held by $name. If you continue, the money may go to an account that doesn’t belong to them, and we may not be able to get it back.';
+  }
+
+  @override
+  String get vop_unavailable_title => 'We couldn’t check the name';
+
+  @override
+  String vop_unavailable_body(String name) {
+    return 'The bank couldn’t confirm who holds this IBAN right now. If you continue, the money may go to an account that doesn’t belong to $name, and we may not be able to get it back.';
+  }
+
+  @override
+  String get vop_action_continue => 'Continue';
+
+  @override
+  String get vop_action_continue_anyway => 'Continue anyway';
+
+  @override
+  String get vop_action_remove => 'Remove';
+
+  @override
+  String vop_verify_close(String name) {
+    return 'The bank has this account under $name. Your payment goes to that name.';
+  }
+
+  @override
+  String vop_verify_no_match(String name) {
+    return 'The bank says this IBAN isn’t held by $name. The money may go to an account that doesn’t belong to them.';
+  }
+
+  @override
+  String vop_verify_unavailable(String name) {
+    return 'The money may go to an account that doesn’t belong to $name.';
+  }
 }

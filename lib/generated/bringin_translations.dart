@@ -17340,6 +17340,18 @@ abstract class BringinTranslations {
   /// **'If your phone is set to German, the app is now in German too. Plus small fixes across the app.'**
   String get whats_new_german_description;
 
+  /// No description provided for @whats_new_login_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Login fixes'**
+  String get whats_new_login_title;
+
+  /// No description provided for @whats_new_login_description.
+  ///
+  /// In en, this message translates to:
+  /// **'Login security issue fixes.'**
+  String get whats_new_login_description;
+
   /// No description provided for @passkeys_title.
   ///
   /// In en, this message translates to:
@@ -20204,6 +20216,78 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Disclosure of Conflicts of Interest'**
   String get legal_doc_conflicts_of_interest;
+
+  /// Verification of Payee: sheet title when the bank returned a slightly different account holder name.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the name'**
+  String get vop_close_title;
+
+  /// Verification of Payee close match. {name} is the account holder's name from the bank.
+  ///
+  /// In en, this message translates to:
+  /// **'The bank has this account under {name}. Did you mean {name}? Your payments go to the account holder’s name.'**
+  String vop_close_body(String name);
+
+  /// Verification of Payee: the bank says the IBAN isn't held by the typed name.
+  ///
+  /// In en, this message translates to:
+  /// **'Name doesn’t match'**
+  String get vop_no_match_title;
+
+  /// Verification of Payee no match, after adding a recipient. {name} is the name the user typed.
+  ///
+  /// In en, this message translates to:
+  /// **'The bank says this IBAN isn’t held by {name}. If you continue, the money may go to an account that doesn’t belong to them, and we may not be able to get it back.'**
+  String vop_no_match_body(String name);
+
+  /// Verification of Payee: the check was not possible.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t check the name'**
+  String get vop_unavailable_title;
+
+  /// Verification of Payee not possible, after adding a recipient. {name} is the name the user typed.
+  ///
+  /// In en, this message translates to:
+  /// **'The bank couldn’t confirm who holds this IBAN right now. If you continue, the money may go to an account that doesn’t belong to {name}, and we may not be able to get it back.'**
+  String vop_unavailable_body(String name);
+
+  /// Verification of Payee sheet: keep the recipient (close match).
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get vop_action_continue;
+
+  /// Verification of Payee sheet: keep the recipient despite the warning.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue anyway'**
+  String get vop_action_continue_anyway;
+
+  /// Verification of Payee sheet: delete the recipient that was just saved. The same IBAN can’t be saved again under another name.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove'**
+  String get vop_action_remove;
+
+  /// Review screen before paying, close match. {name} is the account holder's name from the bank.
+  ///
+  /// In en, this message translates to:
+  /// **'The bank has this account under {name}. Your payment goes to that name.'**
+  String vop_verify_close(String name);
+
+  /// Review screen before paying, no match (under the title Name doesn't match).
+  ///
+  /// In en, this message translates to:
+  /// **'The bank says this IBAN isn’t held by {name}. The money may go to an account that doesn’t belong to them.'**
+  String vop_verify_no_match(String name);
+
+  /// Review screen before paying, check not possible (under the title We couldn't check the name).
+  ///
+  /// In en, this message translates to:
+  /// **'The money may go to an account that doesn’t belong to {name}.'**
+  String vop_verify_unavailable(String name);
 }
 
 class _BringinTranslationsDelegate
