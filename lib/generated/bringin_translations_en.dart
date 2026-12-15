@@ -12225,4 +12225,58 @@ class BringinTranslationsEn extends BringinTranslations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get send_btc_bank_converting => 'Converting your Bitcoin to euros…';
+
+  @override
+  String send_btc_bank_limit_title(String cap) {
+    return 'You can send up to $cap here';
+  }
+
+  @override
+  String send_btc_bank_limit_body(String cap, String total) {
+    return 'Payments from your Bitcoin wallet to a bank account are limited to $cap each, fees included. To pay $total:';
+  }
+
+  @override
+  String get send_btc_bank_limit_step_sell =>
+      'Sell your Bitcoin on-chain to your Euro account.';
+
+  @override
+  String send_btc_bank_limit_step_pay(String name) {
+    return 'When the euros arrive, pay $name with Send euros.';
+  }
+
+  @override
+  String get send_btc_bank_limit_step_pay_own =>
+      'When the euros arrive, they\'re in your Euro account.';
+
+  @override
+  String get send_btc_bank_limit_action => 'Change the amount';
+
+  @override
+  String get send_btc_bank_slow_title => 'Your euros are on the way';
+
+  @override
+  String send_btc_bank_slow_body_pay(String name) {
+    return 'Your Bitcoin was sent. The euros will be in your Euro account shortly. Then pay $name with Send euros.';
+  }
+
+  @override
+  String get send_btc_bank_slow_body_own =>
+      'Your Bitcoin was sent. The euros will be in your Euro account shortly.';
+
+  @override
+  String get send_btc_bank_failed =>
+      'Your Bitcoin couldn\'t be converted to euros. Please contact support.';
+
+  @override
+  String send_btc_bank_payout_failed(String name) {
+    return 'Your euros are in your Euro account. You can pay $name with Send euros.';
+  }
+
+  @override
+  String get send_btc_bank_converted_note =>
+      'Converted from your Bitcoin wallet.';
 }

@@ -20742,6 +20742,84 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'{count, plural, =1{1 connection to someone else’s account is turned off until you switch back. Money sent to it is held.} other{{count} connections to someone else’s account are turned off until you switch back. Money sent to them is held.}}'**
   String payment_account_withdraw_connections_body(int count);
+
+  /// Bitcoin wallet → bank account, Amount step: the Next button while the Bitcoin is sold into the user's Euro account.
+  ///
+  /// In en, this message translates to:
+  /// **'Converting your Bitcoin to euros…'**
+  String get send_btc_bank_converting;
+
+  /// Bottom sheet when the payment from the Bitcoin wallet is over the Lightning limit. cap is a formatted euro amount (e.g. €990).
+  ///
+  /// In en, this message translates to:
+  /// **'You can send up to {cap} here'**
+  String send_btc_bank_limit_title(String cap);
+
+  /// Limit sheet body, followed by two numbered steps. cap and total are formatted euro amounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Payments from your Bitcoin wallet to a bank account are limited to {cap} each, fees included. To pay {total}:'**
+  String send_btc_bank_limit_body(String cap, String total);
+
+  /// No description provided for @send_btc_bank_limit_step_sell.
+  ///
+  /// In en, this message translates to:
+  /// **'Sell your Bitcoin on-chain to your Euro account.'**
+  String get send_btc_bank_limit_step_sell;
+
+  /// Second step on the limit sheet. name is the recipient's name.
+  ///
+  /// In en, this message translates to:
+  /// **'When the euros arrive, pay {name} with Send euros.'**
+  String send_btc_bank_limit_step_pay(String name);
+
+  /// Second step on the limit sheet when the recipient is the user's own Euro account.
+  ///
+  /// In en, this message translates to:
+  /// **'When the euros arrive, they\'re in your Euro account.'**
+  String get send_btc_bank_limit_step_pay_own;
+
+  /// No description provided for @send_btc_bank_limit_action.
+  ///
+  /// In en, this message translates to:
+  /// **'Change the amount'**
+  String get send_btc_bank_limit_action;
+
+  /// No description provided for @send_btc_bank_slow_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Your euros are on the way'**
+  String get send_btc_bank_slow_title;
+
+  /// The conversion is taking longer than usual. name is the recipient's name.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Bitcoin was sent. The euros will be in your Euro account shortly. Then pay {name} with Send euros.'**
+  String send_btc_bank_slow_body_pay(String name);
+
+  /// No description provided for @send_btc_bank_slow_body_own.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Bitcoin was sent. The euros will be in your Euro account shortly.'**
+  String get send_btc_bank_slow_body_own;
+
+  /// No description provided for @send_btc_bank_failed.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Bitcoin couldn\'t be converted to euros. Please contact support.'**
+  String get send_btc_bank_failed;
+
+  /// The Bitcoin was converted but the bank payment could not be started.
+  ///
+  /// In en, this message translates to:
+  /// **'Your euros are in your Euro account. You can pay {name} with Send euros.'**
+  String send_btc_bank_payout_failed(String name);
+
+  /// No description provided for @send_btc_bank_converted_note.
+  ///
+  /// In en, this message translates to:
+  /// **'Converted from your Bitcoin wallet.'**
+  String get send_btc_bank_converted_note;
 }
 
 class _BringinTranslationsDelegate

@@ -12471,4 +12471,59 @@ class BringinTranslationsDe extends BringinTranslations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get send_btc_bank_converting =>
+      'Dein Bitcoin wird in Euro umgewandelt…';
+
+  @override
+  String send_btc_bank_limit_title(String cap) {
+    return 'Hier kannst du bis zu $cap senden';
+  }
+
+  @override
+  String send_btc_bank_limit_body(String cap, String total) {
+    return 'Zahlungen aus deiner Bitcoin-Wallet auf ein Bankkonto sind auf $cap pro Zahlung begrenzt, inklusive Gebühren. So zahlst du $total:';
+  }
+
+  @override
+  String get send_btc_bank_limit_step_sell =>
+      'Verkaufe deinen Bitcoin on-chain auf dein Euro-Konto.';
+
+  @override
+  String send_btc_bank_limit_step_pay(String name) {
+    return 'Sobald die Euro da sind, bezahle $name mit „Euro senden“.';
+  }
+
+  @override
+  String get send_btc_bank_limit_step_pay_own =>
+      'Sobald die Euro da sind, sind sie auf deinem Euro-Konto.';
+
+  @override
+  String get send_btc_bank_limit_action => 'Betrag ändern';
+
+  @override
+  String get send_btc_bank_slow_title => 'Deine Euro sind unterwegs';
+
+  @override
+  String send_btc_bank_slow_body_pay(String name) {
+    return 'Dein Bitcoin wurde gesendet. Die Euro sind in Kürze auf deinem Euro-Konto. Bezahle dann $name mit „Euro senden“.';
+  }
+
+  @override
+  String get send_btc_bank_slow_body_own =>
+      'Dein Bitcoin wurde gesendet. Die Euro sind in Kürze auf deinem Euro-Konto.';
+
+  @override
+  String get send_btc_bank_failed =>
+      'Dein Bitcoin konnte nicht in Euro umgewandelt werden. Bitte kontaktiere den Support.';
+
+  @override
+  String send_btc_bank_payout_failed(String name) {
+    return 'Deine Euro sind auf deinem Euro-Konto. Du kannst $name mit „Euro senden“ bezahlen.';
+  }
+
+  @override
+  String get send_btc_bank_converted_note =>
+      'Aus deiner Bitcoin-Wallet umgewandelt.';
 }

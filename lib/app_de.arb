@@ -7093,5 +7093,18 @@
   "connection_turned_off_tag": "Ausgeschaltet",
   "connection_turned_off_body": "Wechsle zu einem E-Geld-Konto, um sie wieder zu nutzen. Geld, das du jetzt dorthin sendest, wird gehalten, bis sich unser Team bei dir meldet.",
   "payment_account_withdraw_connections_title": "Verbindungen zu anderen Personen werden ausgeschaltet",
-  "payment_account_withdraw_connections_body": "{count, plural, =1{1 Verbindung zum Konto einer anderen Person ist ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.} other{{count} Verbindungen zu Konten anderer Personen sind ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.}}"
+  "payment_account_withdraw_connections_body": "{count, plural, =1{1 Verbindung zum Konto einer anderen Person ist ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.} other{{count} Verbindungen zu Konten anderer Personen sind ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.}}",
+  "send_btc_bank_converting": "Dein Bitcoin wird in Euro umgewandelt…",
+  "send_btc_bank_limit_title": "Hier kannst du bis zu {cap} senden",
+  "send_btc_bank_limit_body": "Zahlungen aus deiner Bitcoin-Wallet auf ein Bankkonto sind auf {cap} pro Zahlung begrenzt, inklusive Gebühren. So zahlst du {total}:",
+  "send_btc_bank_limit_step_sell": "Verkaufe deinen Bitcoin on-chain auf dein Euro-Konto.",
+  "send_btc_bank_limit_step_pay": "Sobald die Euro da sind, bezahle {name} mit „Euro senden“.",
+  "send_btc_bank_limit_step_pay_own": "Sobald die Euro da sind, sind sie auf deinem Euro-Konto.",
+  "send_btc_bank_limit_action": "Betrag ändern",
+  "send_btc_bank_slow_title": "Deine Euro sind unterwegs",
+  "send_btc_bank_slow_body_pay": "Dein Bitcoin wurde gesendet. Die Euro sind in Kürze auf deinem Euro-Konto. Bezahle dann {name} mit „Euro senden“.",
+  "send_btc_bank_slow_body_own": "Dein Bitcoin wurde gesendet. Die Euro sind in Kürze auf deinem Euro-Konto.",
+  "send_btc_bank_failed": "Dein Bitcoin konnte nicht in Euro umgewandelt werden. Bitte kontaktiere den Support.",
+  "send_btc_bank_payout_failed": "Deine Euro sind auf deinem Euro-Konto. Du kannst {name} mit „Euro senden“ bezahlen.",
+  "send_btc_bank_converted_note": "Aus deiner Bitcoin-Wallet umgewandelt."
 }

@@ -7902,5 +7902,67 @@
         "type": "int"
       }
     }
-  }
+  },
+  "send_btc_bank_converting": "Converting your Bitcoin to euros…",
+  "@send_btc_bank_converting": {
+    "description": "Bitcoin wallet → bank account, Amount step: the Next button while the Bitcoin is sold into the user's Euro account."
+  },
+  "send_btc_bank_limit_title": "You can send up to {cap} here",
+  "@send_btc_bank_limit_title": {
+    "description": "Bottom sheet when the payment from the Bitcoin wallet is over the Lightning limit. cap is a formatted euro amount (e.g. €990).",
+    "placeholders": {
+      "cap": {
+        "type": "String"
+      }
+    }
+  },
+  "send_btc_bank_limit_body": "Payments from your Bitcoin wallet to a bank account are limited to {cap} each, fees included. To pay {total}:",
+  "@send_btc_bank_limit_body": {
+    "description": "Limit sheet body, followed by two numbered steps. cap and total are formatted euro amounts.",
+    "placeholders": {
+      "cap": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "send_btc_bank_limit_step_sell": "Sell your Bitcoin on-chain to your Euro account.",
+  "send_btc_bank_limit_step_pay": "When the euros arrive, pay {name} with Send euros.",
+  "@send_btc_bank_limit_step_pay": {
+    "description": "Second step on the limit sheet. name is the recipient's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "send_btc_bank_limit_step_pay_own": "When the euros arrive, they're in your Euro account.",
+  "@send_btc_bank_limit_step_pay_own": {
+    "description": "Second step on the limit sheet when the recipient is the user's own Euro account."
+  },
+  "send_btc_bank_limit_action": "Change the amount",
+  "send_btc_bank_slow_title": "Your euros are on the way",
+  "send_btc_bank_slow_body_pay": "Your Bitcoin was sent. The euros will be in your Euro account shortly. Then pay {name} with Send euros.",
+  "@send_btc_bank_slow_body_pay": {
+    "description": "The conversion is taking longer than usual. name is the recipient's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "send_btc_bank_slow_body_own": "Your Bitcoin was sent. The euros will be in your Euro account shortly.",
+  "send_btc_bank_failed": "Your Bitcoin couldn't be converted to euros. Please contact support.",
+  "send_btc_bank_payout_failed": "Your euros are in your Euro account. You can pay {name} with Send euros.",
+  "@send_btc_bank_payout_failed": {
+    "description": "The Bitcoin was converted but the bank payment could not be started.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "send_btc_bank_converted_note": "Converted from your Bitcoin wallet."
 }
