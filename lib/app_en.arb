@@ -8008,26 +8008,6 @@
       }
     }
   },
-  "xmas_sats_total_sub_pro": "≈ {eur} · on your card balance",
-  "@xmas_sats_total_sub_pro": {
-    "description": "Under the total, Pro users.",
-    "placeholders": {
-      "eur": {
-        "type": "String",
-        "example": "€1,94"
-      }
-    }
-  },
-  "xmas_sats_total_sub_euro": "≈ {eur} · paid in euros to your Euro account",
-  "@xmas_sats_total_sub_euro": {
-    "description": "Under the total, users without Pro.",
-    "placeholders": {
-      "eur": {
-        "type": "String",
-        "example": "€1,94"
-      }
-    }
-  },
   "xmas_sats_to_scratch": "{count, plural, =0{To scratch} other{To scratch ({count})}}",
   "@xmas_sats_to_scratch": {
     "description": "Section heading for unscratched cards.",
@@ -8055,26 +8035,6 @@
   "@xmas_sats_locked_tile": {
     "description": "Dashed placeholder tile at the end of the grid."
   },
-  "xmas_sats_source_buy": "Bought bitcoin · {date}",
-  "@xmas_sats_source_buy": {
-    "description": "What earned the card.",
-    "placeholders": {
-      "date": {
-        "type": "String",
-        "example": "18 Dec"
-      }
-    }
-  },
-  "xmas_sats_source_sell": "Sold bitcoin · {date}",
-  "@xmas_sats_source_sell": {
-    "description": "What earned the card.",
-    "placeholders": {
-      "date": {
-        "type": "String",
-        "example": "18 Dec"
-      }
-    }
-  },
   "xmas_sats_source_send": "Sent euros · {date}",
   "@xmas_sats_source_send": {
     "description": "What earned the card.",
@@ -8085,48 +8045,8 @@
       }
     }
   },
-  "xmas_sats_source_bill": "Paid a bill · {date}",
-  "@xmas_sats_source_bill": {
-    "description": "What earned the card.",
-    "placeholders": {
-      "date": {
-        "type": "String",
-        "example": "18 Dec"
-      }
-    }
-  },
-  "xmas_sats_why_buy": "For your bitcoin buy on {date}. Every card wins.",
-  "@xmas_sats_why_buy": {
-    "description": "Scratch screen body before scratching.",
-    "placeholders": {
-      "date": {
-        "type": "String",
-        "example": "18 Dec"
-      }
-    }
-  },
-  "xmas_sats_why_sell": "For your bitcoin sale on {date}. Every card wins.",
-  "@xmas_sats_why_sell": {
-    "description": "Scratch screen body before scratching.",
-    "placeholders": {
-      "date": {
-        "type": "String",
-        "example": "18 Dec"
-      }
-    }
-  },
   "xmas_sats_why_send": "For your euro transfer on {date}. Every card wins.",
   "@xmas_sats_why_send": {
-    "description": "Scratch screen body before scratching.",
-    "placeholders": {
-      "date": {
-        "type": "String",
-        "example": "18 Dec"
-      }
-    }
-  },
-  "xmas_sats_why_bill": "For your bill payment on {date}. Every card wins.",
-  "@xmas_sats_why_bill": {
     "description": "Scratch screen body before scratching.",
     "placeholders": {
       "date": {
@@ -8158,26 +8078,6 @@
       "amount": {
         "type": "String",
         "example": "2 100"
-      }
-    }
-  },
-  "xmas_sats_payout_pro": "≈ {eur} · added to your card balance as sats.",
-  "@xmas_sats_payout_pro": {
-    "description": "After revealing, Pro users.",
-    "placeholders": {
-      "eur": {
-        "type": "String",
-        "example": "€1,94"
-      }
-    }
-  },
-  "xmas_sats_payout_euro": "≈ {eur} · added to your Euro account in euros.",
-  "@xmas_sats_payout_euro": {
-    "description": "After revealing, users without Pro.",
-    "placeholders": {
-      "eur": {
-        "type": "String",
-        "example": "€1,94"
       }
     }
   },
@@ -8227,7 +8127,7 @@
   "@xmas_sats_rule_1_title": {
     "description": "Rules step 1 title."
   },
-  "xmas_sats_rule_1_body": "Send {amount} or more to someone or pay a bill. You earn up to one card a day. Buying and selling bitcoin will earn cards later.",
+  "xmas_sats_rule_1_body": "Send {amount} or more to someone or pay a bill. You earn up to one card a day.",
   "@xmas_sats_rule_1_body": {
     "description": "Rules sheet, step 1.",
     "placeholders": {
@@ -8241,7 +8141,7 @@
   "@xmas_sats_rule_2_title": {
     "description": "Rules step 2 title."
   },
-  "xmas_sats_rule_2_body": "Scratch one card a day. Every card wins, up to {sats} sats. Cards last {days} days.",
+  "xmas_sats_rule_2_body": "Scratch your cards whenever you like. Every card wins, up to {sats} sats. Cards last {days} days.",
   "@xmas_sats_rule_2_body": {
     "description": "Rules sheet, step 2.",
     "placeholders": {
@@ -8344,14 +8244,6 @@
   "@xmas_sats_payout_problem": {
     "description": "Prize payout status, payout failed."
   },
-  "xmas_sats_locked_today": "You've scratched today's card. Come back tomorrow to scratch the next one.",
-  "@xmas_sats_locked_today": {
-    "description": "Christmas sats page, above the cards once today's scratch is used."
-  },
-  "xmas_sats_tomorrow": "Tomorrow",
-  "@xmas_sats_tomorrow": {
-    "description": "Label on a card that can only be scratched tomorrow."
-  },
   "xmas_sats_expires_in": "{days, plural, =0{Expires today} =1{Expires tomorrow} other{Expires in {days} days}}",
   "@xmas_sats_expires_in": {
     "description": "Label on a card close to expiry.",
@@ -8369,24 +8261,6 @@
   "@xmas_sats_voided": {
     "description": "A card whose payment was reversed."
   },
-  "xmas_sats_lucky_hour": "Yesterday's lucky hour was {start}–{end}",
-  "@xmas_sats_lucky_hour": {
-    "description": "Christmas sats page. Bigger prizes were won in this hour yesterday.",
-    "placeholders": {
-      "start": {
-        "type": "String",
-        "example": "18:00"
-      },
-      "end": {
-        "type": "String",
-        "example": "19:00"
-      }
-    }
-  },
-  "xmas_sats_err_today": "You've already scratched a card today. Come back tomorrow.",
-  "@xmas_sats_err_today": {
-    "description": "Scratching a second card on the same day."
-  },
   "xmas_sats_err_expired": "This card has expired.",
   "@xmas_sats_err_expired": {
     "description": "Scratching an expired card."
@@ -8403,8 +8277,8 @@
   "@xmas_sats_err_business": {
     "description": "Business accounts can't scratch."
   },
-  "xmas_sats_earned_locked_body": "You've already scratched a card today. Scratch this one tomorrow in Christmas sats.",
-  "@xmas_sats_earned_locked_body": {
-    "description": "Success screen, a new card earned after today's scratch."
+  "xmas_sats_tx_subtype": "Scratch card",
+  "@xmas_sats_tx_subtype": {
+    "description": "Transaction list: subtitle of a Christmas sats scratch card prize."
   }
 }

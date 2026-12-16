@@ -12316,16 +12316,6 @@ class BringinTranslationsEn extends BringinTranslations {
   }
 
   @override
-  String xmas_sats_total_sub_pro(String eur) {
-    return '≈ $eur · on your card balance';
-  }
-
-  @override
-  String xmas_sats_total_sub_euro(String eur) {
-    return '≈ $eur · paid in euros to your Euro account';
-  }
-
-  @override
   String xmas_sats_to_scratch(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -12349,43 +12339,13 @@ class BringinTranslationsEn extends BringinTranslations {
       'Send euros or pay a bill to get another card';
 
   @override
-  String xmas_sats_source_buy(String date) {
-    return 'Bought bitcoin · $date';
-  }
-
-  @override
-  String xmas_sats_source_sell(String date) {
-    return 'Sold bitcoin · $date';
-  }
-
-  @override
   String xmas_sats_source_send(String date) {
     return 'Sent euros · $date';
   }
 
   @override
-  String xmas_sats_source_bill(String date) {
-    return 'Paid a bill · $date';
-  }
-
-  @override
-  String xmas_sats_why_buy(String date) {
-    return 'For your bitcoin buy on $date. Every card wins.';
-  }
-
-  @override
-  String xmas_sats_why_sell(String date) {
-    return 'For your bitcoin sale on $date. Every card wins.';
-  }
-
-  @override
   String xmas_sats_why_send(String date) {
     return 'For your euro transfer on $date. Every card wins.';
-  }
-
-  @override
-  String xmas_sats_why_bill(String date) {
-    return 'For your bill payment on $date. Every card wins.';
   }
 
   @override
@@ -12404,16 +12364,6 @@ class BringinTranslationsEn extends BringinTranslations {
   @override
   String xmas_sats_won_title(String amount) {
     return 'You won $amount sats';
-  }
-
-  @override
-  String xmas_sats_payout_pro(String eur) {
-    return '≈ $eur · added to your card balance as sats.';
-  }
-
-  @override
-  String xmas_sats_payout_euro(String eur) {
-    return '≈ $eur · added to your Euro account in euros.';
   }
 
   @override
@@ -12451,7 +12401,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String xmas_sats_rule_1_body(String amount) {
-    return 'Send $amount or more to someone or pay a bill. You earn up to one card a day. Buying and selling bitcoin will earn cards later.';
+    return 'Send $amount or more to someone or pay a bill. You earn up to one card a day.';
   }
 
   @override
@@ -12459,7 +12409,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String xmas_sats_rule_2_body(String sats, int days) {
-    return 'Scratch one card a day. Every card wins, up to $sats sats. Cards last $days days.';
+    return 'Scratch your cards whenever you like. Every card wins, up to $sats sats. Cards last $days days.';
   }
 
   @override
@@ -12527,13 +12477,6 @@ class BringinTranslationsEn extends BringinTranslations {
   String get xmas_sats_payout_problem => 'Our team is looking into this payout';
 
   @override
-  String get xmas_sats_locked_today =>
-      'You\'ve scratched today\'s card. Come back tomorrow to scratch the next one.';
-
-  @override
-  String get xmas_sats_tomorrow => 'Tomorrow';
-
-  @override
   String xmas_sats_expires_in(int days) {
     String _temp0 = intl.Intl.pluralLogic(
       days,
@@ -12552,15 +12495,6 @@ class BringinTranslationsEn extends BringinTranslations {
   String get xmas_sats_voided => 'No longer valid';
 
   @override
-  String xmas_sats_lucky_hour(String start, String end) {
-    return 'Yesterday\'s lucky hour was $start–$end';
-  }
-
-  @override
-  String get xmas_sats_err_today =>
-      'You\'ve already scratched a card today. Come back tomorrow.';
-
-  @override
   String get xmas_sats_err_expired => 'This card has expired.';
 
   @override
@@ -12575,6 +12509,5 @@ class BringinTranslationsEn extends BringinTranslations {
       'Scratch cards are for personal accounts only.';
 
   @override
-  String get xmas_sats_earned_locked_body =>
-      'You\'ve already scratched a card today. Scratch this one tomorrow in Christmas sats.';
+  String get xmas_sats_tx_subtype => 'Scratch card';
 }

@@ -20869,18 +20869,6 @@ abstract class BringinTranslations {
   /// **'{amount} sats'**
   String xmas_sats_amount_sats(String amount);
 
-  /// Under the total, Pro users.
-  ///
-  /// In en, this message translates to:
-  /// **'≈ {eur} · on your card balance'**
-  String xmas_sats_total_sub_pro(String eur);
-
-  /// Under the total, users without Pro.
-  ///
-  /// In en, this message translates to:
-  /// **'≈ {eur} · paid in euros to your Euro account'**
-  String xmas_sats_total_sub_euro(String eur);
-
   /// Section heading for unscratched cards.
   ///
   /// In en, this message translates to:
@@ -20908,50 +20896,14 @@ abstract class BringinTranslations {
   /// What earned the card.
   ///
   /// In en, this message translates to:
-  /// **'Bought bitcoin · {date}'**
-  String xmas_sats_source_buy(String date);
-
-  /// What earned the card.
-  ///
-  /// In en, this message translates to:
-  /// **'Sold bitcoin · {date}'**
-  String xmas_sats_source_sell(String date);
-
-  /// What earned the card.
-  ///
-  /// In en, this message translates to:
   /// **'Sent euros · {date}'**
   String xmas_sats_source_send(String date);
-
-  /// What earned the card.
-  ///
-  /// In en, this message translates to:
-  /// **'Paid a bill · {date}'**
-  String xmas_sats_source_bill(String date);
-
-  /// Scratch screen body before scratching.
-  ///
-  /// In en, this message translates to:
-  /// **'For your bitcoin buy on {date}. Every card wins.'**
-  String xmas_sats_why_buy(String date);
-
-  /// Scratch screen body before scratching.
-  ///
-  /// In en, this message translates to:
-  /// **'For your bitcoin sale on {date}. Every card wins.'**
-  String xmas_sats_why_sell(String date);
 
   /// Scratch screen body before scratching.
   ///
   /// In en, this message translates to:
   /// **'For your euro transfer on {date}. Every card wins.'**
   String xmas_sats_why_send(String date);
-
-  /// Scratch screen body before scratching.
-  ///
-  /// In en, this message translates to:
-  /// **'For your bill payment on {date}. Every card wins.'**
-  String xmas_sats_why_bill(String date);
 
   /// Scratch screen headline before scratching.
   ///
@@ -20982,18 +20934,6 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'You won {amount} sats'**
   String xmas_sats_won_title(String amount);
-
-  /// After revealing, Pro users.
-  ///
-  /// In en, this message translates to:
-  /// **'≈ {eur} · added to your card balance as sats.'**
-  String xmas_sats_payout_pro(String eur);
-
-  /// After revealing, users without Pro.
-  ///
-  /// In en, this message translates to:
-  /// **'≈ {eur} · added to your Euro account in euros.'**
-  String xmas_sats_payout_euro(String eur);
 
   /// Nudge shown to users without Pro after revealing.
   ///
@@ -21058,7 +20998,7 @@ abstract class BringinTranslations {
   /// Rules sheet, step 1.
   ///
   /// In en, this message translates to:
-  /// **'Send {amount} or more to someone or pay a bill. You earn up to one card a day. Buying and selling bitcoin will earn cards later.'**
+  /// **'Send {amount} or more to someone or pay a bill. You earn up to one card a day.'**
   String xmas_sats_rule_1_body(String amount);
 
   /// Rules step 2 title.
@@ -21070,7 +21010,7 @@ abstract class BringinTranslations {
   /// Rules sheet, step 2.
   ///
   /// In en, this message translates to:
-  /// **'Scratch one card a day. Every card wins, up to {sats} sats. Cards last {days} days.'**
+  /// **'Scratch your cards whenever you like. Every card wins, up to {sats} sats. Cards last {days} days.'**
   String xmas_sats_rule_2_body(String sats, int days);
 
   /// Rules sheet, step 3 title.
@@ -21181,18 +21121,6 @@ abstract class BringinTranslations {
   /// **'Our team is looking into this payout'**
   String get xmas_sats_payout_problem;
 
-  /// Christmas sats page, above the cards once today's scratch is used.
-  ///
-  /// In en, this message translates to:
-  /// **'You\'ve scratched today\'s card. Come back tomorrow to scratch the next one.'**
-  String get xmas_sats_locked_today;
-
-  /// Label on a card that can only be scratched tomorrow.
-  ///
-  /// In en, this message translates to:
-  /// **'Tomorrow'**
-  String get xmas_sats_tomorrow;
-
   /// Label on a card close to expiry.
   ///
   /// In en, this message translates to:
@@ -21210,18 +21138,6 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'No longer valid'**
   String get xmas_sats_voided;
-
-  /// Christmas sats page. Bigger prizes were won in this hour yesterday.
-  ///
-  /// In en, this message translates to:
-  /// **'Yesterday\'s lucky hour was {start}–{end}'**
-  String xmas_sats_lucky_hour(String start, String end);
-
-  /// Scratching a second card on the same day.
-  ///
-  /// In en, this message translates to:
-  /// **'You\'ve already scratched a card today. Come back tomorrow.'**
-  String get xmas_sats_err_today;
 
   /// Scratching an expired card.
   ///
@@ -21247,11 +21163,11 @@ abstract class BringinTranslations {
   /// **'Scratch cards are for personal accounts only.'**
   String get xmas_sats_err_business;
 
-  /// Success screen, a new card earned after today's scratch.
+  /// Transaction list: subtitle of a Christmas sats scratch card prize.
   ///
   /// In en, this message translates to:
-  /// **'You\'ve already scratched a card today. Scratch this one tomorrow in Christmas sats.'**
-  String get xmas_sats_earned_locked_body;
+  /// **'Scratch card'**
+  String get xmas_sats_tx_subtype;
 }
 
 class _BringinTranslationsDelegate
