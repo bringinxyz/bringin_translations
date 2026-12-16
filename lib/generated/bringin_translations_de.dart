@@ -12526,4 +12526,209 @@ class BringinTranslationsDe extends BringinTranslations {
   @override
   String get send_btc_bank_converted_note =>
       'Aus deiner Bitcoin-Wallet umgewandelt.';
+
+  @override
+  String get xmas_sats_banner_title => 'Send or pay a bill,\nwin free sats';
+
+  @override
+  String xmas_sats_banner_cta(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Scratch $count cards',
+      one: 'Scratch 1 card',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get xmas_sats_banner_cta_none => 'See your cards';
+
+  @override
+  String get xmas_sats_banner_semantics =>
+      'Christmas sats: open your scratch cards';
+
+  @override
+  String get xmas_sats_title => 'Christmas sats';
+
+  @override
+  String get xmas_sats_how_it_works => 'How it works';
+
+  @override
+  String get xmas_sats_total_label => 'You\'ve won so far';
+
+  @override
+  String xmas_sats_amount_sats(String amount) {
+    return '$amount sats';
+  }
+
+  @override
+  String xmas_sats_total_sub_pro(String eur) {
+    return '≈ $eur · on your card balance';
+  }
+
+  @override
+  String xmas_sats_total_sub_euro(String eur) {
+    return '≈ $eur · paid in euros to your Euro account';
+  }
+
+  @override
+  String xmas_sats_to_scratch(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'To scratch ($count)',
+      zero: 'To scratch',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get xmas_sats_scratched => 'Scratched';
+
+  @override
+  String get xmas_sats_all_scratched =>
+      'All scratched. Send euros to someone or pay a bill to get your next card.';
+
+  @override
+  String get xmas_sats_locked_tile =>
+      'Send euros or pay a bill to get another card';
+
+  @override
+  String xmas_sats_source_buy(String date) {
+    return 'Bought bitcoin · $date';
+  }
+
+  @override
+  String xmas_sats_source_sell(String date) {
+    return 'Sold bitcoin · $date';
+  }
+
+  @override
+  String xmas_sats_source_send(String date) {
+    return 'Sent euros · $date';
+  }
+
+  @override
+  String xmas_sats_source_bill(String date) {
+    return 'Paid a bill · $date';
+  }
+
+  @override
+  String xmas_sats_why_buy(String date) {
+    return 'For your bitcoin buy on $date. Every card wins.';
+  }
+
+  @override
+  String xmas_sats_why_sell(String date) {
+    return 'For your bitcoin sale on $date. Every card wins.';
+  }
+
+  @override
+  String xmas_sats_why_send(String date) {
+    return 'For your euro transfer on $date. Every card wins.';
+  }
+
+  @override
+  String xmas_sats_why_bill(String date) {
+    return 'For your bill payment on $date. Every card wins.';
+  }
+
+  @override
+  String get xmas_sats_scratch_title => 'Scratch to reveal your reward';
+
+  @override
+  String get xmas_sats_scratch_semantics =>
+      'Scratch card. Double tap to reveal your reward.';
+
+  @override
+  String get xmas_sats_you_won => 'You won';
+
+  @override
+  String get xmas_sats_sats_unit => 'sats';
+
+  @override
+  String xmas_sats_won_title(String amount) {
+    return 'You won $amount sats';
+  }
+
+  @override
+  String xmas_sats_payout_pro(String eur) {
+    return '≈ $eur · added to your card balance as sats.';
+  }
+
+  @override
+  String xmas_sats_payout_euro(String eur) {
+    return '≈ $eur · added to your Euro account in euros.';
+  }
+
+  @override
+  String get xmas_sats_pro_nudge_title => 'Get your next reward in sats';
+
+  @override
+  String get xmas_sats_pro_nudge_body =>
+      'With Pro, scratch card rewards land as sats on your card balance.';
+
+  @override
+  String get xmas_sats_get_pro => 'Get Pro';
+
+  @override
+  String get xmas_sats_post_on => 'Post on';
+
+  @override
+  String get xmas_sats_post_on_x_semantics => 'Post on X';
+
+  @override
+  String xmas_sats_share_text(String amount) {
+    return 'I just won $amount sats from a Bringin scratch card. Send euros or pay bills with Bringin to win your own.';
+  }
+
+  @override
+  String get xmas_sats_next_card => 'Scratch the next one';
+
+  @override
+  String get xmas_sats_done => 'Done';
+
+  @override
+  String get xmas_sats_rules_title => 'How Christmas sats work';
+
+  @override
+  String get xmas_sats_rule_1_title => 'Send or pay a bill';
+
+  @override
+  String get xmas_sats_rule_1_body =>
+      'Send euros to someone or pay a bill. Each payment earns a scratch card. Buying and selling bitcoin will earn cards later.';
+
+  @override
+  String get xmas_sats_rule_2_title => 'Scratch it';
+
+  @override
+  String get xmas_sats_rule_2_body => 'Every card wins sats.';
+
+  @override
+  String get xmas_sats_rule_3_title => 'It pays out straight away';
+
+  @override
+  String get xmas_sats_rule_3_body =>
+      'As sats on your card balance with Pro, or in euros to your Euro account.';
+
+  @override
+  String get xmas_sats_got_it => 'Got it';
+
+  @override
+  String get xmas_sats_load_failed => 'Couldn\'t load your scratch cards.';
+
+  @override
+  String get xmas_sats_retry => 'Try again';
+
+  @override
+  String get xmas_sats_reveal_failed =>
+      'Couldn\'t reveal this card. Try again in a moment.';
+
+  @override
+  String get xmas_sats_earned_title => 'You got a scratch card';
+
+  @override
+  String get xmas_sats_earned_body =>
+      'Scratch it now to see what you won, or find it later in Christmas sats.';
 }

@@ -20820,6 +20820,306 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Converted from your Bitcoin wallet.'**
   String get send_btc_bank_converted_note;
+
+  /// Christmas sats home banner title (two lines).
+  ///
+  /// In en, this message translates to:
+  /// **'Send or pay a bill,\nwin free sats'**
+  String get xmas_sats_banner_title;
+
+  /// Banner pill when unscratched cards are waiting.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{Scratch 1 card} other{Scratch {count} cards}}'**
+  String xmas_sats_banner_cta(int count);
+
+  /// Banner pill when every card is scratched.
+  ///
+  /// In en, this message translates to:
+  /// **'See your cards'**
+  String get xmas_sats_banner_cta_none;
+
+  /// Screen-reader label for the home banner.
+  ///
+  /// In en, this message translates to:
+  /// **'Christmas sats: open your scratch cards'**
+  String get xmas_sats_banner_semantics;
+
+  /// Campaign name; title of the scratch cards page.
+  ///
+  /// In en, this message translates to:
+  /// **'Christmas sats'**
+  String get xmas_sats_title;
+
+  /// Opens the rules sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'How it works'**
+  String get xmas_sats_how_it_works;
+
+  /// Label above the total won on the scratch cards page.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'ve won so far'**
+  String get xmas_sats_total_label;
+
+  /// An amount in sats, already formatted with European separators.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} sats'**
+  String xmas_sats_amount_sats(String amount);
+
+  /// Under the total, Pro users.
+  ///
+  /// In en, this message translates to:
+  /// **'≈ {eur} · on your card balance'**
+  String xmas_sats_total_sub_pro(String eur);
+
+  /// Under the total, users without Pro.
+  ///
+  /// In en, this message translates to:
+  /// **'≈ {eur} · paid in euros to your Euro account'**
+  String xmas_sats_total_sub_euro(String eur);
+
+  /// Section heading for unscratched cards.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{To scratch} other{To scratch ({count})}}'**
+  String xmas_sats_to_scratch(int count);
+
+  /// Section heading for revealed cards.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratched'**
+  String get xmas_sats_scratched;
+
+  /// Shown when no card is waiting.
+  ///
+  /// In en, this message translates to:
+  /// **'All scratched. Send euros to someone or pay a bill to get your next card.'**
+  String get xmas_sats_all_scratched;
+
+  /// Dashed placeholder tile at the end of the grid.
+  ///
+  /// In en, this message translates to:
+  /// **'Send euros or pay a bill to get another card'**
+  String get xmas_sats_locked_tile;
+
+  /// What earned the card.
+  ///
+  /// In en, this message translates to:
+  /// **'Bought bitcoin · {date}'**
+  String xmas_sats_source_buy(String date);
+
+  /// What earned the card.
+  ///
+  /// In en, this message translates to:
+  /// **'Sold bitcoin · {date}'**
+  String xmas_sats_source_sell(String date);
+
+  /// What earned the card.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent euros · {date}'**
+  String xmas_sats_source_send(String date);
+
+  /// What earned the card.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid a bill · {date}'**
+  String xmas_sats_source_bill(String date);
+
+  /// Scratch screen body before scratching.
+  ///
+  /// In en, this message translates to:
+  /// **'For your bitcoin buy on {date}. Every card wins.'**
+  String xmas_sats_why_buy(String date);
+
+  /// Scratch screen body before scratching.
+  ///
+  /// In en, this message translates to:
+  /// **'For your bitcoin sale on {date}. Every card wins.'**
+  String xmas_sats_why_sell(String date);
+
+  /// Scratch screen body before scratching.
+  ///
+  /// In en, this message translates to:
+  /// **'For your euro transfer on {date}. Every card wins.'**
+  String xmas_sats_why_send(String date);
+
+  /// Scratch screen body before scratching.
+  ///
+  /// In en, this message translates to:
+  /// **'For your bill payment on {date}. Every card wins.'**
+  String xmas_sats_why_bill(String date);
+
+  /// Scratch screen headline before scratching.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch to reveal your reward'**
+  String get xmas_sats_scratch_title;
+
+  /// Screen-reader label for the card; double tap reveals it.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch card. Double tap to reveal your reward.'**
+  String get xmas_sats_scratch_semantics;
+
+  /// Small label above the amount under the scratched cover.
+  ///
+  /// In en, this message translates to:
+  /// **'You won'**
+  String get xmas_sats_you_won;
+
+  /// Unit under the revealed amount.
+  ///
+  /// In en, this message translates to:
+  /// **'sats'**
+  String get xmas_sats_sats_unit;
+
+  /// Scratch screen headline after revealing.
+  ///
+  /// In en, this message translates to:
+  /// **'You won {amount} sats'**
+  String xmas_sats_won_title(String amount);
+
+  /// After revealing, Pro users.
+  ///
+  /// In en, this message translates to:
+  /// **'≈ {eur} · added to your card balance as sats.'**
+  String xmas_sats_payout_pro(String eur);
+
+  /// After revealing, users without Pro.
+  ///
+  /// In en, this message translates to:
+  /// **'≈ {eur} · added to your Euro account in euros.'**
+  String xmas_sats_payout_euro(String eur);
+
+  /// Nudge shown to users without Pro after revealing.
+  ///
+  /// In en, this message translates to:
+  /// **'Get your next reward in sats'**
+  String get xmas_sats_pro_nudge_title;
+
+  /// Body of the Pro nudge.
+  ///
+  /// In en, this message translates to:
+  /// **'With Pro, scratch card rewards land as sats on your card balance.'**
+  String get xmas_sats_pro_nudge_body;
+
+  /// Button in the Pro nudge.
+  ///
+  /// In en, this message translates to:
+  /// **'Get Pro'**
+  String get xmas_sats_get_pro;
+
+  /// Share button text; the X logo follows it.
+  ///
+  /// In en, this message translates to:
+  /// **'Post on'**
+  String get xmas_sats_post_on;
+
+  /// Screen-reader label for the share button.
+  ///
+  /// In en, this message translates to:
+  /// **'Post on X'**
+  String get xmas_sats_post_on_x_semantics;
+
+  /// Prefilled X post. No trading words.
+  ///
+  /// In en, this message translates to:
+  /// **'I just won {amount} sats from a Bringin scratch card. Send euros or pay bills with Bringin to win your own.'**
+  String xmas_sats_share_text(String amount);
+
+  /// Primary button after revealing when more cards wait.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch the next one'**
+  String get xmas_sats_next_card;
+
+  /// Primary button after revealing the last card.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get xmas_sats_done;
+
+  /// Rules sheet title.
+  ///
+  /// In en, this message translates to:
+  /// **'How Christmas sats work'**
+  String get xmas_sats_rules_title;
+
+  /// Rules step 1 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Send or pay a bill'**
+  String get xmas_sats_rule_1_title;
+
+  /// Rules step 1 body.
+  ///
+  /// In en, this message translates to:
+  /// **'Send euros to someone or pay a bill. Each payment earns a scratch card. Buying and selling bitcoin will earn cards later.'**
+  String get xmas_sats_rule_1_body;
+
+  /// Rules step 2 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch it'**
+  String get xmas_sats_rule_2_title;
+
+  /// Rules step 2 body.
+  ///
+  /// In en, this message translates to:
+  /// **'Every card wins sats.'**
+  String get xmas_sats_rule_2_body;
+
+  /// Rules step 3 title.
+  ///
+  /// In en, this message translates to:
+  /// **'It pays out straight away'**
+  String get xmas_sats_rule_3_title;
+
+  /// Rules step 3 body.
+  ///
+  /// In en, this message translates to:
+  /// **'As sats on your card balance with Pro, or in euros to your Euro account.'**
+  String get xmas_sats_rule_3_body;
+
+  /// Closes the rules sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Got it'**
+  String get xmas_sats_got_it;
+
+  /// Error on the scratch cards page.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t load your scratch cards.'**
+  String get xmas_sats_load_failed;
+
+  /// Retry button.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get xmas_sats_retry;
+
+  /// Error when the reveal call fails.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t reveal this card. Try again in a moment.'**
+  String get xmas_sats_reveal_failed;
+
+  /// Success screen after a payment that earned a Christmas sats scratch card, before it's scratched.
+  ///
+  /// In en, this message translates to:
+  /// **'You got a scratch card'**
+  String get xmas_sats_earned_title;
+
+  /// Success screen: under the earned-card title, before the card is scratched.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch it now to see what you won, or find it later in Christmas sats.'**
+  String get xmas_sats_earned_body;
 }
 
 class _BringinTranslationsDelegate
