@@ -12587,8 +12587,9 @@ class BringinTranslationsDe extends BringinTranslations {
   String get xmas_sats_scratched => 'Scratched';
 
   @override
-  String get xmas_sats_all_scratched =>
-      'All scratched. Send euros to someone or pay a bill to get your next card.';
+  String xmas_sats_all_scratched(String amount) {
+    return 'Send $amount or more to someone or pay a bill to earn a card.';
+  }
 
   @override
   String get xmas_sats_locked_tile =>
@@ -12696,17 +12697,20 @@ class BringinTranslationsDe extends BringinTranslations {
   String get xmas_sats_rule_1_title => 'Send or pay a bill';
 
   @override
-  String get xmas_sats_rule_1_body =>
-      'Send euros to someone or pay a bill. Each payment earns a scratch card. Buying and selling bitcoin will earn cards later.';
+  String xmas_sats_rule_1_body(String amount) {
+    return 'Send $amount or more to someone or pay a bill. You earn up to one card a day. Buying and selling bitcoin will earn cards later.';
+  }
 
   @override
   String get xmas_sats_rule_2_title => 'Scratch it';
 
   @override
-  String get xmas_sats_rule_2_body => 'Every card wins sats.';
+  String xmas_sats_rule_2_body(String sats, int days) {
+    return 'Scratch one card a day. Every card wins, up to $sats sats. Cards last $days days.';
+  }
 
   @override
-  String get xmas_sats_rule_3_title => 'It pays out straight away';
+  String get xmas_sats_rule_3_title => 'Get paid';
 
   @override
   String get xmas_sats_rule_3_body =>
@@ -12731,4 +12735,93 @@ class BringinTranslationsDe extends BringinTranslations {
   @override
   String get xmas_sats_earned_body =>
       'Scratch it now to see what you won, or find it later in Christmas sats.';
+
+  @override
+  String xmas_sats_won_title_eur(String amount) {
+    return 'You won $amount';
+  }
+
+  @override
+  String xmas_sats_with_pro(String amount) {
+    return 'With Pro: $amount sats';
+  }
+
+  @override
+  String get xmas_sats_total_sub_card => 'On your card balance';
+
+  @override
+  String get xmas_sats_total_sub_euro_only =>
+      'Paid in euros to your Euro account';
+
+  @override
+  String xmas_sats_total_sub_both(String eur) {
+    return 'Plus $eur in euros to your Euro account';
+  }
+
+  @override
+  String get xmas_sats_payout_on_way_euro => 'On its way to your Euro account';
+
+  @override
+  String get xmas_sats_payout_on_way_card => 'On its way to your card balance';
+
+  @override
+  String get xmas_sats_payout_paid_euro => 'Paid to your Euro account';
+
+  @override
+  String get xmas_sats_payout_paid_card => 'Added to your card balance';
+
+  @override
+  String get xmas_sats_payout_problem => 'Our team is looking into this payout';
+
+  @override
+  String get xmas_sats_locked_today =>
+      'You\'ve scratched today\'s card. Come back tomorrow to scratch the next one.';
+
+  @override
+  String get xmas_sats_tomorrow => 'Tomorrow';
+
+  @override
+  String xmas_sats_expires_in(int days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: 'Expires in $days days',
+      one: 'Expires tomorrow',
+      zero: 'Expires today',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get xmas_sats_expired => 'Expired';
+
+  @override
+  String get xmas_sats_voided => 'No longer valid';
+
+  @override
+  String xmas_sats_lucky_hour(String start, String end) {
+    return 'Yesterday\'s lucky hour was $start–$end';
+  }
+
+  @override
+  String get xmas_sats_err_today =>
+      'You\'ve already scratched a card today. Come back tomorrow.';
+
+  @override
+  String get xmas_sats_err_expired => 'This card has expired.';
+
+  @override
+  String get xmas_sats_err_voided =>
+      'This card is no longer valid because its payment was reversed.';
+
+  @override
+  String get xmas_sats_err_not_found => 'We couldn\'t find this card.';
+
+  @override
+  String get xmas_sats_err_business =>
+      'Scratch cards are for personal accounts only.';
+
+  @override
+  String get xmas_sats_earned_locked_body =>
+      'You\'ve already scratched a card today. Scratch this one tomorrow in Christmas sats.';
 }
