@@ -21022,7 +21022,7 @@ abstract class BringinTranslations {
   /// Rules step 3 body.
   ///
   /// In en, this message translates to:
-  /// **'As sats on your card balance with Pro, or in euros to your Euro account.'**
+  /// **'Once your payment goes through: as sats on your card balance with Pro, or in euros to your Euro account.'**
   String get xmas_sats_rule_3_body;
 
   /// Closes the rules sheet.
@@ -21091,6 +21091,12 @@ abstract class BringinTranslations {
   /// **'Plus {eur} in euros to your Euro account'**
   String xmas_sats_total_sub_both(String eur);
 
+  /// Prize payout status: scratched while the payment that earned it is still on its way; paid once it completes.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid once your payment goes through'**
+  String get xmas_sats_payout_awaiting;
+
   /// Prize payout status, euro prize not paid yet.
   ///
   /// In en, this message translates to:
@@ -21136,7 +21142,7 @@ abstract class BringinTranslations {
   /// A card whose payment was reversed.
   ///
   /// In en, this message translates to:
-  /// **'No longer valid'**
+  /// **'Payment didn\'t go through'**
   String get xmas_sats_voided;
 
   /// Scratching an expired card.
@@ -21148,7 +21154,7 @@ abstract class BringinTranslations {
   /// Scratching a voided card.
   ///
   /// In en, this message translates to:
-  /// **'This card is no longer valid because its payment was reversed.'**
+  /// **'Your payment didn\'t go through, so this card was cancelled.'**
   String get xmas_sats_err_voided;
 
   /// Scratching a card the server doesn't know.

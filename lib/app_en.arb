@@ -8158,7 +8158,7 @@
   "@xmas_sats_rule_3_title": {
     "description": "Rules sheet, step 3 title."
   },
-  "xmas_sats_rule_3_body": "As sats on your card balance with Pro, or in euros to your Euro account.",
+  "xmas_sats_rule_3_body": "Once your payment goes through: as sats on your card balance with Pro, or in euros to your Euro account.",
   "@xmas_sats_rule_3_body": {
     "description": "Rules step 3 body."
   },
@@ -8224,6 +8224,10 @@
       }
     }
   },
+  "xmas_sats_payout_awaiting": "Paid once your payment goes through",
+  "@xmas_sats_payout_awaiting": {
+    "description": "Prize payout status: scratched while the payment that earned it is still on its way; paid once it completes."
+  },
   "xmas_sats_payout_on_way_euro": "On its way to your Euro account",
   "@xmas_sats_payout_on_way_euro": {
     "description": "Prize payout status, euro prize not paid yet."
@@ -8257,7 +8261,7 @@
   "@xmas_sats_expired": {
     "description": "A card that was not scratched in time."
   },
-  "xmas_sats_voided": "No longer valid",
+  "xmas_sats_voided": "Payment didn't go through",
   "@xmas_sats_voided": {
     "description": "A card whose payment was reversed."
   },
@@ -8265,7 +8269,7 @@
   "@xmas_sats_err_expired": {
     "description": "Scratching an expired card."
   },
-  "xmas_sats_err_voided": "This card is no longer valid because its payment was reversed.",
+  "xmas_sats_err_voided": "Your payment didn't go through, so this card was cancelled.",
   "@xmas_sats_err_voided": {
     "description": "Scratching a voided card."
   },

@@ -12664,7 +12664,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get xmas_sats_rule_3_body =>
-      'As sats on your card balance with Pro, or in euros to your Euro account.';
+      'Once your payment goes through: as sats on your card balance with Pro, or in euros to your Euro account.';
 
   @override
   String get xmas_sats_got_it => 'Got it';
@@ -12709,6 +12709,9 @@ class BringinTranslationsDe extends BringinTranslations {
   }
 
   @override
+  String get xmas_sats_payout_awaiting => 'Paid once your payment goes through';
+
+  @override
   String get xmas_sats_payout_on_way_euro => 'On its way to your Euro account';
 
   @override
@@ -12739,14 +12742,14 @@ class BringinTranslationsDe extends BringinTranslations {
   String get xmas_sats_expired => 'Expired';
 
   @override
-  String get xmas_sats_voided => 'No longer valid';
+  String get xmas_sats_voided => 'Payment didn\'t go through';
 
   @override
   String get xmas_sats_err_expired => 'This card has expired.';
 
   @override
   String get xmas_sats_err_voided =>
-      'This card is no longer valid because its payment was reversed.';
+      'Your payment didn\'t go through, so this card was cancelled.';
 
   @override
   String get xmas_sats_err_not_found => 'We couldn\'t find this card.';
