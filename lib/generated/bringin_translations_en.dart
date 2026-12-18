@@ -12478,7 +12478,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String xmas_sats_total_sub_both(String eur) {
-    return 'Plus $eur in euros to your Euro account';
+    return '$eur of it paid in euros to your Euro account';
   }
 
   @override

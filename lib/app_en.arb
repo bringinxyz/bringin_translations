@@ -8259,9 +8259,9 @@
   "@xmas_sats_total_sub_euro_only": {
     "description": "Christmas sats header, under a euro total."
   },
-  "xmas_sats_total_sub_both": "Plus {eur} in euros to your Euro account",
+  "xmas_sats_total_sub_both": "{eur} of it paid in euros to your Euro account",
   "@xmas_sats_total_sub_both": {
-    "description": "Christmas sats header, under a sats total when euros were won too.",
+    "description": "Christmas sats header, under the sats total when some prizes were paid in euros.",
     "placeholders": {
       "eur": {
         "type": "String",

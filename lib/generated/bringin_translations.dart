@@ -21109,10 +21109,10 @@ abstract class BringinTranslations {
   /// **'Paid in euros to your Euro account'**
   String get xmas_sats_total_sub_euro_only;
 
-  /// Christmas sats header, under a sats total when euros were won too.
+  /// Christmas sats header, under the sats total when some prizes were paid in euros.
   ///
   /// In en, this message translates to:
-  /// **'Plus {eur} in euros to your Euro account'**
+  /// **'{eur} of it paid in euros to your Euro account'**
   String xmas_sats_total_sub_both(String eur);
 
   /// Prize payout status: scratched while the payment that earned it is still on its way; paid once it completes.
