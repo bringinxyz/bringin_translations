@@ -20820,6 +20820,384 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Converted from your Bitcoin wallet.'**
   String get send_btc_bank_converted_note;
+
+  /// Christmas sats home banner title (two lines).
+  ///
+  /// In en, this message translates to:
+  /// **'Every payment is\na scratch'**
+  String get xmas_sats_banner_title;
+
+  /// Banner pill when unscratched cards are waiting.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{Scratch 1 card} other{Scratch {count} cards}}'**
+  String xmas_sats_banner_cta(int count);
+
+  /// Banner pill when every card is scratched.
+  ///
+  /// In en, this message translates to:
+  /// **'See your cards'**
+  String get xmas_sats_banner_cta_none;
+
+  /// Screen-reader label for the home banner.
+  ///
+  /// In en, this message translates to:
+  /// **'Christmas sats: open your scratch cards'**
+  String get xmas_sats_banner_semantics;
+
+  /// Campaign name; title of the scratch cards page.
+  ///
+  /// In en, this message translates to:
+  /// **'Christmas sats'**
+  String get xmas_sats_title;
+
+  /// Opens the rules sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'How it works'**
+  String get xmas_sats_how_it_works;
+
+  /// Label above the total won on the scratch cards page.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'ve won so far'**
+  String get xmas_sats_total_label;
+
+  /// An amount in sats, already formatted with European separators.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} sats'**
+  String xmas_sats_amount_sats(String amount);
+
+  /// Section heading for unscratched cards.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{To scratch} other{To scratch ({count})}}'**
+  String xmas_sats_to_scratch(int count);
+
+  /// Section heading for revealed cards.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratched'**
+  String get xmas_sats_scratched;
+
+  /// Christmas sats page, To scratch section, when there is nothing to scratch.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay by card, or send {amount} or more, to earn another card.'**
+  String xmas_sats_all_scratched(String amount);
+
+  /// Dashed placeholder tile at the end of the grid.
+  ///
+  /// In en, this message translates to:
+  /// **'Send euros or pay by card to get another card'**
+  String get xmas_sats_locked_tile;
+
+  /// What earned the card.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent euros · {date}'**
+  String xmas_sats_source_send(String date);
+
+  /// What earned the card: a Bringin card payment.
+  ///
+  /// In en, this message translates to:
+  /// **'Card payment · {date}'**
+  String xmas_sats_source_card(String date);
+
+  /// Scratch screen body before scratching, for a card earned by a card payment.
+  ///
+  /// In en, this message translates to:
+  /// **'For your card payment on {date}. Every card wins.'**
+  String xmas_sats_why_card(String date);
+
+  /// Scratch screen body before scratching.
+  ///
+  /// In en, this message translates to:
+  /// **'For your euro transfer on {date}. Every card wins.'**
+  String xmas_sats_why_send(String date);
+
+  /// Scratch screen headline before scratching.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch to reveal your reward'**
+  String get xmas_sats_scratch_title;
+
+  /// Screen-reader label for the card; double tap reveals it.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch card. Double tap to reveal your reward.'**
+  String get xmas_sats_scratch_semantics;
+
+  /// Small label above the amount under the scratched cover.
+  ///
+  /// In en, this message translates to:
+  /// **'You won'**
+  String get xmas_sats_you_won;
+
+  /// Unit under the revealed amount.
+  ///
+  /// In en, this message translates to:
+  /// **'sats'**
+  String get xmas_sats_sats_unit;
+
+  /// Scratch screen headline after revealing.
+  ///
+  /// In en, this message translates to:
+  /// **'You won {amount} sats'**
+  String xmas_sats_won_title(String amount);
+
+  /// Nudge shown to users without Pro after revealing.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep your next reward in sats'**
+  String get xmas_sats_pro_nudge_title;
+
+  /// Body of the Pro nudge.
+  ///
+  /// In en, this message translates to:
+  /// **'Without Pro, rewards are paid in euros. With Pro, they land as sats on your card balance.'**
+  String get xmas_sats_pro_nudge_body;
+
+  /// Button in the Pro nudge.
+  ///
+  /// In en, this message translates to:
+  /// **'Get Pro'**
+  String get xmas_sats_get_pro;
+
+  /// Share button text; the X logo follows it.
+  ///
+  /// In en, this message translates to:
+  /// **'Share on'**
+  String get xmas_sats_post_on;
+
+  /// Screen-reader label for the share button.
+  ///
+  /// In en, this message translates to:
+  /// **'Share on X'**
+  String get xmas_sats_post_on_x_semantics;
+
+  /// Prefilled X post; the user's referral link follows it. No trading words.
+  ///
+  /// In en, this message translates to:
+  /// **'I just won {amount} sats with a @bringinxyz scratch card 🎁 This Christmas every payment is a scratch. Win up to {max} sats 👉'**
+  String xmas_sats_share_text(String amount, String max);
+
+  /// Primary button after revealing when more cards wait.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch the next one'**
+  String get xmas_sats_next_card;
+
+  /// Primary button after revealing the last card.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get xmas_sats_done;
+
+  /// Rules sheet title.
+  ///
+  /// In en, this message translates to:
+  /// **'How Christmas sats work'**
+  String get xmas_sats_rules_title;
+
+  /// Rules step 1 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay or send'**
+  String get xmas_sats_rule_1_title;
+
+  /// Rules, step 1. amount = minimum for a bank transfer; count = cards a day.
+  ///
+  /// In en, this message translates to:
+  /// **'Every card payment earns a card, whatever the amount. So does sending {amount} or more to someone. You can earn up to {count} a day.'**
+  String xmas_sats_rule_1_body(String amount, int count);
+
+  /// Rules step 2 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch it'**
+  String get xmas_sats_rule_2_title;
+
+  /// Rules, step 2.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch your cards whenever you like. Every card wins, up to {sats} sats.'**
+  String xmas_sats_rule_2_body(String sats);
+
+  /// Rules, step 2, after the body: when unscratched cards expire.
+  ///
+  /// In en, this message translates to:
+  /// **'Cards last until {date}.'**
+  String xmas_sats_cards_valid_until(String date);
+
+  /// Rules sheet, step 3 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Get paid'**
+  String get xmas_sats_rule_3_title;
+
+  /// Rules step 3 body.
+  ///
+  /// In en, this message translates to:
+  /// **'As sats on your card balance with Pro, or in euros to your Euro account. For a transfer, once it goes through.'**
+  String get xmas_sats_rule_3_body;
+
+  /// Closes the rules sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Got it'**
+  String get xmas_sats_got_it;
+
+  /// Error on the scratch cards page.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t load your scratch cards.'**
+  String get xmas_sats_load_failed;
+
+  /// Retry button.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get xmas_sats_retry;
+
+  /// Error when the reveal call fails.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t reveal this card. Try again in a moment.'**
+  String get xmas_sats_reveal_failed;
+
+  /// Success screen after a payment that earned a Christmas sats scratch card, before it's scratched.
+  ///
+  /// In en, this message translates to:
+  /// **'You got a scratch card'**
+  String get xmas_sats_earned_title;
+
+  /// Success screen: under the earned-card title, before the card is scratched.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch it now to see what you won, or find it later in Christmas sats.'**
+  String get xmas_sats_earned_body;
+
+  /// Scratch screen headline after revealing a euro prize (users without Pro).
+  ///
+  /// In en, this message translates to:
+  /// **'You won {amount}'**
+  String xmas_sats_won_title_eur(String amount);
+
+  /// Under a euro prize: what the same card pays with Pro.
+  ///
+  /// In en, this message translates to:
+  /// **'With Pro: {amount} sats'**
+  String xmas_sats_with_pro(String amount);
+
+  /// Under a sats prize shown to a user without Pro: what they are actually paid in euros.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid as {amount}'**
+  String xmas_sats_paid_as(String amount);
+
+  /// Christmas sats header, under a sats total.
+  ///
+  /// In en, this message translates to:
+  /// **'On your card balance'**
+  String get xmas_sats_total_sub_card;
+
+  /// Christmas sats header, under a euro total.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid in euros to your Euro account'**
+  String get xmas_sats_total_sub_euro_only;
+
+  /// Christmas sats header, under the sats total when some prizes were paid in euros.
+  ///
+  /// In en, this message translates to:
+  /// **'{eur} of it paid in euros to your Euro account'**
+  String xmas_sats_total_sub_both(String eur);
+
+  /// Prize payout status: scratched while the payment that earned it is still on its way; paid once it completes.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid once your payment goes through'**
+  String get xmas_sats_payout_awaiting;
+
+  /// Prize payout status, euro prize not paid yet.
+  ///
+  /// In en, this message translates to:
+  /// **'On its way to your Euro account'**
+  String get xmas_sats_payout_on_way_euro;
+
+  /// Prize payout status, sats prize not paid yet.
+  ///
+  /// In en, this message translates to:
+  /// **'On its way to your card balance'**
+  String get xmas_sats_payout_on_way_card;
+
+  /// Prize payout status, euro prize paid.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid to your Euro account'**
+  String get xmas_sats_payout_paid_euro;
+
+  /// Prize payout status, sats prize paid.
+  ///
+  /// In en, this message translates to:
+  /// **'Added to your card balance'**
+  String get xmas_sats_payout_paid_card;
+
+  /// Prize payout status, payout failed.
+  ///
+  /// In en, this message translates to:
+  /// **'Our team is looking into this payout'**
+  String get xmas_sats_payout_problem;
+
+  /// Label on a card close to expiry.
+  ///
+  /// In en, this message translates to:
+  /// **'{days, plural, =0{Expires today} =1{Expires tomorrow} other{Expires in {days} days}}'**
+  String xmas_sats_expires_in(int days);
+
+  /// A card that was not scratched in time.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired'**
+  String get xmas_sats_expired;
+
+  /// A card whose payment was reversed.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment didn\'t go through'**
+  String get xmas_sats_voided;
+
+  /// Scratching an expired card.
+  ///
+  /// In en, this message translates to:
+  /// **'This card has expired.'**
+  String get xmas_sats_err_expired;
+
+  /// Scratching a voided card.
+  ///
+  /// In en, this message translates to:
+  /// **'Your payment didn\'t go through, so this card was cancelled.'**
+  String get xmas_sats_err_voided;
+
+  /// Scratching a card the server doesn't know.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn\'t find this card.'**
+  String get xmas_sats_err_not_found;
+
+  /// Business accounts can't scratch.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch cards are for personal accounts only.'**
+  String get xmas_sats_err_business;
+
+  /// Transaction list: subtitle of a Christmas sats scratch card prize.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch card'**
+  String get xmas_sats_tx_subtype;
 }
 
 class _BringinTranslationsDelegate

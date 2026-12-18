@@ -7964,5 +7964,370 @@
       }
     }
   },
-  "send_btc_bank_converted_note": "Converted from your Bitcoin wallet."
+  "send_btc_bank_converted_note": "Converted from your Bitcoin wallet.",
+  "xmas_sats_banner_title": "Every payment is\na scratch",
+  "@xmas_sats_banner_title": {
+    "description": "Christmas sats home banner title (two lines)."
+  },
+  "xmas_sats_banner_cta": "{count, plural, =1{Scratch 1 card} other{Scratch {count} cards}}",
+  "@xmas_sats_banner_cta": {
+    "description": "Banner pill when unscratched cards are waiting.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "xmas_sats_banner_cta_none": "See your cards",
+  "@xmas_sats_banner_cta_none": {
+    "description": "Banner pill when every card is scratched."
+  },
+  "xmas_sats_banner_semantics": "Christmas sats: open your scratch cards",
+  "@xmas_sats_banner_semantics": {
+    "description": "Screen-reader label for the home banner."
+  },
+  "xmas_sats_title": "Christmas sats",
+  "@xmas_sats_title": {
+    "description": "Campaign name; title of the scratch cards page."
+  },
+  "xmas_sats_how_it_works": "How it works",
+  "@xmas_sats_how_it_works": {
+    "description": "Opens the rules sheet."
+  },
+  "xmas_sats_total_label": "You've won so far",
+  "@xmas_sats_total_label": {
+    "description": "Label above the total won on the scratch cards page."
+  },
+  "xmas_sats_amount_sats": "{amount} sats",
+  "@xmas_sats_amount_sats": {
+    "description": "An amount in sats, already formatted with European separators.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "2 100"
+      }
+    }
+  },
+  "xmas_sats_to_scratch": "{count, plural, =0{To scratch} other{To scratch ({count})}}",
+  "@xmas_sats_to_scratch": {
+    "description": "Section heading for unscratched cards.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "xmas_sats_scratched": "Scratched",
+  "@xmas_sats_scratched": {
+    "description": "Section heading for revealed cards."
+  },
+  "xmas_sats_all_scratched": "Pay by card, or send {amount} or more, to earn another card.",
+  "@xmas_sats_all_scratched": {
+    "description": "Christmas sats page, To scratch section, when there is nothing to scratch.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€10"
+      }
+    }
+  },
+  "xmas_sats_locked_tile": "Send euros or pay by card to get another card",
+  "@xmas_sats_locked_tile": {
+    "description": "Dashed placeholder tile at the end of the grid."
+  },
+  "xmas_sats_source_send": "Sent euros · {date}",
+  "@xmas_sats_source_send": {
+    "description": "What earned the card.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "18 Dec"
+      }
+    }
+  },
+  "xmas_sats_source_card": "Card payment · {date}",
+  "@xmas_sats_source_card": {
+    "description": "What earned the card: a Bringin card payment.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "18 Dec"
+      }
+    }
+  },
+  "xmas_sats_why_card": "For your card payment on {date}. Every card wins.",
+  "@xmas_sats_why_card": {
+    "description": "Scratch screen body before scratching, for a card earned by a card payment.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "18 Dec"
+      }
+    }
+  },
+  "xmas_sats_why_send": "For your euro transfer on {date}. Every card wins.",
+  "@xmas_sats_why_send": {
+    "description": "Scratch screen body before scratching.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "18 Dec"
+      }
+    }
+  },
+  "xmas_sats_scratch_title": "Scratch to reveal your reward",
+  "@xmas_sats_scratch_title": {
+    "description": "Scratch screen headline before scratching."
+  },
+  "xmas_sats_scratch_semantics": "Scratch card. Double tap to reveal your reward.",
+  "@xmas_sats_scratch_semantics": {
+    "description": "Screen-reader label for the card; double tap reveals it."
+  },
+  "xmas_sats_you_won": "You won",
+  "@xmas_sats_you_won": {
+    "description": "Small label above the amount under the scratched cover."
+  },
+  "xmas_sats_sats_unit": "sats",
+  "@xmas_sats_sats_unit": {
+    "description": "Unit under the revealed amount."
+  },
+  "xmas_sats_won_title": "You won {amount} sats",
+  "@xmas_sats_won_title": {
+    "description": "Scratch screen headline after revealing.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "2 100"
+      }
+    }
+  },
+  "xmas_sats_pro_nudge_title": "Keep your next reward in sats",
+  "@xmas_sats_pro_nudge_title": {
+    "description": "Nudge shown to users without Pro after revealing."
+  },
+  "xmas_sats_pro_nudge_body": "Without Pro, rewards are paid in euros. With Pro, they land as sats on your card balance.",
+  "@xmas_sats_pro_nudge_body": {
+    "description": "Body of the Pro nudge."
+  },
+  "xmas_sats_get_pro": "Get Pro",
+  "@xmas_sats_get_pro": {
+    "description": "Button in the Pro nudge."
+  },
+  "xmas_sats_post_on": "Share on",
+  "@xmas_sats_post_on": {
+    "description": "Share button text; the X logo follows it."
+  },
+  "xmas_sats_post_on_x_semantics": "Share on X",
+  "@xmas_sats_post_on_x_semantics": {
+    "description": "Screen-reader label for the share button."
+  },
+  "xmas_sats_share_text": "I just won {amount} sats with a @bringinxyz scratch card 🎁 This Christmas every payment is a scratch. Win up to {max} sats 👉",
+  "@xmas_sats_share_text": {
+    "description": "Prefilled X post; the user's referral link follows it. No trading words.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "2 100"
+      },
+      "max": {
+        "type": "String",
+        "example": "100 000"
+      }
+    }
+  },
+  "xmas_sats_next_card": "Scratch the next one",
+  "@xmas_sats_next_card": {
+    "description": "Primary button after revealing when more cards wait."
+  },
+  "xmas_sats_done": "Done",
+  "@xmas_sats_done": {
+    "description": "Primary button after revealing the last card."
+  },
+  "xmas_sats_rules_title": "How Christmas sats work",
+  "@xmas_sats_rules_title": {
+    "description": "Rules sheet title."
+  },
+  "xmas_sats_rule_1_title": "Pay or send",
+  "@xmas_sats_rule_1_title": {
+    "description": "Rules step 1 title."
+  },
+  "xmas_sats_rule_1_body": "Every card payment earns a card, whatever the amount. So does sending {amount} or more to someone. You can earn up to {count} a day.",
+  "@xmas_sats_rule_1_body": {
+    "description": "Rules, step 1. amount = minimum for a bank transfer; count = cards a day.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€10"
+      },
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "xmas_sats_rule_2_title": "Scratch it",
+  "@xmas_sats_rule_2_title": {
+    "description": "Rules step 2 title."
+  },
+  "xmas_sats_rule_2_body": "Scratch your cards whenever you like. Every card wins, up to {sats} sats.",
+  "@xmas_sats_rule_2_body": {
+    "description": "Rules, step 2.",
+    "placeholders": {
+      "sats": {
+        "type": "String",
+        "example": "100 000"
+      }
+    }
+  },
+  "xmas_sats_cards_valid_until": "Cards last until {date}.",
+  "@xmas_sats_cards_valid_until": {
+    "description": "Rules, step 2, after the body: when unscratched cards expire.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "4 Jan"
+      }
+    }
+  },
+  "xmas_sats_rule_3_title": "Get paid",
+  "@xmas_sats_rule_3_title": {
+    "description": "Rules sheet, step 3 title."
+  },
+  "xmas_sats_rule_3_body": "As sats on your card balance with Pro, or in euros to your Euro account. For a transfer, once it goes through.",
+  "@xmas_sats_rule_3_body": {
+    "description": "Rules step 3 body."
+  },
+  "xmas_sats_got_it": "Got it",
+  "@xmas_sats_got_it": {
+    "description": "Closes the rules sheet."
+  },
+  "xmas_sats_load_failed": "Couldn't load your scratch cards.",
+  "@xmas_sats_load_failed": {
+    "description": "Error on the scratch cards page."
+  },
+  "xmas_sats_retry": "Try again",
+  "@xmas_sats_retry": {
+    "description": "Retry button."
+  },
+  "xmas_sats_reveal_failed": "Couldn't reveal this card. Try again in a moment.",
+  "@xmas_sats_reveal_failed": {
+    "description": "Error when the reveal call fails."
+  },
+  "xmas_sats_earned_title": "You got a scratch card",
+  "@xmas_sats_earned_title": {
+    "description": "Success screen after a payment that earned a Christmas sats scratch card, before it's scratched."
+  },
+  "xmas_sats_earned_body": "Scratch it now to see what you won, or find it later in Christmas sats.",
+  "@xmas_sats_earned_body": {
+    "description": "Success screen: under the earned-card title, before the card is scratched."
+  },
+  "xmas_sats_won_title_eur": "You won {amount}",
+  "@xmas_sats_won_title_eur": {
+    "description": "Scratch screen headline after revealing a euro prize (users without Pro).",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€0,02"
+      }
+    }
+  },
+  "xmas_sats_with_pro": "With Pro: {amount} sats",
+  "@xmas_sats_with_pro": {
+    "description": "Under a euro prize: what the same card pays with Pro.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "115"
+      }
+    }
+  },
+  "xmas_sats_paid_as": "Paid as {amount}",
+  "@xmas_sats_paid_as": {
+    "description": "Under a sats prize shown to a user without Pro: what they are actually paid in euros.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€0,42"
+      }
+    }
+  },
+  "xmas_sats_total_sub_card": "On your card balance",
+  "@xmas_sats_total_sub_card": {
+    "description": "Christmas sats header, under a sats total."
+  },
+  "xmas_sats_total_sub_euro_only": "Paid in euros to your Euro account",
+  "@xmas_sats_total_sub_euro_only": {
+    "description": "Christmas sats header, under a euro total."
+  },
+  "xmas_sats_total_sub_both": "{eur} of it paid in euros to your Euro account",
+  "@xmas_sats_total_sub_both": {
+    "description": "Christmas sats header, under the sats total when some prizes were paid in euros.",
+    "placeholders": {
+      "eur": {
+        "type": "String",
+        "example": "€0,40"
+      }
+    }
+  },
+  "xmas_sats_payout_awaiting": "Paid once your payment goes through",
+  "@xmas_sats_payout_awaiting": {
+    "description": "Prize payout status: scratched while the payment that earned it is still on its way; paid once it completes."
+  },
+  "xmas_sats_payout_on_way_euro": "On its way to your Euro account",
+  "@xmas_sats_payout_on_way_euro": {
+    "description": "Prize payout status, euro prize not paid yet."
+  },
+  "xmas_sats_payout_on_way_card": "On its way to your card balance",
+  "@xmas_sats_payout_on_way_card": {
+    "description": "Prize payout status, sats prize not paid yet."
+  },
+  "xmas_sats_payout_paid_euro": "Paid to your Euro account",
+  "@xmas_sats_payout_paid_euro": {
+    "description": "Prize payout status, euro prize paid."
+  },
+  "xmas_sats_payout_paid_card": "Added to your card balance",
+  "@xmas_sats_payout_paid_card": {
+    "description": "Prize payout status, sats prize paid."
+  },
+  "xmas_sats_payout_problem": "Our team is looking into this payout",
+  "@xmas_sats_payout_problem": {
+    "description": "Prize payout status, payout failed."
+  },
+  "xmas_sats_expires_in": "{days, plural, =0{Expires today} =1{Expires tomorrow} other{Expires in {days} days}}",
+  "@xmas_sats_expires_in": {
+    "description": "Label on a card close to expiry.",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "xmas_sats_expired": "Expired",
+  "@xmas_sats_expired": {
+    "description": "A card that was not scratched in time."
+  },
+  "xmas_sats_voided": "Payment didn't go through",
+  "@xmas_sats_voided": {
+    "description": "A card whose payment was reversed."
+  },
+  "xmas_sats_err_expired": "This card has expired.",
+  "@xmas_sats_err_expired": {
+    "description": "Scratching an expired card."
+  },
+  "xmas_sats_err_voided": "Your payment didn't go through, so this card was cancelled.",
+  "@xmas_sats_err_voided": {
+    "description": "Scratching a voided card."
+  },
+  "xmas_sats_err_not_found": "We couldn't find this card.",
+  "@xmas_sats_err_not_found": {
+    "description": "Scratching a card the server doesn't know."
+  },
+  "xmas_sats_err_business": "Scratch cards are for personal accounts only.",
+  "@xmas_sats_err_business": {
+    "description": "Business accounts can't scratch."
+  },
+  "xmas_sats_tx_subtype": "Scratch card",
+  "@xmas_sats_tx_subtype": {
+    "description": "Transaction list: subtitle of a Christmas sats scratch card prize."
+  }
 }
