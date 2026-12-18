@@ -12528,38 +12528,38 @@ class BringinTranslationsDe extends BringinTranslations {
       'Aus deiner Bitcoin-Wallet umgewandelt.';
 
   @override
-  String get xmas_sats_banner_title => 'Every payment is\na scratch';
+  String get xmas_sats_banner_title => 'Jede Zahlung ist\neine Rubbelkarte';
 
   @override
   String xmas_sats_banner_cta(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Scratch $count cards',
-      one: 'Scratch 1 card',
+      other: '$count Karten rubbeln',
+      one: '1 Karte rubbeln',
     );
     return '$_temp0';
   }
 
   @override
-  String get xmas_sats_banner_cta_none => 'See your cards';
+  String get xmas_sats_banner_cta_none => 'Deine Karten ansehen';
 
   @override
   String get xmas_sats_banner_semantics =>
-      'Christmas sats: open your scratch cards';
+      'Weihnachts-Sats: deine Rubbelkarten öffnen';
 
   @override
-  String get xmas_sats_title => 'Christmas sats';
+  String get xmas_sats_title => 'Weihnachts-Sats';
 
   @override
-  String get xmas_sats_how_it_works => 'How it works';
+  String get xmas_sats_how_it_works => 'So funktioniert\'s';
 
   @override
-  String get xmas_sats_total_label => 'You\'ve won so far';
+  String get xmas_sats_total_label => 'Bisher gewonnen';
 
   @override
   String xmas_sats_amount_sats(String amount) {
-    return '$amount sats';
+    return '$amount Sats';
   }
 
   @override
@@ -12567,217 +12567,222 @@ class BringinTranslationsDe extends BringinTranslations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'To scratch ($count)',
-      zero: 'To scratch',
+      other: 'Zum Rubbeln ($count)',
+      zero: 'Zum Rubbeln',
     );
     return '$_temp0';
   }
 
   @override
-  String get xmas_sats_scratched => 'Scratched';
+  String get xmas_sats_scratched => 'Gerubbelt';
 
   @override
   String xmas_sats_all_scratched(String amount) {
-    return 'Pay by card, or send $amount or more, to earn another card.';
+    return 'Zahle mit Karte oder sende mindestens $amount, um eine neue Karte zu bekommen.';
   }
 
   @override
   String get xmas_sats_locked_tile =>
-      'Send euros or pay by card to get another card';
+      'Sende Euro oder zahle mit Karte, um eine neue Karte zu bekommen';
 
   @override
   String xmas_sats_source_send(String date) {
-    return 'Sent euros · $date';
+    return 'Euro gesendet · $date';
   }
 
   @override
   String xmas_sats_source_card(String date) {
-    return 'Card payment · $date';
+    return 'Kartenzahlung · $date';
   }
 
   @override
   String xmas_sats_why_card(String date) {
-    return 'For your card payment on $date. Every card wins.';
+    return 'Für deine Kartenzahlung am $date. Jede Karte gewinnt.';
   }
 
   @override
   String xmas_sats_why_send(String date) {
-    return 'For your euro transfer on $date. Every card wins.';
+    return 'Für deine Euro-Überweisung am $date. Jede Karte gewinnt.';
   }
 
   @override
-  String get xmas_sats_scratch_title => 'Scratch to reveal your reward';
+  String get xmas_sats_scratch_title => 'Rubbel frei und sieh deinen Gewinn';
 
   @override
   String get xmas_sats_scratch_semantics =>
-      'Scratch card. Double tap to reveal your reward.';
+      'Rubbelkarte. Doppeltippen, um deinen Gewinn zu sehen.';
 
   @override
-  String get xmas_sats_you_won => 'You won';
+  String get xmas_sats_you_won => 'Du hast gewonnen';
 
   @override
-  String get xmas_sats_sats_unit => 'sats';
+  String get xmas_sats_sats_unit => 'Sats';
 
   @override
   String xmas_sats_won_title(String amount) {
-    return 'You won $amount sats';
+    return 'Du hast $amount Sats gewonnen';
   }
 
   @override
-  String get xmas_sats_pro_nudge_title => 'Keep your next reward in sats';
+  String get xmas_sats_pro_nudge_title =>
+      'Behalte deinen nächsten Gewinn in Sats';
 
   @override
   String get xmas_sats_pro_nudge_body =>
-      'Without Pro, rewards are paid in euros. With Pro, they land as sats on your card balance.';
+      'Ohne Pro werden Gewinne in Euro ausgezahlt. Mit Pro landen sie als Sats auf deinem Kartenguthaben.';
 
   @override
-  String get xmas_sats_get_pro => 'Get Pro';
+  String get xmas_sats_get_pro => 'Pro holen';
 
   @override
-  String get xmas_sats_post_on => 'Share on';
+  String get xmas_sats_post_on => 'Teilen auf';
 
   @override
-  String get xmas_sats_post_on_x_semantics => 'Share on X';
+  String get xmas_sats_post_on_x_semantics => 'Auf X teilen';
 
   @override
   String xmas_sats_share_text(String amount, String max) {
-    return 'I just won $amount sats with a @bringinxyz scratch card 🎁 This Christmas every payment is a scratch. Win up to $max sats 👉';
+    return 'Ich habe gerade $amount Sats mit einer @bringinxyz Rubbelkarte gewonnen 🎁 Diese Weihnachten ist jede Zahlung eine Rubbelkarte. Gewinne bis zu $max Sats 👉';
   }
 
   @override
-  String get xmas_sats_next_card => 'Scratch the next one';
+  String get xmas_sats_next_card => 'Nächste Karte rubbeln';
 
   @override
-  String get xmas_sats_done => 'Done';
+  String get xmas_sats_done => 'Fertig';
 
   @override
-  String get xmas_sats_rules_title => 'How Christmas sats work';
+  String get xmas_sats_rules_title => 'So funktionieren Weihnachts-Sats';
 
   @override
-  String get xmas_sats_rule_1_title => 'Pay or send';
+  String get xmas_sats_rule_1_title => 'Zahlen oder senden';
 
   @override
   String xmas_sats_rule_1_body(String amount, int count) {
-    return 'Every card payment earns a card, whatever the amount. So does sending $amount or more to someone. You can earn up to $count a day.';
+    return 'Jede Kartenzahlung bringt dir eine Karte, egal wie hoch. Genauso, wenn du jemandem mindestens $amount sendest. Du kannst bis zu $count Karten pro Tag bekommen.';
   }
 
   @override
-  String get xmas_sats_rule_2_title => 'Scratch it';
+  String get xmas_sats_rule_2_title => 'Rubbeln';
 
   @override
   String xmas_sats_rule_2_body(String sats) {
-    return 'Scratch your cards whenever you like. Every card wins, up to $sats sats.';
+    return 'Rubbel deine Karten, wann du willst. Jede Karte gewinnt, bis zu $sats Sats.';
   }
 
   @override
   String xmas_sats_cards_valid_until(String date) {
-    return 'Cards last until $date.';
+    return 'Karten gelten bis $date.';
   }
 
   @override
-  String get xmas_sats_rule_3_title => 'Get paid';
+  String get xmas_sats_rule_3_title => 'Auszahlung';
 
   @override
   String get xmas_sats_rule_3_body =>
-      'As sats on your card balance with Pro, or in euros to your Euro account. For a transfer, once it goes through.';
+      'Mit Pro als Sats auf dein Kartenguthaben, sonst in Euro auf dein Euro-Konto. Bei einer Überweisung, sobald sie durch ist.';
 
   @override
-  String get xmas_sats_got_it => 'Got it';
+  String get xmas_sats_got_it => 'Verstanden';
 
   @override
-  String get xmas_sats_load_failed => 'Couldn\'t load your scratch cards.';
+  String get xmas_sats_load_failed =>
+      'Deine Rubbelkarten konnten nicht geladen werden.';
 
   @override
-  String get xmas_sats_retry => 'Try again';
+  String get xmas_sats_retry => 'Erneut versuchen';
 
   @override
   String get xmas_sats_reveal_failed =>
-      'Couldn\'t reveal this card. Try again in a moment.';
+      'Diese Karte konnte nicht aufgedeckt werden. Versuche es gleich noch einmal.';
 
   @override
-  String get xmas_sats_earned_title => 'You got a scratch card';
+  String get xmas_sats_earned_title => 'Du hast eine Rubbelkarte bekommen';
 
   @override
   String get xmas_sats_earned_body =>
-      'Scratch it now to see what you won, or find it later in Christmas sats.';
+      'Rubbel sie jetzt frei und sieh, was du gewonnen hast, oder finde sie später unter Weihnachts-Sats.';
 
   @override
   String xmas_sats_won_title_eur(String amount) {
-    return 'You won $amount';
+    return 'Du hast $amount gewonnen';
   }
 
   @override
   String xmas_sats_with_pro(String amount) {
-    return 'With Pro: $amount sats';
+    return 'Mit Pro: $amount Sats';
   }
 
   @override
   String xmas_sats_paid_as(String amount) {
-    return 'Paid as $amount';
+    return 'Ausgezahlt als $amount';
   }
 
   @override
-  String get xmas_sats_total_sub_card => 'On your card balance';
+  String get xmas_sats_total_sub_card => 'Auf deinem Kartenguthaben';
 
   @override
   String get xmas_sats_total_sub_euro_only =>
-      'Paid in euros to your Euro account';
+      'In Euro auf dein Euro-Konto ausgezahlt';
 
   @override
   String xmas_sats_total_sub_both(String eur) {
-    return '$eur of it paid in euros to your Euro account';
+    return 'Davon $eur in Euro auf dein Euro-Konto ausgezahlt';
   }
 
   @override
-  String get xmas_sats_payout_awaiting => 'Paid once your payment goes through';
+  String get xmas_sats_payout_awaiting =>
+      'Ausgezahlt, sobald deine Zahlung durch ist';
 
   @override
-  String get xmas_sats_payout_on_way_euro => 'On its way to your Euro account';
+  String get xmas_sats_payout_on_way_euro => 'Unterwegs auf dein Euro-Konto';
 
   @override
-  String get xmas_sats_payout_on_way_card => 'On its way to your card balance';
+  String get xmas_sats_payout_on_way_card =>
+      'Unterwegs auf dein Kartenguthaben';
 
   @override
-  String get xmas_sats_payout_paid_euro => 'Paid to your Euro account';
+  String get xmas_sats_payout_paid_euro => 'Auf dein Euro-Konto ausgezahlt';
 
   @override
-  String get xmas_sats_payout_paid_card => 'Added to your card balance';
+  String get xmas_sats_payout_paid_card =>
+      'Deinem Kartenguthaben gutgeschrieben';
 
   @override
-  String get xmas_sats_payout_problem => 'Our team is looking into this payout';
+  String get xmas_sats_payout_problem => 'Unser Team prüft diese Auszahlung';
 
   @override
   String xmas_sats_expires_in(int days) {
     String _temp0 = intl.Intl.pluralLogic(
       days,
       locale: localeName,
-      other: 'Expires in $days days',
-      one: 'Expires tomorrow',
-      zero: 'Expires today',
+      other: 'Läuft in $days Tagen ab',
+      one: 'Läuft morgen ab',
+      zero: 'Läuft heute ab',
     );
     return '$_temp0';
   }
 
   @override
-  String get xmas_sats_expired => 'Expired';
+  String get xmas_sats_expired => 'Abgelaufen';
 
   @override
-  String get xmas_sats_voided => 'Payment didn\'t go through';
+  String get xmas_sats_voided => 'Zahlung nicht durchgegangen';
 
   @override
-  String get xmas_sats_err_expired => 'This card has expired.';
+  String get xmas_sats_err_expired => 'Diese Karte ist abgelaufen.';
 
   @override
   String get xmas_sats_err_voided =>
-      'Your payment didn\'t go through, so this card was cancelled.';
+      'Deine Zahlung ist nicht durchgegangen, deshalb wurde diese Karte storniert.';
 
   @override
-  String get xmas_sats_err_not_found => 'We couldn\'t find this card.';
+  String get xmas_sats_err_not_found => 'Wir konnten diese Karte nicht finden.';
 
   @override
   String get xmas_sats_err_business =>
-      'Scratch cards are for personal accounts only.';
+      'Rubbelkarten gibt es nur für private Konten.';
 
   @override
-  String get xmas_sats_tx_subtype => 'Scratch card';
+  String get xmas_sats_tx_subtype => 'Rubbelkarte';
 }
