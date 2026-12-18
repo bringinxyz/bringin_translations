@@ -20824,7 +20824,7 @@ abstract class BringinTranslations {
   /// Christmas sats home banner title (two lines).
   ///
   /// In en, this message translates to:
-  /// **'Send or pay a bill,\nwin free sats'**
+  /// **'Send, pay or use your card,\nwin free sats'**
   String get xmas_sats_banner_title;
 
   /// Banner pill when unscratched cards are waiting.
@@ -20884,13 +20884,13 @@ abstract class BringinTranslations {
   /// Christmas sats page, To scratch section, when there is nothing to scratch.
   ///
   /// In en, this message translates to:
-  /// **'Send {amount} or more to someone or pay a bill to earn a card.'**
+  /// **'Send or pay {amount} or more, by bank transfer or with your card, to earn a card.'**
   String xmas_sats_all_scratched(String amount);
 
   /// Dashed placeholder tile at the end of the grid.
   ///
   /// In en, this message translates to:
-  /// **'Send euros or pay a bill to get another card'**
+  /// **'Send euros or pay by card to get another card'**
   String get xmas_sats_locked_tile;
 
   /// What earned the card.
@@ -20898,6 +20898,18 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Sent euros · {date}'**
   String xmas_sats_source_send(String date);
+
+  /// What earned the card: a Bringin card payment.
+  ///
+  /// In en, this message translates to:
+  /// **'Card payment · {date}'**
+  String xmas_sats_source_card(String date);
+
+  /// Scratch screen body before scratching, for a card earned by a card payment.
+  ///
+  /// In en, this message translates to:
+  /// **'For your card payment on {date}. Every card wins.'**
+  String xmas_sats_why_card(String date);
 
   /// Scratch screen body before scratching.
   ///
@@ -20968,7 +20980,7 @@ abstract class BringinTranslations {
   /// Prefilled X post. No trading words.
   ///
   /// In en, this message translates to:
-  /// **'I just won {amount} sats from a Bringin scratch card. Send euros or pay bills with Bringin to win your own.'**
+  /// **'I just won {amount} sats from a Bringin scratch card. Send euros or pay by card with Bringin to win your own.'**
   String xmas_sats_share_text(String amount);
 
   /// Primary button after revealing when more cards wait.
@@ -20992,13 +21004,13 @@ abstract class BringinTranslations {
   /// Rules step 1 title.
   ///
   /// In en, this message translates to:
-  /// **'Send or pay a bill'**
+  /// **'Send or pay'**
   String get xmas_sats_rule_1_title;
 
   /// Rules sheet, step 1.
   ///
   /// In en, this message translates to:
-  /// **'Send {amount} or more to someone or pay a bill. You earn up to one card a day.'**
+  /// **'Send {amount} or more to someone, pay a bill, or pay {amount} or more with your Bringin card. You earn up to one card a day.'**
   String xmas_sats_rule_1_body(String amount);
 
   /// Rules step 2 title.

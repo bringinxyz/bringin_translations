@@ -12281,7 +12281,8 @@ class BringinTranslationsEn extends BringinTranslations {
       'Converted from your Bitcoin wallet.';
 
   @override
-  String get xmas_sats_banner_title => 'Send or pay a bill,\nwin free sats';
+  String get xmas_sats_banner_title =>
+      'Send, pay or use your card,\nwin free sats';
 
   @override
   String xmas_sats_banner_cta(int count) {
@@ -12331,16 +12332,26 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String xmas_sats_all_scratched(String amount) {
-    return 'Send $amount or more to someone or pay a bill to earn a card.';
+    return 'Send or pay $amount or more, by bank transfer or with your card, to earn a card.';
   }
 
   @override
   String get xmas_sats_locked_tile =>
-      'Send euros or pay a bill to get another card';
+      'Send euros or pay by card to get another card';
 
   @override
   String xmas_sats_source_send(String date) {
     return 'Sent euros · $date';
+  }
+
+  @override
+  String xmas_sats_source_card(String date) {
+    return 'Card payment · $date';
+  }
+
+  @override
+  String xmas_sats_why_card(String date) {
+    return 'For your card payment on $date. Every card wins.';
   }
 
   @override
@@ -12384,7 +12395,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String xmas_sats_share_text(String amount) {
-    return 'I just won $amount sats from a Bringin scratch card. Send euros or pay bills with Bringin to win your own.';
+    return 'I just won $amount sats from a Bringin scratch card. Send euros or pay by card with Bringin to win your own.';
   }
 
   @override
@@ -12397,11 +12408,11 @@ class BringinTranslationsEn extends BringinTranslations {
   String get xmas_sats_rules_title => 'How Christmas sats work';
 
   @override
-  String get xmas_sats_rule_1_title => 'Send or pay a bill';
+  String get xmas_sats_rule_1_title => 'Send or pay';
 
   @override
   String xmas_sats_rule_1_body(String amount) {
-    return 'Send $amount or more to someone or pay a bill. You earn up to one card a day.';
+    return 'Send $amount or more to someone, pay a bill, or pay $amount or more with your Bringin card. You earn up to one card a day.';
   }
 
   @override
