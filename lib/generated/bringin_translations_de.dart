@@ -12624,24 +12624,24 @@ class BringinTranslationsDe extends BringinTranslations {
   }
 
   @override
-  String get xmas_sats_pro_nudge_title => 'Get your next reward in sats';
+  String get xmas_sats_pro_nudge_title => 'Keep your next reward in sats';
 
   @override
   String get xmas_sats_pro_nudge_body =>
-      'With Pro, scratch card rewards land as sats on your card balance.';
+      'Without Pro, rewards are paid in euros. With Pro, they land as sats on your card balance.';
 
   @override
   String get xmas_sats_get_pro => 'Get Pro';
 
   @override
-  String get xmas_sats_post_on => 'Post on';
+  String get xmas_sats_post_on => 'Share on';
 
   @override
-  String get xmas_sats_post_on_x_semantics => 'Post on X';
+  String get xmas_sats_post_on_x_semantics => 'Share on X';
 
   @override
-  String xmas_sats_share_text(String amount) {
-    return 'I just won $amount sats from a Bringin scratch card. Pay by card or send euros with Bringin to win your own.';
+  String xmas_sats_share_text(String amount, String max) {
+    return 'I just won $amount sats with a @bringinxyz scratch card 🎁 This Christmas every payment is a scratch. Win up to $max sats 👉';
   }
 
   @override
@@ -12709,6 +12709,11 @@ class BringinTranslationsDe extends BringinTranslations {
   @override
   String xmas_sats_with_pro(String amount) {
     return 'With Pro: $amount sats';
+  }
+
+  @override
+  String xmas_sats_paid_as(String amount) {
+    return 'Paid as $amount';
   }
 
   @override

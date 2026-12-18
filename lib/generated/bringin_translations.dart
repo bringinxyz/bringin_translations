@@ -20950,13 +20950,13 @@ abstract class BringinTranslations {
   /// Nudge shown to users without Pro after revealing.
   ///
   /// In en, this message translates to:
-  /// **'Get your next reward in sats'**
+  /// **'Keep your next reward in sats'**
   String get xmas_sats_pro_nudge_title;
 
   /// Body of the Pro nudge.
   ///
   /// In en, this message translates to:
-  /// **'With Pro, scratch card rewards land as sats on your card balance.'**
+  /// **'Without Pro, rewards are paid in euros. With Pro, they land as sats on your card balance.'**
   String get xmas_sats_pro_nudge_body;
 
   /// Button in the Pro nudge.
@@ -20968,20 +20968,20 @@ abstract class BringinTranslations {
   /// Share button text; the X logo follows it.
   ///
   /// In en, this message translates to:
-  /// **'Post on'**
+  /// **'Share on'**
   String get xmas_sats_post_on;
 
   /// Screen-reader label for the share button.
   ///
   /// In en, this message translates to:
-  /// **'Post on X'**
+  /// **'Share on X'**
   String get xmas_sats_post_on_x_semantics;
 
-  /// Prefilled X post. No trading words.
+  /// Prefilled X post; the user's referral link follows it. No trading words.
   ///
   /// In en, this message translates to:
-  /// **'I just won {amount} sats from a Bringin scratch card. Pay by card or send euros with Bringin to win your own.'**
-  String xmas_sats_share_text(String amount);
+  /// **'I just won {amount} sats with a @bringinxyz scratch card 🎁 This Christmas every payment is a scratch. Win up to {max} sats 👉'**
+  String xmas_sats_share_text(String amount, String max);
 
   /// Primary button after revealing when more cards wait.
   ///
@@ -21090,6 +21090,12 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'With Pro: {amount} sats'**
   String xmas_sats_with_pro(String amount);
+
+  /// Under a sats prize shown to a user without Pro: what they are actually paid in euros.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid as {amount}'**
+  String xmas_sats_paid_as(String amount);
 
   /// Christmas sats header, under a sats total.
   ///
