@@ -20824,7 +20824,7 @@ abstract class BringinTranslations {
   /// Christmas sats home banner title (two lines).
   ///
   /// In en, this message translates to:
-  /// **'Send, pay or use your card,\nwin free sats'**
+  /// **'Every payment is\na scratch'**
   String get xmas_sats_banner_title;
 
   /// Banner pill when unscratched cards are waiting.
@@ -20884,7 +20884,7 @@ abstract class BringinTranslations {
   /// Christmas sats page, To scratch section, when there is nothing to scratch.
   ///
   /// In en, this message translates to:
-  /// **'Send or pay {amount} or more, by bank transfer or with your card, to earn a card.'**
+  /// **'Pay by card, or send {amount} or more, to earn another card.'**
   String xmas_sats_all_scratched(String amount);
 
   /// Dashed placeholder tile at the end of the grid.
@@ -20980,7 +20980,7 @@ abstract class BringinTranslations {
   /// Prefilled X post. No trading words.
   ///
   /// In en, this message translates to:
-  /// **'I just won {amount} sats from a Bringin scratch card. Send euros or pay by card with Bringin to win your own.'**
+  /// **'I just won {amount} sats from a Bringin scratch card. Pay by card or send euros with Bringin to win your own.'**
   String xmas_sats_share_text(String amount);
 
   /// Primary button after revealing when more cards wait.
@@ -21004,14 +21004,14 @@ abstract class BringinTranslations {
   /// Rules step 1 title.
   ///
   /// In en, this message translates to:
-  /// **'Send or pay'**
+  /// **'Pay or send'**
   String get xmas_sats_rule_1_title;
 
-  /// Rules sheet, step 1.
+  /// Rules, step 1. amount = minimum for a bank transfer; count = cards a day.
   ///
   /// In en, this message translates to:
-  /// **'Send {amount} or more to someone, pay a bill, or pay {amount} or more with your Bringin card. You earn up to one card a day.'**
-  String xmas_sats_rule_1_body(String amount);
+  /// **'Every card payment earns a card, whatever the amount. So does sending {amount} or more to someone. You can earn up to {count} a day.'**
+  String xmas_sats_rule_1_body(String amount, int count);
 
   /// Rules step 2 title.
   ///
@@ -21019,11 +21019,17 @@ abstract class BringinTranslations {
   /// **'Scratch it'**
   String get xmas_sats_rule_2_title;
 
-  /// Rules sheet, step 2.
+  /// Rules, step 2.
   ///
   /// In en, this message translates to:
-  /// **'Scratch your cards whenever you like. Every card wins, up to {sats} sats. Cards last {days} days.'**
-  String xmas_sats_rule_2_body(String sats, int days);
+  /// **'Scratch your cards whenever you like. Every card wins, up to {sats} sats.'**
+  String xmas_sats_rule_2_body(String sats);
+
+  /// Rules, step 2, after the body: when unscratched cards expire.
+  ///
+  /// In en, this message translates to:
+  /// **'Cards last until {date}.'**
+  String xmas_sats_cards_valid_until(String date);
 
   /// Rules sheet, step 3 title.
   ///
@@ -21034,7 +21040,7 @@ abstract class BringinTranslations {
   /// Rules step 3 body.
   ///
   /// In en, this message translates to:
-  /// **'Once your payment goes through: as sats on your card balance with Pro, or in euros to your Euro account.'**
+  /// **'As sats on your card balance with Pro, or in euros to your Euro account. For a transfer, once it goes through.'**
   String get xmas_sats_rule_3_body;
 
   /// Closes the rules sheet.

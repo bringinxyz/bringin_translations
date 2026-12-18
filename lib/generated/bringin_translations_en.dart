@@ -12281,8 +12281,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Converted from your Bitcoin wallet.';
 
   @override
-  String get xmas_sats_banner_title =>
-      'Send, pay or use your card,\nwin free sats';
+  String get xmas_sats_banner_title => 'Every payment is\na scratch';
 
   @override
   String xmas_sats_banner_cta(int count) {
@@ -12332,7 +12331,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String xmas_sats_all_scratched(String amount) {
-    return 'Send or pay $amount or more, by bank transfer or with your card, to earn a card.';
+    return 'Pay by card, or send $amount or more, to earn another card.';
   }
 
   @override
@@ -12395,7 +12394,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String xmas_sats_share_text(String amount) {
-    return 'I just won $amount sats from a Bringin scratch card. Send euros or pay by card with Bringin to win your own.';
+    return 'I just won $amount sats from a Bringin scratch card. Pay by card or send euros with Bringin to win your own.';
   }
 
   @override
@@ -12408,19 +12407,24 @@ class BringinTranslationsEn extends BringinTranslations {
   String get xmas_sats_rules_title => 'How Christmas sats work';
 
   @override
-  String get xmas_sats_rule_1_title => 'Send or pay';
+  String get xmas_sats_rule_1_title => 'Pay or send';
 
   @override
-  String xmas_sats_rule_1_body(String amount) {
-    return 'Send $amount or more to someone, pay a bill, or pay $amount or more with your Bringin card. You earn up to one card a day.';
+  String xmas_sats_rule_1_body(String amount, int count) {
+    return 'Every card payment earns a card, whatever the amount. So does sending $amount or more to someone. You can earn up to $count a day.';
   }
 
   @override
   String get xmas_sats_rule_2_title => 'Scratch it';
 
   @override
-  String xmas_sats_rule_2_body(String sats, int days) {
-    return 'Scratch your cards whenever you like. Every card wins, up to $sats sats. Cards last $days days.';
+  String xmas_sats_rule_2_body(String sats) {
+    return 'Scratch your cards whenever you like. Every card wins, up to $sats sats.';
+  }
+
+  @override
+  String xmas_sats_cards_valid_until(String date) {
+    return 'Cards last until $date.';
   }
 
   @override
@@ -12428,7 +12432,7 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get xmas_sats_rule_3_body =>
-      'Once your payment goes through: as sats on your card balance with Pro, or in euros to your Euro account.';
+      'As sats on your card balance with Pro, or in euros to your Euro account. For a transfer, once it goes through.';
 
   @override
   String get xmas_sats_got_it => 'Got it';

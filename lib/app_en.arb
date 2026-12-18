@@ -7965,7 +7965,7 @@
     }
   },
   "send_btc_bank_converted_note": "Converted from your Bitcoin wallet.",
-  "xmas_sats_banner_title": "Send, pay or use your card,\nwin free sats",
+  "xmas_sats_banner_title": "Every payment is\na scratch",
   "@xmas_sats_banner_title": {
     "description": "Christmas sats home banner title (two lines)."
   },
@@ -8021,7 +8021,7 @@
   "@xmas_sats_scratched": {
     "description": "Section heading for revealed cards."
   },
-  "xmas_sats_all_scratched": "Send or pay {amount} or more, by bank transfer or with your card, to earn a card.",
+  "xmas_sats_all_scratched": "Pay by card, or send {amount} or more, to earn another card.",
   "@xmas_sats_all_scratched": {
     "description": "Christmas sats page, To scratch section, when there is nothing to scratch.",
     "placeholders": {
@@ -8121,7 +8121,7 @@
   "@xmas_sats_post_on_x_semantics": {
     "description": "Screen-reader label for the share button."
   },
-  "xmas_sats_share_text": "I just won {amount} sats from a Bringin scratch card. Send euros or pay by card with Bringin to win your own.",
+  "xmas_sats_share_text": "I just won {amount} sats from a Bringin scratch card. Pay by card or send euros with Bringin to win your own.",
   "@xmas_sats_share_text": {
     "description": "Prefilled X post. No trading words.",
     "placeholders": {
@@ -8143,17 +8143,21 @@
   "@xmas_sats_rules_title": {
     "description": "Rules sheet title."
   },
-  "xmas_sats_rule_1_title": "Send or pay",
+  "xmas_sats_rule_1_title": "Pay or send",
   "@xmas_sats_rule_1_title": {
     "description": "Rules step 1 title."
   },
-  "xmas_sats_rule_1_body": "Send {amount} or more to someone, pay a bill, or pay {amount} or more with your Bringin card. You earn up to one card a day.",
+  "xmas_sats_rule_1_body": "Every card payment earns a card, whatever the amount. So does sending {amount} or more to someone. You can earn up to {count} a day.",
   "@xmas_sats_rule_1_body": {
-    "description": "Rules sheet, step 1.",
+    "description": "Rules, step 1. amount = minimum for a bank transfer; count = cards a day.",
     "placeholders": {
       "amount": {
         "type": "String",
         "example": "€10"
+      },
+      "count": {
+        "type": "int",
+        "example": "5"
       }
     }
   },
@@ -8161,16 +8165,23 @@
   "@xmas_sats_rule_2_title": {
     "description": "Rules step 2 title."
   },
-  "xmas_sats_rule_2_body": "Scratch your cards whenever you like. Every card wins, up to {sats} sats. Cards last {days} days.",
+  "xmas_sats_rule_2_body": "Scratch your cards whenever you like. Every card wins, up to {sats} sats.",
   "@xmas_sats_rule_2_body": {
-    "description": "Rules sheet, step 2.",
+    "description": "Rules, step 2.",
     "placeholders": {
       "sats": {
         "type": "String",
-        "example": "21 000"
-      },
-      "days": {
-        "type": "int"
+        "example": "100 000"
+      }
+    }
+  },
+  "xmas_sats_cards_valid_until": "Cards last until {date}.",
+  "@xmas_sats_cards_valid_until": {
+    "description": "Rules, step 2, after the body: when unscratched cards expire.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "4 Jan"
       }
     }
   },
@@ -8178,7 +8189,7 @@
   "@xmas_sats_rule_3_title": {
     "description": "Rules sheet, step 3 title."
   },
-  "xmas_sats_rule_3_body": "Once your payment goes through: as sats on your card balance with Pro, or in euros to your Euro account.",
+  "xmas_sats_rule_3_body": "As sats on your card balance with Pro, or in euros to your Euro account. For a transfer, once it goes through.",
   "@xmas_sats_rule_3_body": {
     "description": "Rules step 3 body."
   },
