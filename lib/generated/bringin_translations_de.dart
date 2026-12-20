@@ -12528,7 +12528,7 @@ class BringinTranslationsDe extends BringinTranslations {
       'Aus deiner Bitcoin-Wallet umgewandelt.';
 
   @override
-  String get xmas_sats_banner_title => 'Jede Zahlung ist\neine Rubbelkarte';
+  String get xmas_sats_banner_title => 'Gratis Sats\nbei jeder Zahlung';
 
   @override
   String xmas_sats_banner_cta(int count) {

@@ -12281,7 +12281,7 @@ class BringinTranslationsEn extends BringinTranslations {
       'Converted from your Bitcoin wallet.';
 
   @override
-  String get xmas_sats_banner_title => 'Every payment is\na scratch';
+  String get xmas_sats_banner_title => 'Earn free sats\non every payment';
 
   @override
   String xmas_sats_banner_cta(int count) {

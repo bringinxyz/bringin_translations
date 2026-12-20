@@ -7107,7 +7107,7 @@
   "send_btc_bank_failed": "Dein Bitcoin konnte nicht in Euro umgewandelt werden. Bitte kontaktiere den Support.",
   "send_btc_bank_payout_failed": "Deine Euro sind auf deinem Euro-Konto. Du kannst {name} mit „Euro senden“ bezahlen.",
   "send_btc_bank_converted_note": "Aus deiner Bitcoin-Wallet umgewandelt.",
-  "xmas_sats_banner_title": "Jede Zahlung ist\neine Rubbelkarte",
+  "xmas_sats_banner_title": "Gratis Sats\nbei jeder Zahlung",
   "xmas_sats_banner_cta": "{count, plural, =1{1 Karte rubbeln} other{{count} Karten rubbeln}}",
   "xmas_sats_banner_cta_none": "Deine Karten ansehen",
   "xmas_sats_banner_semantics": "Weihnachts-Sats: deine Rubbelkarten öffnen",
