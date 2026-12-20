@@ -20824,7 +20824,7 @@ abstract class BringinTranslations {
   /// Christmas sats home banner title (two lines).
   ///
   /// In en, this message translates to:
-  /// **'Every payment is\na scratch'**
+  /// **'Earn free sats\non every payment'**
   String get xmas_sats_banner_title;
 
   /// Banner pill when unscratched cards are waiting.

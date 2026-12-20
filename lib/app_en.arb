@@ -7965,7 +7965,7 @@
     }
   },
   "send_btc_bank_converted_note": "Converted from your Bitcoin wallet.",
-  "xmas_sats_banner_title": "Every payment is\na scratch",
+  "xmas_sats_banner_title": "Earn free sats\non every payment",
   "@xmas_sats_banner_title": {
     "description": "Christmas sats home banner title (two lines)."
   },
