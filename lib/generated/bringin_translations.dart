@@ -8682,7 +8682,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_xpub_mismatch.
   ///
   /// In en, this message translates to:
-  /// **'That’s not the address my wallet shows'**
+  /// **'My wallet shows a different address'**
   String get buy_xpub_mismatch;
 
   /// No description provided for @buy_xpub_prove_ownership.
@@ -21198,6 +21198,402 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Scratch card'**
   String get xmas_sats_tx_subtype;
+
+  /// Buy to wallet, first step: heading of the list of wallets (Bringin Bitcoin wallet and connected wallets).
+  ///
+  /// In en, this message translates to:
+  /// **'Wallets'**
+  String get buy_section_wallets;
+
+  /// Buy to wallet, first step: heading of the list of single saved on-chain and Lightning addresses.
+  ///
+  /// In en, this message translates to:
+  /// **'Addresses'**
+  String get buy_section_addresses;
+
+  /// Buy to wallet: tip under Wallets when no wallet is connected yet.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap + to connect BlueWallet, the Blockstream app, Sparrow or a Trezor. Each purchase then goes to a new address in that wallet.'**
+  String get buy_connect_wallet_tip;
+
+  /// Title of the page listing wallets the user can connect.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect a wallet'**
+  String get connect_wallet_title;
+
+  /// Connect a wallet page: intro line.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect once. Every purchase then goes to a new address in your wallet.'**
+  String get connect_wallet_intro;
+
+  /// Badge next to Trezor on the Connect a wallet page.
+  ///
+  /// In en, this message translates to:
+  /// **'One tap'**
+  String get connect_wallet_trezor_badge;
+
+  /// Connect a wallet page: line under Trezor.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve on your Trezor device.'**
+  String get connect_wallet_trezor_hint;
+
+  /// Connect a wallet page: line under Blockstream app.
+  ///
+  /// In en, this message translates to:
+  /// **'Formerly Green. Single-signature wallets.'**
+  String get connect_wallet_blockstream_hint;
+
+  /// Connect a wallet page: line under Sparrow.
+  ///
+  /// In en, this message translates to:
+  /// **'On your computer. Copy your wallet key there.'**
+  String get connect_wallet_sparrow_hint;
+
+  /// Connect a wallet page: footnote.
+  ///
+  /// In en, this message translates to:
+  /// **'Want to use one address instead? Go back and tap + next to Addresses.'**
+  String get connect_wallet_use_address_hint;
+
+  /// Wallet app name. Usually not translated.
+  ///
+  /// In en, this message translates to:
+  /// **'BlueWallet'**
+  String get wallet_name_bluewallet;
+
+  /// Wallet app name (Blockstream, formerly Green).
+  ///
+  /// In en, this message translates to:
+  /// **'Blockstream app'**
+  String get wallet_name_blockstream;
+
+  /// Wallet app name. Usually not translated.
+  ///
+  /// In en, this message translates to:
+  /// **'Sparrow'**
+  String get wallet_name_sparrow;
+
+  /// Header of the guide and paste pages, e.g. Connect BlueWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect {wallet}'**
+  String connect_wallet_header(String wallet);
+
+  /// Subtitle of the guide page.
+  ///
+  /// In en, this message translates to:
+  /// **'Step 1 of 2: copy your wallet key'**
+  String get connect_wallet_step_copy;
+
+  /// Subtitle of the paste page.
+  ///
+  /// In en, this message translates to:
+  /// **'Step 2 of 2: paste your wallet key'**
+  String get connect_wallet_step_paste;
+
+  /// Guide intro for BlueWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy your wallet\'s public key from BlueWallet, then paste it here. It takes about a minute.'**
+  String get connect_wallet_guide_intro_bluewallet;
+
+  /// BlueWallet guide, step 1.
+  ///
+  /// In en, this message translates to:
+  /// **'Open BlueWallet and tap the Bitcoin wallet you want to use.'**
+  String get connect_wallet_guide_bluewallet_1;
+
+  /// BlueWallet guide, step 2.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap ⋯ at the top right to open Wallet details.'**
+  String get connect_wallet_guide_bluewallet_2;
+
+  /// BlueWallet guide, step 3. 'Show Wallet XPUB' is BlueWallet's own button text.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap Show Wallet XPUB, then Copy.'**
+  String get connect_wallet_guide_bluewallet_3;
+
+  /// Guide intro for the Blockstream app.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy your wallet\'s public key from the Blockstream app (formerly Green), then paste it here.'**
+  String get connect_wallet_guide_intro_blockstream;
+
+  /// Blockstream app guide, step 1.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the Blockstream app and your wallet.'**
+  String get connect_wallet_guide_blockstream_1;
+
+  /// Blockstream app guide, step 2.
+  ///
+  /// In en, this message translates to:
+  /// **'Go to Settings, then Wallet Details under Account Settings.'**
+  String get connect_wallet_guide_blockstream_2;
+
+  /// Blockstream app guide, step 3.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy the extended public key of your Native SegWit account.'**
+  String get connect_wallet_guide_blockstream_3;
+
+  /// Blockstream app guide: note.
+  ///
+  /// In en, this message translates to:
+  /// **'Only single-signature wallets can be connected. 2FA (multisig) accounts won\'t work.'**
+  String get connect_wallet_guide_blockstream_note;
+
+  /// Guide intro for Sparrow.
+  ///
+  /// In en, this message translates to:
+  /// **'Sparrow runs on your computer. Copy your wallet\'s public key there, then send it to this phone.'**
+  String get connect_wallet_guide_intro_sparrow;
+
+  /// Sparrow guide, step 1.
+  ///
+  /// In en, this message translates to:
+  /// **'Open your wallet in Sparrow on your computer.'**
+  String get connect_wallet_guide_sparrow_1;
+
+  /// Sparrow guide, step 2.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the Settings tab.'**
+  String get connect_wallet_guide_sparrow_2;
+
+  /// Sparrow guide, step 3.
+  ///
+  /// In en, this message translates to:
+  /// **'Under Keystores, copy the key next to xpub (it starts with zpub).'**
+  String get connect_wallet_guide_sparrow_3;
+
+  /// Sparrow guide: note.
+  ///
+  /// In en, this message translates to:
+  /// **'Send it to your phone in a way you trust, like a note to yourself. Anyone with this key can see your balance, but they can\'t spend your Bitcoin.'**
+  String get connect_wallet_guide_sparrow_note;
+
+  /// Guide page: title of the reassurance notice.
+  ///
+  /// In en, this message translates to:
+  /// **'This is your wallet\'s public key.'**
+  String get connect_wallet_public_key_title;
+
+  /// Guide page: body of the reassurance notice.
+  ///
+  /// In en, this message translates to:
+  /// **'It can\'t spend or move your Bitcoin. We only use it to pick a new address in your wallet for each purchase. Never share your recovery phrase, not even with us.'**
+  String get connect_wallet_public_key_body;
+
+  /// Guide page: button to go to the paste page.
+  ///
+  /// In en, this message translates to:
+  /// **'I\'ve copied it'**
+  String get connect_wallet_copied;
+
+  /// Paste page field label for BlueWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet XPUB from BlueWallet'**
+  String get connect_wallet_key_label_bluewallet;
+
+  /// Paste page field label for the Blockstream app.
+  ///
+  /// In en, this message translates to:
+  /// **'Extended public key from the Blockstream app'**
+  String get connect_wallet_key_label_blockstream;
+
+  /// Paste page field label for Sparrow.
+  ///
+  /// In en, this message translates to:
+  /// **'zpub from Sparrow'**
+  String get connect_wallet_key_label_sparrow;
+
+  /// Paste page field placeholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Starts with zpub or xpub'**
+  String get connect_wallet_key_hint;
+
+  /// Paste page field help text.
+  ///
+  /// In en, this message translates to:
+  /// **'We check it as you paste. Nothing is saved until you confirm.'**
+  String get connect_wallet_key_help;
+
+  /// Paste page: a ypub/Taproot or other unsupported key was pasted.
+  ///
+  /// In en, this message translates to:
+  /// **'We don\'t support this wallet type yet. Create a new wallet in {wallet} and connect that one instead.'**
+  String connect_wallet_error_unsupported_type(String wallet);
+
+  /// Paste page: a testnet key was pasted in the live app.
+  ///
+  /// In en, this message translates to:
+  /// **'This key is from a test wallet. Use your real Bitcoin wallet.'**
+  String get connect_wallet_error_test_key;
+
+  /// Paste page (test builds only): a mainnet key was pasted.
+  ///
+  /// In en, this message translates to:
+  /// **'This key is from a real wallet. This test version only accepts test wallets.'**
+  String get connect_wallet_error_live_key;
+
+  /// Paste page: a single Bitcoin address was pasted.
+  ///
+  /// In en, this message translates to:
+  /// **'This is one address, not the wallet key. Follow the steps to copy the key that starts with zpub or xpub.'**
+  String get connect_wallet_error_single_address;
+
+  /// Paste page: the text isn't a valid wallet key.
+  ///
+  /// In en, this message translates to:
+  /// **'This doesn\'t look like a wallet key. Check you copied all of it.'**
+  String get connect_wallet_error_invalid;
+
+  /// Paste page: a recovery phrase or private key was pasted.
+  ///
+  /// In en, this message translates to:
+  /// **'Don\'t paste this anywhere.'**
+  String get connect_wallet_secret_title;
+
+  /// Paste page: a recovery phrase or private key was pasted.
+  ///
+  /// In en, this message translates to:
+  /// **'It looks like a recovery phrase or private key, which gives full control of your Bitcoin. We didn\'t save it. If you shared it with anyone, move your Bitcoin to a new wallet.'**
+  String get connect_wallet_secret_body;
+
+  /// Paste page: link back to the guide.
+  ///
+  /// In en, this message translates to:
+  /// **'Where do I find my wallet key?'**
+  String get connect_wallet_where_key;
+
+  /// Paste page: shown while the app checks which addresses the wallet has used.
+  ///
+  /// In en, this message translates to:
+  /// **'Checking your wallet…'**
+  String get connect_wallet_checking;
+
+  /// Confirm wallet page: where to find the first address in BlueWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'In BlueWallet: open the wallet, tap ⋯, then Show addresses. It\'s the first one in the list.'**
+  String get buy_xpub_where_bluewallet;
+
+  /// Confirm wallet page: where to find the first address in the Blockstream app.
+  ///
+  /// In en, this message translates to:
+  /// **'In the Blockstream app: Transact, Receive, ⋯, List of addresses. It\'s the first one.'**
+  String get buy_xpub_where_blockstream;
+
+  /// Confirm wallet page: where to find the first address in Sparrow.
+  ///
+  /// In en, this message translates to:
+  /// **'In Sparrow: Addresses tab, the first receive address.'**
+  String get buy_xpub_where_sparrow;
+
+  /// Confirm wallet page: where to find the first address for a Trezor.
+  ///
+  /// In en, this message translates to:
+  /// **'On your Trezor in Suite: Receive, the first address.'**
+  String get buy_xpub_where_trezor;
+
+  /// Confirm wallet page: notice above the Prove ownership button.
+  ///
+  /// In en, this message translates to:
+  /// **'Next, prove once that this wallet is yours. You need to do this before your first purchase. After that, each purchase uses a new address from this wallet.'**
+  String get buy_xpub_prove_note;
+
+  /// Sheet title when the user says the first address isn't the one their wallet shows.
+  ///
+  /// In en, this message translates to:
+  /// **'The address doesn\'t match'**
+  String get buy_xpub_mismatch_title;
+
+  /// Address mismatch sheet: first paragraph.
+  ///
+  /// In en, this message translates to:
+  /// **'Your wallet may use the other kind of address. We\'ll show you its first address so you can check again.'**
+  String get buy_xpub_mismatch_body;
+
+  /// Address mismatch sheet: button.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the other address'**
+  String get buy_xpub_mismatch_show_other;
+
+  /// Address mismatch sheet: second paragraph.
+  ///
+  /// In en, this message translates to:
+  /// **'Still no match? Don\'t connect this wallet: Bitcoin sent to these addresses wouldn\'t show up in it. Check that you copied the key of the right wallet or account, or create a new wallet.'**
+  String get buy_xpub_mismatch_still;
+
+  /// Address mismatch sheet: button.
+  ///
+  /// In en, this message translates to:
+  /// **'Paste a different key'**
+  String get buy_xpub_mismatch_paste_other;
+
+  /// Address mismatch sheet: button.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose another wallet'**
+  String get buy_xpub_mismatch_choose_other;
+
+  /// Confirm wallet page: the wallet couldn't be registered.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn\'t connect this wallet. Please try again.'**
+  String get buy_xpub_error_not_declared;
+
+  /// Title of the page for adding a single on-chain or Lightning address.
+  ///
+  /// In en, this message translates to:
+  /// **'Add an address'**
+  String get add_address_title;
+
+  /// Add an address page: a wallet key was pasted.
+  ///
+  /// In en, this message translates to:
+  /// **'That\'s a wallet key, not an address. To use a whole wallet, connect it instead.'**
+  String get add_address_error_wallet_key;
+
+  /// Add an address page: link to the Connect a wallet page.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect a wallet instead'**
+  String get add_address_connect_instead;
+
+  /// Add an address page: help text under the field.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'ll need to add a new address yourself each time your wallet changes it.'**
+  String get add_address_help;
+
+  /// Add an address page: main button.
+  ///
+  /// In en, this message translates to:
+  /// **'Add address'**
+  String get add_address_action;
+
+  /// Buy to a connected wallet: ownership was just proven but isn't confirmed yet.
+  ///
+  /// In en, this message translates to:
+  /// **'We\'re still checking that this wallet is yours. Try again in a few minutes.'**
+  String get buy_wallet_proof_pending;
+
+  /// Subtitle of a connected wallet in the Buy list whose ownership hasn't been proven yet.
+  ///
+  /// In en, this message translates to:
+  /// **'New address each time · Not verified'**
+  String get buy_wallet_not_verified_subtitle;
 }
 
 class _BringinTranslationsDelegate

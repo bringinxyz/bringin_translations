@@ -4994,7 +4994,7 @@ class BringinTranslationsEn extends BringinTranslations {
   String get buy_xpub_checking => 'Checking…';
 
   @override
-  String get buy_xpub_mismatch => 'That’s not the address my wallet shows';
+  String get buy_xpub_mismatch => 'My wallet shows a different address';
 
   @override
   String get buy_xpub_prove_ownership => 'Prove ownership';
@@ -12533,4 +12533,246 @@ class BringinTranslationsEn extends BringinTranslations {
 
   @override
   String get xmas_sats_tx_subtype => 'Scratch card';
+
+  @override
+  String get buy_section_wallets => 'Wallets';
+
+  @override
+  String get buy_section_addresses => 'Addresses';
+
+  @override
+  String get buy_connect_wallet_tip =>
+      'Tap + to connect BlueWallet, the Blockstream app, Sparrow or a Trezor. Each purchase then goes to a new address in that wallet.';
+
+  @override
+  String get connect_wallet_title => 'Connect a wallet';
+
+  @override
+  String get connect_wallet_intro =>
+      'Connect once. Every purchase then goes to a new address in your wallet.';
+
+  @override
+  String get connect_wallet_trezor_badge => 'One tap';
+
+  @override
+  String get connect_wallet_trezor_hint => 'Approve on your Trezor device.';
+
+  @override
+  String get connect_wallet_blockstream_hint =>
+      'Formerly Green. Single-signature wallets.';
+
+  @override
+  String get connect_wallet_sparrow_hint =>
+      'On your computer. Copy your wallet key there.';
+
+  @override
+  String get connect_wallet_use_address_hint =>
+      'Want to use one address instead? Go back and tap + next to Addresses.';
+
+  @override
+  String get wallet_name_bluewallet => 'BlueWallet';
+
+  @override
+  String get wallet_name_blockstream => 'Blockstream app';
+
+  @override
+  String get wallet_name_sparrow => 'Sparrow';
+
+  @override
+  String connect_wallet_header(String wallet) {
+    return 'Connect $wallet';
+  }
+
+  @override
+  String get connect_wallet_step_copy => 'Step 1 of 2: copy your wallet key';
+
+  @override
+  String get connect_wallet_step_paste => 'Step 2 of 2: paste your wallet key';
+
+  @override
+  String get connect_wallet_guide_intro_bluewallet =>
+      'Copy your wallet\'s public key from BlueWallet, then paste it here. It takes about a minute.';
+
+  @override
+  String get connect_wallet_guide_bluewallet_1 =>
+      'Open BlueWallet and tap the Bitcoin wallet you want to use.';
+
+  @override
+  String get connect_wallet_guide_bluewallet_2 =>
+      'Tap ⋯ at the top right to open Wallet details.';
+
+  @override
+  String get connect_wallet_guide_bluewallet_3 =>
+      'Tap Show Wallet XPUB, then Copy.';
+
+  @override
+  String get connect_wallet_guide_intro_blockstream =>
+      'Copy your wallet\'s public key from the Blockstream app (formerly Green), then paste it here.';
+
+  @override
+  String get connect_wallet_guide_blockstream_1 =>
+      'Open the Blockstream app and your wallet.';
+
+  @override
+  String get connect_wallet_guide_blockstream_2 =>
+      'Go to Settings, then Wallet Details under Account Settings.';
+
+  @override
+  String get connect_wallet_guide_blockstream_3 =>
+      'Copy the extended public key of your Native SegWit account.';
+
+  @override
+  String get connect_wallet_guide_blockstream_note =>
+      'Only single-signature wallets can be connected. 2FA (multisig) accounts won\'t work.';
+
+  @override
+  String get connect_wallet_guide_intro_sparrow =>
+      'Sparrow runs on your computer. Copy your wallet\'s public key there, then send it to this phone.';
+
+  @override
+  String get connect_wallet_guide_sparrow_1 =>
+      'Open your wallet in Sparrow on your computer.';
+
+  @override
+  String get connect_wallet_guide_sparrow_2 => 'Open the Settings tab.';
+
+  @override
+  String get connect_wallet_guide_sparrow_3 =>
+      'Under Keystores, copy the key next to xpub (it starts with zpub).';
+
+  @override
+  String get connect_wallet_guide_sparrow_note =>
+      'Send it to your phone in a way you trust, like a note to yourself. Anyone with this key can see your balance, but they can\'t spend your Bitcoin.';
+
+  @override
+  String get connect_wallet_public_key_title =>
+      'This is your wallet\'s public key.';
+
+  @override
+  String get connect_wallet_public_key_body =>
+      'It can\'t spend or move your Bitcoin. We only use it to pick a new address in your wallet for each purchase. Never share your recovery phrase, not even with us.';
+
+  @override
+  String get connect_wallet_copied => 'I\'ve copied it';
+
+  @override
+  String get connect_wallet_key_label_bluewallet =>
+      'Wallet XPUB from BlueWallet';
+
+  @override
+  String get connect_wallet_key_label_blockstream =>
+      'Extended public key from the Blockstream app';
+
+  @override
+  String get connect_wallet_key_label_sparrow => 'zpub from Sparrow';
+
+  @override
+  String get connect_wallet_key_hint => 'Starts with zpub or xpub';
+
+  @override
+  String get connect_wallet_key_help =>
+      'We check it as you paste. Nothing is saved until you confirm.';
+
+  @override
+  String connect_wallet_error_unsupported_type(String wallet) {
+    return 'We don\'t support this wallet type yet. Create a new wallet in $wallet and connect that one instead.';
+  }
+
+  @override
+  String get connect_wallet_error_test_key =>
+      'This key is from a test wallet. Use your real Bitcoin wallet.';
+
+  @override
+  String get connect_wallet_error_live_key =>
+      'This key is from a real wallet. This test version only accepts test wallets.';
+
+  @override
+  String get connect_wallet_error_single_address =>
+      'This is one address, not the wallet key. Follow the steps to copy the key that starts with zpub or xpub.';
+
+  @override
+  String get connect_wallet_error_invalid =>
+      'This doesn\'t look like a wallet key. Check you copied all of it.';
+
+  @override
+  String get connect_wallet_secret_title => 'Don\'t paste this anywhere.';
+
+  @override
+  String get connect_wallet_secret_body =>
+      'It looks like a recovery phrase or private key, which gives full control of your Bitcoin. We didn\'t save it. If you shared it with anyone, move your Bitcoin to a new wallet.';
+
+  @override
+  String get connect_wallet_where_key => 'Where do I find my wallet key?';
+
+  @override
+  String get connect_wallet_checking => 'Checking your wallet…';
+
+  @override
+  String get buy_xpub_where_bluewallet =>
+      'In BlueWallet: open the wallet, tap ⋯, then Show addresses. It\'s the first one in the list.';
+
+  @override
+  String get buy_xpub_where_blockstream =>
+      'In the Blockstream app: Transact, Receive, ⋯, List of addresses. It\'s the first one.';
+
+  @override
+  String get buy_xpub_where_sparrow =>
+      'In Sparrow: Addresses tab, the first receive address.';
+
+  @override
+  String get buy_xpub_where_trezor =>
+      'On your Trezor in Suite: Receive, the first address.';
+
+  @override
+  String get buy_xpub_prove_note =>
+      'Next, prove once that this wallet is yours. You need to do this before your first purchase. After that, each purchase uses a new address from this wallet.';
+
+  @override
+  String get buy_xpub_mismatch_title => 'The address doesn\'t match';
+
+  @override
+  String get buy_xpub_mismatch_body =>
+      'Your wallet may use the other kind of address. We\'ll show you its first address so you can check again.';
+
+  @override
+  String get buy_xpub_mismatch_show_other => 'Show the other address';
+
+  @override
+  String get buy_xpub_mismatch_still =>
+      'Still no match? Don\'t connect this wallet: Bitcoin sent to these addresses wouldn\'t show up in it. Check that you copied the key of the right wallet or account, or create a new wallet.';
+
+  @override
+  String get buy_xpub_mismatch_paste_other => 'Paste a different key';
+
+  @override
+  String get buy_xpub_mismatch_choose_other => 'Choose another wallet';
+
+  @override
+  String get buy_xpub_error_not_declared =>
+      'We couldn\'t connect this wallet. Please try again.';
+
+  @override
+  String get add_address_title => 'Add an address';
+
+  @override
+  String get add_address_error_wallet_key =>
+      'That\'s a wallet key, not an address. To use a whole wallet, connect it instead.';
+
+  @override
+  String get add_address_connect_instead => 'Connect a wallet instead';
+
+  @override
+  String get add_address_help =>
+      'You\'ll need to add a new address yourself each time your wallet changes it.';
+
+  @override
+  String get add_address_action => 'Add address';
+
+  @override
+  String get buy_wallet_proof_pending =>
+      'We\'re still checking that this wallet is yours. Try again in a few minutes.';
+
+  @override
+  String get buy_wallet_not_verified_subtitle =>
+      'New address each time · Not verified';
 }

@@ -2244,7 +2244,7 @@
   "buy_xpub_status_connected": "Connected",
   "buy_xpub_device_trezor": "Trezor",
   "buy_xpub_checking": "Checking…",
-  "buy_xpub_mismatch": "That’s not the address my wallet shows",
+  "buy_xpub_mismatch": "My wallet shows a different address",
   "buy_xpub_prove_ownership": "Prove ownership",
   "buy_xpub_skip": "Skip verification (only buys under €1 000)",
   "buy_ln_declare_title": "Declare wallet source",
@@ -8329,5 +8329,281 @@
   "xmas_sats_tx_subtype": "Scratch card",
   "@xmas_sats_tx_subtype": {
     "description": "Transaction list: subtitle of a Christmas sats scratch card prize."
+  },
+  "buy_section_wallets": "Wallets",
+  "@buy_section_wallets": {
+    "description": "Buy to wallet, first step: heading of the list of wallets (Bringin Bitcoin wallet and connected wallets)."
+  },
+  "buy_section_addresses": "Addresses",
+  "@buy_section_addresses": {
+    "description": "Buy to wallet, first step: heading of the list of single saved on-chain and Lightning addresses."
+  },
+  "buy_connect_wallet_tip": "Tap + to connect BlueWallet, the Blockstream app, Sparrow or a Trezor. Each purchase then goes to a new address in that wallet.",
+  "@buy_connect_wallet_tip": {
+    "description": "Buy to wallet: tip under Wallets when no wallet is connected yet."
+  },
+  "connect_wallet_title": "Connect a wallet",
+  "@connect_wallet_title": {
+    "description": "Title of the page listing wallets the user can connect."
+  },
+  "connect_wallet_intro": "Connect once. Every purchase then goes to a new address in your wallet.",
+  "@connect_wallet_intro": {
+    "description": "Connect a wallet page: intro line."
+  },
+  "connect_wallet_trezor_badge": "One tap",
+  "@connect_wallet_trezor_badge": {
+    "description": "Badge next to Trezor on the Connect a wallet page."
+  },
+  "connect_wallet_trezor_hint": "Approve on your Trezor device.",
+  "@connect_wallet_trezor_hint": {
+    "description": "Connect a wallet page: line under Trezor."
+  },
+  "connect_wallet_blockstream_hint": "Formerly Green. Single-signature wallets.",
+  "@connect_wallet_blockstream_hint": {
+    "description": "Connect a wallet page: line under Blockstream app."
+  },
+  "connect_wallet_sparrow_hint": "On your computer. Copy your wallet key there.",
+  "@connect_wallet_sparrow_hint": {
+    "description": "Connect a wallet page: line under Sparrow."
+  },
+  "connect_wallet_use_address_hint": "Want to use one address instead? Go back and tap + next to Addresses.",
+  "@connect_wallet_use_address_hint": {
+    "description": "Connect a wallet page: footnote."
+  },
+  "wallet_name_bluewallet": "BlueWallet",
+  "@wallet_name_bluewallet": {
+    "description": "Wallet app name. Usually not translated."
+  },
+  "wallet_name_blockstream": "Blockstream app",
+  "@wallet_name_blockstream": {
+    "description": "Wallet app name (Blockstream, formerly Green)."
+  },
+  "wallet_name_sparrow": "Sparrow",
+  "@wallet_name_sparrow": {
+    "description": "Wallet app name. Usually not translated."
+  },
+  "connect_wallet_header": "Connect {wallet}",
+  "@connect_wallet_header": {
+    "description": "Header of the guide and paste pages, e.g. Connect BlueWallet.",
+    "placeholders": {
+      "wallet": {
+        "type": "String",
+        "example": "BlueWallet"
+      }
+    }
+  },
+  "connect_wallet_step_copy": "Step 1 of 2: copy your wallet key",
+  "@connect_wallet_step_copy": {
+    "description": "Subtitle of the guide page."
+  },
+  "connect_wallet_step_paste": "Step 2 of 2: paste your wallet key",
+  "@connect_wallet_step_paste": {
+    "description": "Subtitle of the paste page."
+  },
+  "connect_wallet_guide_intro_bluewallet": "Copy your wallet's public key from BlueWallet, then paste it here. It takes about a minute.",
+  "@connect_wallet_guide_intro_bluewallet": {
+    "description": "Guide intro for BlueWallet."
+  },
+  "connect_wallet_guide_bluewallet_1": "Open BlueWallet and tap the Bitcoin wallet you want to use.",
+  "@connect_wallet_guide_bluewallet_1": {
+    "description": "BlueWallet guide, step 1."
+  },
+  "connect_wallet_guide_bluewallet_2": "Tap ⋯ at the top right to open Wallet details.",
+  "@connect_wallet_guide_bluewallet_2": {
+    "description": "BlueWallet guide, step 2."
+  },
+  "connect_wallet_guide_bluewallet_3": "Tap Show Wallet XPUB, then Copy.",
+  "@connect_wallet_guide_bluewallet_3": {
+    "description": "BlueWallet guide, step 3. 'Show Wallet XPUB' is BlueWallet's own button text."
+  },
+  "connect_wallet_guide_intro_blockstream": "Copy your wallet's public key from the Blockstream app (formerly Green), then paste it here.",
+  "@connect_wallet_guide_intro_blockstream": {
+    "description": "Guide intro for the Blockstream app."
+  },
+  "connect_wallet_guide_blockstream_1": "Open the Blockstream app and your wallet.",
+  "@connect_wallet_guide_blockstream_1": {
+    "description": "Blockstream app guide, step 1."
+  },
+  "connect_wallet_guide_blockstream_2": "Go to Settings, then Wallet Details under Account Settings.",
+  "@connect_wallet_guide_blockstream_2": {
+    "description": "Blockstream app guide, step 2."
+  },
+  "connect_wallet_guide_blockstream_3": "Copy the extended public key of your Native SegWit account.",
+  "@connect_wallet_guide_blockstream_3": {
+    "description": "Blockstream app guide, step 3."
+  },
+  "connect_wallet_guide_blockstream_note": "Only single-signature wallets can be connected. 2FA (multisig) accounts won't work.",
+  "@connect_wallet_guide_blockstream_note": {
+    "description": "Blockstream app guide: note."
+  },
+  "connect_wallet_guide_intro_sparrow": "Sparrow runs on your computer. Copy your wallet's public key there, then send it to this phone.",
+  "@connect_wallet_guide_intro_sparrow": {
+    "description": "Guide intro for Sparrow."
+  },
+  "connect_wallet_guide_sparrow_1": "Open your wallet in Sparrow on your computer.",
+  "@connect_wallet_guide_sparrow_1": {
+    "description": "Sparrow guide, step 1."
+  },
+  "connect_wallet_guide_sparrow_2": "Open the Settings tab.",
+  "@connect_wallet_guide_sparrow_2": {
+    "description": "Sparrow guide, step 2."
+  },
+  "connect_wallet_guide_sparrow_3": "Under Keystores, copy the key next to xpub (it starts with zpub).",
+  "@connect_wallet_guide_sparrow_3": {
+    "description": "Sparrow guide, step 3."
+  },
+  "connect_wallet_guide_sparrow_note": "Send it to your phone in a way you trust, like a note to yourself. Anyone with this key can see your balance, but they can't spend your Bitcoin.",
+  "@connect_wallet_guide_sparrow_note": {
+    "description": "Sparrow guide: note."
+  },
+  "connect_wallet_public_key_title": "This is your wallet's public key.",
+  "@connect_wallet_public_key_title": {
+    "description": "Guide page: title of the reassurance notice."
+  },
+  "connect_wallet_public_key_body": "It can't spend or move your Bitcoin. We only use it to pick a new address in your wallet for each purchase. Never share your recovery phrase, not even with us.",
+  "@connect_wallet_public_key_body": {
+    "description": "Guide page: body of the reassurance notice."
+  },
+  "connect_wallet_copied": "I've copied it",
+  "@connect_wallet_copied": {
+    "description": "Guide page: button to go to the paste page."
+  },
+  "connect_wallet_key_label_bluewallet": "Wallet XPUB from BlueWallet",
+  "@connect_wallet_key_label_bluewallet": {
+    "description": "Paste page field label for BlueWallet."
+  },
+  "connect_wallet_key_label_blockstream": "Extended public key from the Blockstream app",
+  "@connect_wallet_key_label_blockstream": {
+    "description": "Paste page field label for the Blockstream app."
+  },
+  "connect_wallet_key_label_sparrow": "zpub from Sparrow",
+  "@connect_wallet_key_label_sparrow": {
+    "description": "Paste page field label for Sparrow."
+  },
+  "connect_wallet_key_hint": "Starts with zpub or xpub",
+  "@connect_wallet_key_hint": {
+    "description": "Paste page field placeholder."
+  },
+  "connect_wallet_key_help": "We check it as you paste. Nothing is saved until you confirm.",
+  "@connect_wallet_key_help": {
+    "description": "Paste page field help text."
+  },
+  "connect_wallet_error_unsupported_type": "We don't support this wallet type yet. Create a new wallet in {wallet} and connect that one instead.",
+  "@connect_wallet_error_unsupported_type": {
+    "description": "Paste page: a ypub/Taproot or other unsupported key was pasted.",
+    "placeholders": {
+      "wallet": {
+        "type": "String",
+        "example": "BlueWallet"
+      }
+    }
+  },
+  "connect_wallet_error_test_key": "This key is from a test wallet. Use your real Bitcoin wallet.",
+  "@connect_wallet_error_test_key": {
+    "description": "Paste page: a testnet key was pasted in the live app."
+  },
+  "connect_wallet_error_live_key": "This key is from a real wallet. This test version only accepts test wallets.",
+  "@connect_wallet_error_live_key": {
+    "description": "Paste page (test builds only): a mainnet key was pasted."
+  },
+  "connect_wallet_error_single_address": "This is one address, not the wallet key. Follow the steps to copy the key that starts with zpub or xpub.",
+  "@connect_wallet_error_single_address": {
+    "description": "Paste page: a single Bitcoin address was pasted."
+  },
+  "connect_wallet_error_invalid": "This doesn't look like a wallet key. Check you copied all of it.",
+  "@connect_wallet_error_invalid": {
+    "description": "Paste page: the text isn't a valid wallet key."
+  },
+  "connect_wallet_secret_title": "Don't paste this anywhere.",
+  "@connect_wallet_secret_title": {
+    "description": "Paste page: a recovery phrase or private key was pasted."
+  },
+  "connect_wallet_secret_body": "It looks like a recovery phrase or private key, which gives full control of your Bitcoin. We didn't save it. If you shared it with anyone, move your Bitcoin to a new wallet.",
+  "@connect_wallet_secret_body": {
+    "description": "Paste page: a recovery phrase or private key was pasted."
+  },
+  "connect_wallet_where_key": "Where do I find my wallet key?",
+  "@connect_wallet_where_key": {
+    "description": "Paste page: link back to the guide."
+  },
+  "connect_wallet_checking": "Checking your wallet…",
+  "@connect_wallet_checking": {
+    "description": "Paste page: shown while the app checks which addresses the wallet has used."
+  },
+  "buy_xpub_where_bluewallet": "In BlueWallet: open the wallet, tap ⋯, then Show addresses. It's the first one in the list.",
+  "@buy_xpub_where_bluewallet": {
+    "description": "Confirm wallet page: where to find the first address in BlueWallet."
+  },
+  "buy_xpub_where_blockstream": "In the Blockstream app: Transact, Receive, ⋯, List of addresses. It's the first one.",
+  "@buy_xpub_where_blockstream": {
+    "description": "Confirm wallet page: where to find the first address in the Blockstream app."
+  },
+  "buy_xpub_where_sparrow": "In Sparrow: Addresses tab, the first receive address.",
+  "@buy_xpub_where_sparrow": {
+    "description": "Confirm wallet page: where to find the first address in Sparrow."
+  },
+  "buy_xpub_where_trezor": "On your Trezor in Suite: Receive, the first address.",
+  "@buy_xpub_where_trezor": {
+    "description": "Confirm wallet page: where to find the first address for a Trezor."
+  },
+  "buy_xpub_prove_note": "Next, prove once that this wallet is yours. You need to do this before your first purchase. After that, each purchase uses a new address from this wallet.",
+  "@buy_xpub_prove_note": {
+    "description": "Confirm wallet page: notice above the Prove ownership button."
+  },
+  "buy_xpub_mismatch_title": "The address doesn't match",
+  "@buy_xpub_mismatch_title": {
+    "description": "Sheet title when the user says the first address isn't the one their wallet shows."
+  },
+  "buy_xpub_mismatch_body": "Your wallet may use the other kind of address. We'll show you its first address so you can check again.",
+  "@buy_xpub_mismatch_body": {
+    "description": "Address mismatch sheet: first paragraph."
+  },
+  "buy_xpub_mismatch_show_other": "Show the other address",
+  "@buy_xpub_mismatch_show_other": {
+    "description": "Address mismatch sheet: button."
+  },
+  "buy_xpub_mismatch_still": "Still no match? Don't connect this wallet: Bitcoin sent to these addresses wouldn't show up in it. Check that you copied the key of the right wallet or account, or create a new wallet.",
+  "@buy_xpub_mismatch_still": {
+    "description": "Address mismatch sheet: second paragraph."
+  },
+  "buy_xpub_mismatch_paste_other": "Paste a different key",
+  "@buy_xpub_mismatch_paste_other": {
+    "description": "Address mismatch sheet: button."
+  },
+  "buy_xpub_mismatch_choose_other": "Choose another wallet",
+  "@buy_xpub_mismatch_choose_other": {
+    "description": "Address mismatch sheet: button."
+  },
+  "buy_xpub_error_not_declared": "We couldn't connect this wallet. Please try again.",
+  "@buy_xpub_error_not_declared": {
+    "description": "Confirm wallet page: the wallet couldn't be registered."
+  },
+  "add_address_title": "Add an address",
+  "@add_address_title": {
+    "description": "Title of the page for adding a single on-chain or Lightning address."
+  },
+  "add_address_error_wallet_key": "That's a wallet key, not an address. To use a whole wallet, connect it instead.",
+  "@add_address_error_wallet_key": {
+    "description": "Add an address page: a wallet key was pasted."
+  },
+  "add_address_connect_instead": "Connect a wallet instead",
+  "@add_address_connect_instead": {
+    "description": "Add an address page: link to the Connect a wallet page."
+  },
+  "add_address_help": "You'll need to add a new address yourself each time your wallet changes it.",
+  "@add_address_help": {
+    "description": "Add an address page: help text under the field."
+  },
+  "add_address_action": "Add address",
+  "@add_address_action": {
+    "description": "Add an address page: main button."
+  },
+  "buy_wallet_proof_pending": "We're still checking that this wallet is yours. Try again in a few minutes.",
+  "@buy_wallet_proof_pending": {
+    "description": "Buy to a connected wallet: ownership was just proven but isn't confirmed yet."
+  },
+  "buy_wallet_not_verified_subtitle": "New address each time · Not verified",
+  "@buy_wallet_not_verified_subtitle": {
+    "description": "Subtitle of a connected wallet in the Buy list whose ownership hasn't been proven yet."
   }
 }
