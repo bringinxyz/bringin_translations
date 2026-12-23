@@ -21606,6 +21606,12 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'New address each time · Not verified'**
   String get buy_wallet_not_verified_subtitle;
+
+  /// Shown while waiting for Trezor Suite. Older Suite versions don't open Bringin's requests.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing opened, or you see a download page? Update the Trezor Suite app to the latest version, then try again.'**
+  String get trezor_suite_update_hint;
 }
 
 class _BringinTranslationsDelegate

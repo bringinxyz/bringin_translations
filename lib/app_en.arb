@@ -8613,5 +8613,9 @@
   "buy_wallet_not_verified_subtitle": "New address each time · Not verified",
   "@buy_wallet_not_verified_subtitle": {
     "description": "Subtitle of a connected wallet in the Buy list whose ownership hasn't been proven yet."
+  },
+  "trezor_suite_update_hint": "Nothing opened, or you see a download page? Update the Trezor Suite app to the latest version, then try again.",
+  "@trezor_suite_update_hint": {
+    "description": "Shown while waiting for Trezor Suite. Older Suite versions don't open Bringin's requests."
   }
 }

@@ -13035,4 +13035,8 @@ class BringinTranslationsDe extends BringinTranslations {
   @override
   String get buy_wallet_not_verified_subtitle =>
       'New address each time · Not verified';
+
+  @override
+  String get trezor_suite_update_hint =>
+      'Nothing opened, or you see a download page? Update the Trezor Suite app to the latest version, then try again.';
 }
