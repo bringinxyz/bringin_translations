@@ -8358,6 +8358,14 @@ class BringinTranslationsDe extends BringinTranslations {
   String get payment_details_contact_support => 'Contact support';
 
   @override
+  String get payment_details_retry_description =>
+      'Diese Überweisung hat nicht geklappt. Du kannst es erneut versuchen, dann senden wir sie als Standardüberweisung. Sie kommt normalerweise innerhalb von 1 Werktag an.';
+
+  @override
+  String get payment_details_retry_unavailable =>
+      'Diese Zahlung kann nicht noch einmal gesendet werden. Den aktuellen Stand findest du in deinen Transaktionen.';
+
+  @override
   String get payment_details_payout_denied =>
       'Diese Zahlung hat eine Compliance-Prüfung nicht bestanden und wurde daher nicht gesendet. Das Geld ist wieder auf deinem Euro-Konto.';
 
