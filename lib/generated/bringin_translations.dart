@@ -14140,6 +14140,18 @@ abstract class BringinTranslations {
   /// **'Contact support'**
   String get payment_details_contact_support;
 
+  /// Failed bank transfer details, above the Try again button. Trying again sends the same payment as a standard (not instant) SEPA transfer.
+  ///
+  /// In en, this message translates to:
+  /// **'This bank transfer didn’t go through. You can try again and we’ll send it as a standard bank transfer. It usually arrives within 1 business day.'**
+  String get payment_details_retry_description;
+
+  /// Shown when Try again is refused: a new payment was already sent, or this one can't be sent again.
+  ///
+  /// In en, this message translates to:
+  /// **'This payment can’t be tried again. Check your transactions to see its latest status.'**
+  String get payment_details_retry_unavailable;
+
   /// No description provided for @payment_details_payout_denied.
   ///
   /// In en, this message translates to:

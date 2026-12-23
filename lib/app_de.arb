@@ -4920,6 +4920,8 @@
   },
   "send_under_review_note": "Zahlungen an andere Personen werden geprüft, bevor sie das Konto verlassen. Das dauert meist ein paar Minuten, gelegentlich länger. Wir sagen dir Bescheid, sobald sie gesendet ist.",
   "tx_badge_under_review": "In Prüfung",
+  "payment_details_retry_description": "Diese Überweisung hat nicht geklappt. Du kannst es erneut versuchen, dann senden wir sie als Standardüberweisung. Sie kommt normalerweise innerhalb von 1 Werktag an.",
+  "payment_details_retry_unavailable": "Diese Zahlung kann nicht noch einmal gesendet werden. Den aktuellen Stand findest du in deinen Transaktionen.",
   "payment_details_payout_denied": "Diese Zahlung hat eine Compliance-Prüfung nicht bestanden und wurde daher nicht gesendet. Das Geld ist wieder auf deinem Euro-Konto.",
   "deposit_notice_upgraded": "Empfange Euro von allen. Teile deine IBAN und lass dich bezahlen.",
   "deposit_notice_not_upgraded": "Zahle von einem Bankkonto auf deinen Namen ein. Upgrade dein Euro-Konto, um Euro von allen zu empfangen.",
