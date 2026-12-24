@@ -4732,11 +4732,11 @@
   "@migration_step_awaiting_confirmation": {
     "description": "Migration progress step."
   },
-  "payment_account_prompt_title": "Geld von allen empfangen",
+  "payment_account_prompt_title": "Zahlungskonto aktivieren",
   "@payment_account_prompt_title": {
     "description": "Home banner inviting the user to upgrade their Euro account to a Payment Account (third-party payments)."
   },
-  "payment_account_prompt_body": "Wandle dein Euro-Konto in ein Zahlungskonto um, um Überweisungen von anderen Personen zu empfangen und Dritte zu bezahlen. Gleiche IBAN, gleiches Guthaben.",
+  "payment_account_prompt_body": "Dieser Schritt ist für reibungslose Zahlungen nötig, damit du alle bezahlen und von allen Geld empfangen kannst. Gleiche IBAN, gleiches Guthaben.",
   "payment_account_consent_title": "Zu einem E-Geld-Konto wechseln",
   "@payment_account_consent_title": {
     "description": "E-money account upgrade sheet (existing users, ENG-1407): title."

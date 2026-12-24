@@ -7994,11 +7994,11 @@ class BringinTranslationsDe extends BringinTranslations {
       'Warte auf Zahlungsbestätigung…';
 
   @override
-  String get payment_account_prompt_title => 'Geld von allen empfangen';
+  String get payment_account_prompt_title => 'Zahlungskonto aktivieren';
 
   @override
   String get payment_account_prompt_body =>
-      'Wandle dein Euro-Konto in ein Zahlungskonto um, um Überweisungen von anderen Personen zu empfangen und Dritte zu bezahlen. Gleiche IBAN, gleiches Guthaben.';
+      'Dieser Schritt ist für reibungslose Zahlungen nötig, damit du alle bezahlen und von allen Geld empfangen kannst. Gleiche IBAN, gleiches Guthaben.';
 
   @override
   String get payment_account_consent_title => 'Zu einem E-Geld-Konto wechseln';
