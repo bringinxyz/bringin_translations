@@ -63,7 +63,7 @@ import 'bringin_translations_en.dart';
 /// property.
 abstract class BringinTranslations {
   BringinTranslations(String locale)
-    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+      : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -86,16 +86,16 @@ abstract class BringinTranslations {
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
-        delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-      ];
+    delegate,
+    GlobalMaterialLocalizations.delegate,
+    GlobalCupertinoLocalizations.delegate,
+    GlobalWidgetsLocalizations.delegate,
+  ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
     Locale('en'),
-    Locale('de'),
+    Locale('de')
   ];
 
   /// No description provided for @amount_form_denomination.
@@ -313,8 +313,7 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Payment is below the limit ({minSats})'**
   String invoice_payment_validator_error_payment_below_invoice_limit(
-    String minSats,
-  );
+      String minSats);
 
   /// No description provided for @invoice_payment_validator_error_insufficient_local_balance.
   ///
@@ -3249,6 +3248,30 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Bitcoin address detected'**
   String get send_sheet_detected_btc_address;
+
+  /// Divider between the paste field and the bank-account option on the Bitcoin wallet's Send sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'or'**
+  String get send_sheet_divider_or;
+
+  /// Bitcoin wallet Send sheet: row that opens Sell to bank with the Bitcoin wallet as the source.
+  ///
+  /// In en, this message translates to:
+  /// **'To a bank account'**
+  String get send_sheet_to_bank_title;
+
+  /// Bitcoin wallet Send sheet: under To a bank account.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid out in euros'**
+  String get send_sheet_to_bank_subtitle;
+
+  /// Title of Sell to bank when opened from the Bitcoin wallet's Send, with the Bitcoin wallet fixed as the source.
+  ///
+  /// In en, this message translates to:
+  /// **'Send to a bank account'**
+  String get sell_from_wallet_title;
 
   /// No description provided for @payment_details_title.
   ///
@@ -6865,7 +6888,7 @@ abstract class BringinTranslations {
   /// No description provided for @profile_anon_card_title.
   ///
   /// In en, this message translates to:
-  /// **'Activate anonymous card'**
+  /// **'Activate card without name'**
   String get profile_anon_card_title;
 
   /// No description provided for @profile_anon_card_subtitle.
@@ -7903,13 +7926,13 @@ abstract class BringinTranslations {
   /// No description provided for @sell_qr_onchain_limits.
   ///
   /// In en, this message translates to:
-  /// **'Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.'**
+  /// **'Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. A 1% fee applies to the transaction.'**
   String get sell_qr_onchain_limits;
 
   /// No description provided for @sell_qr_ln_limits.
   ///
   /// In en, this message translates to:
-  /// **'Minimum €{min}. Maximum €{max} per transaction — a fixed EU Travel Rule cap that can’t be increased. We charge a 1% fee on the transaction.'**
+  /// **'Minimum €{min}. Maximum €{max} per transaction — a fixed EU Travel Rule cap that can’t be increased. A 1% fee applies to the transaction.'**
   String sell_qr_ln_limits(String min, String max);
 
   /// No description provided for @tr_error_declaration_timeout.
@@ -8659,7 +8682,7 @@ abstract class BringinTranslations {
   /// No description provided for @buy_xpub_mismatch.
   ///
   /// In en, this message translates to:
-  /// **'That’s not the address my wallet shows'**
+  /// **'My wallet shows a different address'**
   String get buy_xpub_mismatch;
 
   /// No description provided for @buy_xpub_prove_ownership.
@@ -10191,9 +10214,7 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'This invoice is for {invoiceSats} satoshis but we can only send {destinationSats} satoshis. Please use a smaller invoice.'**
   String home_flow_error_invoice_over_sendable(
-    int invoiceSats,
-    int destinationSats,
-  );
+      int invoiceSats, int destinationSats);
 
   /// No description provided for @home_flow_confirming_transfer.
   ///
@@ -11470,7 +11491,7 @@ abstract class BringinTranslations {
   /// Limits note on the on-chain deposit tab. {min} and {max} are pre-formatted euro amounts.
   ///
   /// In en, this message translates to:
-  /// **'Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.'**
+  /// **'Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. A 1% fee applies to the transaction.'**
   String deposit_limits_manage_profile(String min, String max);
 
   /// Validation error on the open-banking amount field.
@@ -11668,7 +11689,7 @@ abstract class BringinTranslations {
   /// Validation error when the send-euros reference contains punctuation the bank rail rejects.
   ///
   /// In en, this message translates to:
-  /// **'Label must contain only alphanumeric characters.'**
+  /// **'Use only letters, numbers and spaces.'**
   String get send_euros_error_label_alphanumeric;
 
   /// Label of the amount the user is debited in the send-euros summary.
@@ -12706,7 +12727,7 @@ abstract class BringinTranslations {
   /// Fee note under the withdraw amount field. {fee} is a pre-formatted amount. The double space is in the original.
   ///
   /// In en, this message translates to:
-  /// **'We charge €{fee} for withdrawing euros to your bank account.'**
+  /// **'A fee of €{fee} applies to withdrawals of euros to your bank account.'**
   String withdraw_fee_note(String fee);
 
   /// Heading when the device's Bluetooth adapter is not usable.
@@ -13522,25 +13543,25 @@ abstract class BringinTranslations {
   /// Home banner inviting the user to upgrade their Euro account to a Payment Account (third-party payments).
   ///
   /// In en, this message translates to:
-  /// **'Receive money from anyone'**
+  /// **'Enable your payment account'**
   String get payment_account_prompt_title;
 
   /// No description provided for @payment_account_prompt_body.
   ///
   /// In en, this message translates to:
-  /// **'Upgrade your Euro account to a payment account to accept transfers from other people and pay third parties. Same IBAN, same balance.'**
+  /// **'This step is needed for seamless payments, so you can pay anyone and get paid by anyone. Same IBAN, same balance.'**
   String get payment_account_prompt_body;
 
-  /// No description provided for @payment_account_consent_title.
+  /// E-money account upgrade sheet (existing users, ENG-1407): title.
   ///
   /// In en, this message translates to:
-  /// **'Upgrade your Euro account'**
+  /// **'Switch to an e-money account'**
   String get payment_account_consent_title;
 
-  /// No description provided for @payment_account_consent_intro.
+  /// E-money account upgrade sheet: what changes. LSP EU review form row 5.2 requires naming Lightspark Payments Europe AS as the provider of the e-money account.
   ///
   /// In en, this message translates to:
-  /// **'Your Euro account becomes a payment account. Your IBAN and balance stay exactly the same. Here’s what changes:'**
+  /// **'Your euro account becomes an e-money account provided by Lightspark Payments Europe AS, under clause 10 (E-Money Services) of the LSP EU Terms. Your IBAN and balance stay the same.'**
   String get payment_account_consent_intro;
 
   /// No description provided for @payment_account_benefit_receive_title.
@@ -13579,28 +13600,52 @@ abstract class BringinTranslations {
   /// **'Payments to or from other people can be held briefly for a compliance check. We’ll let you know.'**
   String get payment_account_benefit_checks_body;
 
-  /// No description provided for @payment_account_consent_agree_prefix.
+  /// E-money account upgrade sheet, shown before the checkbox (LSP EU review form row 5.2 (e)). {kid} and {sid} are the link labels payment_account_consent_link_kid and payment_account_consent_link_sid. The Fee Schedule is linked in the checkbox (payment_account_consent_accept_terms), not here.
   ///
   /// In en, this message translates to:
-  /// **'I have read and agree to the '**
-  String get payment_account_consent_agree_prefix;
+  /// **'Please read the {kid} and, if you live in Hungary, the {sid}.'**
+  String payment_account_consent_documents(String kid, String sid);
 
-  /// No description provided for @payment_account_consent_terms_link.
+  /// Link label in payment_account_consent_documents: LSP EU Key Information Document.
   ///
   /// In en, this message translates to:
-  /// **'Payment Account Terms'**
-  String get payment_account_consent_terms_link;
+  /// **'Key Information Document'**
+  String get payment_account_consent_link_kid;
 
-  /// Follows the terms link in the consent checkbox. The version is the terms document version shown to the user.
+  /// Link label in payment_account_consent_accept_terms: LSP EU Fee Schedule.
   ///
   /// In en, this message translates to:
-  /// **' (version {version})'**
-  String payment_account_consent_agree_suffix(String version);
+  /// **'LSP EU Fee Schedule'**
+  String get payment_account_consent_link_fee_schedule;
 
-  /// No description provided for @payment_account_consent_accept.
+  /// Link label in payment_account_consent_documents: Statutory Information Sheet for residents of Hungary. Reads inside the sentence (German: inflected after "das").
   ///
   /// In en, this message translates to:
-  /// **'Accept and upgrade'**
+  /// **'Statutory Information Sheet'**
+  String get payment_account_consent_link_sid;
+
+  /// No longer shown: replaced by payment_account_consent_accept_terms (LSP EU second review, ENG-1414). Kept for app builds pinned to an older commit. {terms} is the link label payment_account_consent_link_terms.
+  ///
+  /// In en, this message translates to:
+  /// **'I accept clause 10 (E-Money Services) of the {terms}.'**
+  String payment_account_consent_accept_clause(String terms);
+
+  /// E-money account upgrade sheet, the required checkbox (LSP EU review form rows 1.1 and 5.2, second review 12 Dec, ENG-1414). Wording set by LSP EU; same as bringin-web. {terms} and {fees} are the link labels legal_link_lsp_eu_terms and payment_account_consent_link_fee_schedule.
+  ///
+  /// In en, this message translates to:
+  /// **'I accept the {terms} and {fees} for my payment account and crypto-asset services.'**
+  String payment_account_consent_accept_terms(String terms, String fees);
+
+  /// Link label in payment_account_consent_accept_clause: the LSP EU End User Terms.
+  ///
+  /// In en, this message translates to:
+  /// **'LSP EU End User Terms'**
+  String get payment_account_consent_link_terms;
+
+  /// E-money account upgrade sheet: primary button, enabled once the box is ticked.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch account'**
   String get payment_account_consent_accept;
 
   /// No description provided for @payment_account_upgraded_toast.
@@ -13608,6 +13653,90 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Your Euro account is now a payment account'**
   String get payment_account_upgraded_toast;
+
+  /// No description provided for @payment_account_withdraw_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn off third-party payments?'**
+  String get payment_account_withdraw_title;
+
+  /// No description provided for @payment_account_withdraw_body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your IBAN and balance stay the same, but:'**
+  String get payment_account_withdraw_body;
+
+  /// No description provided for @payment_account_withdraw_keep.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep it on'**
+  String get payment_account_withdraw_keep;
+
+  /// No description provided for @payment_account_withdraw_confirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn off'**
+  String get payment_account_withdraw_confirm;
+
+  /// No description provided for @payment_account_withdraw_held_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Transfers from other people are held'**
+  String get payment_account_withdraw_held_title;
+
+  /// No description provided for @payment_account_withdraw_held_body.
+  ///
+  /// In en, this message translates to:
+  /// **'Money from an account that isn’t in your name is held for review instead of credited.'**
+  String get payment_account_withdraw_held_body;
+
+  /// No description provided for @payment_account_withdraw_no_pay_title.
+  ///
+  /// In en, this message translates to:
+  /// **'You can’t pay other people'**
+  String get payment_account_withdraw_no_pay_title;
+
+  /// No description provided for @payment_account_withdraw_no_pay_body.
+  ///
+  /// In en, this message translates to:
+  /// **'Payments to third-party beneficiaries are switched off. You can still send to your own accounts.'**
+  String get payment_account_withdraw_no_pay_body;
+
+  /// No description provided for @payment_account_withdraw_note.
+  ///
+  /// In en, this message translates to:
+  /// **'Payments already in progress aren’t affected. We’ll email you to confirm, and you can turn this back on anytime.'**
+  String get payment_account_withdraw_note;
+
+  /// No description provided for @payment_account_withdrawn_toast.
+  ///
+  /// In en, this message translates to:
+  /// **'Third-party payments turned off. We’ve emailed you to confirm.'**
+  String get payment_account_withdrawn_toast;
+
+  /// Profile row with a toggle: on = Euro account upgraded to a payment account (3rd Party Payment). Turning it off opens the turn-off sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Third-party payments'**
+  String get profile_row_third_party_payments;
+
+  /// No description provided for @exception_payment_account_unavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Payments to and from anyone aren’t available yet. Please try again later.'**
+  String get exception_payment_account_unavailable;
+
+  /// No description provided for @exception_payment_account_check_failed.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t check your Payment Account terms right now. Please try again.'**
+  String get exception_payment_account_check_failed;
+
+  /// No description provided for @exception_payment_account_generic.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t update your payment account. Please try again.'**
+  String get exception_payment_account_generic;
 
   /// No description provided for @profile_row_payment_account.
   ///
@@ -13692,48 +13821,6 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'We couldn’t load your payment account. Please try again.'**
   String get payment_account_load_error;
-
-  /// No description provided for @payment_account_withdraw_title.
-  ///
-  /// In en, this message translates to:
-  /// **'Withdraw consent?'**
-  String get payment_account_withdraw_title;
-
-  /// No description provided for @payment_account_withdraw_body.
-  ///
-  /// In en, this message translates to:
-  /// **'From now on, transfers from other people will be held for review instead of credited, and you will not be able to pay third-party recipients. Payments already in progress are not affected. You can upgrade again at any time.'**
-  String get payment_account_withdraw_body;
-
-  /// No description provided for @payment_account_withdraw_keep.
-  ///
-  /// In en, this message translates to:
-  /// **'Keep payment account'**
-  String get payment_account_withdraw_keep;
-
-  /// No description provided for @payment_account_withdraw_confirm.
-  ///
-  /// In en, this message translates to:
-  /// **'Withdraw'**
-  String get payment_account_withdraw_confirm;
-
-  /// No description provided for @exception_payment_account_unavailable.
-  ///
-  /// In en, this message translates to:
-  /// **'Payments to and from anyone aren’t available yet. Please try again later.'**
-  String get exception_payment_account_unavailable;
-
-  /// No description provided for @exception_payment_account_check_failed.
-  ///
-  /// In en, this message translates to:
-  /// **'We couldn’t check your Payment Account terms right now. Please try again.'**
-  String get exception_payment_account_check_failed;
-
-  /// No description provided for @exception_payment_account_generic.
-  ///
-  /// In en, this message translates to:
-  /// **'We couldn’t update your payment account. Please try again.'**
-  String get exception_payment_account_generic;
 
   /// Revolut-style Add recipient screen (3rd Party Payment, ENG-1145): who the recipient is, by IBAN.
   ///
@@ -14047,6 +14134,24 @@ abstract class BringinTranslations {
   /// **'Under review'**
   String get tx_badge_under_review;
 
+  /// Button under the failed-payment alert in transaction details; opens the Intercom chat.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact support'**
+  String get payment_details_contact_support;
+
+  /// Failed bank transfer details, above the Try again button. Trying again sends the same payment as a standard (not instant) SEPA transfer.
+  ///
+  /// In en, this message translates to:
+  /// **'This bank transfer didn’t go through. You can try again and we’ll send it as a standard bank transfer. It usually arrives within 1 business day.'**
+  String get payment_details_retry_description;
+
+  /// Shown when Try again is refused: a new payment was already sent, or this one can't be sent again.
+  ///
+  /// In en, this message translates to:
+  /// **'This payment can’t be tried again. Check your transactions to see its latest status.'**
+  String get payment_details_retry_unavailable;
+
   /// No description provided for @payment_details_payout_denied.
   ///
   /// In en, this message translates to:
@@ -14068,13 +14173,13 @@ abstract class BringinTranslations {
   /// Send euros amount step, under the optional Reference field.
   ///
   /// In en, this message translates to:
-  /// **'5 to 15 letters or numbers'**
+  /// **'Up to 129 letters, numbers or spaces'**
   String get send_reference_helper;
 
   /// No description provided for @send_reference_error_length.
   ///
   /// In en, this message translates to:
-  /// **'Use 5 to 15 characters, or leave it empty.'**
+  /// **'Use up to 129 characters, or leave it empty.'**
   String get send_reference_error_length;
 
   /// No description provided for @send_error_recipient_not_ready.
@@ -15107,12 +15212,8 @@ abstract class BringinTranslations {
   ///
   /// In en, this message translates to:
   /// **'{kycAmount} when your friend passes KYC, {firstTxAmount} on their first transaction of {minAmount} or more, and {proAmount} when they subscribe to Pro.'**
-  String referral_rules_steps(
-    String kycAmount,
-    String firstTxAmount,
-    String minAmount,
-    String proAmount,
-  );
+  String referral_rules_steps(String kycAmount, String firstTxAmount,
+      String minAmount, String proAmount);
 
   /// Rules sheet point 2: how rewards are paid. Rewards are euro amounts (PC, 20 Nov 2026).
   ///
@@ -16461,7 +16562,7 @@ abstract class BringinTranslations {
   /// No description provided for @tx_failure_sepa_transfer.
   ///
   /// In en, this message translates to:
-  /// **'Your bank couldn\'t accept the transfer. Check your bank details and try again.'**
+  /// **'The receiving bank couldn\'t accept the transfer. Check the account details and try again.'**
   String get tx_failure_sepa_transfer;
 
   /// No description provided for @tx_failure_compliance_rejection.
@@ -17453,6 +17554,60 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Remove \"{name}\"'**
   String passkeys_remove_named(String name);
+
+  /// No description provided for @home_needed_passkey_move_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Move your passkey to this phone'**
+  String get home_needed_passkey_move_title;
+
+  /// No description provided for @home_needed_passkey_move_body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your passkey syncs across your devices, so it can’t approve payments anymore. Add one that stays on this phone.'**
+  String get home_needed_passkey_move_body;
+
+  /// No description provided for @home_needed_passkey_move_action.
+  ///
+  /// In en, this message translates to:
+  /// **'Set it up'**
+  String get home_needed_passkey_move_action;
+
+  /// No description provided for @passkey_move_make_room_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Make room for this phone'**
+  String get passkey_move_make_room_title;
+
+  /// No description provided for @passkey_move_make_room_body.
+  ///
+  /// In en, this message translates to:
+  /// **'You can have up to 2 passkeys, and both of yours sync across devices. Remove one, then add this phone.'**
+  String get passkey_move_make_room_body;
+
+  /// No description provided for @passkey_move_remove_old_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Now remove your old passkey'**
+  String get passkey_move_remove_old_title;
+
+  /// No description provided for @passkey_move_remove_old_body.
+  ///
+  /// In en, this message translates to:
+  /// **'“{name}” syncs across devices, so it can’t stay on your account. Remove it to finish.'**
+  String passkey_move_remove_old_body(String name);
+
+  /// No description provided for @passkey_move_remove_old_action.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove old passkey'**
+  String get passkey_move_remove_old_action;
+
+  /// No description provided for @passkey_move_done.
+  ///
+  /// In en, this message translates to:
+  /// **'Done. This phone now approves your payments.'**
+  String get passkey_move_done;
 
   /// No description provided for @passkey_turn_off_title.
   ///
@@ -19509,7 +19664,7 @@ abstract class BringinTranslations {
   /// No description provided for @sell_qr_limits_description.
   ///
   /// In en, this message translates to:
-  /// **'Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. We charge 1% fee on the transaction.'**
+  /// **'Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. A 1% fee applies to the transaction.'**
   String sell_qr_limits_description(String min, String max);
 
   /// No description provided for @fund_btc_ln_limit_loading.
@@ -20022,32 +20177,133 @@ abstract class BringinTranslations {
   /// **'Add your feedback here...'**
   String get rating_card_feedback_hint;
 
+  /// Passkey setup: button that makes this iPhone a device-bound passkey.
+  ///
+  /// In en, this message translates to:
+  /// **'Use Face ID or Touch ID on this phone'**
+  String get passkey_device_action_ios;
+
+  /// Passkey setup: button that makes this Android phone a device-bound passkey.
+  ///
+  /// In en, this message translates to:
+  /// **'Use fingerprint on this phone'**
+  String get passkey_device_action_android;
+
+  /// Passkey setup: button that adds a hardware security key (YubiKey).
+  ///
+  /// In en, this message translates to:
+  /// **'Use a security key'**
+  String get passkey_security_key_action;
+
+  /// Passkey setup: helper line under the security key button.
+  ///
+  /// In en, this message translates to:
+  /// **'A hardware key like a YubiKey, over NFC or USB.'**
+  String get passkey_security_key_hint;
+
+  /// Passkey setup body when only device-bound passkeys are accepted.
+  ///
+  /// In en, this message translates to:
+  /// **'Your passkey stays on this phone or your security key.'**
+  String get passkey_setup_body_device_bound;
+
+  /// Passkey setup: placeholder inside the name field when only device-bound passkeys are accepted.
+  ///
+  /// In en, this message translates to:
+  /// **'For example: My iPhone'**
+  String get passkey_setup_name_hint_device_bound;
+
+  /// Passkeys page intro when only device-bound passkeys are accepted.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in and approve payments with Face ID or fingerprint on this phone, or with a security key like a YubiKey. You can have up to 2 passkeys.'**
+  String get passkeys_intro_device_bound;
+
+  /// Face ID / fingerprint prompt text when the device passkey is created.
+  ///
+  /// In en, this message translates to:
+  /// **'Add this phone as your Bringin passkey'**
+  String get passkey_device_prompt_enrol;
+
+  /// Face ID / fingerprint prompt text when the device passkey signs.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm with your Bringin passkey'**
+  String get passkey_device_prompt_sign;
+
+  /// Cancel button of the Android fingerprint prompt for the device passkey.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get passkey_device_prompt_cancel;
+
+  /// Error when a synced passkey (iCloud Keychain, password manager) is refused.
+  ///
+  /// In en, this message translates to:
+  /// **'This passkey is saved in a password manager or cloud account, so it isn’t tied to one device. Use a security key (like a YubiKey) or, in the Bringin app, your phone’s Face ID or fingerprint.'**
+  String get passkey_error_synced_refused;
+
+  /// Error when the bank could not verify this phone as a passkey.
+  ///
+  /// In en, this message translates to:
+  /// **'This phone can’t be used as a passkey. Use SMS or your authenticator app.'**
+  String get passkey_device_error_unverified;
+
+  /// Error when the phone has no biometrics enrolled for the device passkey.
+  ///
+  /// In en, this message translates to:
+  /// **'Set up Face ID, Touch ID or a fingerprint in your phone’s settings first.'**
+  String get passkey_device_error_no_biometrics;
+
+  /// Generic error when adding the device passkey failed.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t add this phone as a passkey. Please try again.'**
+  String get passkey_device_error_generic;
+
+  /// Passkeys list badge: the passkey is this phone.
+  ///
+  /// In en, this message translates to:
+  /// **'This device'**
+  String get passkey_badge_this_device;
+
+  /// Passkeys list badge: the passkey is another phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone'**
+  String get passkey_badge_phone;
+
+  /// Passkeys list badge: a device-bound passkey such as a YubiKey.
+  ///
+  /// In en, this message translates to:
+  /// **'Security key'**
+  String get passkey_badge_security_key;
+
+  /// Passkeys list badge: a passkey synced by a password manager or cloud account.
+  ///
+  /// In en, this message translates to:
+  /// **'Synced'**
+  String get passkey_badge_synced;
+
   /// Signup, first required checkbox (ENG-1406). {terms} and {privacy} are the tappable link labels legal_link_terms_of_service and legal_link_privacy_policy.
   ///
   /// In en, this message translates to:
   /// **'I accept Bringin\'s {terms} and {privacy}.'**
   String signup_consent_bringin(String terms, String privacy);
 
-  /// Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.
+  /// Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1; wording from LSP EU second review, ENG-1417). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.
   ///
   /// In en, this message translates to:
-  /// **'I accept the {terms}, {feeSchedule} and {cardTerms}.'**
+  /// **'I accept the {terms}, including clause 10 (E-Money Services), the {feeSchedule} and the {cardTerms} for my payment account and crypto-asset services.'**
   String signup_consent_lsp_eu(
-    String terms,
-    String feeSchedule,
-    String cardTerms,
-  );
+      String terms, String feeSchedule, String cardTerms);
 
   /// Signup, one short line under the LSP EU checkbox linking LSP EU's other documents (ENG-1406). Each placeholder is a link label: signup_link_kid, signup_link_restrictions, signup_link_privacy, signup_link_sid.
   ///
   /// In en, this message translates to:
   /// **'LSP EU documents: {kid} · {restrictions} · {privacy} · {sid}'**
   String signup_consent_lsp_eu_read(
-    String kid,
-    String restrictions,
-    String privacy,
-    String sid,
-  );
+      String kid, String restrictions, String privacy, String sid);
 
   /// Short link label on the signup LSP EU consent: LSP EU Fee Schedule.
   ///
@@ -20199,19 +20455,25 @@ abstract class BringinTranslations {
   /// **'Description of the Complaints Handling Procedure'**
   String get legal_doc_complaints_procedure;
 
-  /// Legal screen row, hidden until the document is published.
+  /// No longer shown: LSP EU publishes this as one document, legal_doc_supported_crypto_assets_and_transaction_terms (ENG-1409).
   ///
   /// In en, this message translates to:
   /// **'Supported Crypto-Assets'**
   String get legal_doc_supported_crypto_assets;
 
-  /// Legal screen row, hidden until the document is published.
+  /// No longer shown: LSP EU publishes this as one document, legal_doc_supported_crypto_assets_and_transaction_terms (ENG-1409).
   ///
   /// In en, this message translates to:
   /// **'Transaction Terms'**
   String get legal_doc_transaction_terms;
 
-  /// Legal screen row, hidden until the document is published.
+  /// Legal screen row (ENG-1409): LSP EU's Supported Crypto-Assets and Transaction Terms, one document.
+  ///
+  /// In en, this message translates to:
+  /// **'Supported Crypto-Assets and Transaction Terms'**
+  String get legal_doc_supported_crypto_assets_and_transaction_terms;
+
+  /// Legal screen row (ENG-1409).
   ///
   /// In en, this message translates to:
   /// **'Disclosure of Conflicts of Interest'**
@@ -20288,6 +20550,1068 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'The money may go to an account that doesn’t belong to {name}.'**
   String vop_verify_unavailable(String name);
+
+  /// No description provided for @sepa_instant_limit_title.
+  ///
+  /// In en, this message translates to:
+  /// **'SEPA Instant limit'**
+  String get sepa_instant_limit_title;
+
+  /// No description provided for @sepa_instant_limit_intro.
+  ///
+  /// In en, this message translates to:
+  /// **'You can limit your instant payments either per day or per payment. Only one limit can be active at a time.'**
+  String get sepa_instant_limit_intro;
+
+  /// No description provided for @sepa_instant_limit_current_label.
+  ///
+  /// In en, this message translates to:
+  /// **'Current limit'**
+  String get sepa_instant_limit_current_label;
+
+  /// No description provided for @sepa_instant_limit_none.
+  ///
+  /// In en, this message translates to:
+  /// **'No limit'**
+  String get sepa_instant_limit_none;
+
+  /// The SEPA Instant limit in Settings.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} per day'**
+  String sepa_instant_limit_per_day(String amount);
+
+  /// The SEPA Instant limit in Settings.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} per payment'**
+  String sepa_instant_limit_per_payment(String amount);
+
+  /// No description provided for @sepa_instant_limit_type_daily.
+  ///
+  /// In en, this message translates to:
+  /// **'Per day'**
+  String get sepa_instant_limit_type_daily;
+
+  /// No description provided for @sepa_instant_limit_type_per_payment.
+  ///
+  /// In en, this message translates to:
+  /// **'Per payment'**
+  String get sepa_instant_limit_type_per_payment;
+
+  /// No description provided for @sepa_instant_limit_daily_help.
+  ///
+  /// In en, this message translates to:
+  /// **'The most you can send in one day.'**
+  String get sepa_instant_limit_daily_help;
+
+  /// No description provided for @sepa_instant_limit_per_payment_help.
+  ///
+  /// In en, this message translates to:
+  /// **'The most you can send in one payment.'**
+  String get sepa_instant_limit_per_payment_help;
+
+  /// No description provided for @sepa_instant_limit_amount_label.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount'**
+  String get sepa_instant_limit_amount_label;
+
+  /// No description provided for @sepa_instant_limit_action_save.
+  ///
+  /// In en, this message translates to:
+  /// **'Save limit'**
+  String get sepa_instant_limit_action_save;
+
+  /// No description provided for @sepa_instant_limit_saved.
+  ///
+  /// In en, this message translates to:
+  /// **'Limit saved'**
+  String get sepa_instant_limit_saved;
+
+  /// No description provided for @sepa_instant_limit_removed.
+  ///
+  /// In en, this message translates to:
+  /// **'Limit removed'**
+  String get sepa_instant_limit_removed;
+
+  /// No description provided for @sepa_instant_limit_error_load.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t load your limit. Please try again.'**
+  String get sepa_instant_limit_error_load;
+
+  /// No description provided for @sepa_instant_limit_needs_emoney.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch to an e-money account to set a limit.'**
+  String get sepa_instant_limit_needs_emoney;
+
+  /// No description provided for @sepa_instant_limit_owner_only.
+  ///
+  /// In en, this message translates to:
+  /// **'Only an owner can change the limit.'**
+  String get sepa_instant_limit_owner_only;
+
+  /// No description provided for @sepa_instant_limit_verify_subtitle_set.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm it’s you to save the new limit.'**
+  String get sepa_instant_limit_verify_subtitle_set;
+
+  /// No description provided for @sepa_instant_limit_verify_subtitle_remove.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm it’s you to remove the limit.'**
+  String get sepa_instant_limit_verify_subtitle_remove;
+
+  /// No description provided for @sepa_instant_limit_error_generic.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t change your limit. Please try again.'**
+  String get sepa_instant_limit_error_generic;
+
+  /// No description provided for @sepa_instant_limit_error_expired.
+  ///
+  /// In en, this message translates to:
+  /// **'This change has expired. Please start again.'**
+  String get sepa_instant_limit_error_expired;
+
+  /// No description provided for @send_error_sepa_instant_limit.
+  ///
+  /// In en, this message translates to:
+  /// **'This payment is above your SEPA Instant limit. Send a smaller amount or change your limit.'**
+  String get send_error_sepa_instant_limit;
+
+  /// No description provided for @send_error_sepa_instant_limit_action.
+  ///
+  /// In en, this message translates to:
+  /// **'Change limit'**
+  String get send_error_sepa_instant_limit_action;
+
+  /// Right-hand label above a SEPA Instant limit slider: the highest stop.
+  ///
+  /// In en, this message translates to:
+  /// **'Max {amount}'**
+  String sepa_instant_limit_slider_max(String amount);
+
+  /// Title of the sheet when a euro send is above the user's SEPA Instant limit.
+  ///
+  /// In en, this message translates to:
+  /// **'Above your SEPA Instant limit'**
+  String get send_sepa_limit_title;
+
+  /// Body of the sheet when a euro send is above the SEPA Instant limit. limit is sepa_instant_limit_per_day or sepa_instant_limit_per_payment.
+  ///
+  /// In en, this message translates to:
+  /// **'Your limit is {limit}. Send a smaller amount or change your limit.'**
+  String send_sepa_limit_body(String limit);
+
+  /// Extra line on the SEPA Instant limit sheet when the send failed at the verification step (the code is used up).
+  ///
+  /// In en, this message translates to:
+  /// **'Start the payment again after changing the amount or limit.'**
+  String get send_sepa_limit_restart;
+
+  /// Button on the SEPA Instant limit sheet: back to the amount step.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit amount'**
+  String get send_sepa_limit_action_edit_amount;
+
+  /// Sell to bank recipient list: second line on someone else's account while the e-money account is off. Tapping it opens the switch sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch to an e-money account to use it'**
+  String get sell_recipient_needs_emoney;
+
+  /// Sell to bank / Connect sell create failed with 1341 or 1342: the account holder couldn't be confirmed.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t confirm who owns this bank account. Add it again as a recipient and try once more.'**
+  String get sell_error_add_account_again;
+
+  /// Tag on a sell connection to someone else's account while the e-money account is off.
+  ///
+  /// In en, this message translates to:
+  /// **'Turned off'**
+  String get connection_turned_off_tag;
+
+  /// Line under a turned-off sell connection (pays someone else, e-money account off). Tapping opens the switch sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch to an e-money account to use it again. Money sent to it now is held until our team contacts you.'**
+  String get connection_turned_off_body;
+
+  /// Turn-off sheet: row shown when the user has sell connections to someone else's account.
+  ///
+  /// In en, this message translates to:
+  /// **'Connections to other people are turned off'**
+  String get payment_account_withdraw_connections_title;
+
+  /// Turn-off sheet: how many sell connections to other people's accounts get turned off.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 connection to someone else’s account is turned off until you switch back. Money sent to it is held.} other{{count} connections to someone else’s account are turned off until you switch back. Money sent to them is held.}}'**
+  String payment_account_withdraw_connections_body(int count);
+
+  /// Bitcoin wallet → bank account, Amount step: the Next button while the Bitcoin is sold into the user's Euro account.
+  ///
+  /// In en, this message translates to:
+  /// **'Converting your Bitcoin to euros…'**
+  String get send_btc_bank_converting;
+
+  /// Bottom sheet when the payment from the Bitcoin wallet is over the Lightning limit. cap is a formatted euro amount (e.g. €990).
+  ///
+  /// In en, this message translates to:
+  /// **'You can send up to {cap} here'**
+  String send_btc_bank_limit_title(String cap);
+
+  /// Limit sheet body, followed by two numbered steps. cap and total are formatted euro amounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Payments from your Bitcoin wallet to a bank account are limited to {cap} each, fees included. To pay {total}:'**
+  String send_btc_bank_limit_body(String cap, String total);
+
+  /// No description provided for @send_btc_bank_limit_step_sell.
+  ///
+  /// In en, this message translates to:
+  /// **'Sell your Bitcoin on-chain to your Euro account.'**
+  String get send_btc_bank_limit_step_sell;
+
+  /// Second step on the limit sheet. name is the recipient's name.
+  ///
+  /// In en, this message translates to:
+  /// **'When the euros arrive, pay {name} with Send euros.'**
+  String send_btc_bank_limit_step_pay(String name);
+
+  /// Second step on the limit sheet when the recipient is the user's own Euro account.
+  ///
+  /// In en, this message translates to:
+  /// **'When the euros arrive, they\'re in your Euro account.'**
+  String get send_btc_bank_limit_step_pay_own;
+
+  /// No description provided for @send_btc_bank_limit_action.
+  ///
+  /// In en, this message translates to:
+  /// **'Change the amount'**
+  String get send_btc_bank_limit_action;
+
+  /// No description provided for @send_btc_bank_slow_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Your euros are on the way'**
+  String get send_btc_bank_slow_title;
+
+  /// The conversion is taking longer than usual. name is the recipient's name.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Bitcoin was sent. The euros will be in your Euro account shortly. Then pay {name} with Send euros.'**
+  String send_btc_bank_slow_body_pay(String name);
+
+  /// No description provided for @send_btc_bank_slow_body_own.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Bitcoin was sent. The euros will be in your Euro account shortly.'**
+  String get send_btc_bank_slow_body_own;
+
+  /// No description provided for @send_btc_bank_failed.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Bitcoin couldn\'t be converted to euros. Please contact support.'**
+  String get send_btc_bank_failed;
+
+  /// The Bitcoin was converted but the bank payment could not be started.
+  ///
+  /// In en, this message translates to:
+  /// **'Your euros are in your Euro account. You can pay {name} with Send euros.'**
+  String send_btc_bank_payout_failed(String name);
+
+  /// No description provided for @send_btc_bank_converted_note.
+  ///
+  /// In en, this message translates to:
+  /// **'Converted from your Bitcoin wallet.'**
+  String get send_btc_bank_converted_note;
+
+  /// Christmas sats home banner title (two lines).
+  ///
+  /// In en, this message translates to:
+  /// **'Earn free sats\non every payment'**
+  String get xmas_sats_banner_title;
+
+  /// Banner pill when unscratched cards are waiting.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{Scratch 1 card} other{Scratch {count} cards}}'**
+  String xmas_sats_banner_cta(int count);
+
+  /// Banner pill when every card is scratched.
+  ///
+  /// In en, this message translates to:
+  /// **'See your cards'**
+  String get xmas_sats_banner_cta_none;
+
+  /// Screen-reader label for the home banner.
+  ///
+  /// In en, this message translates to:
+  /// **'Christmas sats: open your scratch cards'**
+  String get xmas_sats_banner_semantics;
+
+  /// Campaign name; title of the scratch cards page.
+  ///
+  /// In en, this message translates to:
+  /// **'Christmas sats'**
+  String get xmas_sats_title;
+
+  /// Opens the rules sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'How it works'**
+  String get xmas_sats_how_it_works;
+
+  /// Label above the total won on the scratch cards page.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'ve won so far'**
+  String get xmas_sats_total_label;
+
+  /// An amount in sats, already formatted with European separators.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} sats'**
+  String xmas_sats_amount_sats(String amount);
+
+  /// Section heading for unscratched cards.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{To scratch} other{To scratch ({count})}}'**
+  String xmas_sats_to_scratch(int count);
+
+  /// Section heading for revealed cards.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratched'**
+  String get xmas_sats_scratched;
+
+  /// Christmas sats page, To scratch section, when there is nothing to scratch.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay by card, or send {amount} or more, to earn another card.'**
+  String xmas_sats_all_scratched(String amount);
+
+  /// Dashed placeholder tile at the end of the grid.
+  ///
+  /// In en, this message translates to:
+  /// **'Send euros or pay by card to get another card'**
+  String get xmas_sats_locked_tile;
+
+  /// What earned the card.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent euros · {date}'**
+  String xmas_sats_source_send(String date);
+
+  /// What earned the card: a Bringin card payment.
+  ///
+  /// In en, this message translates to:
+  /// **'Card payment · {date}'**
+  String xmas_sats_source_card(String date);
+
+  /// Scratch screen body before scratching, for a card earned by a card payment.
+  ///
+  /// In en, this message translates to:
+  /// **'For your card payment on {date}. Every card wins.'**
+  String xmas_sats_why_card(String date);
+
+  /// Scratch screen body before scratching.
+  ///
+  /// In en, this message translates to:
+  /// **'For your euro transfer on {date}. Every card wins.'**
+  String xmas_sats_why_send(String date);
+
+  /// Scratch screen headline before scratching.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch to reveal your reward'**
+  String get xmas_sats_scratch_title;
+
+  /// Screen-reader label for the card; double tap reveals it.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch card. Double tap to reveal your reward.'**
+  String get xmas_sats_scratch_semantics;
+
+  /// Small label above the amount under the scratched cover.
+  ///
+  /// In en, this message translates to:
+  /// **'You won'**
+  String get xmas_sats_you_won;
+
+  /// Unit under the revealed amount.
+  ///
+  /// In en, this message translates to:
+  /// **'sats'**
+  String get xmas_sats_sats_unit;
+
+  /// Scratch screen headline after revealing.
+  ///
+  /// In en, this message translates to:
+  /// **'You won {amount} sats'**
+  String xmas_sats_won_title(String amount);
+
+  /// Nudge shown to users without Pro after revealing.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep your next reward in sats'**
+  String get xmas_sats_pro_nudge_title;
+
+  /// Body of the Pro nudge.
+  ///
+  /// In en, this message translates to:
+  /// **'Without Pro, rewards are paid in euros. With Pro, they land as sats on your card balance.'**
+  String get xmas_sats_pro_nudge_body;
+
+  /// Button in the Pro nudge.
+  ///
+  /// In en, this message translates to:
+  /// **'Get Pro'**
+  String get xmas_sats_get_pro;
+
+  /// Share button text; the X logo follows it.
+  ///
+  /// In en, this message translates to:
+  /// **'Share on'**
+  String get xmas_sats_post_on;
+
+  /// Screen-reader label for the share button.
+  ///
+  /// In en, this message translates to:
+  /// **'Share on X'**
+  String get xmas_sats_post_on_x_semantics;
+
+  /// Prefilled X post; the user's referral link follows it. No trading words.
+  ///
+  /// In en, this message translates to:
+  /// **'I just won {amount} sats with a @bringinxyz scratch card 🎁 This Christmas every payment is a scratch. Win up to {max} sats 👉'**
+  String xmas_sats_share_text(String amount, String max);
+
+  /// Primary button after revealing when more cards wait.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch the next one'**
+  String get xmas_sats_next_card;
+
+  /// Primary button after revealing the last card.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get xmas_sats_done;
+
+  /// Rules sheet title.
+  ///
+  /// In en, this message translates to:
+  /// **'How Christmas sats work'**
+  String get xmas_sats_rules_title;
+
+  /// Rules step 1 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay or send'**
+  String get xmas_sats_rule_1_title;
+
+  /// Rules, step 1. amount = minimum for a bank transfer; count = cards a day.
+  ///
+  /// In en, this message translates to:
+  /// **'Every card payment earns a card, whatever the amount. So does sending {amount} or more to someone. You can earn up to {count} a day.'**
+  String xmas_sats_rule_1_body(String amount, int count);
+
+  /// Rules step 2 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch it'**
+  String get xmas_sats_rule_2_title;
+
+  /// Rules, step 2.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch your cards whenever you like. Every card wins, up to {sats} sats.'**
+  String xmas_sats_rule_2_body(String sats);
+
+  /// Rules, step 2, after the body: when unscratched cards expire.
+  ///
+  /// In en, this message translates to:
+  /// **'Cards last until {date}.'**
+  String xmas_sats_cards_valid_until(String date);
+
+  /// Rules sheet, step 3 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Get paid'**
+  String get xmas_sats_rule_3_title;
+
+  /// Rules step 3 body.
+  ///
+  /// In en, this message translates to:
+  /// **'As sats on your card balance with Pro, or in euros to your Euro account. For a transfer, once it goes through.'**
+  String get xmas_sats_rule_3_body;
+
+  /// Closes the rules sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Got it'**
+  String get xmas_sats_got_it;
+
+  /// Error on the scratch cards page.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t load your scratch cards.'**
+  String get xmas_sats_load_failed;
+
+  /// Retry button.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get xmas_sats_retry;
+
+  /// Error when the reveal call fails.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t reveal this card. Try again in a moment.'**
+  String get xmas_sats_reveal_failed;
+
+  /// Success screen after a payment that earned a Christmas sats scratch card, before it's scratched.
+  ///
+  /// In en, this message translates to:
+  /// **'You got a scratch card'**
+  String get xmas_sats_earned_title;
+
+  /// Success screen: under the earned-card title, before the card is scratched.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch it now to see what you won, or find it later in Christmas sats.'**
+  String get xmas_sats_earned_body;
+
+  /// Scratch screen headline after revealing a euro prize (users without Pro).
+  ///
+  /// In en, this message translates to:
+  /// **'You won {amount}'**
+  String xmas_sats_won_title_eur(String amount);
+
+  /// Under a euro prize: what the same card pays with Pro.
+  ///
+  /// In en, this message translates to:
+  /// **'With Pro: {amount} sats'**
+  String xmas_sats_with_pro(String amount);
+
+  /// Under a sats prize shown to a user without Pro: what they are actually paid in euros.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid as {amount}'**
+  String xmas_sats_paid_as(String amount);
+
+  /// Christmas sats header, under a sats total.
+  ///
+  /// In en, this message translates to:
+  /// **'On your card balance'**
+  String get xmas_sats_total_sub_card;
+
+  /// Christmas sats header, under a euro total.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid in euros to your Euro account'**
+  String get xmas_sats_total_sub_euro_only;
+
+  /// Christmas sats header, under the sats total when some prizes were paid in euros.
+  ///
+  /// In en, this message translates to:
+  /// **'{eur} of it paid in euros to your Euro account'**
+  String xmas_sats_total_sub_both(String eur);
+
+  /// Prize payout status: scratched while the payment that earned it is still on its way; paid once it completes.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid once your payment goes through'**
+  String get xmas_sats_payout_awaiting;
+
+  /// Prize payout status, euro prize not paid yet.
+  ///
+  /// In en, this message translates to:
+  /// **'On its way to your Euro account'**
+  String get xmas_sats_payout_on_way_euro;
+
+  /// Prize payout status, sats prize not paid yet.
+  ///
+  /// In en, this message translates to:
+  /// **'On its way to your card balance'**
+  String get xmas_sats_payout_on_way_card;
+
+  /// Prize payout status, euro prize paid.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid to your Euro account'**
+  String get xmas_sats_payout_paid_euro;
+
+  /// Prize payout status, sats prize paid.
+  ///
+  /// In en, this message translates to:
+  /// **'Added to your card balance'**
+  String get xmas_sats_payout_paid_card;
+
+  /// Prize payout status, payout failed.
+  ///
+  /// In en, this message translates to:
+  /// **'Our team is looking into this payout'**
+  String get xmas_sats_payout_problem;
+
+  /// Label on a card close to expiry.
+  ///
+  /// In en, this message translates to:
+  /// **'{days, plural, =0{Expires today} =1{Expires tomorrow} other{Expires in {days} days}}'**
+  String xmas_sats_expires_in(int days);
+
+  /// A card that was not scratched in time.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired'**
+  String get xmas_sats_expired;
+
+  /// A card whose payment was reversed.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment didn\'t go through'**
+  String get xmas_sats_voided;
+
+  /// Scratching an expired card.
+  ///
+  /// In en, this message translates to:
+  /// **'This card has expired.'**
+  String get xmas_sats_err_expired;
+
+  /// Scratching a voided card.
+  ///
+  /// In en, this message translates to:
+  /// **'Your payment didn\'t go through, so this card was cancelled.'**
+  String get xmas_sats_err_voided;
+
+  /// Scratching a card the server doesn't know.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn\'t find this card.'**
+  String get xmas_sats_err_not_found;
+
+  /// Business accounts can't scratch.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch cards are for personal accounts only.'**
+  String get xmas_sats_err_business;
+
+  /// Transaction list: subtitle of a Christmas sats scratch card prize.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratch card'**
+  String get xmas_sats_tx_subtype;
+
+  /// Buy to wallet, first step: heading of the list of wallets (Bringin Bitcoin wallet and connected wallets).
+  ///
+  /// In en, this message translates to:
+  /// **'Wallets'**
+  String get buy_section_wallets;
+
+  /// Buy to wallet, first step: heading of the list of single saved on-chain and Lightning addresses.
+  ///
+  /// In en, this message translates to:
+  /// **'Addresses'**
+  String get buy_section_addresses;
+
+  /// Buy to wallet: tip under Wallets when no wallet is connected yet.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap + to connect BlueWallet, the Blockstream app, Sparrow or a Trezor. Each purchase then goes to a new address in that wallet.'**
+  String get buy_connect_wallet_tip;
+
+  /// Title of the page listing wallets the user can connect.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect a wallet'**
+  String get connect_wallet_title;
+
+  /// Connect a wallet page: intro line.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect once. Every purchase then goes to a new address in your wallet.'**
+  String get connect_wallet_intro;
+
+  /// Badge next to Trezor on the Connect a wallet page.
+  ///
+  /// In en, this message translates to:
+  /// **'One tap'**
+  String get connect_wallet_trezor_badge;
+
+  /// Connect a wallet page: line under Trezor.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve on your Trezor device.'**
+  String get connect_wallet_trezor_hint;
+
+  /// Connect a wallet page: line under Blockstream app.
+  ///
+  /// In en, this message translates to:
+  /// **'Formerly Green. Single-signature wallets.'**
+  String get connect_wallet_blockstream_hint;
+
+  /// Connect a wallet page: line under Sparrow.
+  ///
+  /// In en, this message translates to:
+  /// **'On your computer. Copy your wallet key there.'**
+  String get connect_wallet_sparrow_hint;
+
+  /// Connect a wallet page: footnote.
+  ///
+  /// In en, this message translates to:
+  /// **'Want to use one address instead? Go back and tap + next to Addresses.'**
+  String get connect_wallet_use_address_hint;
+
+  /// Wallet app name. Usually not translated.
+  ///
+  /// In en, this message translates to:
+  /// **'BlueWallet'**
+  String get wallet_name_bluewallet;
+
+  /// Wallet app name (Blockstream, formerly Green).
+  ///
+  /// In en, this message translates to:
+  /// **'Blockstream app'**
+  String get wallet_name_blockstream;
+
+  /// Wallet app name. Usually not translated.
+  ///
+  /// In en, this message translates to:
+  /// **'Sparrow'**
+  String get wallet_name_sparrow;
+
+  /// Header of the guide and paste pages, e.g. Connect BlueWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect {wallet}'**
+  String connect_wallet_header(String wallet);
+
+  /// Subtitle of the guide page.
+  ///
+  /// In en, this message translates to:
+  /// **'Step 1 of 2: copy your wallet key'**
+  String get connect_wallet_step_copy;
+
+  /// Subtitle of the paste page.
+  ///
+  /// In en, this message translates to:
+  /// **'Step 2 of 2: paste your wallet key'**
+  String get connect_wallet_step_paste;
+
+  /// Guide intro for BlueWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy your wallet\'s public key from BlueWallet, then paste it here. It takes about a minute.'**
+  String get connect_wallet_guide_intro_bluewallet;
+
+  /// BlueWallet guide, step 1.
+  ///
+  /// In en, this message translates to:
+  /// **'Open BlueWallet and tap the Bitcoin wallet you want to use.'**
+  String get connect_wallet_guide_bluewallet_1;
+
+  /// BlueWallet guide, step 2.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap ⋯ at the top right to open Wallet details.'**
+  String get connect_wallet_guide_bluewallet_2;
+
+  /// BlueWallet guide, step 3. 'Show Wallet XPUB' is BlueWallet's own button text.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap Show Wallet XPUB, then Copy.'**
+  String get connect_wallet_guide_bluewallet_3;
+
+  /// Guide intro for the Blockstream app.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy your wallet\'s public key from the Blockstream app (formerly Green), then paste it here.'**
+  String get connect_wallet_guide_intro_blockstream;
+
+  /// Blockstream app guide, step 1.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the Blockstream app and your wallet.'**
+  String get connect_wallet_guide_blockstream_1;
+
+  /// Blockstream app guide, step 2.
+  ///
+  /// In en, this message translates to:
+  /// **'Go to Settings, then Wallet Details under Account Settings.'**
+  String get connect_wallet_guide_blockstream_2;
+
+  /// Blockstream app guide, step 3.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy the extended public key of your Native SegWit account.'**
+  String get connect_wallet_guide_blockstream_3;
+
+  /// Blockstream app guide: note.
+  ///
+  /// In en, this message translates to:
+  /// **'Only single-signature wallets can be connected. 2FA (multisig) accounts won\'t work.'**
+  String get connect_wallet_guide_blockstream_note;
+
+  /// Guide intro for Sparrow.
+  ///
+  /// In en, this message translates to:
+  /// **'Sparrow runs on your computer. Copy your wallet\'s public key there, then send it to this phone.'**
+  String get connect_wallet_guide_intro_sparrow;
+
+  /// Sparrow guide, step 1.
+  ///
+  /// In en, this message translates to:
+  /// **'Open your wallet in Sparrow on your computer.'**
+  String get connect_wallet_guide_sparrow_1;
+
+  /// Sparrow guide, step 2.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the Settings tab.'**
+  String get connect_wallet_guide_sparrow_2;
+
+  /// Sparrow guide, step 3.
+  ///
+  /// In en, this message translates to:
+  /// **'Under Keystores, copy the key next to xpub (it starts with zpub).'**
+  String get connect_wallet_guide_sparrow_3;
+
+  /// Sparrow guide: note.
+  ///
+  /// In en, this message translates to:
+  /// **'Send it to your phone in a way you trust, like a note to yourself. Anyone with this key can see your balance, but they can\'t spend your Bitcoin.'**
+  String get connect_wallet_guide_sparrow_note;
+
+  /// Guide page: title of the reassurance notice.
+  ///
+  /// In en, this message translates to:
+  /// **'This is your wallet\'s public key.'**
+  String get connect_wallet_public_key_title;
+
+  /// Guide page: body of the reassurance notice.
+  ///
+  /// In en, this message translates to:
+  /// **'It can\'t spend or move your Bitcoin. We only use it to pick a new address in your wallet for each purchase. Never share your recovery phrase, not even with us.'**
+  String get connect_wallet_public_key_body;
+
+  /// Guide page: button to go to the paste page.
+  ///
+  /// In en, this message translates to:
+  /// **'I\'ve copied it'**
+  String get connect_wallet_copied;
+
+  /// Paste page field label for BlueWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet XPUB from BlueWallet'**
+  String get connect_wallet_key_label_bluewallet;
+
+  /// Paste page field label for the Blockstream app.
+  ///
+  /// In en, this message translates to:
+  /// **'Extended public key from the Blockstream app'**
+  String get connect_wallet_key_label_blockstream;
+
+  /// Paste page field label for Sparrow.
+  ///
+  /// In en, this message translates to:
+  /// **'zpub from Sparrow'**
+  String get connect_wallet_key_label_sparrow;
+
+  /// Paste page field placeholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Starts with zpub or xpub'**
+  String get connect_wallet_key_hint;
+
+  /// Paste page field help text.
+  ///
+  /// In en, this message translates to:
+  /// **'We check it as you paste. Nothing is saved until you confirm.'**
+  String get connect_wallet_key_help;
+
+  /// Paste page: a ypub/Taproot or other unsupported key was pasted.
+  ///
+  /// In en, this message translates to:
+  /// **'We don\'t support this wallet type yet. Create a new wallet in {wallet} and connect that one instead.'**
+  String connect_wallet_error_unsupported_type(String wallet);
+
+  /// Paste page: a testnet key was pasted in the live app.
+  ///
+  /// In en, this message translates to:
+  /// **'This key is from a test wallet. Use your real Bitcoin wallet.'**
+  String get connect_wallet_error_test_key;
+
+  /// Paste page (test builds only): a mainnet key was pasted.
+  ///
+  /// In en, this message translates to:
+  /// **'This key is from a real wallet. This test version only accepts test wallets.'**
+  String get connect_wallet_error_live_key;
+
+  /// Paste page: a single Bitcoin address was pasted.
+  ///
+  /// In en, this message translates to:
+  /// **'This is one address, not the wallet key. Follow the steps to copy the key that starts with zpub or xpub.'**
+  String get connect_wallet_error_single_address;
+
+  /// Paste page: the text isn't a valid wallet key.
+  ///
+  /// In en, this message translates to:
+  /// **'This doesn\'t look like a wallet key. Check you copied all of it.'**
+  String get connect_wallet_error_invalid;
+
+  /// Paste page: a recovery phrase or private key was pasted.
+  ///
+  /// In en, this message translates to:
+  /// **'Don\'t paste this anywhere.'**
+  String get connect_wallet_secret_title;
+
+  /// Paste page: a recovery phrase or private key was pasted.
+  ///
+  /// In en, this message translates to:
+  /// **'It looks like a recovery phrase or private key, which gives full control of your Bitcoin. We didn\'t save it. If you shared it with anyone, move your Bitcoin to a new wallet.'**
+  String get connect_wallet_secret_body;
+
+  /// Paste page: link back to the guide.
+  ///
+  /// In en, this message translates to:
+  /// **'Where do I find my wallet key?'**
+  String get connect_wallet_where_key;
+
+  /// Paste page: shown while the app checks which addresses the wallet has used.
+  ///
+  /// In en, this message translates to:
+  /// **'Checking your wallet…'**
+  String get connect_wallet_checking;
+
+  /// Confirm wallet page: where to find the first address in BlueWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'In BlueWallet: open the wallet, tap ⋯, then Show addresses. It\'s the first one in the list.'**
+  String get buy_xpub_where_bluewallet;
+
+  /// Confirm wallet page: where to find the first address in the Blockstream app.
+  ///
+  /// In en, this message translates to:
+  /// **'In the Blockstream app: Transact, Receive, ⋯, List of addresses. It\'s the first one.'**
+  String get buy_xpub_where_blockstream;
+
+  /// Confirm wallet page: where to find the first address in Sparrow.
+  ///
+  /// In en, this message translates to:
+  /// **'In Sparrow: Addresses tab, the first receive address.'**
+  String get buy_xpub_where_sparrow;
+
+  /// Confirm wallet page: where to find the first address for a Trezor.
+  ///
+  /// In en, this message translates to:
+  /// **'On your Trezor in Suite: Receive, the first address.'**
+  String get buy_xpub_where_trezor;
+
+  /// Confirm wallet page: notice above the Prove ownership button.
+  ///
+  /// In en, this message translates to:
+  /// **'Next, prove once that this wallet is yours. You need to do this before your first purchase. After that, each purchase uses a new address from this wallet.'**
+  String get buy_xpub_prove_note;
+
+  /// Sheet title when the user says the first address isn't the one their wallet shows.
+  ///
+  /// In en, this message translates to:
+  /// **'The address doesn\'t match'**
+  String get buy_xpub_mismatch_title;
+
+  /// Address mismatch sheet: first paragraph.
+  ///
+  /// In en, this message translates to:
+  /// **'Your wallet may use the other kind of address. We\'ll show you its first address so you can check again.'**
+  String get buy_xpub_mismatch_body;
+
+  /// Address mismatch sheet: button.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the other address'**
+  String get buy_xpub_mismatch_show_other;
+
+  /// Address mismatch sheet: second paragraph.
+  ///
+  /// In en, this message translates to:
+  /// **'Still no match? Don\'t connect this wallet: Bitcoin sent to these addresses wouldn\'t show up in it. Check that you copied the key of the right wallet or account, or create a new wallet.'**
+  String get buy_xpub_mismatch_still;
+
+  /// Address mismatch sheet: button.
+  ///
+  /// In en, this message translates to:
+  /// **'Paste a different key'**
+  String get buy_xpub_mismatch_paste_other;
+
+  /// Address mismatch sheet: button.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose another wallet'**
+  String get buy_xpub_mismatch_choose_other;
+
+  /// Confirm wallet page: the wallet couldn't be registered.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn\'t connect this wallet. Please try again.'**
+  String get buy_xpub_error_not_declared;
+
+  /// Title of the page for adding a single on-chain or Lightning address.
+  ///
+  /// In en, this message translates to:
+  /// **'Add an address'**
+  String get add_address_title;
+
+  /// Add an address page: a wallet key was pasted.
+  ///
+  /// In en, this message translates to:
+  /// **'That\'s a wallet key, not an address. To use a whole wallet, connect it instead.'**
+  String get add_address_error_wallet_key;
+
+  /// Add an address page: link to the Connect a wallet page.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect a wallet instead'**
+  String get add_address_connect_instead;
+
+  /// Add an address page: help text under the field.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'ll need to add a new address yourself each time your wallet changes it.'**
+  String get add_address_help;
+
+  /// Add an address page: main button.
+  ///
+  /// In en, this message translates to:
+  /// **'Add address'**
+  String get add_address_action;
+
+  /// Buy to a connected wallet: ownership was just proven but isn't confirmed yet.
+  ///
+  /// In en, this message translates to:
+  /// **'We\'re still checking that this wallet is yours. Try again in a few minutes.'**
+  String get buy_wallet_proof_pending;
+
+  /// Subtitle of a connected wallet in the Buy list whose ownership hasn't been proven yet.
+  ///
+  /// In en, this message translates to:
+  /// **'New address each time · Not verified'**
+  String get buy_wallet_not_verified_subtitle;
+
+  /// Shown while waiting for Trezor Suite. Older Suite versions don't open Bringin's requests.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing opened, or you see a download page? Update the Trezor Suite app to the latest version, then try again.'**
+  String get trezor_suite_update_hint;
 }
 
 class _BringinTranslationsDelegate
@@ -20297,8 +21621,7 @@ class _BringinTranslationsDelegate
   @override
   Future<BringinTranslations> load(Locale locale) {
     return SynchronousFuture<BringinTranslations>(
-      lookupBringinTranslations(locale),
-    );
+        lookupBringinTranslations(locale));
   }
 
   @override
@@ -20319,9 +21642,8 @@ BringinTranslations lookupBringinTranslations(Locale locale) {
   }
 
   throw FlutterError(
-    'BringinTranslations.delegate failed to load unsupported locale "$locale". This is likely '
-    'an issue with the localizations generation tool. Please file an issue '
-    'on GitHub with a reproducible sample app and the gen-l10n configuration '
-    'that was used.',
-  );
+      'BringinTranslations.delegate failed to load unsupported locale "$locale". This is likely '
+      'an issue with the localizations generation tool. Please file an issue '
+      'on GitHub with a reproducible sample app and the gen-l10n configuration '
+      'that was used.');
 }

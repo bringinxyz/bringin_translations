@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'bringin_translations.dart';
 
 // ignore_for_file: type=lint
@@ -119,15 +118,13 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String invoice_payment_validator_error_payment_exceeded_limit(
-    String maxSats,
-  ) {
+      String maxSats) {
     return 'Die Zahlung überschreitet das Limit ($maxSats)';
   }
 
   @override
   String invoice_payment_validator_error_payment_below_invoice_limit(
-    String minSats,
-  ) {
+      String minSats) {
     return 'Die Zahlung liegt unter dem Limit ($minSats)';
   }
 
@@ -1456,7 +1453,8 @@ class BringinTranslationsDe extends BringinTranslations {
       locale: localeName,
       other:
           'Wir haben $count Transaktionen in deiner alten Wallet gefunden. Da du in ein neues Netzwerk wechselst, ist dieser Verlauf in der App nicht mehr verfügbar. Möchtest du eine Kopie speichern?',
-      one: 'Wir haben 1 Transaktion in deiner alten Wallet gefunden. Da du in ein neues Netzwerk wechselst, ist dieser Verlauf in der App nicht mehr verfügbar. Möchtest du eine Kopie speichern?',
+      one:
+          'Wir haben 1 Transaktion in deiner alten Wallet gefunden. Da du in ein neues Netzwerk wechselst, ist dieser Verlauf in der App nicht mehr verfügbar. Möchtest du eine Kopie speichern?',
     );
     return '$_temp0';
   }
@@ -1471,7 +1469,8 @@ class BringinTranslationsDe extends BringinTranslations {
       locale: localeName,
       other:
           'Deine Liquid-Wallet hatte $count Transaktionen. Da du zu Spark wechselst, kannst du sie in der App nicht mehr ansehen. Möchtest du eine Kopie speichern?',
-      one: 'Deine Liquid-Wallet hatte 1 Transaktion. Da du zu Spark wechselst, kannst du sie in der App nicht mehr ansehen. Möchtest du eine Kopie speichern?',
+      one:
+          'Deine Liquid-Wallet hatte 1 Transaktion. Da du zu Spark wechselst, kannst du sie in der App nicht mehr ansehen. Möchtest du eine Kopie speichern?',
     );
     return '$_temp0';
   }
@@ -1860,6 +1859,18 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get send_sheet_detected_btc_address => 'Bitcoin-Adresse erkannt';
+
+  @override
+  String get send_sheet_divider_or => 'oder';
+
+  @override
+  String get send_sheet_to_bank_title => 'Auf ein Bankkonto';
+
+  @override
+  String get send_sheet_to_bank_subtitle => 'Auszahlung in Euro';
+
+  @override
+  String get sell_from_wallet_title => 'An ein Bankkonto senden';
 
   @override
   String get payment_details_title => 'Transaktionsdetails';
@@ -4040,7 +4051,7 @@ class BringinTranslationsDe extends BringinTranslations {
       'Wir konnten deine Karte nicht aktivieren. Prüfe deine Angaben und versuche es erneut.';
 
   @override
-  String get profile_anon_card_title => 'Anonyme Karte aktivieren';
+  String get profile_anon_card_title => 'Karte ohne Namen aktivieren';
 
   @override
   String get profile_anon_card_subtitle =>
@@ -4645,11 +4656,11 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get sell_qr_onchain_limits =>
-      'Mindestens €10. Höchstens €10.000 pro Transaktion. Limits verwaltest du in deinem Profil. Wir berechnen eine Gebühr von 1 % auf die Transaktion.';
+      'Mindestens €10. Höchstens €10.000 pro Transaktion. Limits verwaltest du in deinem Profil. Es fällt eine Gebühr von 1 % auf die Transaktion an.';
 
   @override
   String sell_qr_ln_limits(String min, String max) {
-    return 'Mindestens €$min. Höchstens €$max pro Transaktion – eine feste Obergrenze gemäß der EU-Travel-Rule, die nicht erhöht werden kann. Wir berechnen eine Gebühr von 1 % auf die Transaktion.';
+    return 'Mindestens €$min. Höchstens €$max pro Transaktion – eine feste Obergrenze gemäß der EU-Travel-Rule, die nicht erhöht werden kann. Es fällt eine Gebühr von 1 % auf die Transaktion an.';
   }
 
   @override
@@ -6722,7 +6733,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String deposit_limits_manage_profile(String min, String max) {
-    return 'Mindestens €$min. Höchstens €$max pro Transaktion. Limits verwaltest du in deinem Profil. Wir berechnen eine Gebühr von 1 % auf die Transaktion.';
+    return 'Mindestens €$min. Höchstens €$max pro Transaktion. Limits verwaltest du in deinem Profil. Es fällt eine Gebühr von 1 % auf die Transaktion an.';
   }
 
   @override
@@ -7495,7 +7506,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String withdraw_fee_note(String fee) {
-    return 'Für Auszahlungen in Euro auf dein Bankkonto berechnen wir €$fee.';
+    return 'Für Auszahlungen in Euro auf dein Bankkonto fällt eine Gebühr von €$fee an.';
   }
 
   @override
@@ -7987,14 +7998,14 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get payment_account_prompt_body =>
-      'Wandle dein Euro-Konto in ein Zahlungskonto um, um Überweisungen von anderen Personen zu empfangen und Dritte zu bezahlen. Gleiche IBAN, gleiches Guthaben.';
+      'Dieser Schritt ist für reibungslose Zahlungen nötig, damit du alle bezahlen und von allen Geld empfangen kannst. Gleiche IBAN, gleiches Guthaben.';
 
   @override
   String get payment_account_consent_title => 'Euro-Konto umwandeln';
 
   @override
   String get payment_account_consent_intro =>
-      'Dein Euro-Konto wird zu einem Zahlungskonto. Deine IBAN und dein Guthaben bleiben genau gleich. Das ändert sich:';
+      'Dein Euro-Konto wird gemäß Klausel 10 (E-Geld-Dienste) der LSP EU Nutzungsbedingungen zu einem E-Geld-Konto, das von Lightspark Payments Europe AS bereitgestellt wird. Deine IBAN und dein Guthaben bleiben gleich.';
 
   @override
   String get payment_account_benefit_receive_title =>
@@ -8021,15 +8032,29 @@ class BringinTranslationsDe extends BringinTranslations {
       'Zahlungen an oder von anderen Personen können für eine Compliance-Prüfung kurz zurückgehalten werden. Wir informieren dich darüber.';
 
   @override
-  String get payment_account_consent_agree_prefix => 'Ich habe die ';
+  String payment_account_consent_documents(String kid, String sid) {
+    return 'Bitte lies das $kid und, falls du in Ungarn wohnst, das $sid.';
+  }
 
   @override
-  String get payment_account_consent_terms_link =>
-      'Bedingungen für das Zahlungskonto';
+  String get payment_account_consent_link_kid => 'Basisinformationsblatt';
 
   @override
-  String payment_account_consent_agree_suffix(String version) {
-    return ' (Version $version) gelesen und stimme ihnen zu';
+  String get payment_account_consent_link_fee_schedule =>
+      'LSP EU Preisverzeichnis';
+
+  @override
+  String get payment_account_consent_link_sid =>
+      'gesetzliche Informationsblatt';
+
+  @override
+  String payment_account_consent_accept_clause(String terms) {
+    return 'Ich akzeptiere Klausel 10 (E-Geld-Dienste) der $terms.';
+  }
+
+  @override
+  String payment_account_consent_accept_terms(String terms, String fees) {
+    return 'Ich akzeptiere die $terms und das $fees für mein Zahlungskonto und meine Kryptowerte-Dienstleistungen.';
   }
 
   @override
@@ -8038,6 +8063,58 @@ class BringinTranslationsDe extends BringinTranslations {
   @override
   String get payment_account_upgraded_toast =>
       'Dein Euro-Konto ist jetzt ein Zahlungskonto';
+
+  @override
+  String get payment_account_withdraw_title => 'Zustimmung widerrufen?';
+
+  @override
+  String get payment_account_withdraw_body =>
+      'Ab sofort werden Überweisungen von anderen Personen zur Prüfung zurückgehalten statt gutgeschrieben, und du kannst keine Dritten mehr bezahlen. Bereits laufende Zahlungen sind nicht betroffen. Du kannst jederzeit wieder upgraden.';
+
+  @override
+  String get payment_account_withdraw_keep => 'Zahlungskonto behalten';
+
+  @override
+  String get payment_account_withdraw_confirm => 'Widerrufen';
+
+  @override
+  String get payment_account_withdraw_held_title =>
+      'Transfers from other people are held';
+
+  @override
+  String get payment_account_withdraw_held_body =>
+      'Money from an account that isn’t in your name is held for review instead of credited.';
+
+  @override
+  String get payment_account_withdraw_no_pay_title =>
+      'You can’t pay other people';
+
+  @override
+  String get payment_account_withdraw_no_pay_body =>
+      'Payments to third-party beneficiaries are switched off. You can still send to your own accounts.';
+
+  @override
+  String get payment_account_withdraw_note =>
+      'Payments already in progress aren’t affected. We’ll email you to confirm, and you can turn this back on anytime.';
+
+  @override
+  String get payment_account_withdrawn_toast =>
+      'Third-party payments turned off. We’ve emailed you to confirm.';
+
+  @override
+  String get profile_row_third_party_payments => 'Third-party payments';
+
+  @override
+  String get exception_payment_account_unavailable =>
+      'Zahlungen an und von beliebigen Personen sind noch nicht verfügbar. Bitte versuche es später erneut.';
+
+  @override
+  String get exception_payment_account_check_failed =>
+      'Wir konnten die Bedingungen für dein Zahlungskonto gerade nicht prüfen. Bitte versuche es erneut.';
+
+  @override
+  String get exception_payment_account_generic =>
+      'Wir konnten dein Zahlungskonto nicht aktualisieren. Bitte versuche es erneut.';
 
   @override
   String get profile_row_payment_account => 'Zahlungskonto';
@@ -8297,6 +8374,17 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get tx_badge_under_review => 'In Prüfung';
+
+  @override
+  String get payment_details_contact_support => 'Contact support';
+
+  @override
+  String get payment_details_retry_description =>
+      'Diese Überweisung hat nicht geklappt. Du kannst es erneut versuchen, dann senden wir sie als Standardüberweisung. Sie kommt normalerweise innerhalb von 1 Werktag an.';
+
+  @override
+  String get payment_details_retry_unavailable =>
+      'Diese Zahlung kann nicht noch einmal gesendet werden. Den aktuellen Stand findest du in deinen Transaktionen.';
 
   @override
   String get payment_details_payout_denied =>
@@ -8963,12 +9051,8 @@ class BringinTranslationsDe extends BringinTranslations {
   String get referral_rules_title => 'So funktionieren Empfehlungsprämien';
 
   @override
-  String referral_rules_steps(
-    String kycAmount,
-    String firstTxAmount,
-    String minAmount,
-    String proAmount,
-  ) {
+  String referral_rules_steps(String kycAmount, String firstTxAmount,
+      String minAmount, String proAmount) {
     return '$kycAmount, wenn dein Freund die KYC-Prüfung besteht, $firstTxAmount bei seiner ersten Transaktion ab $minAmount und $proAmount, wenn er Pro abonniert.';
   }
 
@@ -9862,7 +9946,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get tx_failure_sepa_transfer =>
-      'Deine Bank konnte die Überweisung nicht annehmen. Prüfe deine Bankdaten und versuche es erneut.';
+      'Die Empfängerbank konnte die Überweisung nicht annehmen. Prüfe die Kontodaten und versuche es erneut.';
 
   @override
   String get tx_failure_compliance_rejection =>
@@ -10425,6 +10509,40 @@ class BringinTranslationsDe extends BringinTranslations {
   String passkeys_remove_named(String name) {
     return '„$name“ entfernen';
   }
+
+  @override
+  String get home_needed_passkey_move_title =>
+      'Verschiebe deinen Passkey auf dieses Handy';
+
+  @override
+  String get home_needed_passkey_move_body =>
+      'Dein Passkey wird zwischen deinen Geräten synchronisiert und kann deshalb keine Zahlungen mehr freigeben. Füge einen hinzu, der auf diesem Handy bleibt.';
+
+  @override
+  String get home_needed_passkey_move_action => 'Einrichten';
+
+  @override
+  String get passkey_move_make_room_title => 'Mach Platz für dieses Handy';
+
+  @override
+  String get passkey_move_make_room_body =>
+      'Du kannst bis zu 2 Passkeys haben, und beide werden zwischen Geräten synchronisiert. Entferne einen und füge dann dieses Handy hinzu.';
+
+  @override
+  String get passkey_move_remove_old_title =>
+      'Entferne jetzt deinen alten Passkey';
+
+  @override
+  String passkey_move_remove_old_body(String name) {
+    return '„$name“ wird zwischen Geräten synchronisiert und kann nicht auf deinem Konto bleiben. Entferne ihn, um fertig zu werden.';
+  }
+
+  @override
+  String get passkey_move_remove_old_action => 'Alten Passkey entfernen';
+
+  @override
+  String get passkey_move_done =>
+      'Fertig. Dieses Handy gibt jetzt deine Zahlungen frei.';
 
   @override
   String get passkey_turn_off_title => 'Passkey deaktivieren';
@@ -11706,7 +11824,7 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String sell_qr_limits_description(String min, String max) {
-    return 'Minimum €$min. Maximum €$max pro Transaktion. Deine Limits verwaltest du in deinem Profil. Wir berechnen 1 % Gebühr auf die Transaktion.';
+    return 'Minimum €$min. Maximum €$max pro Transaktion. Deine Limits verwaltest du in deinem Profil. Es fällt eine Gebühr von 1 % auf die Transaktion an.';
   }
 
   @override
@@ -12025,26 +12143,85 @@ class BringinTranslationsDe extends BringinTranslations {
   String get rating_card_feedback_hint => 'Schreib dein Feedback hier…';
 
   @override
+  String get passkey_device_action_ios =>
+      'Face ID oder Touch ID auf diesem Handy nutzen';
+
+  @override
+  String get passkey_device_action_android =>
+      'Fingerabdruck auf diesem Handy nutzen';
+
+  @override
+  String get passkey_security_key_action => 'Sicherheitsschlüssel nutzen';
+
+  @override
+  String get passkey_security_key_hint =>
+      'Ein Hardware-Schlüssel wie ein YubiKey, per NFC oder USB.';
+
+  @override
+  String get passkey_setup_body_device_bound =>
+      'Dein Passkey bleibt auf diesem Handy oder deinem Sicherheitsschlüssel.';
+
+  @override
+  String get passkey_setup_name_hint_device_bound =>
+      'Zum Beispiel: Mein iPhone';
+
+  @override
+  String get passkeys_intro_device_bound =>
+      'Melde dich an und gib Zahlungen frei – mit Face ID oder Fingerabdruck auf diesem Handy oder mit einem Sicherheitsschlüssel wie einem YubiKey. Du kannst bis zu 2 Passkeys haben.';
+
+  @override
+  String get passkey_device_prompt_enrol =>
+      'Dieses Handy als Bringin-Passkey hinzufügen';
+
+  @override
+  String get passkey_device_prompt_sign =>
+      'Mit deinem Bringin-Passkey bestätigen';
+
+  @override
+  String get passkey_device_prompt_cancel => 'Abbrechen';
+
+  @override
+  String get passkey_error_synced_refused =>
+      'Dieser Passkey ist in einem Passwort-Manager oder Cloud-Konto gespeichert und daher nicht an ein Gerät gebunden. Nutze einen Sicherheitsschlüssel (z. B. einen YubiKey) oder in der Bringin-App Face ID oder den Fingerabdruck deines Handys.';
+
+  @override
+  String get passkey_device_error_unverified =>
+      'Dieses Handy kann nicht als Passkey genutzt werden. Nutze SMS oder deine Authenticator-App.';
+
+  @override
+  String get passkey_device_error_no_biometrics =>
+      'Richte zuerst Face ID, Touch ID oder einen Fingerabdruck in den Einstellungen deines Handys ein.';
+
+  @override
+  String get passkey_device_error_generic =>
+      'Wir konnten dieses Handy nicht als Passkey hinzufügen. Bitte versuche es erneut.';
+
+  @override
+  String get passkey_badge_this_device => 'Dieses Gerät';
+
+  @override
+  String get passkey_badge_phone => 'Handy';
+
+  @override
+  String get passkey_badge_security_key => 'Sicherheitsschlüssel';
+
+  @override
+  String get passkey_badge_synced => 'Synchronisiert';
+
+  @override
   String signup_consent_bringin(String terms, String privacy) {
     return 'Ich akzeptiere die $terms und die $privacy von Bringin.';
   }
 
   @override
   String signup_consent_lsp_eu(
-    String terms,
-    String feeSchedule,
-    String cardTerms,
-  ) {
-    return 'Ich akzeptiere die $terms, das $feeSchedule und die $cardTerms.';
+      String terms, String feeSchedule, String cardTerms) {
+    return 'Ich akzeptiere die $terms, einschließlich Klausel 10 (E-Geld-Dienste), das $feeSchedule und die $cardTerms für mein Zahlungskonto und meine Kryptowerte-Dienstleistungen.';
   }
 
   @override
   String signup_consent_lsp_eu_read(
-    String kid,
-    String restrictions,
-    String privacy,
-    String sid,
-  ) {
+      String kid, String restrictions, String privacy, String sid) {
     return 'Dokumente von LSP EU: $kid · $restrictions · $privacy · $sid';
   }
 
@@ -12133,6 +12310,10 @@ class BringinTranslationsDe extends BringinTranslations {
   String get legal_doc_transaction_terms => 'Transaktionsbedingungen';
 
   @override
+  String get legal_doc_supported_crypto_assets_and_transaction_terms =>
+      'Unterstützte Kryptowerte und Transaktionsbedingungen';
+
+  @override
   String get legal_doc_conflicts_of_interest =>
       'Offenlegung von Interessenkonflikten';
 
@@ -12183,4 +12364,700 @@ class BringinTranslationsDe extends BringinTranslations {
   String vop_verify_unavailable(String name) {
     return 'Das Geld kann auf einem Konto landen, das nicht $name gehört.';
   }
+
+  @override
+  String get sepa_instant_limit_title => 'SEPA-Instant-Limit';
+
+  @override
+  String get sepa_instant_limit_intro =>
+      'Du kannst deine Instant-Zahlungen entweder pro Tag oder pro Zahlung begrenzen. Es kann immer nur ein Limit aktiv sein.';
+
+  @override
+  String get sepa_instant_limit_current_label => 'Aktuelles Limit';
+
+  @override
+  String get sepa_instant_limit_none => 'Kein Limit';
+
+  @override
+  String sepa_instant_limit_per_day(String amount) {
+    return '$amount pro Tag';
+  }
+
+  @override
+  String sepa_instant_limit_per_payment(String amount) {
+    return '$amount pro Zahlung';
+  }
+
+  @override
+  String get sepa_instant_limit_type_daily => 'Pro Tag';
+
+  @override
+  String get sepa_instant_limit_type_per_payment => 'Pro Zahlung';
+
+  @override
+  String get sepa_instant_limit_daily_help =>
+      'Der höchste Betrag, den du an einem Tag senden kannst.';
+
+  @override
+  String get sepa_instant_limit_per_payment_help =>
+      'Der höchste Betrag, den du mit einer Zahlung senden kannst.';
+
+  @override
+  String get sepa_instant_limit_amount_label => 'Betrag';
+
+  @override
+  String get sepa_instant_limit_action_save => 'Limit speichern';
+
+  @override
+  String get sepa_instant_limit_saved => 'Limit gespeichert';
+
+  @override
+  String get sepa_instant_limit_removed => 'Limit entfernt';
+
+  @override
+  String get sepa_instant_limit_error_load =>
+      'Wir konnten dein Limit nicht laden. Bitte versuche es erneut.';
+
+  @override
+  String get sepa_instant_limit_needs_emoney =>
+      'Wechsle zu einem E-Geld-Konto, um ein Limit festzulegen.';
+
+  @override
+  String get sepa_instant_limit_owner_only =>
+      'Nur ein Inhaber kann das Limit ändern.';
+
+  @override
+  String get sepa_instant_limit_verify_subtitle_set =>
+      'Bestätige, dass du es bist, um das neue Limit zu speichern.';
+
+  @override
+  String get sepa_instant_limit_verify_subtitle_remove =>
+      'Bestätige, dass du es bist, um das Limit zu entfernen.';
+
+  @override
+  String get sepa_instant_limit_error_generic =>
+      'Wir konnten dein Limit nicht ändern. Bitte versuche es erneut.';
+
+  @override
+  String get sepa_instant_limit_error_expired =>
+      'Diese Änderung ist abgelaufen. Bitte starte erneut.';
+
+  @override
+  String get send_error_sepa_instant_limit =>
+      'Diese Zahlung liegt über deinem SEPA-Instant-Limit. Sende einen kleineren Betrag oder ändere dein Limit.';
+
+  @override
+  String get send_error_sepa_instant_limit_action => 'Limit ändern';
+
+  @override
+  String sepa_instant_limit_slider_max(String amount) {
+    return 'Max. $amount';
+  }
+
+  @override
+  String get send_sepa_limit_title => 'Über deinem SEPA-Instant-Limit';
+
+  @override
+  String send_sepa_limit_body(String limit) {
+    return 'Dein Limit liegt bei $limit. Sende einen kleineren Betrag oder ändere dein Limit.';
+  }
+
+  @override
+  String get send_sepa_limit_restart =>
+      'Starte die Zahlung neu, nachdem du den Betrag oder das Limit geändert hast.';
+
+  @override
+  String get send_sepa_limit_action_edit_amount => 'Betrag ändern';
+
+  @override
+  String get sell_recipient_needs_emoney =>
+      'Wechsle zu einem E-Geld-Konto, um es zu nutzen';
+
+  @override
+  String get sell_error_add_account_again =>
+      'Wir konnten nicht bestätigen, wem dieses Bankkonto gehört. Füge es erneut als Empfänger hinzu und versuche es noch einmal.';
+
+  @override
+  String get connection_turned_off_tag => 'Ausgeschaltet';
+
+  @override
+  String get connection_turned_off_body =>
+      'Wechsle zu einem E-Geld-Konto, um sie wieder zu nutzen. Geld, das du jetzt dorthin sendest, wird gehalten, bis sich unser Team bei dir meldet.';
+
+  @override
+  String get payment_account_withdraw_connections_title =>
+      'Verbindungen zu anderen Personen werden ausgeschaltet';
+
+  @override
+  String payment_account_withdraw_connections_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count Verbindungen zu Konten anderer Personen sind ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.',
+      one:
+          '1 Verbindung zum Konto einer anderen Person ist ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get send_btc_bank_converting =>
+      'Dein Bitcoin wird in Euro umgewandelt…';
+
+  @override
+  String send_btc_bank_limit_title(String cap) {
+    return 'Hier kannst du bis zu $cap senden';
+  }
+
+  @override
+  String send_btc_bank_limit_body(String cap, String total) {
+    return 'Zahlungen aus deiner Bitcoin-Wallet auf ein Bankkonto sind auf $cap pro Zahlung begrenzt, inklusive Gebühren. So zahlst du $total:';
+  }
+
+  @override
+  String get send_btc_bank_limit_step_sell =>
+      'Verkaufe deinen Bitcoin on-chain auf dein Euro-Konto.';
+
+  @override
+  String send_btc_bank_limit_step_pay(String name) {
+    return 'Sobald die Euro da sind, bezahle $name mit „Euro senden“.';
+  }
+
+  @override
+  String get send_btc_bank_limit_step_pay_own =>
+      'Sobald die Euro da sind, sind sie auf deinem Euro-Konto.';
+
+  @override
+  String get send_btc_bank_limit_action => 'Betrag ändern';
+
+  @override
+  String get send_btc_bank_slow_title => 'Deine Euro sind unterwegs';
+
+  @override
+  String send_btc_bank_slow_body_pay(String name) {
+    return 'Dein Bitcoin wurde gesendet. Die Euro sind in Kürze auf deinem Euro-Konto. Bezahle dann $name mit „Euro senden“.';
+  }
+
+  @override
+  String get send_btc_bank_slow_body_own =>
+      'Dein Bitcoin wurde gesendet. Die Euro sind in Kürze auf deinem Euro-Konto.';
+
+  @override
+  String get send_btc_bank_failed =>
+      'Dein Bitcoin konnte nicht in Euro umgewandelt werden. Bitte kontaktiere den Support.';
+
+  @override
+  String send_btc_bank_payout_failed(String name) {
+    return 'Deine Euro sind auf deinem Euro-Konto. Du kannst $name mit „Euro senden“ bezahlen.';
+  }
+
+  @override
+  String get send_btc_bank_converted_note =>
+      'Aus deiner Bitcoin-Wallet umgewandelt.';
+
+  @override
+  String get xmas_sats_banner_title => 'Gratis Sats\nbei jeder Zahlung';
+
+  @override
+  String xmas_sats_banner_cta(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Karten rubbeln',
+      one: '1 Karte rubbeln',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get xmas_sats_banner_cta_none => 'Deine Karten ansehen';
+
+  @override
+  String get xmas_sats_banner_semantics =>
+      'Weihnachts-Sats: deine Rubbelkarten öffnen';
+
+  @override
+  String get xmas_sats_title => 'Weihnachts-Sats';
+
+  @override
+  String get xmas_sats_how_it_works => 'So funktioniert\'s';
+
+  @override
+  String get xmas_sats_total_label => 'Bisher gewonnen';
+
+  @override
+  String xmas_sats_amount_sats(String amount) {
+    return '$amount Sats';
+  }
+
+  @override
+  String xmas_sats_to_scratch(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Zum Rubbeln ($count)',
+      zero: 'Zum Rubbeln',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get xmas_sats_scratched => 'Gerubbelt';
+
+  @override
+  String xmas_sats_all_scratched(String amount) {
+    return 'Zahle mit Karte oder sende mindestens $amount, um eine neue Karte zu bekommen.';
+  }
+
+  @override
+  String get xmas_sats_locked_tile =>
+      'Sende Euro oder zahle mit Karte, um eine neue Karte zu bekommen';
+
+  @override
+  String xmas_sats_source_send(String date) {
+    return 'Euro gesendet · $date';
+  }
+
+  @override
+  String xmas_sats_source_card(String date) {
+    return 'Kartenzahlung · $date';
+  }
+
+  @override
+  String xmas_sats_why_card(String date) {
+    return 'Für deine Kartenzahlung am $date. Jede Karte gewinnt.';
+  }
+
+  @override
+  String xmas_sats_why_send(String date) {
+    return 'Für deine Euro-Überweisung am $date. Jede Karte gewinnt.';
+  }
+
+  @override
+  String get xmas_sats_scratch_title => 'Rubbel frei und sieh deinen Gewinn';
+
+  @override
+  String get xmas_sats_scratch_semantics =>
+      'Rubbelkarte. Doppeltippen, um deinen Gewinn zu sehen.';
+
+  @override
+  String get xmas_sats_you_won => 'Du hast gewonnen';
+
+  @override
+  String get xmas_sats_sats_unit => 'Sats';
+
+  @override
+  String xmas_sats_won_title(String amount) {
+    return 'Du hast $amount Sats gewonnen';
+  }
+
+  @override
+  String get xmas_sats_pro_nudge_title =>
+      'Behalte deinen nächsten Gewinn in Sats';
+
+  @override
+  String get xmas_sats_pro_nudge_body =>
+      'Ohne Pro werden Gewinne in Euro ausgezahlt. Mit Pro landen sie als Sats auf deinem Kartenguthaben.';
+
+  @override
+  String get xmas_sats_get_pro => 'Pro holen';
+
+  @override
+  String get xmas_sats_post_on => 'Teilen auf';
+
+  @override
+  String get xmas_sats_post_on_x_semantics => 'Auf X teilen';
+
+  @override
+  String xmas_sats_share_text(String amount, String max) {
+    return 'Ich habe gerade $amount Sats mit einer @bringinxyz Rubbelkarte gewonnen 🎁 Diese Weihnachten ist jede Zahlung eine Rubbelkarte. Gewinne bis zu $max Sats 👉';
+  }
+
+  @override
+  String get xmas_sats_next_card => 'Nächste Karte rubbeln';
+
+  @override
+  String get xmas_sats_done => 'Fertig';
+
+  @override
+  String get xmas_sats_rules_title => 'So funktionieren Weihnachts-Sats';
+
+  @override
+  String get xmas_sats_rule_1_title => 'Zahlen oder senden';
+
+  @override
+  String xmas_sats_rule_1_body(String amount, int count) {
+    return 'Jede Kartenzahlung bringt dir eine Karte, egal wie hoch. Genauso, wenn du jemandem mindestens $amount sendest. Du kannst bis zu $count Karten pro Tag bekommen.';
+  }
+
+  @override
+  String get xmas_sats_rule_2_title => 'Rubbeln';
+
+  @override
+  String xmas_sats_rule_2_body(String sats) {
+    return 'Rubbel deine Karten, wann du willst. Jede Karte gewinnt, bis zu $sats Sats.';
+  }
+
+  @override
+  String xmas_sats_cards_valid_until(String date) {
+    return 'Karten gelten bis $date.';
+  }
+
+  @override
+  String get xmas_sats_rule_3_title => 'Auszahlung';
+
+  @override
+  String get xmas_sats_rule_3_body =>
+      'Mit Pro als Sats auf dein Kartenguthaben, sonst in Euro auf dein Euro-Konto. Bei einer Überweisung, sobald sie durch ist.';
+
+  @override
+  String get xmas_sats_got_it => 'Verstanden';
+
+  @override
+  String get xmas_sats_load_failed =>
+      'Deine Rubbelkarten konnten nicht geladen werden.';
+
+  @override
+  String get xmas_sats_retry => 'Erneut versuchen';
+
+  @override
+  String get xmas_sats_reveal_failed =>
+      'Diese Karte konnte nicht aufgedeckt werden. Versuche es gleich noch einmal.';
+
+  @override
+  String get xmas_sats_earned_title => 'Du hast eine Rubbelkarte bekommen';
+
+  @override
+  String get xmas_sats_earned_body =>
+      'Rubbel sie jetzt frei und sieh, was du gewonnen hast, oder finde sie später unter Weihnachts-Sats.';
+
+  @override
+  String xmas_sats_won_title_eur(String amount) {
+    return 'Du hast $amount gewonnen';
+  }
+
+  @override
+  String xmas_sats_with_pro(String amount) {
+    return 'Mit Pro: $amount Sats';
+  }
+
+  @override
+  String xmas_sats_paid_as(String amount) {
+    return 'Ausgezahlt als $amount';
+  }
+
+  @override
+  String get xmas_sats_total_sub_card => 'Auf deinem Kartenguthaben';
+
+  @override
+  String get xmas_sats_total_sub_euro_only =>
+      'In Euro auf dein Euro-Konto ausgezahlt';
+
+  @override
+  String xmas_sats_total_sub_both(String eur) {
+    return 'Davon $eur in Euro auf dein Euro-Konto ausgezahlt';
+  }
+
+  @override
+  String get xmas_sats_payout_awaiting =>
+      'Ausgezahlt, sobald deine Zahlung durch ist';
+
+  @override
+  String get xmas_sats_payout_on_way_euro => 'Unterwegs auf dein Euro-Konto';
+
+  @override
+  String get xmas_sats_payout_on_way_card =>
+      'Unterwegs auf dein Kartenguthaben';
+
+  @override
+  String get xmas_sats_payout_paid_euro => 'Auf dein Euro-Konto ausgezahlt';
+
+  @override
+  String get xmas_sats_payout_paid_card =>
+      'Deinem Kartenguthaben gutgeschrieben';
+
+  @override
+  String get xmas_sats_payout_problem => 'Unser Team prüft diese Auszahlung';
+
+  @override
+  String xmas_sats_expires_in(int days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: 'Läuft in $days Tagen ab',
+      one: 'Läuft morgen ab',
+      zero: 'Läuft heute ab',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get xmas_sats_expired => 'Abgelaufen';
+
+  @override
+  String get xmas_sats_voided => 'Zahlung nicht durchgegangen';
+
+  @override
+  String get xmas_sats_err_expired => 'Diese Karte ist abgelaufen.';
+
+  @override
+  String get xmas_sats_err_voided =>
+      'Deine Zahlung ist nicht durchgegangen, deshalb wurde diese Karte storniert.';
+
+  @override
+  String get xmas_sats_err_not_found => 'Wir konnten diese Karte nicht finden.';
+
+  @override
+  String get xmas_sats_err_business =>
+      'Rubbelkarten gibt es nur für private Konten.';
+
+  @override
+  String get xmas_sats_tx_subtype => 'Rubbelkarte';
+
+  @override
+  String get buy_section_wallets => 'Wallets';
+
+  @override
+  String get buy_section_addresses => 'Addresses';
+
+  @override
+  String get buy_connect_wallet_tip =>
+      'Tap + to connect BlueWallet, the Blockstream app, Sparrow or a Trezor. Each purchase then goes to a new address in that wallet.';
+
+  @override
+  String get connect_wallet_title => 'Connect a wallet';
+
+  @override
+  String get connect_wallet_intro =>
+      'Connect once. Every purchase then goes to a new address in your wallet.';
+
+  @override
+  String get connect_wallet_trezor_badge => 'One tap';
+
+  @override
+  String get connect_wallet_trezor_hint => 'Approve on your Trezor device.';
+
+  @override
+  String get connect_wallet_blockstream_hint =>
+      'Formerly Green. Single-signature wallets.';
+
+  @override
+  String get connect_wallet_sparrow_hint =>
+      'On your computer. Copy your wallet key there.';
+
+  @override
+  String get connect_wallet_use_address_hint =>
+      'Want to use one address instead? Go back and tap + next to Addresses.';
+
+  @override
+  String get wallet_name_bluewallet => 'BlueWallet';
+
+  @override
+  String get wallet_name_blockstream => 'Blockstream app';
+
+  @override
+  String get wallet_name_sparrow => 'Sparrow';
+
+  @override
+  String connect_wallet_header(String wallet) {
+    return 'Connect $wallet';
+  }
+
+  @override
+  String get connect_wallet_step_copy => 'Step 1 of 2: copy your wallet key';
+
+  @override
+  String get connect_wallet_step_paste => 'Step 2 of 2: paste your wallet key';
+
+  @override
+  String get connect_wallet_guide_intro_bluewallet =>
+      'Copy your wallet\'s public key from BlueWallet, then paste it here. It takes about a minute.';
+
+  @override
+  String get connect_wallet_guide_bluewallet_1 =>
+      'Open BlueWallet and tap the Bitcoin wallet you want to use.';
+
+  @override
+  String get connect_wallet_guide_bluewallet_2 =>
+      'Tap ⋯ at the top right to open Wallet details.';
+
+  @override
+  String get connect_wallet_guide_bluewallet_3 =>
+      'Tap Show Wallet XPUB, then Copy.';
+
+  @override
+  String get connect_wallet_guide_intro_blockstream =>
+      'Copy your wallet\'s public key from the Blockstream app (formerly Green), then paste it here.';
+
+  @override
+  String get connect_wallet_guide_blockstream_1 =>
+      'Open the Blockstream app and your wallet.';
+
+  @override
+  String get connect_wallet_guide_blockstream_2 =>
+      'Go to Settings, then Wallet Details under Account Settings.';
+
+  @override
+  String get connect_wallet_guide_blockstream_3 =>
+      'Copy the extended public key of your Native SegWit account.';
+
+  @override
+  String get connect_wallet_guide_blockstream_note =>
+      'Only single-signature wallets can be connected. 2FA (multisig) accounts won\'t work.';
+
+  @override
+  String get connect_wallet_guide_intro_sparrow =>
+      'Sparrow runs on your computer. Copy your wallet\'s public key there, then send it to this phone.';
+
+  @override
+  String get connect_wallet_guide_sparrow_1 =>
+      'Open your wallet in Sparrow on your computer.';
+
+  @override
+  String get connect_wallet_guide_sparrow_2 => 'Open the Settings tab.';
+
+  @override
+  String get connect_wallet_guide_sparrow_3 =>
+      'Under Keystores, copy the key next to xpub (it starts with zpub).';
+
+  @override
+  String get connect_wallet_guide_sparrow_note =>
+      'Send it to your phone in a way you trust, like a note to yourself. Anyone with this key can see your balance, but they can\'t spend your Bitcoin.';
+
+  @override
+  String get connect_wallet_public_key_title =>
+      'This is your wallet\'s public key.';
+
+  @override
+  String get connect_wallet_public_key_body =>
+      'It can\'t spend or move your Bitcoin. We only use it to pick a new address in your wallet for each purchase. Never share your recovery phrase, not even with us.';
+
+  @override
+  String get connect_wallet_copied => 'I\'ve copied it';
+
+  @override
+  String get connect_wallet_key_label_bluewallet =>
+      'Wallet XPUB from BlueWallet';
+
+  @override
+  String get connect_wallet_key_label_blockstream =>
+      'Extended public key from the Blockstream app';
+
+  @override
+  String get connect_wallet_key_label_sparrow => 'zpub from Sparrow';
+
+  @override
+  String get connect_wallet_key_hint => 'Starts with zpub or xpub';
+
+  @override
+  String get connect_wallet_key_help =>
+      'We check it as you paste. Nothing is saved until you confirm.';
+
+  @override
+  String connect_wallet_error_unsupported_type(String wallet) {
+    return 'We don\'t support this wallet type yet. Create a new wallet in $wallet and connect that one instead.';
+  }
+
+  @override
+  String get connect_wallet_error_test_key =>
+      'This key is from a test wallet. Use your real Bitcoin wallet.';
+
+  @override
+  String get connect_wallet_error_live_key =>
+      'This key is from a real wallet. This test version only accepts test wallets.';
+
+  @override
+  String get connect_wallet_error_single_address =>
+      'This is one address, not the wallet key. Follow the steps to copy the key that starts with zpub or xpub.';
+
+  @override
+  String get connect_wallet_error_invalid =>
+      'This doesn\'t look like a wallet key. Check you copied all of it.';
+
+  @override
+  String get connect_wallet_secret_title => 'Don\'t paste this anywhere.';
+
+  @override
+  String get connect_wallet_secret_body =>
+      'It looks like a recovery phrase or private key, which gives full control of your Bitcoin. We didn\'t save it. If you shared it with anyone, move your Bitcoin to a new wallet.';
+
+  @override
+  String get connect_wallet_where_key => 'Where do I find my wallet key?';
+
+  @override
+  String get connect_wallet_checking => 'Checking your wallet…';
+
+  @override
+  String get buy_xpub_where_bluewallet =>
+      'In BlueWallet: open the wallet, tap ⋯, then Show addresses. It\'s the first one in the list.';
+
+  @override
+  String get buy_xpub_where_blockstream =>
+      'In the Blockstream app: Transact, Receive, ⋯, List of addresses. It\'s the first one.';
+
+  @override
+  String get buy_xpub_where_sparrow =>
+      'In Sparrow: Addresses tab, the first receive address.';
+
+  @override
+  String get buy_xpub_where_trezor =>
+      'On your Trezor in Suite: Receive, the first address.';
+
+  @override
+  String get buy_xpub_prove_note =>
+      'Next, prove once that this wallet is yours. You need to do this before your first purchase. After that, each purchase uses a new address from this wallet.';
+
+  @override
+  String get buy_xpub_mismatch_title => 'The address doesn\'t match';
+
+  @override
+  String get buy_xpub_mismatch_body =>
+      'Your wallet may use the other kind of address. We\'ll show you its first address so you can check again.';
+
+  @override
+  String get buy_xpub_mismatch_show_other => 'Show the other address';
+
+  @override
+  String get buy_xpub_mismatch_still =>
+      'Still no match? Don\'t connect this wallet: Bitcoin sent to these addresses wouldn\'t show up in it. Check that you copied the key of the right wallet or account, or create a new wallet.';
+
+  @override
+  String get buy_xpub_mismatch_paste_other => 'Paste a different key';
+
+  @override
+  String get buy_xpub_mismatch_choose_other => 'Choose another wallet';
+
+  @override
+  String get buy_xpub_error_not_declared =>
+      'We couldn\'t connect this wallet. Please try again.';
+
+  @override
+  String get add_address_title => 'Add an address';
+
+  @override
+  String get add_address_error_wallet_key =>
+      'That\'s a wallet key, not an address. To use a whole wallet, connect it instead.';
+
+  @override
+  String get add_address_connect_instead => 'Connect a wallet instead';
+
+  @override
+  String get add_address_help =>
+      'You\'ll need to add a new address yourself each time your wallet changes it.';
+
+  @override
+  String get add_address_action => 'Add address';
+
+  @override
+  String get buy_wallet_proof_pending =>
+      'We\'re still checking that this wallet is yours. Try again in a few minutes.';
+
+  @override
+  String get buy_wallet_not_verified_subtitle =>
+      'New address each time · Not verified';
+
+  @override
+  String get trezor_suite_update_hint =>
+      'Nothing opened, or you see a download page? Update the Trezor Suite app to the latest version, then try again.';
 }

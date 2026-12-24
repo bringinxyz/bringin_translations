@@ -894,6 +894,10 @@
   "send_sheet_detected_ln_invoice": "Lightning-Rechnung erkannt",
   "send_sheet_detected_ln_address": "Lightning-Adresse erkannt",
   "send_sheet_detected_btc_address": "Bitcoin-Adresse erkannt",
+  "send_sheet_divider_or": "oder",
+  "send_sheet_to_bank_title": "Auf ein Bankkonto",
+  "send_sheet_to_bank_subtitle": "Auszahlung in Euro",
+  "sell_from_wallet_title": "An ein Bankkonto senden",
   "payment_details_title": "Transaktionsdetails",
   "payment_details_label_payment_type": "Zahlungsart",
   "payment_details_label_fee": "Gebühr",
@@ -2052,8 +2056,8 @@
   "sell_qr_limits_link": "Limits & Kurse",
   "sell_qr_one_in_progress": "Eine Transaktion in Bearbeitung",
   "sell_qr_ln_not_ready": "Lightning ist für diese Connection noch nicht bereit. Verwende die On-Chain-Adresse oder tippe, um es erneut zu versuchen.",
-  "sell_qr_onchain_limits": "Mindestens €10. Höchstens €10.000 pro Transaktion. Limits verwaltest du in deinem Profil. Wir berechnen eine Gebühr von 1 % auf die Transaktion.",
-  "sell_qr_ln_limits": "Mindestens €{min}. Höchstens €{max} pro Transaktion – eine feste Obergrenze gemäß der EU-Travel-Rule, die nicht erhöht werden kann. Wir berechnen eine Gebühr von 1 % auf die Transaktion.",
+  "sell_qr_onchain_limits": "Mindestens €10. Höchstens €10.000 pro Transaktion. Limits verwaltest du in deinem Profil. Es fällt eine Gebühr von 1 % auf die Transaktion an.",
+  "sell_qr_ln_limits": "Mindestens €{min}. Höchstens €{max} pro Transaktion – eine feste Obergrenze gemäß der EU-Travel-Rule, die nicht erhöht werden kann. Es fällt eine Gebühr von 1 % auf die Transaktion an.",
   "@sell_qr_ln_limits": {
     "placeholders": {
       "min": {
@@ -3234,7 +3238,7 @@
   "@deposit_error_load_address": {
     "description": "Shown in place of the QR code when the deposit address could not be fetched."
   },
-  "deposit_limits_manage_profile": "Mindestens €{min}. Höchstens €{max} pro Transaktion. Limits verwaltest du in deinem Profil. Wir berechnen eine Gebühr von 1 % auf die Transaktion.",
+  "deposit_limits_manage_profile": "Mindestens €{min}. Höchstens €{max} pro Transaktion. Limits verwaltest du in deinem Profil. Es fällt eine Gebühr von 1 % auf die Transaktion an.",
   "@deposit_limits_manage_profile": {
     "description": "Limits note on the on-chain deposit tab. {min} and {max} are pre-formatted euro amounts.",
     "placeholders": {
@@ -4139,7 +4143,7 @@
   "@withdraw_error_under_limit": {
     "description": "Validation error when the withdrawal is below the allowed minimum."
   },
-  "withdraw_fee_note": "Für Auszahlungen in Euro auf dein Bankkonto berechnen wir €{fee}.",
+  "withdraw_fee_note": "Für Auszahlungen in Euro auf dein Bankkonto fällt eine Gebühr von €{fee} an.",
   "@withdraw_fee_note": {
     "description": "Fee note under the withdraw amount field. {fee} is a pre-formatted amount. The double space is in the original.",
     "placeholders": {
@@ -4741,15 +4745,53 @@
   "payment_account_benefit_pay_body": "Sende Euro an jede IBAN. Du gibst an, wer der Kontoinhaber ist.",
   "payment_account_benefit_checks_title": "Manche Zahlungen werden geprüft",
   "payment_account_benefit_checks_body": "Zahlungen an oder von anderen Personen können für eine Compliance-Prüfung kurz zurückgehalten werden. Wir informieren dich darüber.",
-  "payment_account_consent_agree_prefix": "Ich habe die ",
-  "payment_account_consent_terms_link": "Bedingungen für das Zahlungskonto",
-  "payment_account_consent_agree_suffix": " (Version {version}) gelesen und stimme ihnen zu",
-  "@payment_account_consent_agree_suffix": {
-    "description": "Follows the terms link in the consent checkbox. The version is the terms document version shown to the user.",
+  "payment_account_consent_documents": "Bitte lies das {kid} und, falls du in Ungarn wohnst, das {sid}.",
+  "@payment_account_consent_documents": {
+    "description": "E-money account upgrade sheet, shown before the checkbox (LSP EU review form row 5.2 (e)). {kid} and {sid} are the link labels payment_account_consent_link_kid and payment_account_consent_link_sid. The Fee Schedule is linked in the checkbox (payment_account_consent_accept_terms), not here.",
     "placeholders": {
-      "version": {
+      "kid": {
         "type": "String",
-        "example": "2026-08-v1"
+        "example": "Key Information Document"
+      },
+      "sid": {
+        "type": "String",
+        "example": "Statutory Information Sheet"
+      }
+    }
+  },
+  "payment_account_consent_link_kid": "Basisinformationsblatt",
+  "@payment_account_consent_link_kid": {
+    "description": "Link label in payment_account_consent_documents: LSP EU Key Information Document."
+  },
+  "payment_account_consent_link_fee_schedule": "LSP EU Preisverzeichnis",
+  "@payment_account_consent_link_fee_schedule": {
+    "description": "Link label in payment_account_consent_accept_terms: LSP EU Fee Schedule."
+  },
+  "payment_account_consent_link_sid": "gesetzliche Informationsblatt",
+  "@payment_account_consent_link_sid": {
+    "description": "Link label in payment_account_consent_documents: Statutory Information Sheet for residents of Hungary. Reads inside the sentence (German: inflected after \"das\")."
+  },
+  "payment_account_consent_accept_clause": "Ich akzeptiere Klausel 10 (E-Geld-Dienste) der {terms}.",
+  "@payment_account_consent_accept_clause": {
+    "description": "No longer shown: replaced by payment_account_consent_accept_terms (LSP EU second review, ENG-1414). Kept for app builds pinned to an older commit. {terms} is the link label payment_account_consent_link_terms.",
+    "placeholders": {
+      "terms": {
+        "type": "String",
+        "example": "LSP EU End User Terms"
+      }
+    }
+  },
+  "payment_account_consent_accept_terms": "Ich akzeptiere die {terms} und das {fees} für mein Zahlungskonto und meine Kryptowerte-Dienstleistungen.",
+  "@payment_account_consent_accept_terms": {
+    "description": "E-money account upgrade sheet, the required checkbox (LSP EU review form rows 1.1 and 5.2, second review 12 Dec, ENG-1414). Wording set by LSP EU; same as bringin-web. {terms} and {fees} are the link labels legal_link_lsp_eu_terms and payment_account_consent_link_fee_schedule.",
+    "placeholders": {
+      "terms": {
+        "type": "String",
+        "example": "LSP EU Terms of Service"
+      },
+      "fees": {
+        "type": "String",
+        "example": "LSP EU Fee Schedule"
       }
     }
   },
@@ -4865,6 +4907,8 @@
   },
   "send_under_review_note": "Zahlungen an andere Personen werden geprüft, bevor sie das Konto verlassen. Das dauert meist ein paar Minuten, gelegentlich länger. Wir sagen dir Bescheid, sobald sie gesendet ist.",
   "tx_badge_under_review": "In Prüfung",
+  "payment_details_retry_description": "Diese Überweisung hat nicht geklappt. Du kannst es erneut versuchen, dann senden wir sie als Standardüberweisung. Sie kommt normalerweise innerhalb von 1 Werktag an.",
+  "payment_details_retry_unavailable": "Diese Zahlung kann nicht noch einmal gesendet werden. Den aktuellen Stand findest du in deinen Transaktionen.",
   "payment_details_payout_denied": "Diese Zahlung hat eine Compliance-Prüfung nicht bestanden und wurde daher nicht gesendet. Das Geld ist wieder auf deinem Euro-Konto.",
   "deposit_notice_upgraded": "Empfange Euro von jedem. Teile deine IBAN und lass dich bezahlen.",
   "deposit_notice_not_upgraded": "Zahle von einem Bankkonto auf deinen Namen ein. Wandle dein Euro-Konto um, um Euro von jedem zu empfangen.",
@@ -6270,6 +6314,15 @@
   "passkeys_last_used_days_ago": "{days, plural, =1{Zuletzt vor 1 Tag verwendet} other{Zuletzt vor {days} Tagen verwendet}}",
   "passkeys_last_used_on": "Zuletzt verwendet am {date}",
   "passkeys_remove_named": "„{name}“ entfernen",
+  "home_needed_passkey_move_title": "Verschiebe deinen Passkey auf dieses Handy",
+  "home_needed_passkey_move_body": "Dein Passkey wird zwischen deinen Geräten synchronisiert und kann deshalb keine Zahlungen mehr freigeben. Füge einen hinzu, der auf diesem Handy bleibt.",
+  "home_needed_passkey_move_action": "Einrichten",
+  "passkey_move_make_room_title": "Mach Platz für dieses Handy",
+  "passkey_move_make_room_body": "Du kannst bis zu 2 Passkeys haben, und beide werden zwischen Geräten synchronisiert. Entferne einen und füge dann dieses Handy hinzu.",
+  "passkey_move_remove_old_title": "Entferne jetzt deinen alten Passkey",
+  "passkey_move_remove_old_body": "„{name}“ wird zwischen Geräten synchronisiert und kann nicht auf deinem Konto bleiben. Entferne ihn, um fertig zu werden.",
+  "passkey_move_remove_old_action": "Alten Passkey entfernen",
+  "passkey_move_done": "Fertig. Dieses Handy gibt jetzt deine Zahlungen frei.",
   "passkey_turn_off_title": "Passkey deaktivieren",
   "passkey_turn_off_body": "Um deinen Passkey zu entfernen, bestätige ein letztes Mal damit.",
   "passkey_turn_off_body_named": "Bestätige ein letztes Mal mit diesem Passkey oder entferne ihn mit einer kurzen Identitätsprüfung, falls du ihn nicht verwenden kannst.",
@@ -6612,7 +6665,7 @@
   "sell_amount_fee_discount": "Rabatt ({percent} %)",
   "sell_error_transaction_canceled": "Transaktion abgebrochen",
   "sell_exchange_rate_btc_value": "₿1 zu {rate}",
-  "sell_qr_limits_description": "Minimum €{min}. Maximum €{max} pro Transaktion. Deine Limits verwaltest du in deinem Profil. Wir berechnen 1 % Gebühr auf die Transaktion.",
+  "sell_qr_limits_description": "Minimum €{min}. Maximum €{max} pro Transaktion. Deine Limits verwaltest du in deinem Profil. Es fällt eine Gebühr von 1 % auf die Transaktion an.",
   "fund_btc_ln_limit_loading": "Aktuelles Lightning-Einzahlungslimit wird geladen.",
   "fund_btc_ln_limit_error": "Wir konnten das aktuelle Lightning-Einzahlungslimit nicht laden.",
   "qr_pay_with_title": "Bezahlen mit",
@@ -6702,27 +6755,54 @@
   "@signup_consent_bringin": {
     "description": "Signup, first required checkbox (ENG-1406). {terms} and {privacy} are the tappable link labels legal_link_terms_of_service and legal_link_privacy_policy.",
     "placeholders": {
-      "terms": {"type": "String", "example": "Terms of Service"},
-      "privacy": {"type": "String", "example": "Privacy Policy"}
+      "terms": {
+        "type": "String",
+        "example": "Terms of Service"
+      },
+      "privacy": {
+        "type": "String",
+        "example": "Privacy Policy"
+      }
     }
   },
-  "signup_consent_lsp_eu": "Ich akzeptiere die {terms}, das {feeSchedule} und die {cardTerms}.",
+  "signup_consent_lsp_eu": "Ich akzeptiere die {terms}, einschließlich Klausel 10 (E-Geld-Dienste), das {feeSchedule} und die {cardTerms} für mein Zahlungskonto und meine Kryptowerte-Dienstleistungen.",
   "@signup_consent_lsp_eu": {
-    "description": "Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.",
+    "description": "Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1; wording from LSP EU second review, ENG-1417). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.",
     "placeholders": {
-      "terms": {"type": "String", "example": "LSP EU Terms of Service"},
-      "feeSchedule": {"type": "String", "example": "Fee Schedule"},
-      "cardTerms": {"type": "String", "example": "Card Terms"}
+      "terms": {
+        "type": "String",
+        "example": "LSP EU Terms of Service"
+      },
+      "feeSchedule": {
+        "type": "String",
+        "example": "Fee Schedule"
+      },
+      "cardTerms": {
+        "type": "String",
+        "example": "Card Terms"
+      }
     }
   },
   "signup_consent_lsp_eu_read": "Dokumente von LSP EU: {kid} · {restrictions} · {privacy} · {sid}",
   "@signup_consent_lsp_eu_read": {
     "description": "Signup, one short line under the LSP EU checkbox linking LSP EU's other documents (ENG-1406). Each placeholder is a link label: signup_link_kid, signup_link_restrictions, signup_link_privacy, signup_link_sid.",
     "placeholders": {
-      "kid": {"type": "String", "example": "Key information"},
-      "restrictions": {"type": "String", "example": "Limits"},
-      "privacy": {"type": "String", "example": "Privacy"},
-      "sid": {"type": "String", "example": "Hungary info sheet"}
+      "kid": {
+        "type": "String",
+        "example": "Key information"
+      },
+      "restrictions": {
+        "type": "String",
+        "example": "Limits"
+      },
+      "privacy": {
+        "type": "String",
+        "example": "Privacy"
+      },
+      "sid": {
+        "type": "String",
+        "example": "Hungary info sheet"
+      }
     }
   },
   "signup_link_fee_schedule": "Gebührenverzeichnis",
@@ -6827,15 +6907,19 @@
   },
   "legal_doc_supported_crypto_assets": "Unterstützte Kryptowerte",
   "@legal_doc_supported_crypto_assets": {
-    "description": "Legal screen row, hidden until the document is published."
+    "description": "No longer shown: LSP EU publishes this as one document, legal_doc_supported_crypto_assets_and_transaction_terms (ENG-1409)."
   },
   "legal_doc_transaction_terms": "Transaktionsbedingungen",
   "@legal_doc_transaction_terms": {
-    "description": "Legal screen row, hidden until the document is published."
+    "description": "No longer shown: LSP EU publishes this as one document, legal_doc_supported_crypto_assets_and_transaction_terms (ENG-1409)."
+  },
+  "legal_doc_supported_crypto_assets_and_transaction_terms": "Unterstützte Kryptowerte und Transaktionsbedingungen",
+  "@legal_doc_supported_crypto_assets_and_transaction_terms": {
+    "description": "Legal screen row (ENG-1409): LSP EU's Supported Crypto-Assets and Transaction Terms, one document."
   },
   "legal_doc_conflicts_of_interest": "Offenlegung von Interessenkonflikten",
   "@legal_doc_conflicts_of_interest": {
-    "description": "Legal screen row, hidden until the document is published."
+    "description": "Legal screen row (ENG-1409)."
   },
   "vop_close_title": "Namen prüfen",
   "vop_close_body": "Die Bank führt dieses Konto unter {name}. Meintest du {name}? Deine Zahlungen gehen an den Namen des Kontoinhabers.",
@@ -6890,5 +6974,115 @@
         "type": "String"
       }
     }
-  }
+  },
+  "sepa_instant_limit_title": "SEPA-Instant-Limit",
+  "sepa_instant_limit_intro": "Du kannst deine Instant-Zahlungen entweder pro Tag oder pro Zahlung begrenzen. Es kann immer nur ein Limit aktiv sein.",
+  "sepa_instant_limit_current_label": "Aktuelles Limit",
+  "sepa_instant_limit_none": "Kein Limit",
+  "sepa_instant_limit_per_day": "{amount} pro Tag",
+  "sepa_instant_limit_per_payment": "{amount} pro Zahlung",
+  "sepa_instant_limit_type_daily": "Pro Tag",
+  "sepa_instant_limit_type_per_payment": "Pro Zahlung",
+  "sepa_instant_limit_daily_help": "Der höchste Betrag, den du an einem Tag senden kannst.",
+  "sepa_instant_limit_per_payment_help": "Der höchste Betrag, den du mit einer Zahlung senden kannst.",
+  "sepa_instant_limit_amount_label": "Betrag",
+  "sepa_instant_limit_action_save": "Limit speichern",
+  "sepa_instant_limit_saved": "Limit gespeichert",
+  "sepa_instant_limit_removed": "Limit entfernt",
+  "sepa_instant_limit_error_load": "Wir konnten dein Limit nicht laden. Bitte versuche es erneut.",
+  "sepa_instant_limit_needs_emoney": "Wechsle zu einem E-Geld-Konto, um ein Limit festzulegen.",
+  "sepa_instant_limit_owner_only": "Nur ein Inhaber kann das Limit ändern.",
+  "sepa_instant_limit_verify_subtitle_set": "Bestätige, dass du es bist, um das neue Limit zu speichern.",
+  "sepa_instant_limit_verify_subtitle_remove": "Bestätige, dass du es bist, um das Limit zu entfernen.",
+  "sepa_instant_limit_error_generic": "Wir konnten dein Limit nicht ändern. Bitte versuche es erneut.",
+  "sepa_instant_limit_error_expired": "Diese Änderung ist abgelaufen. Bitte starte erneut.",
+  "send_error_sepa_instant_limit": "Diese Zahlung liegt über deinem SEPA-Instant-Limit. Sende einen kleineren Betrag oder ändere dein Limit.",
+  "send_error_sepa_instant_limit_action": "Limit ändern",
+  "sepa_instant_limit_slider_max": "Max. {amount}",
+  "send_sepa_limit_title": "Über deinem SEPA-Instant-Limit",
+  "send_sepa_limit_body": "Dein Limit liegt bei {limit}. Sende einen kleineren Betrag oder ändere dein Limit.",
+  "send_sepa_limit_restart": "Starte die Zahlung neu, nachdem du den Betrag oder das Limit geändert hast.",
+  "send_sepa_limit_action_edit_amount": "Betrag ändern",
+  "sell_recipient_needs_emoney": "Wechsle zu einem E-Geld-Konto, um es zu nutzen",
+  "sell_error_add_account_again": "Wir konnten nicht bestätigen, wem dieses Bankkonto gehört. Füge es erneut als Empfänger hinzu und versuche es noch einmal.",
+  "connection_turned_off_tag": "Ausgeschaltet",
+  "connection_turned_off_body": "Wechsle zu einem E-Geld-Konto, um sie wieder zu nutzen. Geld, das du jetzt dorthin sendest, wird gehalten, bis sich unser Team bei dir meldet.",
+  "payment_account_withdraw_connections_title": "Verbindungen zu anderen Personen werden ausgeschaltet",
+  "payment_account_withdraw_connections_body": "{count, plural, =1{1 Verbindung zum Konto einer anderen Person ist ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.} other{{count} Verbindungen zu Konten anderer Personen sind ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.}}",
+  "send_btc_bank_converting": "Dein Bitcoin wird in Euro umgewandelt…",
+  "send_btc_bank_limit_title": "Hier kannst du bis zu {cap} senden",
+  "send_btc_bank_limit_body": "Zahlungen aus deiner Bitcoin-Wallet auf ein Bankkonto sind auf {cap} pro Zahlung begrenzt, inklusive Gebühren. So zahlst du {total}:",
+  "send_btc_bank_limit_step_sell": "Verkaufe deinen Bitcoin on-chain auf dein Euro-Konto.",
+  "send_btc_bank_limit_step_pay": "Sobald die Euro da sind, bezahle {name} mit „Euro senden“.",
+  "send_btc_bank_limit_step_pay_own": "Sobald die Euro da sind, sind sie auf deinem Euro-Konto.",
+  "send_btc_bank_limit_action": "Betrag ändern",
+  "send_btc_bank_slow_title": "Deine Euro sind unterwegs",
+  "send_btc_bank_slow_body_pay": "Dein Bitcoin wurde gesendet. Die Euro sind in Kürze auf deinem Euro-Konto. Bezahle dann {name} mit „Euro senden“.",
+  "send_btc_bank_slow_body_own": "Dein Bitcoin wurde gesendet. Die Euro sind in Kürze auf deinem Euro-Konto.",
+  "send_btc_bank_failed": "Dein Bitcoin konnte nicht in Euro umgewandelt werden. Bitte kontaktiere den Support.",
+  "send_btc_bank_payout_failed": "Deine Euro sind auf deinem Euro-Konto. Du kannst {name} mit „Euro senden“ bezahlen.",
+  "send_btc_bank_converted_note": "Aus deiner Bitcoin-Wallet umgewandelt.",
+  "xmas_sats_banner_title": "Gratis Sats\nbei jeder Zahlung",
+  "xmas_sats_banner_cta": "{count, plural, =1{1 Karte rubbeln} other{{count} Karten rubbeln}}",
+  "xmas_sats_banner_cta_none": "Deine Karten ansehen",
+  "xmas_sats_banner_semantics": "Weihnachts-Sats: deine Rubbelkarten öffnen",
+  "xmas_sats_title": "Weihnachts-Sats",
+  "xmas_sats_how_it_works": "So funktioniert's",
+  "xmas_sats_total_label": "Bisher gewonnen",
+  "xmas_sats_amount_sats": "{amount} Sats",
+  "xmas_sats_to_scratch": "{count, plural, =0{Zum Rubbeln} other{Zum Rubbeln ({count})}}",
+  "xmas_sats_scratched": "Gerubbelt",
+  "xmas_sats_all_scratched": "Zahle mit Karte oder sende mindestens {amount}, um eine neue Karte zu bekommen.",
+  "xmas_sats_locked_tile": "Sende Euro oder zahle mit Karte, um eine neue Karte zu bekommen",
+  "xmas_sats_source_send": "Euro gesendet · {date}",
+  "xmas_sats_source_card": "Kartenzahlung · {date}",
+  "xmas_sats_why_card": "Für deine Kartenzahlung am {date}. Jede Karte gewinnt.",
+  "xmas_sats_why_send": "Für deine Euro-Überweisung am {date}. Jede Karte gewinnt.",
+  "xmas_sats_scratch_title": "Rubbel frei und sieh deinen Gewinn",
+  "xmas_sats_scratch_semantics": "Rubbelkarte. Doppeltippen, um deinen Gewinn zu sehen.",
+  "xmas_sats_you_won": "Du hast gewonnen",
+  "xmas_sats_sats_unit": "Sats",
+  "xmas_sats_won_title": "Du hast {amount} Sats gewonnen",
+  "xmas_sats_pro_nudge_title": "Behalte deinen nächsten Gewinn in Sats",
+  "xmas_sats_pro_nudge_body": "Ohne Pro werden Gewinne in Euro ausgezahlt. Mit Pro landen sie als Sats auf deinem Kartenguthaben.",
+  "xmas_sats_get_pro": "Pro holen",
+  "xmas_sats_post_on": "Teilen auf",
+  "xmas_sats_post_on_x_semantics": "Auf X teilen",
+  "xmas_sats_share_text": "Ich habe gerade {amount} Sats mit einer @bringinxyz Rubbelkarte gewonnen 🎁 Diese Weihnachten ist jede Zahlung eine Rubbelkarte. Gewinne bis zu {max} Sats 👉",
+  "xmas_sats_next_card": "Nächste Karte rubbeln",
+  "xmas_sats_done": "Fertig",
+  "xmas_sats_rules_title": "So funktionieren Weihnachts-Sats",
+  "xmas_sats_rule_1_title": "Zahlen oder senden",
+  "xmas_sats_rule_1_body": "Jede Kartenzahlung bringt dir eine Karte, egal wie hoch. Genauso, wenn du jemandem mindestens {amount} sendest. Du kannst bis zu {count} Karten pro Tag bekommen.",
+  "xmas_sats_rule_2_title": "Rubbeln",
+  "xmas_sats_rule_2_body": "Rubbel deine Karten, wann du willst. Jede Karte gewinnt, bis zu {sats} Sats.",
+  "xmas_sats_cards_valid_until": "Karten gelten bis {date}.",
+  "xmas_sats_rule_3_title": "Auszahlung",
+  "xmas_sats_rule_3_body": "Mit Pro als Sats auf dein Kartenguthaben, sonst in Euro auf dein Euro-Konto. Bei einer Überweisung, sobald sie durch ist.",
+  "xmas_sats_got_it": "Verstanden",
+  "xmas_sats_load_failed": "Deine Rubbelkarten konnten nicht geladen werden.",
+  "xmas_sats_retry": "Erneut versuchen",
+  "xmas_sats_reveal_failed": "Diese Karte konnte nicht aufgedeckt werden. Versuche es gleich noch einmal.",
+  "xmas_sats_earned_title": "Du hast eine Rubbelkarte bekommen",
+  "xmas_sats_earned_body": "Rubbel sie jetzt frei und sieh, was du gewonnen hast, oder finde sie später unter Weihnachts-Sats.",
+  "xmas_sats_won_title_eur": "Du hast {amount} gewonnen",
+  "xmas_sats_with_pro": "Mit Pro: {amount} Sats",
+  "xmas_sats_paid_as": "Ausgezahlt als {amount}",
+  "xmas_sats_total_sub_card": "Auf deinem Kartenguthaben",
+  "xmas_sats_total_sub_euro_only": "In Euro auf dein Euro-Konto ausgezahlt",
+  "xmas_sats_total_sub_both": "Davon {eur} in Euro auf dein Euro-Konto ausgezahlt",
+  "xmas_sats_payout_awaiting": "Ausgezahlt, sobald deine Zahlung durch ist",
+  "xmas_sats_payout_on_way_euro": "Unterwegs auf dein Euro-Konto",
+  "xmas_sats_payout_on_way_card": "Unterwegs auf dein Kartenguthaben",
+  "xmas_sats_payout_paid_euro": "Auf dein Euro-Konto ausgezahlt",
+  "xmas_sats_payout_paid_card": "Deinem Kartenguthaben gutgeschrieben",
+  "xmas_sats_payout_problem": "Unser Team prüft diese Auszahlung",
+  "xmas_sats_expires_in": "{days, plural, =0{Läuft heute ab} =1{Läuft morgen ab} other{Läuft in {days} Tagen ab}}",
+  "xmas_sats_expired": "Abgelaufen",
+  "xmas_sats_voided": "Zahlung nicht durchgegangen",
+  "xmas_sats_err_expired": "Diese Karte ist abgelaufen.",
+  "xmas_sats_err_voided": "Deine Zahlung ist nicht durchgegangen, deshalb wurde diese Karte storniert.",
+  "xmas_sats_err_not_found": "Wir konnten diese Karte nicht finden.",
+  "xmas_sats_err_business": "Rubbelkarten gibt es nur für private Konten.",
+  "xmas_sats_tx_subtype": "Rubbelkarte"
 }

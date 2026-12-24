@@ -900,6 +900,22 @@
   "send_sheet_detected_ln_invoice": "Lightning invoice detected",
   "send_sheet_detected_ln_address": "Lightning address detected",
   "send_sheet_detected_btc_address": "Bitcoin address detected",
+  "send_sheet_divider_or": "or",
+  "@send_sheet_divider_or": {
+    "description": "Divider between the paste field and the bank-account option on the Bitcoin wallet's Send sheet."
+  },
+  "send_sheet_to_bank_title": "To a bank account",
+  "@send_sheet_to_bank_title": {
+    "description": "Bitcoin wallet Send sheet: row that opens Sell to bank with the Bitcoin wallet as the source."
+  },
+  "send_sheet_to_bank_subtitle": "Paid out in euros",
+  "@send_sheet_to_bank_subtitle": {
+    "description": "Bitcoin wallet Send sheet: under To a bank account."
+  },
+  "sell_from_wallet_title": "Send to a bank account",
+  "@sell_from_wallet_title": {
+    "description": "Title of Sell to bank when opened from the Bitcoin wallet's Send, with the Bitcoin wallet fixed as the source."
+  },
   "payment_details_title": "Transaction details",
   "payment_details_label_payment_type": "Payment type",
   "payment_details_label_fee": "Fee",
@@ -1845,7 +1861,7 @@
   "card_prepayment_success_title": "Thank you for your card prepayment",
   "card_prepayment_error_bank_app": "Couldn’t open your bank’s app. Try approving in the browser instead.",
   "profile_anon_card_error": "We couldn’t activate your card. Please check your details and try again.",
-  "profile_anon_card_title": "Activate anonymous card",
+  "profile_anon_card_title": "Activate card without name",
   "profile_anon_card_subtitle": "Link your free debit card to your account with no extra cost",
   "profile_anon_card_field_code": "Activation code",
   "profile_anon_card_field_code_hint": "Code on your envelope",
@@ -2058,8 +2074,8 @@
   "sell_qr_limits_link": "Limits & rates",
   "sell_qr_one_in_progress": "One transaction in progress",
   "sell_qr_ln_not_ready": "Lightning isn’t ready for this connection yet. Use the on-chain address, or tap to retry.",
-  "sell_qr_onchain_limits": "Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.",
-  "sell_qr_ln_limits": "Minimum €{min}. Maximum €{max} per transaction — a fixed EU Travel Rule cap that can’t be increased. We charge a 1% fee on the transaction.",
+  "sell_qr_onchain_limits": "Minimum €10. Maximum €10 000 per transaction. Manage limits in your profile. A 1% fee applies to the transaction.",
+  "sell_qr_ln_limits": "Minimum €{min}. Maximum €{max} per transaction — a fixed EU Travel Rule cap that can’t be increased. A 1% fee applies to the transaction.",
   "@sell_qr_ln_limits": {
     "placeholders": {
       "min": {
@@ -2228,7 +2244,7 @@
   "buy_xpub_status_connected": "Connected",
   "buy_xpub_device_trezor": "Trezor",
   "buy_xpub_checking": "Checking…",
-  "buy_xpub_mismatch": "That’s not the address my wallet shows",
+  "buy_xpub_mismatch": "My wallet shows a different address",
   "buy_xpub_prove_ownership": "Prove ownership",
   "buy_xpub_skip": "Skip verification (only buys under €1 000)",
   "buy_ln_declare_title": "Declare wallet source",
@@ -3240,7 +3256,7 @@
   "@deposit_error_load_address": {
     "description": "Shown in place of the QR code when the deposit address could not be fetched."
   },
-  "deposit_limits_manage_profile": "Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. We charge a 1% fee on the transaction.",
+  "deposit_limits_manage_profile": "Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. A 1% fee applies to the transaction.",
   "@deposit_limits_manage_profile": {
     "description": "Limits note on the on-chain deposit tab. {min} and {max} are pre-formatted euro amounts.",
     "placeholders": {
@@ -3385,7 +3401,7 @@
   "@send_euros_error_label_length": {
     "description": "Validation error on the reference field of the send-euros flow."
   },
-  "send_euros_error_label_alphanumeric": "Label must contain only alphanumeric characters.",
+  "send_euros_error_label_alphanumeric": "Use only letters, numbers and spaces.",
   "@send_euros_error_label_alphanumeric": {
     "description": "Validation error when the send-euros reference contains punctuation the bank rail rejects."
   },
@@ -3427,24 +3443,42 @@
   "@send_euros_error_max_this_month": {
     "description": "Send euros amount step: the amount plus the SEPA fee is over what is left of the monthly limit. All three are pre-formatted euro amounts.",
     "placeholders": {
-      "max": {"type": "String", "example": "€398,00"},
-      "left": {"type": "String", "example": "€399,00"},
-      "fee": {"type": "String", "example": "€1,00"}
+      "max": {
+        "type": "String",
+        "example": "€398,00"
+      },
+      "left": {
+        "type": "String",
+        "example": "€399,00"
+      },
+      "fee": {
+        "type": "String",
+        "example": "€1,00"
+      }
     }
   },
   "send_euros_error_max_this_month_no_fee": "You can send up to {max} this month ({left} left).",
   "@send_euros_error_max_this_month_no_fee": {
     "description": "Same as send_euros_error_max_this_month when the SEPA fee is zero.",
     "placeholders": {
-      "max": {"type": "String", "example": "€399,00"},
-      "left": {"type": "String", "example": "€399,00"}
+      "max": {
+        "type": "String",
+        "example": "€399,00"
+      },
+      "left": {
+        "type": "String",
+        "example": "€399,00"
+      }
     }
   },
   "send_euros_error_monthly_limit_reached": "You’ve reached your monthly limit ({left} left).",
   "@send_euros_error_monthly_limit_reached": {
     "description": "Send euros amount step: nothing can be sent this month once the SEPA fee is counted.",
     "placeholders": {
-      "left": {"type": "String", "example": "€0,50"}
+      "left": {
+        "type": "String",
+        "example": "€0,50"
+      }
     }
   },
   "api_error_empty_response": "Server returned an empty response. Please try again.",
@@ -4127,7 +4161,7 @@
   "@withdraw_error_under_limit": {
     "description": "Validation error when the withdrawal is below the allowed minimum."
   },
-  "withdraw_fee_note": "We charge €{fee} for withdrawing euros to your bank account.",
+  "withdraw_fee_note": "A fee of €{fee} applies to withdrawals of euros to your bank account.",
   "@withdraw_fee_note": {
     "description": "Fee note under the withdraw amount field. {fee} is a pre-formatted amount. The double space is in the original.",
     "placeholders": {
@@ -4716,33 +4750,101 @@
   "@migration_step_awaiting_confirmation": {
     "description": "Migration progress step."
   },
-  "payment_account_prompt_title": "Receive money from anyone",
+  "payment_account_prompt_title": "Enable your payment account",
   "@payment_account_prompt_title": {
     "description": "Home banner inviting the user to upgrade their Euro account to a Payment Account (third-party payments)."
   },
-  "payment_account_prompt_body": "Upgrade your Euro account to a payment account to accept transfers from other people and pay third parties. Same IBAN, same balance.",
-  "payment_account_consent_title": "Upgrade your Euro account",
-  "payment_account_consent_intro": "Your Euro account becomes a payment account. Your IBAN and balance stay exactly the same. Here’s what changes:",
+  "payment_account_prompt_body": "This step is needed for seamless payments, so you can pay anyone and get paid by anyone. Same IBAN, same balance.",
+  "payment_account_consent_title": "Switch to an e-money account",
+  "@payment_account_consent_title": {
+    "description": "E-money account upgrade sheet (existing users, ENG-1407): title."
+  },
+  "payment_account_consent_intro": "Your euro account becomes an e-money account provided by Lightspark Payments Europe AS, under clause 10 (E-Money Services) of the LSP EU Terms. Your IBAN and balance stay the same.",
+  "@payment_account_consent_intro": {
+    "description": "E-money account upgrade sheet: what changes. LSP EU review form row 5.2 requires naming Lightspark Payments Europe AS as the provider of the e-money account."
+  },
   "payment_account_benefit_receive_title": "Receive euros from anyone",
   "payment_account_benefit_receive_body": "Customers, employers, friends. Transfers no longer have to come from an account in your name.",
   "payment_account_benefit_pay_title": "Pay other people and companies",
   "payment_account_benefit_pay_body": "Send euros to any IBAN. You tell us who the account holder is.",
   "payment_account_benefit_checks_title": "Some payments are checked",
   "payment_account_benefit_checks_body": "Payments to or from other people can be held briefly for a compliance check. We’ll let you know.",
-  "payment_account_consent_agree_prefix": "I have read and agree to the ",
-  "payment_account_consent_terms_link": "Payment Account Terms",
-  "payment_account_consent_agree_suffix": " (version {version})",
-  "@payment_account_consent_agree_suffix": {
-    "description": "Follows the terms link in the consent checkbox. The version is the terms document version shown to the user.",
+  "payment_account_consent_documents": "Please read the {kid} and, if you live in Hungary, the {sid}.",
+  "@payment_account_consent_documents": {
+    "description": "E-money account upgrade sheet, shown before the checkbox (LSP EU review form row 5.2 (e)). {kid} and {sid} are the link labels payment_account_consent_link_kid and payment_account_consent_link_sid. The Fee Schedule is linked in the checkbox (payment_account_consent_accept_terms), not here.",
     "placeholders": {
-      "version": {
+      "kid": {
         "type": "String",
-        "example": "2026-08-v1"
+        "example": "Key Information Document"
+      },
+      "sid": {
+        "type": "String",
+        "example": "Statutory Information Sheet"
       }
     }
   },
-  "payment_account_consent_accept": "Accept and upgrade",
+  "payment_account_consent_link_kid": "Key Information Document",
+  "@payment_account_consent_link_kid": {
+    "description": "Link label in payment_account_consent_documents: LSP EU Key Information Document."
+  },
+  "payment_account_consent_link_fee_schedule": "LSP EU Fee Schedule",
+  "@payment_account_consent_link_fee_schedule": {
+    "description": "Link label in payment_account_consent_accept_terms: LSP EU Fee Schedule."
+  },
+  "payment_account_consent_link_sid": "Statutory Information Sheet",
+  "@payment_account_consent_link_sid": {
+    "description": "Link label in payment_account_consent_documents: Statutory Information Sheet for residents of Hungary. Reads inside the sentence (German: inflected after \"das\")."
+  },
+  "payment_account_consent_accept_clause": "I accept clause 10 (E-Money Services) of the {terms}.",
+  "@payment_account_consent_accept_clause": {
+    "description": "No longer shown: replaced by payment_account_consent_accept_terms (LSP EU second review, ENG-1414). Kept for app builds pinned to an older commit. {terms} is the link label payment_account_consent_link_terms.",
+    "placeholders": {
+      "terms": {
+        "type": "String",
+        "example": "LSP EU End User Terms"
+      }
+    }
+  },
+  "payment_account_consent_accept_terms": "I accept the {terms} and {fees} for my payment account and crypto-asset services.",
+  "@payment_account_consent_accept_terms": {
+    "description": "E-money account upgrade sheet, the required checkbox (LSP EU review form rows 1.1 and 5.2, second review 12 Dec, ENG-1414). Wording set by LSP EU; same as bringin-web. {terms} and {fees} are the link labels legal_link_lsp_eu_terms and payment_account_consent_link_fee_schedule.",
+    "placeholders": {
+      "terms": {
+        "type": "String",
+        "example": "LSP EU Terms of Service"
+      },
+      "fees": {
+        "type": "String",
+        "example": "LSP EU Fee Schedule"
+      }
+    }
+  },
+  "payment_account_consent_link_terms": "LSP EU End User Terms",
+  "@payment_account_consent_link_terms": {
+    "description": "Link label in payment_account_consent_accept_clause: the LSP EU End User Terms."
+  },
+  "payment_account_consent_accept": "Switch account",
+  "@payment_account_consent_accept": {
+    "description": "E-money account upgrade sheet: primary button, enabled once the box is ticked."
+  },
   "payment_account_upgraded_toast": "Your Euro account is now a payment account",
+  "payment_account_withdraw_title": "Turn off third-party payments?",
+  "payment_account_withdraw_body": "Your IBAN and balance stay the same, but:",
+  "payment_account_withdraw_keep": "Keep it on",
+  "payment_account_withdraw_confirm": "Turn off",
+  "payment_account_withdraw_held_title": "Transfers from other people are held",
+  "payment_account_withdraw_held_body": "Money from an account that isn’t in your name is held for review instead of credited.",
+  "payment_account_withdraw_no_pay_title": "You can’t pay other people",
+  "payment_account_withdraw_no_pay_body": "Payments to third-party beneficiaries are switched off. You can still send to your own accounts.",
+  "payment_account_withdraw_note": "Payments already in progress aren’t affected. We’ll email you to confirm, and you can turn this back on anytime.",
+  "payment_account_withdrawn_toast": "Third-party payments turned off. We’ve emailed you to confirm.",
+  "profile_row_third_party_payments": "Third-party payments",
+  "@profile_row_third_party_payments": {
+    "description": "Profile row with a toggle: on = Euro account upgraded to a payment account (3rd Party Payment). Turning it off opens the turn-off sheet."
+  },
+  "exception_payment_account_unavailable": "Payments to and from anyone aren’t available yet. Please try again later.",
+  "exception_payment_account_check_failed": "We couldn’t check your Payment Account terms right now. Please try again.",
+  "exception_payment_account_generic": "We couldn’t update your payment account. Please try again.",
   "profile_row_payment_account": "Payment account",
   "payment_account_page_title": "Payment account",
   "payment_account_status_active": "Active",
@@ -4757,13 +4859,6 @@
   "payment_account_withdraw_cta": "Withdraw consent",
   "payment_account_unavailable_body": "Payments to and from anyone aren’t available yet. We’ll let you know when they are.",
   "payment_account_load_error": "We couldn’t load your payment account. Please try again.",
-  "payment_account_withdraw_title": "Withdraw consent?",
-  "payment_account_withdraw_body": "From now on, transfers from other people will be held for review instead of credited, and you will not be able to pay third-party recipients. Payments already in progress are not affected. You can upgrade again at any time.",
-  "payment_account_withdraw_keep": "Keep payment account",
-  "payment_account_withdraw_confirm": "Withdraw",
-  "exception_payment_account_unavailable": "Payments to and from anyone aren’t available yet. Please try again later.",
-  "exception_payment_account_check_failed": "We couldn’t check your Payment Account terms right now. Please try again.",
-  "exception_payment_account_generic": "We couldn’t update your payment account. Please try again.",
   "add_recipient_title": "Add recipient",
   "@add_recipient_title": {
     "description": "Revolut-style Add recipient screen (3rd Party Payment, ENG-1145): who the recipient is, by IBAN."
@@ -4853,14 +4948,26 @@
   },
   "send_under_review_note": "Payments to other people are checked before they leave. This usually takes a few minutes, occasionally longer. We’ll let you know as soon as it’s sent.",
   "tx_badge_under_review": "Under review",
+  "payment_details_contact_support": "Contact support",
+  "@payment_details_contact_support": {
+    "description": "Button under the failed-payment alert in transaction details; opens the Intercom chat."
+  },
+  "payment_details_retry_description": "This bank transfer didn’t go through. You can try again and we’ll send it as a standard bank transfer. It usually arrives within 1 business day.",
+  "@payment_details_retry_description": {
+    "description": "Failed bank transfer details, above the Try again button. Trying again sends the same payment as a standard (not instant) SEPA transfer."
+  },
+  "payment_details_retry_unavailable": "This payment can’t be tried again. Check your transactions to see its latest status.",
+  "@payment_details_retry_unavailable": {
+    "description": "Shown when Try again is refused: a new payment was already sent, or this one can't be sent again."
+  },
   "payment_details_payout_denied": "This payment didn’t pass a compliance check, so it wasn’t sent. The money is back in your Euro account.",
   "deposit_notice_upgraded": "Receive euros from anyone. Share your IBAN and get paid.",
   "deposit_notice_not_upgraded": "Add money from a bank account in your name. To receive euros from anyone, upgrade your Euro account.",
-  "send_reference_helper": "5 to 15 letters or numbers",
+  "send_reference_helper": "Up to 129 letters, numbers or spaces",
   "@send_reference_helper": {
     "description": "Send euros amount step, under the optional Reference field."
   },
-  "send_reference_error_length": "Use 5 to 15 characters, or leave it empty.",
+  "send_reference_error_length": "Use up to 129 characters, or leave it empty.",
   "send_error_recipient_not_ready": "This recipient isn’t ready to be paid yet. Please try again in a few minutes.",
   "beneficiary_third_party_locked": "A recipient’s bank details and name can’t be changed. To pay a different account, add a new recipient.",
   "exception_beneficiary_details_locked": "You can’t change this recipient’s bank details or name. Add a new recipient instead.",
@@ -6238,7 +6345,7 @@
   "tx_status_in_progress": "In progress",
   "tx_failure_lightning_network": "The Lightning payment couldn't go through. Your funds weren't sent — you can try again.",
   "tx_failure_swap": "We couldn't complete the exchange. Your funds are safe in your account.",
-  "tx_failure_sepa_transfer": "Your bank couldn't accept the transfer. Check your bank details and try again.",
+  "tx_failure_sepa_transfer": "The receiving bank couldn't accept the transfer. Check the account details and try again.",
   "tx_failure_compliance_rejection": "We can't complete this transaction. Contact us at support@bringin.xyz and we'll help.",
   "tx_failure_generic": "Something went wrong. Contact us at support@bringin.xyz and we'll help.",
   "tx_push_funds_cashback": "Good news — you've received cashback from us. The credited amount is now available in your account.",
@@ -6530,6 +6637,22 @@
       }
     }
   },
+  "home_needed_passkey_move_title": "Move your passkey to this phone",
+  "home_needed_passkey_move_body": "Your passkey syncs across your devices, so it can’t approve payments anymore. Add one that stays on this phone.",
+  "home_needed_passkey_move_action": "Set it up",
+  "passkey_move_make_room_title": "Make room for this phone",
+  "passkey_move_make_room_body": "You can have up to 2 passkeys, and both of yours sync across devices. Remove one, then add this phone.",
+  "passkey_move_remove_old_title": "Now remove your old passkey",
+  "passkey_move_remove_old_body": "“{name}” syncs across devices, so it can’t stay on your account. Remove it to finish.",
+  "@passkey_move_remove_old_body": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "passkey_move_remove_old_action": "Remove old passkey",
+  "passkey_move_done": "Done. This phone now approves your payments.",
   "passkey_turn_off_title": "Turn off passkey",
   "passkey_turn_off_body": "To remove your passkey, confirm with it one last time.",
   "passkey_turn_off_body_named": "Confirm with this passkey one last time, or remove it with a quick identity check if you can't use it.",
@@ -7141,7 +7264,7 @@
       }
     }
   },
-  "sell_qr_limits_description": "Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. We charge 1% fee on the transaction.",
+  "sell_qr_limits_description": "Minimum €{min}. Maximum €{max} per transaction. Manage limits in your profile. A 1% fee applies to the transaction.",
   "@sell_qr_limits_description": {
     "placeholders": {
       "min": {
@@ -7366,31 +7489,130 @@
   "rating_card_thanks_subtitle": "It helps us improve your experience.",
   "rating_card_feedback_label": "Could you tell us more",
   "rating_card_feedback_hint": "Add your feedback here...",
+  "passkey_device_action_ios": "Use Face ID or Touch ID on this phone",
+  "@passkey_device_action_ios": {
+    "description": "Passkey setup: button that makes this iPhone a device-bound passkey."
+  },
+  "passkey_device_action_android": "Use fingerprint on this phone",
+  "@passkey_device_action_android": {
+    "description": "Passkey setup: button that makes this Android phone a device-bound passkey."
+  },
+  "passkey_security_key_action": "Use a security key",
+  "@passkey_security_key_action": {
+    "description": "Passkey setup: button that adds a hardware security key (YubiKey)."
+  },
+  "passkey_security_key_hint": "A hardware key like a YubiKey, over NFC or USB.",
+  "@passkey_security_key_hint": {
+    "description": "Passkey setup: helper line under the security key button."
+  },
+  "passkey_setup_body_device_bound": "Your passkey stays on this phone or your security key.",
+  "@passkey_setup_body_device_bound": {
+    "description": "Passkey setup body when only device-bound passkeys are accepted."
+  },
+  "passkey_setup_name_hint_device_bound": "For example: My iPhone",
+  "@passkey_setup_name_hint_device_bound": {
+    "description": "Passkey setup: placeholder inside the name field when only device-bound passkeys are accepted."
+  },
+  "passkeys_intro_device_bound": "Sign in and approve payments with Face ID or fingerprint on this phone, or with a security key like a YubiKey. You can have up to 2 passkeys.",
+  "@passkeys_intro_device_bound": {
+    "description": "Passkeys page intro when only device-bound passkeys are accepted."
+  },
+  "passkey_device_prompt_enrol": "Add this phone as your Bringin passkey",
+  "@passkey_device_prompt_enrol": {
+    "description": "Face ID / fingerprint prompt text when the device passkey is created."
+  },
+  "passkey_device_prompt_sign": "Confirm with your Bringin passkey",
+  "@passkey_device_prompt_sign": {
+    "description": "Face ID / fingerprint prompt text when the device passkey signs."
+  },
+  "passkey_device_prompt_cancel": "Cancel",
+  "@passkey_device_prompt_cancel": {
+    "description": "Cancel button of the Android fingerprint prompt for the device passkey."
+  },
+  "passkey_error_synced_refused": "This passkey is saved in a password manager or cloud account, so it isn’t tied to one device. Use a security key (like a YubiKey) or, in the Bringin app, your phone’s Face ID or fingerprint.",
+  "@passkey_error_synced_refused": {
+    "description": "Error when a synced passkey (iCloud Keychain, password manager) is refused."
+  },
+  "passkey_device_error_unverified": "This phone can’t be used as a passkey. Use SMS or your authenticator app.",
+  "@passkey_device_error_unverified": {
+    "description": "Error when the bank could not verify this phone as a passkey."
+  },
+  "passkey_device_error_no_biometrics": "Set up Face ID, Touch ID or a fingerprint in your phone’s settings first.",
+  "@passkey_device_error_no_biometrics": {
+    "description": "Error when the phone has no biometrics enrolled for the device passkey."
+  },
+  "passkey_device_error_generic": "We couldn’t add this phone as a passkey. Please try again.",
+  "@passkey_device_error_generic": {
+    "description": "Generic error when adding the device passkey failed."
+  },
+  "passkey_badge_this_device": "This device",
+  "@passkey_badge_this_device": {
+    "description": "Passkeys list badge: the passkey is this phone."
+  },
+  "passkey_badge_phone": "Phone",
+  "@passkey_badge_phone": {
+    "description": "Passkeys list badge: the passkey is another phone."
+  },
+  "passkey_badge_security_key": "Security key",
+  "@passkey_badge_security_key": {
+    "description": "Passkeys list badge: a device-bound passkey such as a YubiKey."
+  },
+  "passkey_badge_synced": "Synced",
+  "@passkey_badge_synced": {
+    "description": "Passkeys list badge: a passkey synced by a password manager or cloud account."
+  },
   "signup_consent_bringin": "I accept Bringin's {terms} and {privacy}.",
   "@signup_consent_bringin": {
     "description": "Signup, first required checkbox (ENG-1406). {terms} and {privacy} are the tappable link labels legal_link_terms_of_service and legal_link_privacy_policy.",
     "placeholders": {
-      "terms": {"type": "String", "example": "Terms of Service"},
-      "privacy": {"type": "String", "example": "Privacy Policy"}
+      "terms": {
+        "type": "String",
+        "example": "Terms of Service"
+      },
+      "privacy": {
+        "type": "String",
+        "example": "Privacy Policy"
+      }
     }
   },
-  "signup_consent_lsp_eu": "I accept the {terms}, {feeSchedule} and {cardTerms}.",
+  "signup_consent_lsp_eu": "I accept the {terms}, including clause 10 (E-Money Services), the {feeSchedule} and the {cardTerms} for my payment account and crypto-asset services.",
   "@signup_consent_lsp_eu": {
-    "description": "Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.",
+    "description": "Signup, second required checkbox, shown when LSP EU e-money accounts are live (ENG-1406, review form row 5.1; wording from LSP EU second review, ENG-1417). {terms}, {feeSchedule} and {cardTerms} are the link labels legal_link_lsp_eu_terms, signup_link_fee_schedule and signup_link_card_terms.",
     "placeholders": {
-      "terms": {"type": "String", "example": "LSP EU Terms of Service"},
-      "feeSchedule": {"type": "String", "example": "Fee Schedule"},
-      "cardTerms": {"type": "String", "example": "Card Terms"}
+      "terms": {
+        "type": "String",
+        "example": "LSP EU Terms of Service"
+      },
+      "feeSchedule": {
+        "type": "String",
+        "example": "Fee Schedule"
+      },
+      "cardTerms": {
+        "type": "String",
+        "example": "Card Terms"
+      }
     }
   },
   "signup_consent_lsp_eu_read": "LSP EU documents: {kid} · {restrictions} · {privacy} · {sid}",
   "@signup_consent_lsp_eu_read": {
     "description": "Signup, one short line under the LSP EU checkbox linking LSP EU's other documents (ENG-1406). Each placeholder is a link label: signup_link_kid, signup_link_restrictions, signup_link_privacy, signup_link_sid.",
     "placeholders": {
-      "kid": {"type": "String", "example": "Key information"},
-      "restrictions": {"type": "String", "example": "Limits"},
-      "privacy": {"type": "String", "example": "Privacy"},
-      "sid": {"type": "String", "example": "Hungary info sheet"}
+      "kid": {
+        "type": "String",
+        "example": "Key information"
+      },
+      "restrictions": {
+        "type": "String",
+        "example": "Limits"
+      },
+      "privacy": {
+        "type": "String",
+        "example": "Privacy"
+      },
+      "sid": {
+        "type": "String",
+        "example": "Hungary info sheet"
+      }
     }
   },
   "signup_link_fee_schedule": "Fee Schedule",
@@ -7495,15 +7717,19 @@
   },
   "legal_doc_supported_crypto_assets": "Supported Crypto-Assets",
   "@legal_doc_supported_crypto_assets": {
-    "description": "Legal screen row, hidden until the document is published."
+    "description": "No longer shown: LSP EU publishes this as one document, legal_doc_supported_crypto_assets_and_transaction_terms (ENG-1409)."
   },
   "legal_doc_transaction_terms": "Transaction Terms",
   "@legal_doc_transaction_terms": {
-    "description": "Legal screen row, hidden until the document is published."
+    "description": "No longer shown: LSP EU publishes this as one document, legal_doc_supported_crypto_assets_and_transaction_terms (ENG-1409)."
+  },
+  "legal_doc_supported_crypto_assets_and_transaction_terms": "Supported Crypto-Assets and Transaction Terms",
+  "@legal_doc_supported_crypto_assets_and_transaction_terms": {
+    "description": "Legal screen row (ENG-1409): LSP EU's Supported Crypto-Assets and Transaction Terms, one document."
   },
   "legal_doc_conflicts_of_interest": "Disclosure of Conflicts of Interest",
   "@legal_doc_conflicts_of_interest": {
-    "description": "Legal screen row, hidden until the document is published."
+    "description": "Legal screen row (ENG-1409)."
   },
   "vop_close_title": "Check the name",
   "@vop_close_title": {
@@ -7582,5 +7808,814 @@
         "type": "String"
       }
     }
+  },
+  "sepa_instant_limit_title": "SEPA Instant limit",
+  "sepa_instant_limit_intro": "You can limit your instant payments either per day or per payment. Only one limit can be active at a time.",
+  "sepa_instant_limit_current_label": "Current limit",
+  "sepa_instant_limit_none": "No limit",
+  "sepa_instant_limit_per_day": "{amount} per day",
+  "@sepa_instant_limit_per_day": {
+    "description": "The SEPA Instant limit in Settings.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€5,000.00"
+      }
+    }
+  },
+  "sepa_instant_limit_per_payment": "{amount} per payment",
+  "@sepa_instant_limit_per_payment": {
+    "description": "The SEPA Instant limit in Settings.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€500.00"
+      }
+    }
+  },
+  "sepa_instant_limit_type_daily": "Per day",
+  "sepa_instant_limit_type_per_payment": "Per payment",
+  "sepa_instant_limit_daily_help": "The most you can send in one day.",
+  "sepa_instant_limit_per_payment_help": "The most you can send in one payment.",
+  "sepa_instant_limit_amount_label": "Amount",
+  "sepa_instant_limit_action_save": "Save limit",
+  "sepa_instant_limit_saved": "Limit saved",
+  "sepa_instant_limit_removed": "Limit removed",
+  "sepa_instant_limit_error_load": "We couldn’t load your limit. Please try again.",
+  "sepa_instant_limit_needs_emoney": "Switch to an e-money account to set a limit.",
+  "sepa_instant_limit_owner_only": "Only an owner can change the limit.",
+  "sepa_instant_limit_verify_subtitle_set": "Confirm it’s you to save the new limit.",
+  "sepa_instant_limit_verify_subtitle_remove": "Confirm it’s you to remove the limit.",
+  "sepa_instant_limit_error_generic": "We couldn’t change your limit. Please try again.",
+  "sepa_instant_limit_error_expired": "This change has expired. Please start again.",
+  "send_error_sepa_instant_limit": "This payment is above your SEPA Instant limit. Send a smaller amount or change your limit.",
+  "send_error_sepa_instant_limit_action": "Change limit",
+  "sepa_instant_limit_slider_max": "Max {amount}",
+  "@sepa_instant_limit_slider_max": {
+    "description": "Right-hand label above a SEPA Instant limit slider: the highest stop.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€100 000"
+      }
+    }
+  },
+  "send_sepa_limit_title": "Above your SEPA Instant limit",
+  "@send_sepa_limit_title": {
+    "description": "Title of the sheet when a euro send is above the user's SEPA Instant limit."
+  },
+  "send_sepa_limit_body": "Your limit is {limit}. Send a smaller amount or change your limit.",
+  "@send_sepa_limit_body": {
+    "description": "Body of the sheet when a euro send is above the SEPA Instant limit. limit is sepa_instant_limit_per_day or sepa_instant_limit_per_payment.",
+    "placeholders": {
+      "limit": {
+        "type": "String",
+        "example": "€2 000 per payment"
+      }
+    }
+  },
+  "send_sepa_limit_restart": "Start the payment again after changing the amount or limit.",
+  "@send_sepa_limit_restart": {
+    "description": "Extra line on the SEPA Instant limit sheet when the send failed at the verification step (the code is used up)."
+  },
+  "send_sepa_limit_action_edit_amount": "Edit amount",
+  "@send_sepa_limit_action_edit_amount": {
+    "description": "Button on the SEPA Instant limit sheet: back to the amount step."
+  },
+  "sell_recipient_needs_emoney": "Switch to an e-money account to use it",
+  "@sell_recipient_needs_emoney": {
+    "description": "Sell to bank recipient list: second line on someone else's account while the e-money account is off. Tapping it opens the switch sheet."
+  },
+  "sell_error_add_account_again": "We couldn’t confirm who owns this bank account. Add it again as a recipient and try once more.",
+  "@sell_error_add_account_again": {
+    "description": "Sell to bank / Connect sell create failed with 1341 or 1342: the account holder couldn't be confirmed."
+  },
+  "connection_turned_off_tag": "Turned off",
+  "@connection_turned_off_tag": {
+    "description": "Tag on a sell connection to someone else's account while the e-money account is off."
+  },
+  "connection_turned_off_body": "Switch to an e-money account to use it again. Money sent to it now is held until our team contacts you.",
+  "@connection_turned_off_body": {
+    "description": "Line under a turned-off sell connection (pays someone else, e-money account off). Tapping opens the switch sheet."
+  },
+  "payment_account_withdraw_connections_title": "Connections to other people are turned off",
+  "@payment_account_withdraw_connections_title": {
+    "description": "Turn-off sheet: row shown when the user has sell connections to someone else's account."
+  },
+  "payment_account_withdraw_connections_body": "{count, plural, =1{1 connection to someone else’s account is turned off until you switch back. Money sent to it is held.} other{{count} connections to someone else’s account are turned off until you switch back. Money sent to them is held.}}",
+  "@payment_account_withdraw_connections_body": {
+    "description": "Turn-off sheet: how many sell connections to other people's accounts get turned off.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "send_btc_bank_converting": "Converting your Bitcoin to euros…",
+  "@send_btc_bank_converting": {
+    "description": "Bitcoin wallet → bank account, Amount step: the Next button while the Bitcoin is sold into the user's Euro account."
+  },
+  "send_btc_bank_limit_title": "You can send up to {cap} here",
+  "@send_btc_bank_limit_title": {
+    "description": "Bottom sheet when the payment from the Bitcoin wallet is over the Lightning limit. cap is a formatted euro amount (e.g. €990).",
+    "placeholders": {
+      "cap": {
+        "type": "String"
+      }
+    }
+  },
+  "send_btc_bank_limit_body": "Payments from your Bitcoin wallet to a bank account are limited to {cap} each, fees included. To pay {total}:",
+  "@send_btc_bank_limit_body": {
+    "description": "Limit sheet body, followed by two numbered steps. cap and total are formatted euro amounts.",
+    "placeholders": {
+      "cap": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "send_btc_bank_limit_step_sell": "Sell your Bitcoin on-chain to your Euro account.",
+  "send_btc_bank_limit_step_pay": "When the euros arrive, pay {name} with Send euros.",
+  "@send_btc_bank_limit_step_pay": {
+    "description": "Second step on the limit sheet. name is the recipient's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "send_btc_bank_limit_step_pay_own": "When the euros arrive, they're in your Euro account.",
+  "@send_btc_bank_limit_step_pay_own": {
+    "description": "Second step on the limit sheet when the recipient is the user's own Euro account."
+  },
+  "send_btc_bank_limit_action": "Change the amount",
+  "send_btc_bank_slow_title": "Your euros are on the way",
+  "send_btc_bank_slow_body_pay": "Your Bitcoin was sent. The euros will be in your Euro account shortly. Then pay {name} with Send euros.",
+  "@send_btc_bank_slow_body_pay": {
+    "description": "The conversion is taking longer than usual. name is the recipient's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "send_btc_bank_slow_body_own": "Your Bitcoin was sent. The euros will be in your Euro account shortly.",
+  "send_btc_bank_failed": "Your Bitcoin couldn't be converted to euros. Please contact support.",
+  "send_btc_bank_payout_failed": "Your euros are in your Euro account. You can pay {name} with Send euros.",
+  "@send_btc_bank_payout_failed": {
+    "description": "The Bitcoin was converted but the bank payment could not be started.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "send_btc_bank_converted_note": "Converted from your Bitcoin wallet.",
+  "xmas_sats_banner_title": "Earn free sats\non every payment",
+  "@xmas_sats_banner_title": {
+    "description": "Christmas sats home banner title (two lines)."
+  },
+  "xmas_sats_banner_cta": "{count, plural, =1{Scratch 1 card} other{Scratch {count} cards}}",
+  "@xmas_sats_banner_cta": {
+    "description": "Banner pill when unscratched cards are waiting.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "xmas_sats_banner_cta_none": "See your cards",
+  "@xmas_sats_banner_cta_none": {
+    "description": "Banner pill when every card is scratched."
+  },
+  "xmas_sats_banner_semantics": "Christmas sats: open your scratch cards",
+  "@xmas_sats_banner_semantics": {
+    "description": "Screen-reader label for the home banner."
+  },
+  "xmas_sats_title": "Christmas sats",
+  "@xmas_sats_title": {
+    "description": "Campaign name; title of the scratch cards page."
+  },
+  "xmas_sats_how_it_works": "How it works",
+  "@xmas_sats_how_it_works": {
+    "description": "Opens the rules sheet."
+  },
+  "xmas_sats_total_label": "You've won so far",
+  "@xmas_sats_total_label": {
+    "description": "Label above the total won on the scratch cards page."
+  },
+  "xmas_sats_amount_sats": "{amount} sats",
+  "@xmas_sats_amount_sats": {
+    "description": "An amount in sats, already formatted with European separators.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "2 100"
+      }
+    }
+  },
+  "xmas_sats_to_scratch": "{count, plural, =0{To scratch} other{To scratch ({count})}}",
+  "@xmas_sats_to_scratch": {
+    "description": "Section heading for unscratched cards.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "xmas_sats_scratched": "Scratched",
+  "@xmas_sats_scratched": {
+    "description": "Section heading for revealed cards."
+  },
+  "xmas_sats_all_scratched": "Pay by card, or send {amount} or more, to earn another card.",
+  "@xmas_sats_all_scratched": {
+    "description": "Christmas sats page, To scratch section, when there is nothing to scratch.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€10"
+      }
+    }
+  },
+  "xmas_sats_locked_tile": "Send euros or pay by card to get another card",
+  "@xmas_sats_locked_tile": {
+    "description": "Dashed placeholder tile at the end of the grid."
+  },
+  "xmas_sats_source_send": "Sent euros · {date}",
+  "@xmas_sats_source_send": {
+    "description": "What earned the card.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "18 Dec"
+      }
+    }
+  },
+  "xmas_sats_source_card": "Card payment · {date}",
+  "@xmas_sats_source_card": {
+    "description": "What earned the card: a Bringin card payment.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "18 Dec"
+      }
+    }
+  },
+  "xmas_sats_why_card": "For your card payment on {date}. Every card wins.",
+  "@xmas_sats_why_card": {
+    "description": "Scratch screen body before scratching, for a card earned by a card payment.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "18 Dec"
+      }
+    }
+  },
+  "xmas_sats_why_send": "For your euro transfer on {date}. Every card wins.",
+  "@xmas_sats_why_send": {
+    "description": "Scratch screen body before scratching.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "18 Dec"
+      }
+    }
+  },
+  "xmas_sats_scratch_title": "Scratch to reveal your reward",
+  "@xmas_sats_scratch_title": {
+    "description": "Scratch screen headline before scratching."
+  },
+  "xmas_sats_scratch_semantics": "Scratch card. Double tap to reveal your reward.",
+  "@xmas_sats_scratch_semantics": {
+    "description": "Screen-reader label for the card; double tap reveals it."
+  },
+  "xmas_sats_you_won": "You won",
+  "@xmas_sats_you_won": {
+    "description": "Small label above the amount under the scratched cover."
+  },
+  "xmas_sats_sats_unit": "sats",
+  "@xmas_sats_sats_unit": {
+    "description": "Unit under the revealed amount."
+  },
+  "xmas_sats_won_title": "You won {amount} sats",
+  "@xmas_sats_won_title": {
+    "description": "Scratch screen headline after revealing.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "2 100"
+      }
+    }
+  },
+  "xmas_sats_pro_nudge_title": "Keep your next reward in sats",
+  "@xmas_sats_pro_nudge_title": {
+    "description": "Nudge shown to users without Pro after revealing."
+  },
+  "xmas_sats_pro_nudge_body": "Without Pro, rewards are paid in euros. With Pro, they land as sats on your card balance.",
+  "@xmas_sats_pro_nudge_body": {
+    "description": "Body of the Pro nudge."
+  },
+  "xmas_sats_get_pro": "Get Pro",
+  "@xmas_sats_get_pro": {
+    "description": "Button in the Pro nudge."
+  },
+  "xmas_sats_post_on": "Share on",
+  "@xmas_sats_post_on": {
+    "description": "Share button text; the X logo follows it."
+  },
+  "xmas_sats_post_on_x_semantics": "Share on X",
+  "@xmas_sats_post_on_x_semantics": {
+    "description": "Screen-reader label for the share button."
+  },
+  "xmas_sats_share_text": "I just won {amount} sats with a @bringinxyz scratch card 🎁 This Christmas every payment is a scratch. Win up to {max} sats 👉",
+  "@xmas_sats_share_text": {
+    "description": "Prefilled X post; the user's referral link follows it. No trading words.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "2 100"
+      },
+      "max": {
+        "type": "String",
+        "example": "100 000"
+      }
+    }
+  },
+  "xmas_sats_next_card": "Scratch the next one",
+  "@xmas_sats_next_card": {
+    "description": "Primary button after revealing when more cards wait."
+  },
+  "xmas_sats_done": "Done",
+  "@xmas_sats_done": {
+    "description": "Primary button after revealing the last card."
+  },
+  "xmas_sats_rules_title": "How Christmas sats work",
+  "@xmas_sats_rules_title": {
+    "description": "Rules sheet title."
+  },
+  "xmas_sats_rule_1_title": "Pay or send",
+  "@xmas_sats_rule_1_title": {
+    "description": "Rules step 1 title."
+  },
+  "xmas_sats_rule_1_body": "Every card payment earns a card, whatever the amount. So does sending {amount} or more to someone. You can earn up to {count} a day.",
+  "@xmas_sats_rule_1_body": {
+    "description": "Rules, step 1. amount = minimum for a bank transfer; count = cards a day.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€10"
+      },
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "xmas_sats_rule_2_title": "Scratch it",
+  "@xmas_sats_rule_2_title": {
+    "description": "Rules step 2 title."
+  },
+  "xmas_sats_rule_2_body": "Scratch your cards whenever you like. Every card wins, up to {sats} sats.",
+  "@xmas_sats_rule_2_body": {
+    "description": "Rules, step 2.",
+    "placeholders": {
+      "sats": {
+        "type": "String",
+        "example": "100 000"
+      }
+    }
+  },
+  "xmas_sats_cards_valid_until": "Cards last until {date}.",
+  "@xmas_sats_cards_valid_until": {
+    "description": "Rules, step 2, after the body: when unscratched cards expire.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "4 Jan"
+      }
+    }
+  },
+  "xmas_sats_rule_3_title": "Get paid",
+  "@xmas_sats_rule_3_title": {
+    "description": "Rules sheet, step 3 title."
+  },
+  "xmas_sats_rule_3_body": "As sats on your card balance with Pro, or in euros to your Euro account. For a transfer, once it goes through.",
+  "@xmas_sats_rule_3_body": {
+    "description": "Rules step 3 body."
+  },
+  "xmas_sats_got_it": "Got it",
+  "@xmas_sats_got_it": {
+    "description": "Closes the rules sheet."
+  },
+  "xmas_sats_load_failed": "Couldn't load your scratch cards.",
+  "@xmas_sats_load_failed": {
+    "description": "Error on the scratch cards page."
+  },
+  "xmas_sats_retry": "Try again",
+  "@xmas_sats_retry": {
+    "description": "Retry button."
+  },
+  "xmas_sats_reveal_failed": "Couldn't reveal this card. Try again in a moment.",
+  "@xmas_sats_reveal_failed": {
+    "description": "Error when the reveal call fails."
+  },
+  "xmas_sats_earned_title": "You got a scratch card",
+  "@xmas_sats_earned_title": {
+    "description": "Success screen after a payment that earned a Christmas sats scratch card, before it's scratched."
+  },
+  "xmas_sats_earned_body": "Scratch it now to see what you won, or find it later in Christmas sats.",
+  "@xmas_sats_earned_body": {
+    "description": "Success screen: under the earned-card title, before the card is scratched."
+  },
+  "xmas_sats_won_title_eur": "You won {amount}",
+  "@xmas_sats_won_title_eur": {
+    "description": "Scratch screen headline after revealing a euro prize (users without Pro).",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€0,02"
+      }
+    }
+  },
+  "xmas_sats_with_pro": "With Pro: {amount} sats",
+  "@xmas_sats_with_pro": {
+    "description": "Under a euro prize: what the same card pays with Pro.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "115"
+      }
+    }
+  },
+  "xmas_sats_paid_as": "Paid as {amount}",
+  "@xmas_sats_paid_as": {
+    "description": "Under a sats prize shown to a user without Pro: what they are actually paid in euros.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€0,42"
+      }
+    }
+  },
+  "xmas_sats_total_sub_card": "On your card balance",
+  "@xmas_sats_total_sub_card": {
+    "description": "Christmas sats header, under a sats total."
+  },
+  "xmas_sats_total_sub_euro_only": "Paid in euros to your Euro account",
+  "@xmas_sats_total_sub_euro_only": {
+    "description": "Christmas sats header, under a euro total."
+  },
+  "xmas_sats_total_sub_both": "{eur} of it paid in euros to your Euro account",
+  "@xmas_sats_total_sub_both": {
+    "description": "Christmas sats header, under the sats total when some prizes were paid in euros.",
+    "placeholders": {
+      "eur": {
+        "type": "String",
+        "example": "€0,40"
+      }
+    }
+  },
+  "xmas_sats_payout_awaiting": "Paid once your payment goes through",
+  "@xmas_sats_payout_awaiting": {
+    "description": "Prize payout status: scratched while the payment that earned it is still on its way; paid once it completes."
+  },
+  "xmas_sats_payout_on_way_euro": "On its way to your Euro account",
+  "@xmas_sats_payout_on_way_euro": {
+    "description": "Prize payout status, euro prize not paid yet."
+  },
+  "xmas_sats_payout_on_way_card": "On its way to your card balance",
+  "@xmas_sats_payout_on_way_card": {
+    "description": "Prize payout status, sats prize not paid yet."
+  },
+  "xmas_sats_payout_paid_euro": "Paid to your Euro account",
+  "@xmas_sats_payout_paid_euro": {
+    "description": "Prize payout status, euro prize paid."
+  },
+  "xmas_sats_payout_paid_card": "Added to your card balance",
+  "@xmas_sats_payout_paid_card": {
+    "description": "Prize payout status, sats prize paid."
+  },
+  "xmas_sats_payout_problem": "Our team is looking into this payout",
+  "@xmas_sats_payout_problem": {
+    "description": "Prize payout status, payout failed."
+  },
+  "xmas_sats_expires_in": "{days, plural, =0{Expires today} =1{Expires tomorrow} other{Expires in {days} days}}",
+  "@xmas_sats_expires_in": {
+    "description": "Label on a card close to expiry.",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "xmas_sats_expired": "Expired",
+  "@xmas_sats_expired": {
+    "description": "A card that was not scratched in time."
+  },
+  "xmas_sats_voided": "Payment didn't go through",
+  "@xmas_sats_voided": {
+    "description": "A card whose payment was reversed."
+  },
+  "xmas_sats_err_expired": "This card has expired.",
+  "@xmas_sats_err_expired": {
+    "description": "Scratching an expired card."
+  },
+  "xmas_sats_err_voided": "Your payment didn't go through, so this card was cancelled.",
+  "@xmas_sats_err_voided": {
+    "description": "Scratching a voided card."
+  },
+  "xmas_sats_err_not_found": "We couldn't find this card.",
+  "@xmas_sats_err_not_found": {
+    "description": "Scratching a card the server doesn't know."
+  },
+  "xmas_sats_err_business": "Scratch cards are for personal accounts only.",
+  "@xmas_sats_err_business": {
+    "description": "Business accounts can't scratch."
+  },
+  "xmas_sats_tx_subtype": "Scratch card",
+  "@xmas_sats_tx_subtype": {
+    "description": "Transaction list: subtitle of a Christmas sats scratch card prize."
+  },
+  "buy_section_wallets": "Wallets",
+  "@buy_section_wallets": {
+    "description": "Buy to wallet, first step: heading of the list of wallets (Bringin Bitcoin wallet and connected wallets)."
+  },
+  "buy_section_addresses": "Addresses",
+  "@buy_section_addresses": {
+    "description": "Buy to wallet, first step: heading of the list of single saved on-chain and Lightning addresses."
+  },
+  "buy_connect_wallet_tip": "Tap + to connect BlueWallet, the Blockstream app, Sparrow or a Trezor. Each purchase then goes to a new address in that wallet.",
+  "@buy_connect_wallet_tip": {
+    "description": "Buy to wallet: tip under Wallets when no wallet is connected yet."
+  },
+  "connect_wallet_title": "Connect a wallet",
+  "@connect_wallet_title": {
+    "description": "Title of the page listing wallets the user can connect."
+  },
+  "connect_wallet_intro": "Connect once. Every purchase then goes to a new address in your wallet.",
+  "@connect_wallet_intro": {
+    "description": "Connect a wallet page: intro line."
+  },
+  "connect_wallet_trezor_badge": "One tap",
+  "@connect_wallet_trezor_badge": {
+    "description": "Badge next to Trezor on the Connect a wallet page."
+  },
+  "connect_wallet_trezor_hint": "Approve on your Trezor device.",
+  "@connect_wallet_trezor_hint": {
+    "description": "Connect a wallet page: line under Trezor."
+  },
+  "connect_wallet_blockstream_hint": "Formerly Green. Single-signature wallets.",
+  "@connect_wallet_blockstream_hint": {
+    "description": "Connect a wallet page: line under Blockstream app."
+  },
+  "connect_wallet_sparrow_hint": "On your computer. Copy your wallet key there.",
+  "@connect_wallet_sparrow_hint": {
+    "description": "Connect a wallet page: line under Sparrow."
+  },
+  "connect_wallet_use_address_hint": "Want to use one address instead? Go back and tap + next to Addresses.",
+  "@connect_wallet_use_address_hint": {
+    "description": "Connect a wallet page: footnote."
+  },
+  "wallet_name_bluewallet": "BlueWallet",
+  "@wallet_name_bluewallet": {
+    "description": "Wallet app name. Usually not translated."
+  },
+  "wallet_name_blockstream": "Blockstream app",
+  "@wallet_name_blockstream": {
+    "description": "Wallet app name (Blockstream, formerly Green)."
+  },
+  "wallet_name_sparrow": "Sparrow",
+  "@wallet_name_sparrow": {
+    "description": "Wallet app name. Usually not translated."
+  },
+  "connect_wallet_header": "Connect {wallet}",
+  "@connect_wallet_header": {
+    "description": "Header of the guide and paste pages, e.g. Connect BlueWallet.",
+    "placeholders": {
+      "wallet": {
+        "type": "String",
+        "example": "BlueWallet"
+      }
+    }
+  },
+  "connect_wallet_step_copy": "Step 1 of 2: copy your wallet key",
+  "@connect_wallet_step_copy": {
+    "description": "Subtitle of the guide page."
+  },
+  "connect_wallet_step_paste": "Step 2 of 2: paste your wallet key",
+  "@connect_wallet_step_paste": {
+    "description": "Subtitle of the paste page."
+  },
+  "connect_wallet_guide_intro_bluewallet": "Copy your wallet's public key from BlueWallet, then paste it here. It takes about a minute.",
+  "@connect_wallet_guide_intro_bluewallet": {
+    "description": "Guide intro for BlueWallet."
+  },
+  "connect_wallet_guide_bluewallet_1": "Open BlueWallet and tap the Bitcoin wallet you want to use.",
+  "@connect_wallet_guide_bluewallet_1": {
+    "description": "BlueWallet guide, step 1."
+  },
+  "connect_wallet_guide_bluewallet_2": "Tap ⋯ at the top right to open Wallet details.",
+  "@connect_wallet_guide_bluewallet_2": {
+    "description": "BlueWallet guide, step 2."
+  },
+  "connect_wallet_guide_bluewallet_3": "Tap Show Wallet XPUB, then Copy.",
+  "@connect_wallet_guide_bluewallet_3": {
+    "description": "BlueWallet guide, step 3. 'Show Wallet XPUB' is BlueWallet's own button text."
+  },
+  "connect_wallet_guide_intro_blockstream": "Copy your wallet's public key from the Blockstream app (formerly Green), then paste it here.",
+  "@connect_wallet_guide_intro_blockstream": {
+    "description": "Guide intro for the Blockstream app."
+  },
+  "connect_wallet_guide_blockstream_1": "Open the Blockstream app and your wallet.",
+  "@connect_wallet_guide_blockstream_1": {
+    "description": "Blockstream app guide, step 1."
+  },
+  "connect_wallet_guide_blockstream_2": "Go to Settings, then Wallet Details under Account Settings.",
+  "@connect_wallet_guide_blockstream_2": {
+    "description": "Blockstream app guide, step 2."
+  },
+  "connect_wallet_guide_blockstream_3": "Copy the extended public key of your Native SegWit account.",
+  "@connect_wallet_guide_blockstream_3": {
+    "description": "Blockstream app guide, step 3."
+  },
+  "connect_wallet_guide_blockstream_note": "Only single-signature wallets can be connected. 2FA (multisig) accounts won't work.",
+  "@connect_wallet_guide_blockstream_note": {
+    "description": "Blockstream app guide: note."
+  },
+  "connect_wallet_guide_intro_sparrow": "Sparrow runs on your computer. Copy your wallet's public key there, then send it to this phone.",
+  "@connect_wallet_guide_intro_sparrow": {
+    "description": "Guide intro for Sparrow."
+  },
+  "connect_wallet_guide_sparrow_1": "Open your wallet in Sparrow on your computer.",
+  "@connect_wallet_guide_sparrow_1": {
+    "description": "Sparrow guide, step 1."
+  },
+  "connect_wallet_guide_sparrow_2": "Open the Settings tab.",
+  "@connect_wallet_guide_sparrow_2": {
+    "description": "Sparrow guide, step 2."
+  },
+  "connect_wallet_guide_sparrow_3": "Under Keystores, copy the key next to xpub (it starts with zpub).",
+  "@connect_wallet_guide_sparrow_3": {
+    "description": "Sparrow guide, step 3."
+  },
+  "connect_wallet_guide_sparrow_note": "Send it to your phone in a way you trust, like a note to yourself. Anyone with this key can see your balance, but they can't spend your Bitcoin.",
+  "@connect_wallet_guide_sparrow_note": {
+    "description": "Sparrow guide: note."
+  },
+  "connect_wallet_public_key_title": "This is your wallet's public key.",
+  "@connect_wallet_public_key_title": {
+    "description": "Guide page: title of the reassurance notice."
+  },
+  "connect_wallet_public_key_body": "It can't spend or move your Bitcoin. We only use it to pick a new address in your wallet for each purchase. Never share your recovery phrase, not even with us.",
+  "@connect_wallet_public_key_body": {
+    "description": "Guide page: body of the reassurance notice."
+  },
+  "connect_wallet_copied": "I've copied it",
+  "@connect_wallet_copied": {
+    "description": "Guide page: button to go to the paste page."
+  },
+  "connect_wallet_key_label_bluewallet": "Wallet XPUB from BlueWallet",
+  "@connect_wallet_key_label_bluewallet": {
+    "description": "Paste page field label for BlueWallet."
+  },
+  "connect_wallet_key_label_blockstream": "Extended public key from the Blockstream app",
+  "@connect_wallet_key_label_blockstream": {
+    "description": "Paste page field label for the Blockstream app."
+  },
+  "connect_wallet_key_label_sparrow": "zpub from Sparrow",
+  "@connect_wallet_key_label_sparrow": {
+    "description": "Paste page field label for Sparrow."
+  },
+  "connect_wallet_key_hint": "Starts with zpub or xpub",
+  "@connect_wallet_key_hint": {
+    "description": "Paste page field placeholder."
+  },
+  "connect_wallet_key_help": "We check it as you paste. Nothing is saved until you confirm.",
+  "@connect_wallet_key_help": {
+    "description": "Paste page field help text."
+  },
+  "connect_wallet_error_unsupported_type": "We don't support this wallet type yet. Create a new wallet in {wallet} and connect that one instead.",
+  "@connect_wallet_error_unsupported_type": {
+    "description": "Paste page: a ypub/Taproot or other unsupported key was pasted.",
+    "placeholders": {
+      "wallet": {
+        "type": "String",
+        "example": "BlueWallet"
+      }
+    }
+  },
+  "connect_wallet_error_test_key": "This key is from a test wallet. Use your real Bitcoin wallet.",
+  "@connect_wallet_error_test_key": {
+    "description": "Paste page: a testnet key was pasted in the live app."
+  },
+  "connect_wallet_error_live_key": "This key is from a real wallet. This test version only accepts test wallets.",
+  "@connect_wallet_error_live_key": {
+    "description": "Paste page (test builds only): a mainnet key was pasted."
+  },
+  "connect_wallet_error_single_address": "This is one address, not the wallet key. Follow the steps to copy the key that starts with zpub or xpub.",
+  "@connect_wallet_error_single_address": {
+    "description": "Paste page: a single Bitcoin address was pasted."
+  },
+  "connect_wallet_error_invalid": "This doesn't look like a wallet key. Check you copied all of it.",
+  "@connect_wallet_error_invalid": {
+    "description": "Paste page: the text isn't a valid wallet key."
+  },
+  "connect_wallet_secret_title": "Don't paste this anywhere.",
+  "@connect_wallet_secret_title": {
+    "description": "Paste page: a recovery phrase or private key was pasted."
+  },
+  "connect_wallet_secret_body": "It looks like a recovery phrase or private key, which gives full control of your Bitcoin. We didn't save it. If you shared it with anyone, move your Bitcoin to a new wallet.",
+  "@connect_wallet_secret_body": {
+    "description": "Paste page: a recovery phrase or private key was pasted."
+  },
+  "connect_wallet_where_key": "Where do I find my wallet key?",
+  "@connect_wallet_where_key": {
+    "description": "Paste page: link back to the guide."
+  },
+  "connect_wallet_checking": "Checking your wallet…",
+  "@connect_wallet_checking": {
+    "description": "Paste page: shown while the app checks which addresses the wallet has used."
+  },
+  "buy_xpub_where_bluewallet": "In BlueWallet: open the wallet, tap ⋯, then Show addresses. It's the first one in the list.",
+  "@buy_xpub_where_bluewallet": {
+    "description": "Confirm wallet page: where to find the first address in BlueWallet."
+  },
+  "buy_xpub_where_blockstream": "In the Blockstream app: Transact, Receive, ⋯, List of addresses. It's the first one.",
+  "@buy_xpub_where_blockstream": {
+    "description": "Confirm wallet page: where to find the first address in the Blockstream app."
+  },
+  "buy_xpub_where_sparrow": "In Sparrow: Addresses tab, the first receive address.",
+  "@buy_xpub_where_sparrow": {
+    "description": "Confirm wallet page: where to find the first address in Sparrow."
+  },
+  "buy_xpub_where_trezor": "On your Trezor in Suite: Receive, the first address.",
+  "@buy_xpub_where_trezor": {
+    "description": "Confirm wallet page: where to find the first address for a Trezor."
+  },
+  "buy_xpub_prove_note": "Next, prove once that this wallet is yours. You need to do this before your first purchase. After that, each purchase uses a new address from this wallet.",
+  "@buy_xpub_prove_note": {
+    "description": "Confirm wallet page: notice above the Prove ownership button."
+  },
+  "buy_xpub_mismatch_title": "The address doesn't match",
+  "@buy_xpub_mismatch_title": {
+    "description": "Sheet title when the user says the first address isn't the one their wallet shows."
+  },
+  "buy_xpub_mismatch_body": "Your wallet may use the other kind of address. We'll show you its first address so you can check again.",
+  "@buy_xpub_mismatch_body": {
+    "description": "Address mismatch sheet: first paragraph."
+  },
+  "buy_xpub_mismatch_show_other": "Show the other address",
+  "@buy_xpub_mismatch_show_other": {
+    "description": "Address mismatch sheet: button."
+  },
+  "buy_xpub_mismatch_still": "Still no match? Don't connect this wallet: Bitcoin sent to these addresses wouldn't show up in it. Check that you copied the key of the right wallet or account, or create a new wallet.",
+  "@buy_xpub_mismatch_still": {
+    "description": "Address mismatch sheet: second paragraph."
+  },
+  "buy_xpub_mismatch_paste_other": "Paste a different key",
+  "@buy_xpub_mismatch_paste_other": {
+    "description": "Address mismatch sheet: button."
+  },
+  "buy_xpub_mismatch_choose_other": "Choose another wallet",
+  "@buy_xpub_mismatch_choose_other": {
+    "description": "Address mismatch sheet: button."
+  },
+  "buy_xpub_error_not_declared": "We couldn't connect this wallet. Please try again.",
+  "@buy_xpub_error_not_declared": {
+    "description": "Confirm wallet page: the wallet couldn't be registered."
+  },
+  "add_address_title": "Add an address",
+  "@add_address_title": {
+    "description": "Title of the page for adding a single on-chain or Lightning address."
+  },
+  "add_address_error_wallet_key": "That's a wallet key, not an address. To use a whole wallet, connect it instead.",
+  "@add_address_error_wallet_key": {
+    "description": "Add an address page: a wallet key was pasted."
+  },
+  "add_address_connect_instead": "Connect a wallet instead",
+  "@add_address_connect_instead": {
+    "description": "Add an address page: link to the Connect a wallet page."
+  },
+  "add_address_help": "You'll need to add a new address yourself each time your wallet changes it.",
+  "@add_address_help": {
+    "description": "Add an address page: help text under the field."
+  },
+  "add_address_action": "Add address",
+  "@add_address_action": {
+    "description": "Add an address page: main button."
+  },
+  "buy_wallet_proof_pending": "We're still checking that this wallet is yours. Try again in a few minutes.",
+  "@buy_wallet_proof_pending": {
+    "description": "Buy to a connected wallet: ownership was just proven but isn't confirmed yet."
+  },
+  "buy_wallet_not_verified_subtitle": "New address each time · Not verified",
+  "@buy_wallet_not_verified_subtitle": {
+    "description": "Subtitle of a connected wallet in the Buy list whose ownership hasn't been proven yet."
+  },
+  "trezor_suite_update_hint": "Nothing opened, or you see a download page? Update the Trezor Suite app to the latest version, then try again.",
+  "@trezor_suite_update_hint": {
+    "description": "Shown while waiting for Trezor Suite. Older Suite versions don't open Bringin's requests."
   }
 }
