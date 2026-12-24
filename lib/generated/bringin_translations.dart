@@ -13543,13 +13543,13 @@ abstract class BringinTranslations {
   /// Home banner inviting the user to upgrade their Euro account to a Payment Account (third-party payments).
   ///
   /// In en, this message translates to:
-  /// **'Pay and get paid by anyone'**
+  /// **'Enable your payment account'**
   String get payment_account_prompt_title;
 
   /// No description provided for @payment_account_prompt_body.
   ///
   /// In en, this message translates to:
-  /// **'Upgrade your Euro account to a payment account to accept transfers from other people and pay third parties. Same IBAN, same balance.'**
+  /// **'This step is needed for seamless payments, so you can pay anyone and get paid by anyone. Same IBAN, same balance.'**
   String get payment_account_prompt_body;
 
   /// E-money account upgrade sheet (existing users, ENG-1407): title.

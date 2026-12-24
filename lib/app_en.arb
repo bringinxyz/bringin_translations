@@ -4750,11 +4750,11 @@
   "@migration_step_awaiting_confirmation": {
     "description": "Migration progress step."
   },
-  "payment_account_prompt_title": "Pay and get paid by anyone",
+  "payment_account_prompt_title": "Enable your payment account",
   "@payment_account_prompt_title": {
     "description": "Home banner inviting the user to upgrade their Euro account to a Payment Account (third-party payments)."
   },
-  "payment_account_prompt_body": "Upgrade your Euro account to a payment account to accept transfers from other people and pay third parties. Same IBAN, same balance.",
+  "payment_account_prompt_body": "This step is needed for seamless payments, so you can pay anyone and get paid by anyone. Same IBAN, same balance.",
   "payment_account_consent_title": "Switch to an e-money account",
   "@payment_account_consent_title": {
     "description": "E-money account upgrade sheet (existing users, ENG-1407): title."

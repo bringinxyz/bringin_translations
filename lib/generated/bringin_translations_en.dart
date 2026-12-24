@@ -7817,11 +7817,11 @@ class BringinTranslationsEn extends BringinTranslations {
       'Waiting for payment confirmation…';
 
   @override
-  String get payment_account_prompt_title => 'Pay and get paid by anyone';
+  String get payment_account_prompt_title => 'Enable your payment account';
 
   @override
   String get payment_account_prompt_body =>
-      'Upgrade your Euro account to a payment account to accept transfers from other people and pay third parties. Same IBAN, same balance.';
+      'This step is needed for seamless payments, so you can pay anyone and get paid by anyone. Same IBAN, same balance.';
 
   @override
   String get payment_account_consent_title => 'Switch to an e-money account';
