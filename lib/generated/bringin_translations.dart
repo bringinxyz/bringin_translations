@@ -7107,6 +7107,126 @@ abstract class BringinTranslations {
   /// **'Export cancelled — please try again.'**
   String get profile_export_error_cancelled;
 
+  /// No description provided for @export_choice_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Export transactions'**
+  String get export_choice_title;
+
+  /// No description provided for @export_choice_body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Bitcoin wallet and your Bringin account have separate histories. Choose which one to export.'**
+  String get export_choice_body;
+
+  /// No description provided for @export_choice_wallet_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin wallet'**
+  String get export_choice_wallet_title;
+
+  /// No description provided for @export_choice_wallet_body.
+  ///
+  /// In en, this message translates to:
+  /// **'Payments sent and received in your own wallet'**
+  String get export_choice_wallet_body;
+
+  /// No description provided for @export_choice_wallet_unavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Set up your Bitcoin wallet first'**
+  String get export_choice_wallet_unavailable;
+
+  /// No description provided for @export_choice_bringin_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Bringin Euro and exchange'**
+  String get export_choice_bringin_title;
+
+  /// No description provided for @export_choice_bringin_body.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank transfers, card payments, and Bitcoin you bought or sold'**
+  String get export_choice_bringin_body;
+
+  /// No description provided for @export_choice_bringin_unavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify your identity first'**
+  String get export_choice_bringin_unavailable;
+
+  /// No description provided for @export_wallet_intro.
+  ///
+  /// In en, this message translates to:
+  /// **'Select the period and format. The file is created on your phone, and you choose where to save or share it.'**
+  String get export_wallet_intro;
+
+  /// No description provided for @export_wallet_empty.
+  ///
+  /// In en, this message translates to:
+  /// **'No completed payments in this period.'**
+  String get export_wallet_empty;
+
+  /// No description provided for @export_wallet_error_not_ready.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Bitcoin wallet isn’t ready yet. Please try again in a moment.'**
+  String get export_wallet_error_not_ready;
+
+  /// No description provided for @export_wallet_pdf_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin wallet payments'**
+  String get export_wallet_pdf_title;
+
+  /// No description provided for @export_wallet_pdf_note.
+  ///
+  /// In en, this message translates to:
+  /// **'These payments were made in your own wallet, which only you control. Bringin doesn’t hold this Bitcoin, so these payments aren’t part of your Bringin statement.'**
+  String get export_wallet_pdf_note;
+
+  /// No description provided for @export_wallet_pdf_received.
+  ///
+  /// In en, this message translates to:
+  /// **'Received'**
+  String get export_wallet_pdf_received;
+
+  /// No description provided for @export_wallet_pdf_sent.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent'**
+  String get export_wallet_pdf_sent;
+
+  /// No description provided for @export_wallet_pdf_fees.
+  ///
+  /// In en, this message translates to:
+  /// **'Fees'**
+  String get export_wallet_pdf_fees;
+
+  /// No description provided for @export_wallet_pdf_date.
+  ///
+  /// In en, this message translates to:
+  /// **'Date'**
+  String get export_wallet_pdf_date;
+
+  /// No description provided for @export_wallet_pdf_details.
+  ///
+  /// In en, this message translates to:
+  /// **'Details'**
+  String get export_wallet_pdf_details;
+
+  /// No description provided for @export_wallet_pdf_amount.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount (sats)'**
+  String get export_wallet_pdf_amount;
+
+  /// No description provided for @export_wallet_pdf_fee.
+  ///
+  /// In en, this message translates to:
+  /// **'Fee (sats)'**
+  String get export_wallet_pdf_fee;
+
   /// No description provided for @profile_kyc_title.
   ///
   /// In en, this message translates to:
