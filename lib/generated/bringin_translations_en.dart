@@ -12787,4 +12787,89 @@ class BringinTranslationsEn extends BringinTranslations {
   @override
   String get trezor_suite_update_hint =>
       'Nothing opened, or you see a download page? Update the Trezor Suite app to the latest version, then try again.';
+
+  @override
+  String dac_due_title(String date) {
+    return 'Add your tax ID by $date';
+  }
+
+  @override
+  String dac_due_body(String date) {
+    return 'Bitcoin payments pause on $date without it. It takes about two minutes.';
+  }
+
+  @override
+  String get dac_due_body_after_deadline =>
+      'Bitcoin payments pause after that date without it. It takes about two minutes.';
+
+  @override
+  String get dac_action_add_tax_id => 'Add tax ID';
+
+  @override
+  String get dac_paused_title => 'Bitcoin payments are paused';
+
+  @override
+  String get dac_paused_body =>
+      'Add your tax ID to turn them back on. Euro transfers still work.';
+
+  @override
+  String get dac_support_due_body =>
+      'Email support@bringin.xyz and we’ll send you a link to add it.';
+
+  @override
+  String get dac_support_paused_body =>
+      'Email support@bringin.xyz and we’ll send you a link to add your tax ID. Euro transfers still work.';
+
+  @override
+  String get dac_submitted_title => 'Thanks, we have your details';
+
+  @override
+  String get dac_submitted_body =>
+      'They are being checked. If Bitcoin payments were paused, they turn back on once your details are confirmed.';
+
+  @override
+  String get dac_required_title => 'Add your tax ID first';
+
+  @override
+  String get dac_required_body =>
+      'Bitcoin payments are paused until we have your tax ID. It takes about two minutes.';
+
+  @override
+  String get dac_gate_title => 'Add your tax ID to continue';
+
+  @override
+  String get dac_gate_body =>
+      'EU rules (DAC8) require us to have your tax ID and country of tax residence.';
+
+  @override
+  String dac_gate_pause_from(String date) {
+    return 'Bitcoin payments pause on $date without it. Euro transfers keep working.';
+  }
+
+  @override
+  String get dac_gate_paused =>
+      'Bitcoin payments are paused until we have it. Euro transfers keep working.';
+
+  @override
+  String get dac_gate_duration => 'It takes about two minutes.';
+
+  @override
+  String get dac_gate_action_add => 'Add my tax ID';
+
+  @override
+  String get dac_gate_action_continue => 'Continue to the app';
+
+  @override
+  String get dac_action_email_support => 'Email support';
+
+  @override
+  String get dac_more_info =>
+      'For more information, email support@bringin.xyz.';
+
+  @override
+  String get dac_support_email_subject => 'Tax ID';
+
+  @override
+  String get dac_support_link_body =>
+      'You need a link from us to add it. Email support@bringin.xyz and we’ll send it to you.';
 }

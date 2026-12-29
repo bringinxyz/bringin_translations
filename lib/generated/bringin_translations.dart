@@ -78,8 +78,7 @@ abstract class BringinTranslations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
@@ -87,9 +86,7 @@ abstract class BringinTranslations {
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
     delegate,
-    GlobalMaterialLocalizations.delegate,
-    GlobalCupertinoLocalizations.delegate,
-    GlobalWidgetsLocalizations.delegate,
+    ...GlobalMaterialLocalizations.delegates,
   ];
 
   /// A list of this localizations delegate's supported locales.
@@ -21612,6 +21609,144 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Nothing opened, or you see a download page? Update the Trezor Suite app to the latest version, then try again.'**
   String get trezor_suite_update_hint;
+
+  /// Tax ID asked for and not given yet, Bitcoin still works. {date} is the deadline, e.g. "31 December".
+  ///
+  /// In en, this message translates to:
+  /// **'Add your tax ID by {date}'**
+  String dac_due_title(String date);
+
+  /// Under dac_due_title when the deadline is 31 December 2026. {date} is the day after it, "1 January".
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin payments pause on {date} without it. It takes about two minutes.'**
+  String dac_due_body(String date);
+
+  /// Under dac_due_title for any other deadline.
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin payments pause after that date without it. It takes about two minutes.'**
+  String get dac_due_body_after_deadline;
+
+  /// Button that opens the tax ID form.
+  ///
+  /// In en, this message translates to:
+  /// **'Add tax ID'**
+  String get dac_action_add_tax_id;
+
+  /// The tax ID deadline has passed and Bitcoin payments are stopped until we have it.
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin payments are paused'**
+  String get dac_paused_title;
+
+  /// Under dac_paused_title when the user can add the tax ID in the app.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your tax ID to turn them back on. Euro transfers still work.'**
+  String get dac_paused_body;
+
+  /// Under dac_due_title when only support can add the tax ID ("it").
+  ///
+  /// In en, this message translates to:
+  /// **'Email support@bringin.xyz and we’ll send you a link to add it.'**
+  String get dac_support_due_body;
+
+  /// Under dac_paused_title when only support can add the tax ID.
+  ///
+  /// In en, this message translates to:
+  /// **'Email support@bringin.xyz and we’ll send you a link to add your tax ID. Euro transfers still work.'**
+  String get dac_support_paused_body;
+
+  /// Tax page after the user has sent the tax form.
+  ///
+  /// In en, this message translates to:
+  /// **'Thanks, we have your details'**
+  String get dac_submitted_title;
+
+  /// Under dac_submitted_title.
+  ///
+  /// In en, this message translates to:
+  /// **'They are being checked. If Bitcoin payments were paused, they turn back on once your details are confirmed.'**
+  String get dac_submitted_body;
+
+  /// Sheet when a Bitcoin payment is stopped because the tax ID is missing.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your tax ID first'**
+  String get dac_required_title;
+
+  /// Under dac_required_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin payments are paused until we have your tax ID. It takes about two minutes.'**
+  String get dac_required_body;
+
+  /// Title of the full screen after sign-in when the tax ID is missing.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your tax ID to continue'**
+  String get dac_gate_title;
+
+  /// Under dac_gate_title.
+  ///
+  /// In en, this message translates to:
+  /// **'EU rules (DAC8) require us to have your tax ID and country of tax residence.'**
+  String get dac_gate_body;
+
+  /// Under dac_gate_body before the pause. {date} is the day it starts, for example "1 January".
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin payments pause on {date} without it. Euro transfers keep working.'**
+  String dac_gate_pause_from(String date);
+
+  /// Under dac_gate_body once Bitcoin payments are paused.
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin payments are paused until we have it. Euro transfers keep working.'**
+  String get dac_gate_paused;
+
+  /// On the full screen, when the user can add the tax ID in the app.
+  ///
+  /// In en, this message translates to:
+  /// **'It takes about two minutes.'**
+  String get dac_gate_duration;
+
+  /// Main button of the full screen. Opens the tax ID form.
+  ///
+  /// In en, this message translates to:
+  /// **'Add my tax ID'**
+  String get dac_gate_action_add;
+
+  /// Second button of the full screen, when the user cannot add the tax ID now.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue to the app'**
+  String get dac_gate_action_continue;
+
+  /// Button that opens an email to support@bringin.xyz.
+  ///
+  /// In en, this message translates to:
+  /// **'Email support'**
+  String get dac_action_email_support;
+
+  /// Line under the tax ID button.
+  ///
+  /// In en, this message translates to:
+  /// **'For more information, email support@bringin.xyz.'**
+  String get dac_more_info;
+
+  /// Subject of the email to support about the tax ID.
+  ///
+  /// In en, this message translates to:
+  /// **'Tax ID'**
+  String get dac_support_email_subject;
+
+  /// When only support can add the tax ID ("it").
+  ///
+  /// In en, this message translates to:
+  /// **'You need a link from us to add it. Email support@bringin.xyz and we’ll send it to you.'**
+  String get dac_support_link_body;
 }
 
 class _BringinTranslationsDelegate
