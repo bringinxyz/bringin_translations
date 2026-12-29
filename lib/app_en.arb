@@ -8617,5 +8617,65 @@
   "trezor_suite_update_hint": "Nothing opened, or you see a download page? Update the Trezor Suite app to the latest version, then try again.",
   "@trezor_suite_update_hint": {
     "description": "Shown while waiting for Trezor Suite. Older Suite versions don't open Bringin's requests."
+  },
+  "dac_due_title": "Add your tax ID by {date}",
+  "@dac_due_title": {
+    "description": "Tax ID asked for and not given yet, Bitcoin still works. {date} is the deadline, e.g. \"31 December\".",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "31 December"
+      }
+    }
+  },
+  "dac_due_body": "Bitcoin payments pause on {date} without it. It takes about two minutes.",
+  "@dac_due_body": {
+    "description": "Under dac_due_title when the deadline is 31 December 2026. {date} is the day after it, \"1 January\".",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "1 January"
+      }
+    }
+  },
+  "dac_due_body_after_deadline": "Bitcoin payments pause after that date without it. It takes about two minutes.",
+  "@dac_due_body_after_deadline": {
+    "description": "Under dac_due_title for any other deadline."
+  },
+  "dac_action_add_tax_id": "Add tax ID",
+  "@dac_action_add_tax_id": {
+    "description": "Button that opens the tax ID form."
+  },
+  "dac_paused_title": "Bitcoin payments are paused",
+  "@dac_paused_title": {
+    "description": "The tax ID deadline has passed and Bitcoin payments are stopped until we have it."
+  },
+  "dac_paused_body": "Add your tax ID to turn them back on. Euro transfers still work.",
+  "@dac_paused_body": {
+    "description": "Under dac_paused_title when the user can add the tax ID in the app."
+  },
+  "dac_support_due_body": "We need to add it for you. Message us and we’ll help.",
+  "@dac_support_due_body": {
+    "description": "Under dac_due_title when only support can add the tax ID (\"it\")."
+  },
+  "dac_support_paused_body": "We need to add your tax ID for you. Message us and we’ll help. Euro transfers still work.",
+  "@dac_support_paused_body": {
+    "description": "Under dac_paused_title when only support can add the tax ID."
+  },
+  "dac_submitted_title": "Thanks, we have your details",
+  "@dac_submitted_title": {
+    "description": "Tax page after the user has sent the tax form."
+  },
+  "dac_submitted_body": "They are being checked. If Bitcoin payments were paused, they turn back on once your details are confirmed.",
+  "@dac_submitted_body": {
+    "description": "Under dac_submitted_title."
+  },
+  "dac_required_title": "Add your tax ID first",
+  "@dac_required_title": {
+    "description": "Sheet when a Bitcoin payment is stopped because the tax ID is missing."
+  },
+  "dac_required_body": "Bitcoin payments are paused until we have your tax ID. It takes about two minutes.",
+  "@dac_required_body": {
+    "description": "Under dac_required_title."
   }
 }

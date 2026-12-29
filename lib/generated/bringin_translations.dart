@@ -21612,6 +21612,78 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Nothing opened, or you see a download page? Update the Trezor Suite app to the latest version, then try again.'**
   String get trezor_suite_update_hint;
+
+  /// Tax ID asked for and not given yet, Bitcoin still works. {date} is the deadline, e.g. "31 December".
+  ///
+  /// In en, this message translates to:
+  /// **'Add your tax ID by {date}'**
+  String dac_due_title(String date);
+
+  /// Under dac_due_title when the deadline is 31 December 2026. {date} is the day after it, "1 January".
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin payments pause on {date} without it. It takes about two minutes.'**
+  String dac_due_body(String date);
+
+  /// Under dac_due_title for any other deadline.
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin payments pause after that date without it. It takes about two minutes.'**
+  String get dac_due_body_after_deadline;
+
+  /// Button that opens the tax ID form.
+  ///
+  /// In en, this message translates to:
+  /// **'Add tax ID'**
+  String get dac_action_add_tax_id;
+
+  /// The tax ID deadline has passed and Bitcoin payments are stopped until we have it.
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin payments are paused'**
+  String get dac_paused_title;
+
+  /// Under dac_paused_title when the user can add the tax ID in the app.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your tax ID to turn them back on. Euro transfers still work.'**
+  String get dac_paused_body;
+
+  /// Under dac_due_title when only support can add the tax ID ("it").
+  ///
+  /// In en, this message translates to:
+  /// **'We need to add it for you. Message us and we’ll help.'**
+  String get dac_support_due_body;
+
+  /// Under dac_paused_title when only support can add the tax ID.
+  ///
+  /// In en, this message translates to:
+  /// **'We need to add your tax ID for you. Message us and we’ll help. Euro transfers still work.'**
+  String get dac_support_paused_body;
+
+  /// Tax page after the user has sent the tax form.
+  ///
+  /// In en, this message translates to:
+  /// **'Thanks, we have your details'**
+  String get dac_submitted_title;
+
+  /// Under dac_submitted_title.
+  ///
+  /// In en, this message translates to:
+  /// **'They are being checked. If Bitcoin payments were paused, they turn back on once your details are confirmed.'**
+  String get dac_submitted_body;
+
+  /// Sheet when a Bitcoin payment is stopped because the tax ID is missing.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your tax ID first'**
+  String get dac_required_title;
+
+  /// Under dac_required_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin payments are paused until we have your tax ID. It takes about two minutes.'**
+  String get dac_required_body;
 }
 
 class _BringinTranslationsDelegate

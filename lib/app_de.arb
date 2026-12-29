@@ -7171,5 +7171,17 @@
   "xmas_sats_err_voided": "Deine Zahlung ist nicht durchgegangen, deshalb wurde diese Karte storniert.",
   "xmas_sats_err_not_found": "Wir konnten diese Karte nicht finden.",
   "xmas_sats_err_business": "Rubbelkarten gibt es nur für private Konten.",
-  "xmas_sats_tx_subtype": "Rubbelkarte"
+  "xmas_sats_tx_subtype": "Rubbelkarte",
+  "dac_due_title": "Füge deine Steuer-ID bis {date} hinzu",
+  "dac_due_body": "Ohne sie sind Bitcoin-Zahlungen ab {date} pausiert. Das Hinzufügen dauert etwa zwei Minuten.",
+  "dac_due_body_after_deadline": "Ohne sie sind Bitcoin-Zahlungen nach diesem Datum pausiert. Das Hinzufügen dauert etwa zwei Minuten.",
+  "dac_action_add_tax_id": "Steuer-ID hinzufügen",
+  "dac_paused_title": "Bitcoin-Zahlungen sind pausiert",
+  "dac_paused_body": "Füge deine Steuer-ID hinzu, um sie wieder zu aktivieren. Euro-Überweisungen funktionieren weiterhin.",
+  "dac_support_due_body": "Wir müssen sie für dich hinzufügen. Schreib uns und wir helfen dir.",
+  "dac_support_paused_body": "Wir müssen deine Steuer-ID für dich hinzufügen. Schreib uns und wir helfen dir. Euro-Überweisungen funktionieren weiterhin.",
+  "dac_submitted_title": "Danke, wir haben deine Angaben",
+  "dac_submitted_body": "Sie werden gerade geprüft. Falls Bitcoin-Zahlungen pausiert waren, werden sie wieder aktiviert, sobald deine Angaben bestätigt sind.",
+  "dac_required_title": "Füge zuerst deine Steuer-ID hinzu",
+  "dac_required_body": "Bitcoin-Zahlungen sind pausiert, bis wir deine Steuer-ID haben. Das Hinzufügen dauert etwa zwei Minuten."
 }

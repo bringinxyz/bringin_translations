@@ -13039,4 +13039,50 @@ class BringinTranslationsDe extends BringinTranslations {
   @override
   String get trezor_suite_update_hint =>
       'Nothing opened, or you see a download page? Update the Trezor Suite app to the latest version, then try again.';
+
+  @override
+  String dac_due_title(String date) {
+    return 'Füge deine Steuer-ID bis $date hinzu';
+  }
+
+  @override
+  String dac_due_body(String date) {
+    return 'Ohne sie sind Bitcoin-Zahlungen ab $date pausiert. Das Hinzufügen dauert etwa zwei Minuten.';
+  }
+
+  @override
+  String get dac_due_body_after_deadline =>
+      'Ohne sie sind Bitcoin-Zahlungen nach diesem Datum pausiert. Das Hinzufügen dauert etwa zwei Minuten.';
+
+  @override
+  String get dac_action_add_tax_id => 'Steuer-ID hinzufügen';
+
+  @override
+  String get dac_paused_title => 'Bitcoin-Zahlungen sind pausiert';
+
+  @override
+  String get dac_paused_body =>
+      'Füge deine Steuer-ID hinzu, um sie wieder zu aktivieren. Euro-Überweisungen funktionieren weiterhin.';
+
+  @override
+  String get dac_support_due_body =>
+      'Wir müssen sie für dich hinzufügen. Schreib uns und wir helfen dir.';
+
+  @override
+  String get dac_support_paused_body =>
+      'Wir müssen deine Steuer-ID für dich hinzufügen. Schreib uns und wir helfen dir. Euro-Überweisungen funktionieren weiterhin.';
+
+  @override
+  String get dac_submitted_title => 'Danke, wir haben deine Angaben';
+
+  @override
+  String get dac_submitted_body =>
+      'Sie werden gerade geprüft. Falls Bitcoin-Zahlungen pausiert waren, werden sie wieder aktiviert, sobald deine Angaben bestätigt sind.';
+
+  @override
+  String get dac_required_title => 'Füge zuerst deine Steuer-ID hinzu';
+
+  @override
+  String get dac_required_body =>
+      'Bitcoin-Zahlungen sind pausiert, bis wir deine Steuer-ID haben. Das Hinzufügen dauert etwa zwei Minuten.';
 }
