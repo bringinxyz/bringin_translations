@@ -21652,13 +21652,13 @@ abstract class BringinTranslations {
   /// Under dac_due_title when only support can add the tax ID ("it").
   ///
   /// In en, this message translates to:
-  /// **'We need to add it for you. Message us and we’ll help.'**
+  /// **'Email support@bringin.xyz and we’ll send you a link to add it.'**
   String get dac_support_due_body;
 
   /// Under dac_paused_title when only support can add the tax ID.
   ///
   /// In en, this message translates to:
-  /// **'We need to add your tax ID for you. Message us and we’ll help. Euro transfers still work.'**
+  /// **'Email support@bringin.xyz and we’ll send you a link to add your tax ID. Euro transfers still work.'**
   String get dac_support_paused_body;
 
   /// Tax page after the user has sent the tax form.
@@ -21684,6 +21684,72 @@ abstract class BringinTranslations {
   /// In en, this message translates to:
   /// **'Bitcoin payments are paused until we have your tax ID. It takes about two minutes.'**
   String get dac_required_body;
+
+  /// Title of the full screen after sign-in when the tax ID is missing.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your tax ID to continue'**
+  String get dac_gate_title;
+
+  /// Under dac_gate_title.
+  ///
+  /// In en, this message translates to:
+  /// **'EU rules (DAC8) require us to have your tax ID and country of tax residence.'**
+  String get dac_gate_body;
+
+  /// Under dac_gate_body before the pause. {date} is the day it starts, for example "1 January".
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin payments pause on {date} without it. Euro transfers keep working.'**
+  String dac_gate_pause_from(String date);
+
+  /// Under dac_gate_body once Bitcoin payments are paused.
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin payments are paused until we have it. Euro transfers keep working.'**
+  String get dac_gate_paused;
+
+  /// On the full screen, when the user can add the tax ID in the app.
+  ///
+  /// In en, this message translates to:
+  /// **'It takes about two minutes.'**
+  String get dac_gate_duration;
+
+  /// Main button of the full screen. Opens the tax ID form.
+  ///
+  /// In en, this message translates to:
+  /// **'Add my tax ID'**
+  String get dac_gate_action_add;
+
+  /// Second button of the full screen, when the user cannot add the tax ID now.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue to the app'**
+  String get dac_gate_action_continue;
+
+  /// Button that opens an email to support@bringin.xyz.
+  ///
+  /// In en, this message translates to:
+  /// **'Email support'**
+  String get dac_action_email_support;
+
+  /// Line under the tax ID button.
+  ///
+  /// In en, this message translates to:
+  /// **'For more information, email support@bringin.xyz.'**
+  String get dac_more_info;
+
+  /// Subject of the email to support about the tax ID.
+  ///
+  /// In en, this message translates to:
+  /// **'Tax ID'**
+  String get dac_support_email_subject;
+
+  /// When only support can add the tax ID ("it").
+  ///
+  /// In en, this message translates to:
+  /// **'You need a link from us to add it. Email support@bringin.xyz and we’ll send it to you.'**
+  String get dac_support_link_body;
 }
 
 class _BringinTranslationsDelegate

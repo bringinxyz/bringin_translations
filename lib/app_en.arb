@@ -8654,11 +8654,11 @@
   "@dac_paused_body": {
     "description": "Under dac_paused_title when the user can add the tax ID in the app."
   },
-  "dac_support_due_body": "We need to add it for you. Message us and we’ll help.",
+  "dac_support_due_body": "Email support@bringin.xyz and we’ll send you a link to add it.",
   "@dac_support_due_body": {
     "description": "Under dac_due_title when only support can add the tax ID (\"it\")."
   },
-  "dac_support_paused_body": "We need to add your tax ID for you. Message us and we’ll help. Euro transfers still work.",
+  "dac_support_paused_body": "Email support@bringin.xyz and we’ll send you a link to add your tax ID. Euro transfers still work.",
   "@dac_support_paused_body": {
     "description": "Under dac_paused_title when only support can add the tax ID."
   },
@@ -8677,5 +8677,55 @@
   "dac_required_body": "Bitcoin payments are paused until we have your tax ID. It takes about two minutes.",
   "@dac_required_body": {
     "description": "Under dac_required_title."
+  },
+  "dac_gate_title": "Add your tax ID to continue",
+  "@dac_gate_title": {
+    "description": "Title of the full screen after sign-in when the tax ID is missing."
+  },
+  "dac_gate_body": "EU rules (DAC8) require us to have your tax ID and country of tax residence.",
+  "@dac_gate_body": {
+    "description": "Under dac_gate_title."
+  },
+  "dac_gate_pause_from": "Bitcoin payments pause on {date} without it. Euro transfers keep working.",
+  "@dac_gate_pause_from": {
+    "description": "Under dac_gate_body before the pause. {date} is the day it starts, for example \"1 January\".",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "1 January"
+      }
+    }
+  },
+  "dac_gate_paused": "Bitcoin payments are paused until we have it. Euro transfers keep working.",
+  "@dac_gate_paused": {
+    "description": "Under dac_gate_body once Bitcoin payments are paused."
+  },
+  "dac_gate_duration": "It takes about two minutes.",
+  "@dac_gate_duration": {
+    "description": "On the full screen, when the user can add the tax ID in the app."
+  },
+  "dac_gate_action_add": "Add my tax ID",
+  "@dac_gate_action_add": {
+    "description": "Main button of the full screen. Opens the tax ID form."
+  },
+  "dac_gate_action_continue": "Continue to the app",
+  "@dac_gate_action_continue": {
+    "description": "Second button of the full screen, when the user cannot add the tax ID now."
+  },
+  "dac_action_email_support": "Email support",
+  "@dac_action_email_support": {
+    "description": "Button that opens an email to support@bringin.xyz."
+  },
+  "dac_more_info": "For more information, email support@bringin.xyz.",
+  "@dac_more_info": {
+    "description": "Line under the tax ID button."
+  },
+  "dac_support_email_subject": "Tax ID",
+  "@dac_support_email_subject": {
+    "description": "Subject of the email to support about the tax ID."
+  },
+  "dac_support_link_body": "You need a link from us to add it. Email support@bringin.xyz and we’ll send it to you.",
+  "@dac_support_link_body": {
+    "description": "When only support can add the tax ID (\"it\")."
   }
 }

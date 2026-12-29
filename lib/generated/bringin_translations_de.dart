@@ -13066,11 +13066,11 @@ class BringinTranslationsDe extends BringinTranslations {
 
   @override
   String get dac_support_due_body =>
-      'Wir müssen sie für dich hinzufügen. Schreib uns und wir helfen dir.';
+      'Schreib an support@bringin.xyz und wir schicken dir einen Link, um sie hinzuzufügen.';
 
   @override
   String get dac_support_paused_body =>
-      'Wir müssen deine Steuer-ID für dich hinzufügen. Schreib uns und wir helfen dir. Euro-Überweisungen funktionieren weiterhin.';
+      'Schreib an support@bringin.xyz und wir schicken dir einen Link, um deine Steuer-ID hinzuzufügen. Euro-Überweisungen funktionieren weiterhin.';
 
   @override
   String get dac_submitted_title => 'Danke, wir haben deine Angaben';
@@ -13085,4 +13085,43 @@ class BringinTranslationsDe extends BringinTranslations {
   @override
   String get dac_required_body =>
       'Bitcoin-Zahlungen sind pausiert, bis wir deine Steuer-ID haben. Das Hinzufügen dauert etwa zwei Minuten.';
+
+  @override
+  String get dac_gate_title => 'Füge deine Steuer-ID hinzu, um fortzufahren';
+
+  @override
+  String get dac_gate_body =>
+      'EU-Vorschriften (DAC8) verlangen, dass wir deine Steuer-ID und das Land deiner steuerlichen Ansässigkeit haben.';
+
+  @override
+  String dac_gate_pause_from(String date) {
+    return 'Ohne sie werden Bitcoin-Zahlungen am $date pausiert. Euro-Überweisungen funktionieren weiterhin.';
+  }
+
+  @override
+  String get dac_gate_paused =>
+      'Bitcoin-Zahlungen sind pausiert, bis wir sie haben. Euro-Überweisungen funktionieren weiterhin.';
+
+  @override
+  String get dac_gate_duration => 'Das Hinzufügen dauert etwa zwei Minuten.';
+
+  @override
+  String get dac_gate_action_add => 'Meine Steuer-ID hinzufügen';
+
+  @override
+  String get dac_gate_action_continue => 'Weiter zur App';
+
+  @override
+  String get dac_action_email_support => 'Support per E-Mail schreiben';
+
+  @override
+  String get dac_more_info =>
+      'Für weitere Informationen schreib an support@bringin.xyz.';
+
+  @override
+  String get dac_support_email_subject => 'Steuer-ID';
+
+  @override
+  String get dac_support_link_body =>
+      'Du brauchst einen Link von uns, um sie hinzuzufügen. Schreib an support@bringin.xyz und wir schicken ihn dir.';
 }
