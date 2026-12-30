@@ -4179,6 +4179,75 @@ class BringinTranslationsDe extends BringinTranslations {
       'Export abgebrochen – bitte versuche es erneut.';
 
   @override
+  String get export_choice_title => 'Transaktionen exportieren';
+
+  @override
+  String get export_choice_body =>
+      'Deine Bitcoin-Wallet und dein Bringin-Konto haben getrennte Verläufe. Wähle aus, welchen du exportieren möchtest.';
+
+  @override
+  String get export_choice_wallet_title => 'Bitcoin-Wallet';
+
+  @override
+  String get export_choice_wallet_body =>
+      'Gesendete und empfangene Zahlungen in deiner eigenen Wallet';
+
+  @override
+  String get export_choice_wallet_unavailable =>
+      'Richte zuerst deine Bitcoin-Wallet ein';
+
+  @override
+  String get export_choice_bringin_title => 'Bringin Euro und Umtausch';
+
+  @override
+  String get export_choice_bringin_body =>
+      'Überweisungen, Kartenzahlungen und gekaufte oder verkaufte Bitcoin';
+
+  @override
+  String get export_choice_bringin_unavailable =>
+      'Bestätige zuerst deine Identität';
+
+  @override
+  String get export_wallet_intro =>
+      'Wähle Zeitraum und Format. Die Datei wird auf deinem Handy erstellt, und du entscheidest, wo du sie speicherst oder teilst.';
+
+  @override
+  String get export_wallet_empty =>
+      'Keine abgeschlossenen Zahlungen in diesem Zeitraum.';
+
+  @override
+  String get export_wallet_error_not_ready =>
+      'Deine Bitcoin-Wallet ist noch nicht bereit. Bitte versuche es gleich noch einmal.';
+
+  @override
+  String get export_wallet_pdf_title => 'Zahlungen der Bitcoin-Wallet';
+
+  @override
+  String get export_wallet_pdf_note =>
+      'Diese Zahlungen liefen über deine eigene Wallet, die nur du kontrollierst. Bringin verwahrt diese Bitcoin nicht, deshalb stehen die Zahlungen nicht auf deinem Bringin-Kontoauszug.';
+
+  @override
+  String get export_wallet_pdf_received => 'Empfangen';
+
+  @override
+  String get export_wallet_pdf_sent => 'Gesendet';
+
+  @override
+  String get export_wallet_pdf_fees => 'Gebühren';
+
+  @override
+  String get export_wallet_pdf_date => 'Datum';
+
+  @override
+  String get export_wallet_pdf_details => 'Details';
+
+  @override
+  String get export_wallet_pdf_amount => 'Betrag (Sats)';
+
+  @override
+  String get export_wallet_pdf_fee => 'Gebühr (Sats)';
+
+  @override
   String get profile_kyc_title => 'KYC und Limits';
 
   @override
@@ -13060,4 +13129,89 @@ class BringinTranslationsDe extends BringinTranslations {
   @override
   String get trezor_suite_update_hint =>
       'Nothing opened, or you see a download page? Update the Trezor Suite app to the latest version, then try again.';
+
+  @override
+  String dac_due_title(String date) {
+    return 'Füge deine Steuer-ID bis $date hinzu';
+  }
+
+  @override
+  String dac_due_body(String date) {
+    return 'Ohne sie sind Bitcoin-Zahlungen ab $date pausiert. Das Hinzufügen dauert etwa zwei Minuten.';
+  }
+
+  @override
+  String get dac_due_body_after_deadline =>
+      'Ohne sie sind Bitcoin-Zahlungen nach diesem Datum pausiert. Das Hinzufügen dauert etwa zwei Minuten.';
+
+  @override
+  String get dac_action_add_tax_id => 'Steuer-ID hinzufügen';
+
+  @override
+  String get dac_paused_title => 'Bitcoin-Zahlungen sind pausiert';
+
+  @override
+  String get dac_paused_body =>
+      'Füge deine Steuer-ID hinzu, um sie wieder zu aktivieren. Euro-Überweisungen funktionieren weiterhin.';
+
+  @override
+  String get dac_support_due_body =>
+      'Schreib an support@bringin.xyz und wir schicken dir einen Link, um sie hinzuzufügen.';
+
+  @override
+  String get dac_support_paused_body =>
+      'Schreib an support@bringin.xyz und wir schicken dir einen Link, um deine Steuer-ID hinzuzufügen. Euro-Überweisungen funktionieren weiterhin.';
+
+  @override
+  String get dac_submitted_title => 'Danke, wir haben deine Angaben';
+
+  @override
+  String get dac_submitted_body =>
+      'Sie werden gerade geprüft. Falls Bitcoin-Zahlungen pausiert waren, werden sie wieder aktiviert, sobald deine Angaben bestätigt sind.';
+
+  @override
+  String get dac_required_title => 'Füge zuerst deine Steuer-ID hinzu';
+
+  @override
+  String get dac_required_body =>
+      'Bitcoin-Zahlungen sind pausiert, bis wir deine Steuer-ID haben. Das Hinzufügen dauert etwa zwei Minuten.';
+
+  @override
+  String get dac_gate_title => 'Füge deine Steuer-ID hinzu, um fortzufahren';
+
+  @override
+  String get dac_gate_body =>
+      'EU-Vorschriften (DAC8) verlangen, dass wir deine Steuer-ID und das Land deiner steuerlichen Ansässigkeit haben.';
+
+  @override
+  String dac_gate_pause_from(String date) {
+    return 'Ohne sie werden Bitcoin-Zahlungen am $date pausiert. Euro-Überweisungen funktionieren weiterhin.';
+  }
+
+  @override
+  String get dac_gate_paused =>
+      'Bitcoin-Zahlungen sind pausiert, bis wir sie haben. Euro-Überweisungen funktionieren weiterhin.';
+
+  @override
+  String get dac_gate_duration => 'Das Hinzufügen dauert etwa zwei Minuten.';
+
+  @override
+  String get dac_gate_action_add => 'Meine Steuer-ID hinzufügen';
+
+  @override
+  String get dac_gate_action_continue => 'Weiter zur App';
+
+  @override
+  String get dac_action_email_support => 'Support per E-Mail schreiben';
+
+  @override
+  String get dac_more_info =>
+      'Für weitere Informationen schreib an support@bringin.xyz.';
+
+  @override
+  String get dac_support_email_subject => 'Steuer-ID';
+
+  @override
+  String get dac_support_link_body =>
+      'Du brauchst einen Link von uns, um sie hinzuzufügen. Schreib an support@bringin.xyz und wir schicken ihn dir.';
 }
