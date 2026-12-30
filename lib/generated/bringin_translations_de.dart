@@ -4179,6 +4179,75 @@ class BringinTranslationsDe extends BringinTranslations {
       'Export abgebrochen – bitte versuche es erneut.';
 
   @override
+  String get export_choice_title => 'Transaktionen exportieren';
+
+  @override
+  String get export_choice_body =>
+      'Deine Bitcoin-Wallet und dein Bringin-Konto haben getrennte Verläufe. Wähle aus, welchen du exportieren möchtest.';
+
+  @override
+  String get export_choice_wallet_title => 'Bitcoin-Wallet';
+
+  @override
+  String get export_choice_wallet_body =>
+      'Gesendete und empfangene Zahlungen in deiner eigenen Wallet';
+
+  @override
+  String get export_choice_wallet_unavailable =>
+      'Richte zuerst deine Bitcoin-Wallet ein';
+
+  @override
+  String get export_choice_bringin_title => 'Bringin Euro und Umtausch';
+
+  @override
+  String get export_choice_bringin_body =>
+      'Überweisungen, Kartenzahlungen und gekaufte oder verkaufte Bitcoin';
+
+  @override
+  String get export_choice_bringin_unavailable =>
+      'Bestätige zuerst deine Identität';
+
+  @override
+  String get export_wallet_intro =>
+      'Wähle Zeitraum und Format. Die Datei wird auf deinem Handy erstellt, und du entscheidest, wo du sie speicherst oder teilst.';
+
+  @override
+  String get export_wallet_empty =>
+      'Keine abgeschlossenen Zahlungen in diesem Zeitraum.';
+
+  @override
+  String get export_wallet_error_not_ready =>
+      'Deine Bitcoin-Wallet ist noch nicht bereit. Bitte versuche es gleich noch einmal.';
+
+  @override
+  String get export_wallet_pdf_title => 'Zahlungen der Bitcoin-Wallet';
+
+  @override
+  String get export_wallet_pdf_note =>
+      'Diese Zahlungen liefen über deine eigene Wallet, die nur du kontrollierst. Bringin verwahrt diese Bitcoin nicht, deshalb stehen die Zahlungen nicht auf deinem Bringin-Kontoauszug.';
+
+  @override
+  String get export_wallet_pdf_received => 'Empfangen';
+
+  @override
+  String get export_wallet_pdf_sent => 'Gesendet';
+
+  @override
+  String get export_wallet_pdf_fees => 'Gebühren';
+
+  @override
+  String get export_wallet_pdf_date => 'Datum';
+
+  @override
+  String get export_wallet_pdf_details => 'Details';
+
+  @override
+  String get export_wallet_pdf_amount => 'Betrag (Sats)';
+
+  @override
+  String get export_wallet_pdf_fee => 'Gebühr (Sats)';
+
+  @override
   String get profile_kyc_title => 'KYC und Limits';
 
   @override
