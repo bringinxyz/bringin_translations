@@ -10529,6 +10529,13 @@ class BringinTranslationsDe extends BringinTranslations {
       'Fehlerbehebungen bei der Login-Sicherheit.';
 
   @override
+  String get whats_new_taproot_title => 'Bitcoin an Taproot-Adressen kaufen';
+
+  @override
+  String get whats_new_taproot_description =>
+      'Du kannst Bitcoin jetzt auch an eine Taproot-Adresse kaufen, also eine, die mit bc1p beginnt. Dazu Fehlerbehebungen und kleine Verbesserungen.';
+
+  @override
   String get passkeys_title => 'Passkeys';
 
   @override

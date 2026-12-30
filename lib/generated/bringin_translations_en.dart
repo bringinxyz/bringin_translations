@@ -10321,6 +10321,13 @@ class BringinTranslationsEn extends BringinTranslations {
   String get whats_new_login_description => 'Login security issue fixes.';
 
   @override
+  String get whats_new_taproot_title => 'Buy Bitcoin to Taproot addresses';
+
+  @override
+  String get whats_new_taproot_description =>
+      'You can now buy Bitcoin to a Taproot address, one that starts with bc1p. Plus bug fixes and small improvements.';
+
+  @override
   String get passkeys_title => 'Passkeys';
 
   @override

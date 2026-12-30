@@ -17630,6 +17630,18 @@ abstract class BringinTranslations {
   /// **'Login security issue fixes.'**
   String get whats_new_login_description;
 
+  /// No description provided for @whats_new_taproot_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy Bitcoin to Taproot addresses'**
+  String get whats_new_taproot_title;
+
+  /// No description provided for @whats_new_taproot_description.
+  ///
+  /// In en, this message translates to:
+  /// **'You can now buy Bitcoin to a Taproot address, one that starts with bc1p. Plus bug fixes and small improvements.'**
+  String get whats_new_taproot_description;
+
   /// No description provided for @passkeys_title.
   ///
   /// In en, this message translates to:
