@@ -9114,6 +9114,66 @@ abstract class BringinTranslations {
   /// **'For sending above €1 000 to your wallet, we need some additional information from you to proceed.'**
   String get buy_cap_additional_info;
 
+  /// No description provided for @buy_own_wallet_onchain_title.
+  ///
+  /// In en, this message translates to:
+  /// **'This purchase goes on-chain'**
+  String get buy_own_wallet_onchain_title;
+
+  /// No description provided for @buy_own_wallet_onchain_body.
+  ///
+  /// In en, this message translates to:
+  /// **'Above €{cap}, your Bitcoin is sent on the Bitcoin network. It usually takes about an hour, and a small fee is deducted when it arrives.'**
+  String buy_own_wallet_onchain_body(int cap);
+
+  /// No description provided for @buy_own_wallet_verification_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification needed'**
+  String get buy_own_wallet_verification_title;
+
+  /// No description provided for @buy_own_wallet_verification_body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Bringin Bitcoin wallet is self-custody: you control the Bitcoin in it. Purchases of more than €1 000 to a self-custody wallet need verification. Please complete it with a quick face scan. You only need to do this once.'**
+  String get buy_own_wallet_verification_body;
+
+  /// No description provided for @buy_own_wallet_checking_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Checking your face scan…'**
+  String get buy_own_wallet_checking_title;
+
+  /// No description provided for @buy_own_wallet_checking_body.
+  ///
+  /// In en, this message translates to:
+  /// **'This usually takes a few minutes. Your purchase continues by itself when it’s done.'**
+  String get buy_own_wallet_checking_body;
+
+  /// No description provided for @buy_own_wallet_scan_failed.
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t verify your face scan. Swipe to buy to try again.'**
+  String get buy_own_wallet_scan_failed;
+
+  /// No description provided for @buy_own_wallet_processing_body.
+  ///
+  /// In en, this message translates to:
+  /// **'It usually takes about an hour. You can close the app now. Your balance is updated the next time you open it.'**
+  String get buy_own_wallet_processing_body;
+
+  /// No description provided for @payment_details_own_wallet_slow_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Taking longer than usual'**
+  String get payment_details_own_wallet_slow_title;
+
+  /// No description provided for @payment_details_own_wallet_slow_body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Bitcoin hasn’t been added to your balance yet. The app keeps checking by itself.'**
+  String get payment_details_own_wallet_slow_body;
+
   /// No description provided for @buy_title.
   ///
   /// In en, this message translates to:

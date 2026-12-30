@@ -5249,6 +5249,44 @@ class BringinTranslationsEn extends BringinTranslations {
       'For sending above €1 000 to your wallet, we need some additional information from you to proceed.';
 
   @override
+  String get buy_own_wallet_onchain_title => 'This purchase goes on-chain';
+
+  @override
+  String buy_own_wallet_onchain_body(int cap) {
+    return 'Above €$cap, your Bitcoin is sent on the Bitcoin network. It usually takes about an hour, and a small fee is deducted when it arrives.';
+  }
+
+  @override
+  String get buy_own_wallet_verification_title => 'Verification needed';
+
+  @override
+  String get buy_own_wallet_verification_body =>
+      'Your Bringin Bitcoin wallet is self-custody: you control the Bitcoin in it. Purchases of more than €1 000 to a self-custody wallet need verification. Please complete it with a quick face scan. You only need to do this once.';
+
+  @override
+  String get buy_own_wallet_checking_title => 'Checking your face scan…';
+
+  @override
+  String get buy_own_wallet_checking_body =>
+      'This usually takes a few minutes. Your purchase continues by itself when it’s done.';
+
+  @override
+  String get buy_own_wallet_scan_failed =>
+      'We couldn’t verify your face scan. Swipe to buy to try again.';
+
+  @override
+  String get buy_own_wallet_processing_body =>
+      'It usually takes about an hour. You can close the app now. Your balance is updated the next time you open it.';
+
+  @override
+  String get payment_details_own_wallet_slow_title =>
+      'Taking longer than usual';
+
+  @override
+  String get payment_details_own_wallet_slow_body =>
+      'Your Bitcoin hasn’t been added to your balance yet. The app keeps checking by itself.';
+
+  @override
   String get buy_title => 'Buy Bitcoin';
 
   @override
