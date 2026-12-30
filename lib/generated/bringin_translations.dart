@@ -9135,8 +9135,8 @@ abstract class BringinTranslations {
   /// No description provided for @buy_own_wallet_verification_body.
   ///
   /// In en, this message translates to:
-  /// **'Your Bringin Bitcoin wallet is self-custody: you control the Bitcoin in it. Purchases of more than €1 000 to a self-custody wallet need verification. Please complete it with a quick face scan. You only need to do this once.'**
-  String get buy_own_wallet_verification_body;
+  /// **'Your Bringin Bitcoin wallet is self-custody: you control the Bitcoin in it. Purchases of more than €{cap} to a self-custody wallet need verification. Please complete it with a quick face scan. You only need to do this once.'**
+  String buy_own_wallet_verification_body(int cap);
 
   /// No description provided for @buy_own_wallet_checking_title.
   ///

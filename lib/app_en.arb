@@ -2336,7 +2336,15 @@
     }
   },
   "buy_own_wallet_verification_title": "Verification needed",
-  "buy_own_wallet_verification_body": "Your Bringin Bitcoin wallet is self-custody: you control the Bitcoin in it. Purchases of more than €1 000 to a self-custody wallet need verification. Please complete it with a quick face scan. You only need to do this once.",
+  "buy_own_wallet_verification_body": "Your Bringin Bitcoin wallet is self-custody: you control the Bitcoin in it. Purchases of more than €{cap} to a self-custody wallet need verification. Please complete it with a quick face scan. You only need to do this once.",
+  "@buy_own_wallet_verification_body": {
+    "placeholders": {
+      "cap": {
+        "type": "int",
+        "example": "990"
+      }
+    }
+  },
   "buy_own_wallet_checking_title": "Checking your face scan…",
   "buy_own_wallet_checking_body": "This usually takes a few minutes. Your purchase continues by itself when it’s done.",
   "buy_own_wallet_scan_failed": "We couldn’t verify your face scan. Swipe to buy to try again.",

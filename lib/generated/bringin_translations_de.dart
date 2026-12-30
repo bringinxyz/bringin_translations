@@ -5373,8 +5373,9 @@ class BringinTranslationsDe extends BringinTranslations {
   String get buy_own_wallet_verification_title => 'Verifizierung erforderlich';
 
   @override
-  String get buy_own_wallet_verification_body =>
-      'Deine Bringin Bitcoin-Wallet ist selbstverwahrt: Nur du kontrollierst die Bitcoin darin. Käufe über €1.000 an eine selbstverwahrte Wallet erfordern eine Verifizierung. Schließe sie mit einem kurzen Gesichtsscan ab. Das ist nur einmal nötig.';
+  String buy_own_wallet_verification_body(int cap) {
+    return 'Deine Bringin Bitcoin-Wallet ist selbstverwahrt: Nur du kontrollierst die Bitcoin darin. Käufe über €$cap an eine selbstverwahrte Wallet erfordern eine Verifizierung. Schließe sie mit einem kurzen Gesichtsscan ab. Das ist nur einmal nötig.';
+  }
 
   @override
   String get buy_own_wallet_checking_title => 'Dein Gesichtsscan wird geprüft…';
