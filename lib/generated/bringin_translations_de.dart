@@ -5362,6 +5362,45 @@ class BringinTranslationsDe extends BringinTranslations {
       'Für Überweisungen über €1.000 an deine Wallet benötigen wir zusätzliche Angaben von dir.';
 
   @override
+  String get buy_own_wallet_onchain_title => 'Dieser Kauf läuft on-chain';
+
+  @override
+  String buy_own_wallet_onchain_body(int cap) {
+    return 'Ab mehr als €$cap werden deine Bitcoin über das Bitcoin-Netzwerk gesendet. Das dauert meist etwa eine Stunde, und bei der Ankunft wird eine kleine Gebühr abgezogen.';
+  }
+
+  @override
+  String get buy_own_wallet_verification_title => 'Verifizierung erforderlich';
+
+  @override
+  String buy_own_wallet_verification_body(int cap) {
+    return 'Deine Bringin Bitcoin-Wallet ist selbstverwahrt: Nur du kontrollierst die Bitcoin darin. Käufe über €$cap an eine selbstverwahrte Wallet erfordern eine Verifizierung. Schließe sie mit einem kurzen Gesichtsscan ab. Das ist nur einmal nötig.';
+  }
+
+  @override
+  String get buy_own_wallet_checking_title => 'Dein Gesichtsscan wird geprüft…';
+
+  @override
+  String get buy_own_wallet_checking_body =>
+      'Das dauert meist ein paar Minuten. Dein Kauf geht danach von selbst weiter.';
+
+  @override
+  String get buy_own_wallet_scan_failed =>
+      'Dein Gesichtsscan konnte nicht verifiziert werden. Wische zum Kaufen, um es erneut zu versuchen.';
+
+  @override
+  String get buy_own_wallet_processing_body =>
+      'Das dauert meist etwa eine Stunde. Du kannst die App jetzt schließen. Dein Guthaben wird aktualisiert, wenn du sie das nächste Mal öffnest.';
+
+  @override
+  String get payment_details_own_wallet_slow_title =>
+      'Dauert länger als üblich';
+
+  @override
+  String get payment_details_own_wallet_slow_body =>
+      'Deine Bitcoin wurden deinem Guthaben noch nicht hinzugefügt. Die App prüft weiter von selbst.';
+
+  @override
   String get buy_title => 'Bitcoin kaufen';
 
   @override
@@ -10509,6 +10548,13 @@ class BringinTranslationsDe extends BringinTranslations {
   @override
   String get whats_new_login_description =>
       'Fehlerbehebungen bei der Login-Sicherheit.';
+
+  @override
+  String get whats_new_taproot_title => 'Bitcoin an Taproot-Adressen kaufen';
+
+  @override
+  String get whats_new_taproot_description =>
+      'Du kannst Bitcoin jetzt auch an eine Taproot-Adresse kaufen, also eine, die mit bc1p beginnt. Dazu Fehlerbehebungen und kleine Verbesserungen.';
 
   @override
   String get passkeys_title => 'Passkeys';
